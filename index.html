@@ -4,13 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#0f111a">
-<title>Diploma Boy</title>
-<meta name="description" content="Diploma Boy: Physics book, formulas, focus timer and an honest study tracker.">
+<title>Gradovia Academy</title>
+<meta name="description" content="Gradovia Academy: Physics book, formulas, focus timer and an honest study tracker.">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet">
 <style>
+.gradovia-brand{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:800;line-height:1.3;color:var(--text);margin-bottom:8px}
+.gradovia-mark{flex:none;border-radius:7px;object-fit:contain}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
 :root{
   --bg:#030308;--card:#14141f;--text:#fff;--text2:rgba(255,255,255,.72);--muted:rgba(255,255,255,.45);--dim:rgba(255,255,255,.22);
@@ -377,7 +379,7 @@ body.lang-both .subtitle .en-part{display:block}
   .bottom-nav-wrap{top:0;right:auto;width:244px;padding:18px 0 18px 18px;align-items:stretch}
   .bottom-nav-wrap.hidden{display:none!important}
   .bottom-nav{flex-direction:column;align-items:stretch;justify-content:flex-start;gap:4px;max-width:none;height:100%;border-radius:24px;padding:20px 12px;background:rgba(12,12,22,.82)}
-  .bottom-nav::before{content:'🎓  Diploma Boy';display:block;font-size:17px;font-weight:900;letter-spacing:-.02em;padding:4px 12px 20px;margin-bottom:8px;border-bottom:1px solid var(--line)}
+  .bottom-nav::before{content:'🎓  Gradovia Academy';display:block;font-size:17px;font-weight:900;letter-spacing:-.02em;padding:4px 12px 20px;margin-bottom:8px;border-bottom:1px solid var(--line)}
   .nav-highlight{display:none}
   .nav-item{flex:none;flex-direction:row;justify-content:flex-start;gap:14px;padding:12px 14px;border-radius:14px;color:rgba(255,255,255,.6);transition:background .2s,color .2s}
   .nav-item:hover{background:rgba(255,255,255,.06);color:var(--text)}
@@ -539,6 +541,7 @@ body.lang-both .subtitle .en-part{display:block}
   <div id="library-view" class="view">
     <div class="ios-status"><span></span><span></span></div>
     <div class="lib-header safe-top">
+      <div class="gradovia-brand"><img class="gradovia-mark" src="icons/icon-192.png" width="32" height="32" alt="">Gradovia Academy</div>
       <div class="eyebrow"><span class="hi-part">मेरी लाइब्रेरी</span><span class="en-part">COSMIC LIBRARY</span></div>
       <div class="page-title"><span class="hi-part">आपकी दुनिया</span><span class="en-part">Your Space</span></div>
       <div class="subtitle"><span class="hi-part">हर पन्ना एक नई दुनिया</span><span class="en-part">Every page, a new world</span></div>
@@ -716,7 +719,7 @@ function showReward(html){
 }
 
 // ═══ DATA ═══
-// Diploma Boy: everything below is real. Books and formulas come from the server (Supabase, schema mtb);
+// Gradovia Academy: everything below is real. Books and formulas come from the server (Supabase, schema mtb);
 // time, reading and quiz history are measured on this phone. Nothing is invented.
 const SB={url:'https://wobmtlcpszcntczkebtt.supabase.co', key:'sb_publishable_7ZZEUDULfYaMHSeLIxfluQ_fZWSCi8R'}; // publishable key
 async function sbGet(path){ const r=await fetch(SB.url+'/rest/v1/'+path,{headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Accept-Profile':'mtb'}}); if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }
@@ -1331,6 +1334,7 @@ function renderDashboard(){
   v.innerHTML=`
     <div class="ios-status"><span></span><span></span></div>
     <div class="dash-header safe-top">
+      <div class="gradovia-brand"><img class="gradovia-mark" src="icons/icon-192.png" width="32" height="32" alt="">Gradovia Academy</div>
       <div class="greeting">${L('मिशन कंट्रोल','MISSION CONTROL')}</div>
       <div class="name">${s.user.name?esc(s.user.name):L('आपकी तैयारी','Your prep')}</div>
       <div class="sub-greeting">${greet}${DB.level?' · '+esc(L(qualLabel().hi,qualLabel().en)):''} · ${daysToExam!=null?L(`परीक्षा में ${daysToExam} दिन`,`${daysToExam} days to exam`):L('परीक्षा तारीख़ सेट नहीं','Exam date not set')}</div>
