@@ -36,7 +36,10 @@ const check = (name, v) => (v ? ok : bad).push(name);
   // Dashboard: no invented numbers, no buddies / peers / toppers
   const dash = await p.textContent('#dashboard-view');
   check('dashboard renders (Hindi by default)', /मिशन कंट्रोल/.test(dash));
-  check('Hindi mode: no English on dashboard', !/[A-Za-z]{3,}/.test(await p.innerText('#dashboard-view')));
+  const dashboardBrand = await p.innerText('#dashboard-view .gradovia-brand');
+  check('dashboard displays the approved brand name', dashboardBrand === 'Gradovia Academy');
+  const localizedDashboard = (await p.innerText('#dashboard-view')).replace(dashboardBrand, '');
+  check('Hindi mode: no English dashboard copy outside the brand name', !/[A-Za-z]{3,}/.test(localizedDashboard));
   check('mission card comes before the time card', dash.indexOf('आज का मिशन') > -1 && dash.indexOf('आज का मिशन') < dash.indexOf('आईना →'));
   check('no dummy name', !/Rahul|Aman|Priya|Topper|buddy|Buddies|rank #/i.test(dash));
   check('real status bar', !/9:41/.test(await p.content()));
