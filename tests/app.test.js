@@ -1,4 +1,4 @@
-// Diploma Boy v4: Dashboard file is the app; the student picks a level and sees only that level's content. Run: node tests/app.test.js
+// Gradovia Academy v4: Dashboard file is the app; the student picks a level and sees only that level's content. Run: node tests/app.test.js
 const { chromium } = require('playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..'), SHOTS = path.join(__dirname, 'shots');

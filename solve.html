@@ -203,7 +203,7 @@
   .sp-canvas-wrap { flex: 1; background: #ffffff; position: relative; }
   canvas { width: 100%; height: 100%; touch-action: none; display: block; }
 
-  /* Diploma Boy: questions from the server use the same look */
+  /* Gradovia Academy: questions from the server use the same look */
   .quiz-exp { display: none; font-size: 12px; margin-top: 6px; color: var(--text-main); }
   .quiz-box.answered .quiz-exp { display: block; }
   .empty-note { font-family: 'Poppins'; font-size: 13px; color: var(--text-muted); text-align: center; padding: 30px 12px; }
@@ -313,7 +313,7 @@
   </div>
 
 <script>
-  /* Diploma Boy: this is the owner's masterclass page unchanged. The built-in Percentage questions below stay as they are
+  /* Gradovia Academy: this is the owner's masterclass page unchanged. The built-in Percentage questions below stay as they are
      (shown in Percentage chapters); questions written by the Solver robot come from the server and are added as more topics.
      URL: solve.html?l=<level>&ch=<chapter id>&cn=<chapter name in English>[&review=<owner code>] */
   const SB = {url:'https://wobmtlcpszcntczkebtt.supabase.co', key:'sb_publishable_7ZZEUDULfYaMHSeLIxfluQ_fZWSCi8R'}; // publishable key
@@ -987,7 +987,7 @@
   function shareSolution() {
     const qText = document.getElementById('q-en').innerText;
     const ans = document.getElementById('ans-val').innerText;
-    const text = `Check out this math solution!\n\nQuestion: ${qText}\nAnswer: ${ans}\n\nSolve more at Diploma Boy App.`;
+    const text = `Check out this math solution!\n\nQuestion: ${qText}\nAnswer: ${ans}\n\nSolve more at Gradovia Academy App.`;
     if (navigator.share) navigator.share({ title: 'Math Solution', text: text }).catch(console.error);
     else { navigator.clipboard.writeText(text); alert('Solution copied to clipboard!'); }
   }

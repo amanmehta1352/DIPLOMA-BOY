@@ -981,9 +981,9 @@ function loadThree(cb) {
   document.head.appendChild(sc);
 }
 
-/* Diploma Boy: lets the app shell read which chapter is open (read-only). */
+/* Gradovia Academy: lets the app shell read which chapter is open (read-only). */
 window.__curCh = () => curCh;
-/* INIT (Diploma Boy): runs after the book data has arrived from the server. URL: ?b=<book>&ch=<n>&tab=<tab>&lang=<hi|en|both> */
+/* INIT (Gradovia Academy): runs after the book data has arrived from the server. URL: ?b=<book>&ch=<n>&tab=<tab>&lang=<hi|en|both> */
 function __bookInit(q) {
   let saved = 'hi';
   try { saved = localStorage.getItem('phys_lang') || 'hi'; } catch(e){}
@@ -1000,7 +1000,7 @@ function __bookInit(q) {
 </div>
 <style>@keyframes bkspin{to{transform:rotate(360deg)}}</style>
 <script>
-/* Diploma Boy: load this book from the server, then run the reader code unchanged. */
+/* Gradovia Academy: load this book from the server, then run the reader code unchanged. */
 (async function bookLoad(){
   const SB = {url:'https://wobmtlcpszcntczkebtt.supabase.co', key:'sb_publishable_7ZZEUDULfYaMHSeLIxfluQ_fZWSCi8R'}; // publishable key
   const q = new URLSearchParams(location.search);
