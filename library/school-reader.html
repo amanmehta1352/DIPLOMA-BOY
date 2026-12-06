@@ -28,7 +28,14 @@
     document.title=(d.title_en||d.title_hi||'Class XI')+' · Gradovia Academy';
     status.textContent=(d.title_hi||d.title_en||'Class XI')+' · Supabase में उपलब्ध · विषय-सत्यापन बाकी / Available in Supabase · syllabus review pending';
     frame.title=d.title_en||d.title_hi||'Class XI content';
-    frame.srcdoc=d.html;
+    let markup=d.html;
+    if(d.encoding==='gzip-base64'){
+      if(typeof DecompressionStream==='undefined') throw new Error('Gzip decoding is unavailable');
+      const bin=Uint8Array.from(atob(markup),x=>x.charCodeAt(0));
+      const stream=new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'));
+      markup=await new Response(stream).text();
+    }
+    frame.srcdoc=markup;
   }catch(e){status.textContent='Supabase से सामग्री नहीं खुली / Could not load from Supabase';}
 })();
 </script>
