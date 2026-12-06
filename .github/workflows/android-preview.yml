@@ -1,7 +1,9 @@
 name: Android preview
 on:
-  push:
-    branches: [gradovia-android-preview]
+  pull_request:
+    paths:
+      - 'android/**'
+      - '.github/workflows/android-preview.yml'
   workflow_dispatch:
 permissions:
   contents: read
