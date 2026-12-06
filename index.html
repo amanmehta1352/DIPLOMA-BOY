@@ -784,6 +784,7 @@ async function loadBooks(){
     const jobs=[sbGet('rpc/get_level_catalog?p_level='+encodeURIComponent(lv))];
     if(PHYS_LEVELS.includes(lv)) jobs.push(sbGet('rpc/get_chapter_books?p_meta_only=true'));
     const [cat,rows]=await Promise.all(jobs), out=[];
+    let school=[]; if(lv.startsWith('class_11_12_')){ try{school=await sbGet('rpc/get_school_catalog?p_level='+encodeURIComponent(lv));}catch(e){school=[];} }
     if(rows){ const by={}; rows.forEach(r=>{ (by[r.book_slug]||(by[r.book_slug]=[])).push(r); });
       Object.entries(by).forEach(([id,list])=>{ const st=BOOK_STYLE[id]||{title:{hi:id,en:id},emoji:'📘',color:'#3b82f6'};
         out.push({id,kind:'book',level:lv,title:st.title,emoji:st.emoji,color:st.color,owned:true,
@@ -791,6 +792,12 @@ async function loadBooks(){
     (cat||[]).forEach((sj,i)=>out.push({id:'s:'+lv+':'+sj.slug,kind:'atoms',level:lv,subject:sj,title:{hi:sj.hi,en:sj.en},emoji:SUBJ_EMOJI[sj.slug]||'📘',
       color:BOOK_COLORS[i%BOOK_COLORS.length],owned:true,
       chapters:(sj.chapters||[]).map((c,j)=>({n:c.id,no:j+1,topic:c.id,t:{hi:c.hi,en:c.en},sh:{hi:c.hi,en:c.en},atoms:c.n}))}));
+    (school||[]).forEach((sj,i)=>{ const items=[...(sj.items||[]),...(sj.slots||[])]; if(!items.length)return;
+      const names={physics:['भौतिकी','Physics'],chemistry:['रसायन विज्ञान','Chemistry'],biology:['जीव विज्ञान','Biology'],mathematics:['गणित','Mathematics'],maths:['गणित','Mathematics'],history:['इतिहास','History'],'political-science':['राजनीति विज्ञान','Political Science'],'geography-arts':['भूगोल','Geography'],sociology:['समाजशास्त्र','Sociology'],psychology:['मनोविज्ञान','Psychology'],accountancy:['लेखाशास्त्र','Accountancy'],'business-studies':['व्यवसाय अध्ययन','Business Studies'],'economics-com':['अर्थशास्त्र','Economics'],'english-core':['अंग्रेज़ी (कोर)','English (Core)'],hindi:['हिंदी','Hindi']};
+      const nm=names[sj.slug]||[sj.hi||sj.slug,sj.en||sj.slug];
+      const chapters=items.map((x,j)=>({n:j+1,no:x.available?(x.kind==='chapter'?x.no:x.kind.toUpperCase()):({chapter:'CH+',question_bank:'QB',model_paper:'MODEL',revision:'REVISION',practice:'PRACTICE'}[x.kind]||'PENDING'),assetKey:x.key||null,atoms:x.available?1:0,schoolState:x.state||'pending',schoolKind:x.kind,t:{hi:x.hi||x.title_hi||x.title_en||x.en,en:x.en||x.title_en||x.title_hi||x.hi},sh:{hi:x.hi||x.en,en:x.en||x.hi}}));
+      out.push({id:'school:'+lv+':'+sj.slug,kind:'school',level:lv,subject:{slug:sj.slug},title:{hi:sj.hi||nm[0],en:sj.en||nm[1]},emoji:SUBJ_EMOJI[sj.slug]||'📘',color:BOOK_COLORS[(i+out.length)%BOOK_COLORS.length],owned:true,chapters});
+    });
     if(DB.level!==lv) return;          // the student switched level while this was loading
     BOOKS=out; SERVER_OK=true;
   }catch(e){ SERVER_OK=false; }
@@ -952,6 +959,7 @@ const LIB={sel:null};
 function chapterStatus(b,c){
   const r=DB.chapters[chKey(b.id,c.n)]||null;
   if(!avail(c)) return {st:'soon',col:'var(--line2)',tag:L('🔒 जल्द','🔒 Soon')};
+  if(b.kind==='school') return {st:'part',col:'var(--yellow)',tag:c.assetKey?L('🟡 आयातित · जाँच बाकी','🟡 Imported · review pending'):L('🟡 सामग्री लंबित','🟡 Content pending')};
   if(r&&r.read) return {st:'read',col:'var(--green)',tag:L('✓ पढ़ा','✓ Read')};
   if(r) return {st:'open',col:'var(--orange)',tag:M(mins(r.secs))};
   if(c.atoms!=null&&c.atoms<4) return {st:'part',col:'var(--yellow)',tag:L('🟡 अधूरा','🟡 Partial')};
@@ -1037,7 +1045,7 @@ function renderLibrary(){
 /* the subject's full syllabus (units → topics) from content/course-syllabus/outline.json, loaded once, on demand */
 let OUTLINE=null, OUTLINE_P=null;
 function loadOutline(){ return OUTLINE?Promise.resolve(OUTLINE):(OUTLINE_P||(OUTLINE_P=fetch('content/course-syllabus/outline.json').then(r=>r.ok?r.json():{}).then(j=>(OUTLINE=j)).catch(()=>{ OUTLINE_P=null; return {}; }))); }
-function renderOutline(bk){ const key=bk.outline||(bk.subject&&bk.subject.slug?'x:'+bk.subject.slug:null); if(!key) return;
+function renderOutline(bk){ if(bk.kind==='school') return; const key=bk.outline||(bk.subject&&bk.subject.slug?'x:'+bk.subject.slug:null); if(!key) return;
   loadOutline().then(o=>{ const units=o&&o[key], box=document.getElementById('sylBox'); if(!units||!box||LIB.sel!==bk.id) return;
     const n=units.reduce((a,u)=>a+u.topics.length,0);
     box.innerHTML=`<details class="syl"${bk.kind==='soon'?' open':''}><summary>📋 ${L('पूरा सिलेबस','Full syllabus')} · ${units.length} ${L('यूनिट','units')} · ${n} ${L('टॉपिक','topics')}</summary>
@@ -1559,7 +1567,8 @@ function openBook(id,ch,tab){
   const b=BOOKS.find(x=>x.id===id); if(!b||!b.owned) return;
   if(ch!=null){ const cc=b.chapters.find(x=>x.n===ch); if(!cc||!avail(cc)) return; }
   if(ch==null&&b.kind==='atoms'){ const f=b.chapters.find(avail); if(!f) return; ch=f.n; }
-  bookState={bookId:id,mode:tab==='notes'?'reader':'lecture',ch:ch||((DB.lastBook&&DB.lastBook.b===id)?DB.lastBook.ch:1),tab:tab||null};
+  const chosen=ch!=null?b.chapters.find(x=>x.n===ch):null;
+  bookState={bookId:id,mode:tab==='notes'?'reader':'lecture',ch:ch||((DB.lastBook&&DB.lastBook.b===id)?DB.lastBook.ch:1),assetKey:b.kind==='school'&&chosen?chosen.assetKey:null,tab:tab||null};
   DB.lastBook={b:id,ch:bookState.ch}; saveState();
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
   document.getElementById('foundation-layer').classList.add('active');
@@ -1584,6 +1593,8 @@ function renderFoundation(reload){
       ? bookState.pg   // a page-by-page chapter (fixed-layout HTML, scales itself to the screen)
       : bookState.ed
       ? 'edition.html?'+new URLSearchParams({e:bookState.ed,ch:bookState.ch,ui:Settings.lang==='en'?'en':'hi'})   // an owner-made book (edition) of this subject
+      : b.kind==='school'
+      ? 'library/school-reader.html?'+new URLSearchParams({asset:bookState.assetKey||''})   // Class XI books are served from Supabase, never Drive
       : b.kind==='atoms'
       ? 'level-book.html?'+new URLSearchParams({l:b.level,s:b.subject.slug,ch:bookState.ch,tab:readerTab(),ui:Settings.lang==='en'?'en':'hi',ln:L(qualLabel().hi,qualLabel().en),...(b.only?{only:b.only.join(',')}:{})})   // every level's chapters, drawn like the Physics book
       : 'book.html?'+new URLSearchParams({b:b.id,ch:bookState.ch,tab:readerTab()});   // study content keeps the book's own language buttons

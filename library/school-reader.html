@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a1f14">
+<title>Gradovia Academy · XI</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0a1f14;color:#fff;font:14px system-ui,sans-serif}
+#status{height:34px;display:flex;align-items:center;justify-content:center;padding:0 8px;background:#392d09;color:#ffe5a0;font-size:11px;font-weight:700;text-align:center}
+#book{display:block;width:100%;height:calc(100% - 34px);border:0;background:#0a1f14}
+</style>
+</head>
+<body>
+<div id="status">Supabase से किताब खुल रही है… / Loading from Supabase…</div>
+<iframe id="book" title="Class XI content" sandbox="allow-scripts allow-forms allow-modals" allowfullscreen></iframe>
+<script>
+(async function(){
+  const q=new URLSearchParams(location.search), key=q.get('asset')||'';
+  const status=document.getElementById('status'), frame=document.getElementById('book');
+  if(!/^xi-[a-z0-9-]+$/.test(key)){status.textContent='सामग्री नहीं मिली / Content not found';return;}
+  const SB={url:'https://wobmtlcpszcntczkebtt.supabase.co',key:'sb_publishable_7ZZEUDULfYaMHSeLIxfluQ_fZWSCi8R'};
+  try{
+    const r=await fetch(SB.url+'/rest/v1/rpc/get_school_asset?p_asset_key='+encodeURIComponent(key),{headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Accept-Profile':'mtb'}});
+    if(!r.ok) throw new Error('Supabase '+r.status);
+    const d=await r.json();
+    if(!d||!d.html) throw new Error('Content missing');
+    document.title=(d.title_en||d.title_hi||'Class XI')+' · Gradovia Academy';
+    status.textContent=(d.title_hi||d.title_en||'Class XI')+' · Supabase में उपलब्ध · विषय-सत्यापन बाकी / Available in Supabase · syllabus review pending';
+    frame.title=d.title_en||d.title_hi||'Class XI content';
+    let markup=d.html;
+    if(d.encoding==='gzip-base64'){
+      if(typeof DecompressionStream==='undefined') throw new Error('Gzip decoding is unavailable');
+      const bin=Uint8Array.from(atob(markup),x=>x.charCodeAt(0));
+      const stream=new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'));
+      markup=await new Response(stream).text();
+    }
+    frame.srcdoc=markup;
+  }catch(e){status.textContent='Supabase से सामग्री नहीं खुली / Could not load from Supabase';}
+})();
+</script>
+</body>
+</html>
