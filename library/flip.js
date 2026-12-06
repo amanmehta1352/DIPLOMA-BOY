@@ -1,4 +1,4 @@
-/* Diploma Boy · Book mode reader (library/reader.html).
+/* Gradovia Academy · Book mode reader (library/reader.html).
    Page-by-page book reader: shows one fixed-layout page at a time, fitted to the screen.
    Swipe left/right (or the small ‹ › buttons) turns the page. Double-tap zooms in, double-tap again to fit.
    Applied at runtime to a chapter document; the chapter file itself is not changed. */

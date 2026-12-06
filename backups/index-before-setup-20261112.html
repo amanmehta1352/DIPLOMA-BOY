@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#0f111a">
-<title>Diploma Boy</title>
-<meta name="description" content="Diploma Boy: Physics book, formulas, focus timer and an honest study tracker.">
+<title>Gradovia Academy</title>
+<meta name="description" content="Gradovia Academy: Physics book, formulas, focus timer and an honest study tracker.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -584,7 +584,7 @@ function showReward(html){
 }
 
 // ═══ DATA ═══
-// Diploma Boy: everything below is real. Books and formulas come from the server (Supabase, schema mtb);
+// Gradovia Academy: everything below is real. Books and formulas come from the server (Supabase, schema mtb);
 // time, reading and quiz history are measured on this phone. Nothing is invented.
 const SB={url:'https://wobmtlcpszcntczkebtt.supabase.co', key:'sb_publishable_7ZZEUDULfYaMHSeLIxfluQ_fZWSCi8R'}; // publishable key
 async function sbGet(path){ const r=await fetch(SB.url+'/rest/v1/'+path,{headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Accept-Profile':'mtb'}}); if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }

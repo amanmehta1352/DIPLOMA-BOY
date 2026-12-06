@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Diploma Boy · Book</title>
+<title>Gradovia Academy · Book</title>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@500;700&display=swap" rel="stylesheet">
@@ -196,7 +196,7 @@ async function reader(){
 const ED={code:'',ed:null,chs:[],cur:null,dirty:false,msg:''};
 function codeGet(){ try{ return localStorage.getItem(CODE_KEY)||''; }catch(e){ return ''; } }
 function lockScreen(err){
-  root.innerHTML=`<div class="lock"><div class="brand">Diploma Boy · ${L('मालिक','Owner')}</div><h2 style="margin:8px 0">🔑 ${L('रिव्यू कोड डालें','Enter the review code')}</h2>
+  root.innerHTML=`<div class="lock"><div class="brand">Gradovia Academy · ${L('मालिक','Owner')}</div><h2 style="margin:8px 0">🔑 ${L('रिव्यू कोड डालें','Enter the review code')}</h2>
     <p class="hint">${L('वही कोड जो Control Room → Review में लगता है। यह सिर्फ़ इसी ब्राउज़र में रहता है।','The same code as Control Room → Review. It stays in this browser only.')}</p>
     <label class="fld"><span>${L('कोड','Code')}</span><input id="cd" type="password" autocomplete="off"></label>
     ${err?`<p class="hint" style="color:var(--red)">${esc(err)}</p>`:''}<button class="btn pri" id="go" style="width:100%;margin-top:8px">${L('खोलें','Open')}</button></div>`;

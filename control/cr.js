@@ -1,7 +1,7 @@
-/* Diploma Boy Control Room (S4 skeleton). Read-only: draws status.json written by the Health Robot.
+/* Gradovia Academy Control Room (S4 skeleton). Read-only: draws status.json written by the Health Robot.
    Several apps: add an entry to apps.json. No secret in this page. */
 'use strict';
-const FALLBACK = { apps: [{ id: 'diploma-boy', name: 'Diploma Boy', icon: '🎓', repo: 'amanmehta1352/DIPLOMA-BOY',
+const FALLBACK = { apps: [{ id: 'diploma-boy', name: 'Gradovia Academy', icon: '🎓', repo: 'amanmehta1352/DIPLOMA-BOY',
   status_base: 'https://raw.githubusercontent.com/amanmehta1352/DIPLOMA-BOY/status/', site: 'https://amanmehta1352.github.io/DIPLOMA-BOY/', workflows: {} }] };
 const S = { apps: [], app: null, status: null, hist: [], route: 'overview', err: '' };
 const $ = id => document.getElementById(id);
