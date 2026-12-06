@@ -987,7 +987,7 @@
   function shareSolution() {
     const qText = document.getElementById('q-en').innerText;
     const ans = document.getElementById('ans-val').innerText;
-    const text = `Check out this math solution!\n\nQuestion: ${qText}\nAnswer: ${ans}\n\nSolve more at Gradovia Academy App.`;
+    const text = `Check out this math solution!\n\nQuestion: ${qText}\nAnswer: ${ans}\n\nSolve more at Gradovia Academy:\nhttps://amanmehta1352.github.io/gradovia-academy/`;
     if (navigator.share) navigator.share({ title: 'Math Solution', text: text }).catch(console.error);
     else { navigator.clipboard.writeText(text); alert('Solution copied to clipboard!'); }
   }
