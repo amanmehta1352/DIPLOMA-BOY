@@ -2,56 +2,67 @@
   {
     "title": "RRB JE Maths — CBT PYQ",
     "questions": 2035,
-    "file": "rrb-je-maths-complete-book.html"
+    "file": "rrb-je-maths-complete-book.html",
+    "target": "rrb-je"
   },
   {
     "title": "RRB NTPC Graduate Maths — CBT PYQ",
     "questions": 1021,
-    "file": "rrb-ntpc-graduate-maths-cbt1-complete-book.html"
+    "file": "rrb-ntpc-graduate-maths-cbt1-complete-book.html",
+    "target": "rrb-ntpc-graduate"
   },
   {
     "title": "RRB NTPC Undergraduate Maths — CBT PYQ",
     "questions": 647,
-    "file": "rrb-ntpc-undergraduate-maths-cbt1-complete-book.html"
+    "file": "rrb-ntpc-undergraduate-maths-cbt1-complete-book.html",
+    "target": "rrb-ntpc-undergraduate"
   },
   {
     "title": "RRB Group D Maths — CBT PYQ",
     "questions": 1068,
-    "file": "rrb-group-d-maths-cbt-complete-book.html"
+    "file": "rrb-group-d-maths-cbt-complete-book.html",
+    "target": "rrb-group-d"
   },
   {
     "title": "RRB ALP Maths — CBT PYQ",
     "questions": 323,
-    "file": "rrb-alp-maths-cbt1-complete-book.html"
+    "file": "rrb-alp-maths-cbt1-complete-book.html",
+    "target": "rrb-alp"
   },
   {
     "title": "RRB Technician Maths — CBT PYQ",
     "questions": 322,
-    "file": "rrb-technician-maths-cbt-complete-book.html"
+    "file": "rrb-technician-maths-cbt-complete-book.html",
+    "target": "rrb-technician"
   },
   {
     "title": "RPF SI Maths — CBT PYQ",
     "questions": 293,
-    "file": "rpf-si-maths-cbt-complete-book.html"
+    "file": "rpf-si-maths-cbt-complete-book.html",
+    "target": "rpf-si"
   },
   {
     "title": "RPF Constable Maths — CBT PYQ",
     "questions": 281,
-    "file": "rpf-constable-maths-cbt-complete-book.html"
+    "file": "rpf-constable-maths-cbt-complete-book.html",
+    "target": "rpf-constable"
   },
   {
     "title": "RRB Section Controller Maths — CBT PYQ",
     "questions": 480,
-    "file": "section-controller-maths-cbt-complete-book.html"
+    "file": "section-controller-maths-cbt-complete-book.html",
+    "target": "rrb-section-controller"
   },
   {
     "title": "RRB Paramedical Maths — CBT PYQ",
     "questions": 109,
-    "file": "paramedical-maths-cbt-complete-book.html"
+    "file": "paramedical-maths-cbt-complete-book.html",
+    "target": "rrb-paramedical"
   },
   {
     "title": "RRB Ministerial & Isolated Maths — CBT PYQ",
     "questions": 124,
-    "file": "ministerial-isolated-maths-cbt-complete-book.html"
+    "file": "ministerial-isolated-maths-cbt-complete-book.html",
+    "target": "rrb-ministerial-isolated"
   }
 ]
