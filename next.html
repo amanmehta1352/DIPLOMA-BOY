@@ -558,7 +558,6 @@ body.lang-both .subtitle .en-part{display:block}
       <div class="continue-arrow">→</div>
     </div>
     <div class="sec-title"><h2><span class="hi-part">आपकी किताबें</span><span class="en-part">Your Books</span></h2><div class="count-pill" id="bookCount"></div></div>
-    <a class="btn" href="library/railway-maths/index.html"><span class="hi-part">रेलवे गणित PYQ किताबें</span><span class="en-part">Railway Maths PYQ Books</span></a>
     <div class="app-grid" id="appGrid"></div>
     <div id="chapterList" style="padding:26px 0 130px"></div>
   </div>
@@ -655,6 +654,7 @@ body.lang-both .subtitle .en-part{display:block}
   <div class="reader-nav hidden" id="readerNav"><button id="rPrev">‹</button><button id="rNext">›</button></div>
 </div>
 
+<script src="library/railway-maths/exam-shelves.js"></script>
 <script>
 // ═══ HELPERS ═══
 const T = (hi, en) => `<span class="hi-part">${hi}</span><span class="en-part">${en}</span>`;
@@ -780,6 +780,7 @@ function qualLabel(){ return DB.qlabel||levelName(DB.level); }
 const avail=c=>c.atoms==null||c.atoms>0;
 async function loadBooks(){
   const lv=DB.level; if(!lv){ BOOKS=[]; SERVER_OK=true; return; }
+  await RailwayMaths.load();
   try{
     const jobs=[sbGet('rpc/get_level_catalog?p_level='+encodeURIComponent(lv))];
     if(PHYS_LEVELS.includes(lv)) jobs.push(sbGet('rpc/get_chapter_books?p_meta_only=true'));
@@ -948,6 +949,15 @@ function rerenderAll(){
 
 // ═══ LIBRARY (only the chosen level: subjects → chapters) ═══
 const LIB={sel:null};
+function railwayMathsBooks(book){
+  return RailwayMaths.books(book, DB.setup, DB.exam, LIB.exam);
+}
+function railwayMathsPanel(book){
+  const books=railwayMathsBooks(book);
+  if(!books.length) return '';
+  return `<div class="lib-group">📖 ${L('गणित · पिछले वर्षों के प्रश्न','Mathematics · Previous-Year Questions')}</div><div class="ed-shelf">${books.map(b=>
+    `<a class="ed-card" data-railway-book="${esc(b.target)}" style="text-decoration:none;color:inherit" href="${RailwayMaths.root+encodeURIComponent(b.file)}"><span class="ed-e">📘</span><span class="ed-t"><b>${esc(b.title)}</b><small>${b.questions.toLocaleString('en-IN')} ${L('प्रश्न · किताब खोलें','questions · Open book')}</small></span></a>`).join('')}</div>`;
+}
 function chapterStatus(b,c){
   const r=DB.chapters[chKey(b.id,c.n)]||null;
   if(!avail(c)) return {st:'soon',col:'var(--line2)',tag:L('🔒 जल्द','🔒 Soon')};
@@ -976,9 +986,9 @@ function renderLibrary(){
   const shown=(LIB.exam?books.filter(b=>(b.forTags||[]).some(t=>t.en===LIB.exam)):books).filter(b=>!b.course||b.stage===LIB.stage);
   if(!LIB.sel||!shown.some(b=>b.id===LIB.sel)) LIB.sel=(shown.find(b=>b.kind!=='soon')||shown[0]||{}).id;   // open a book that has chapters, not a locked one
   const isTech=b=>!!(b.subject&&TECH_SUBJECTS.includes(b.subject.slug));
-  const icon=b=>{ const ne=edsOf(b).length, ready=b.chapters.filter(avail).length, soon=b.kind==='soon'&&!ne;
+  const icon=b=>{ const pyqs=railwayMathsBooks(b).length, ne=edsOf(b).length, ready=b.chapters.filter(avail).length, soon=b.kind==='soon'&&!pyqs&&!ne;
     return `<div class="app-icon${b.id===LIB.sel?' sel':''}${soon?' soon':''}" data-book="${esc(b.id)}" role="button" tabindex="0">
-      <div class="visual-wrap"><div class="visual" style="background:linear-gradient(135deg,${b.color},#2563eb)">${b.emoji}</div><div class="badge">${soon?'':b.kind==='soon'?'📚'+ne:ready}</div>${ne?`<div class="ed-badge" title="${L('किताबें','books')}">📚${ne+1}</div>`:''}</div>
+      <div class="visual-wrap"><div class="visual" style="background:linear-gradient(135deg,${b.color},#2563eb)">${b.emoji}</div><div class="badge">${soon?'':b.kind==='soon'?'📚'+(ne+pyqs):ready}</div>${ne?`<div class="ed-badge" title="${L('किताबें','books')}">📚${ne+1}</div>`:''}</div>
       <span class="label">${T(esc(b.title.hi),esc(b.title.en))}</span>
     </div>`; };
   let gridHtml='';
@@ -1020,12 +1030,12 @@ function renderLibrary(){
     const bk=bk0, eSel=bk&&(LIB.ed||{})[bk.id], ed=eSel&&edsOf(bk).find(e=>e.id===eSel);
     if(bk&&eSel&&!ed) LIB.ed[bk.id]=0;
     if(ed) html=editionPanel(bk,ed);
-    else if(bk){ const ready=bk.chapters.filter(avail), done=ready.filter(ch=>(DB.chapters[chKey(bk.id,ch.n)]||{}).read).length, soon=bk.chapters.length-ready.length;
+    else if(bk&&!(bk.kind==='soon'&&railwayMathsBooks(bk).length)){ const ready=bk.chapters.filter(avail), done=ready.filter(ch=>(DB.chapters[chKey(bk.id,ch.n)]||{}).read).length, soon=bk.chapters.length-ready.length;
       const modes=(DB.setup&&DB.setup.qual&&bk.kind!=='soon')?`<div class="lib-modes">${[['book','📖','किताब','Book'],['notes','✦','नोट्स','Notes'],['teach','◉','क्लास','Class'],['formula','∑','सूत्र','Formulas']].map(m=>`<button class="lib-mode${(LIB.mode||'book')===m[0]?' on':''}" data-mode="${m[0]}"><b>${m[1]}</b>${L(m[2],m[3])}</button>`).join('')}</div>`:'';
       html=`<div class="sec-title"><h2>${bk.emoji} ${T(esc(bk.title.hi)+' · अध्याय',esc(bk.title.en)+' · Chapters')}</h2><div class="count-pill">${done}/${ready.length}${soon?` · 🔒 ${soon}`:''}</div></div>
         ${editionShelf(bk)}${modes}<div style="padding:0 22px">${bk.kind==='soon'?`<div class="empty-note" style="text-align:left;color:var(--text2);padding-left:0;padding-right:0">🔒 ${bk.lab==='lab'||bk.lab==='project'?L('यह प्रायोगिक / प्रोजेक्ट कार्य है: कॉलेज में किया जाता है।','This is practical / project work, done in college.'):L('इस विषय की किताब, नोट्स और सूत्र तैयार हो रहे हैं।','Book, notes and formulas for this subject are being prepared.')}</div>`:bk.chapters.map((ch,i)=>(ch.sec&&(!i||(bk.chapters[i-1].sec||{}).en!==ch.sec.en)?`<div class="lib-sec">${T(esc(ch.sec.hi),esc(ch.sec.en))}</div>`:'')+chapterRow(bk,ch)).join('')}</div>
         <div id="sylBox"></div>`; } }
-  list.innerHTML=html;
+  list.innerHTML=(q?'':railwayMathsPanel(books.find(x=>x.id===LIB.sel)))+html;
   { const bk=!q&&books.find(x=>x.id===LIB.sel); if(bk){ renderOutline(bk); wireEditions(bk); } }
   loadEditions();
   list.querySelectorAll('[data-mode]').forEach(el=>el.addEventListener('click',()=>{ Sound.tap(); LIB.mode=el.dataset.mode; renderLibrary(); }));
@@ -1784,7 +1794,7 @@ const BRANCH_SUBJECTS=['mechanical-engineering','civil-engineering','electrical-
 const SUBJ_ORDER=['branch','mechanical-engineering','civil-engineering','electrical-engineering','reasoning','maths','general-science','general-awareness','computer-basics','environment'];
 const CATS=[{id:'school',hi:'स्कूल (कक्षा 6–12, 10वीं/12वीं पास)',en:'School (Class 6–12, 10th/12th pass)',icon:'🏫'},{id:'iti',hi:'आईटीआई (ट्रेड)',en:'ITI (trade)',icon:'🔧'},{id:'diploma',hi:'डिप्लोमा (पॉलिटेक्निक, फ़ार्मेसी, नर्सिंग, डी.एल.एड.)',en:'Diploma (Polytechnic, Pharmacy, Nursing, D.El.Ed.)',icon:'🛠️'},
   {id:'graduation',hi:'स्नातक (B.Tech, B.Sc, B.Com, B.A., B.Ed, LLB, MBBS…)',en:'Graduation (B.Tech, B.Sc, B.Com, B.A., B.Ed, LLB, MBBS…)',icon:'🎓'},{id:'postgrad',hi:'स्नातकोत्तर / शोध (M.Sc, MBA, MCA, PhD…)',en:'Postgraduate / Research (M.Sc, MBA, MCA, PhD…)',icon:'🔬'}];
-async function loadSetupCfg(){ if(SETUP_CFG) return SETUP_CFG; try{ SETUP_CFG=await sbGet('rpc/get_setup_config'); }catch(e){ SETUP_CFG=null; } return SETUP_CFG; }
+async function loadSetupCfg(){ if(SETUP_CFG) return SETUP_CFG; try{ SETUP_CFG=RailwayMaths.configure(await sbGet('rpc/get_setup_config')); }catch(e){ SETUP_CFG=null; } return SETUP_CFG; }
 function setupQual(slug){ return ((SETUP_CFG||{}).quals||[]).find(q=>q.slug===slug)||null; }
 function targetName(q,t){ const x=(q.exams||[]).find(e=>e.target===t)||{}; if(x.hi) return {hi:x.hi,en:x.en};
   const f=((SETUP_CFG||{}).families||{})[t]; if(!f) return {hi:t,en:t};
@@ -1802,7 +1812,7 @@ function setupPlan(s){
   const q=setupQual(s.qual); if(!q) return [];
   const raw=[];
   if(s.course) (q.course||[]).forEach(c=>raw.push({level:q.level,subj:c.subject,units:c.units||null,tag:{hi:'मेरा कोर्स',en:'My course'},rank:0}));
-  (s.exams||[]).forEach((t,i)=>{ const name=targetName(q,t);
+  (s.exams||[]).forEach((savedTarget,i)=>{ const t=RailwayMaths.target(savedTarget,q), name={...targetName(q,t),target:t};
     if(t.startsWith('level:')){ raw.push({level:t.slice(6),subj:'*',units:null,tag:name,rank:1+i,branch:q.branch}); return; }
     const f=(SETUP_CFG.families||{})[t]; if(!f) return;
     const subs=f.subjects&&f.subjects.length?f.subjects:['*'];
@@ -1820,7 +1830,7 @@ function setupPlan(s){
 
 async function loadBooksSetup(){
   const s=DB.setup, stamp=JSON.stringify(s);
-  await loadSetupCfg(); if(!SETUP_CFG){ SERVER_OK=false; return; }
+  await Promise.all([loadSetupCfg(),RailwayMaths.load()]); if(!SETUP_CFG){ SERVER_OK=false; return; }
   const q=setupQual(s.qual);
   let syl=[]; if(s.course&&q){ try{ syl=await sbGet('rpc/get_course_syllabus?p_qual='+encodeURIComponent(q.slug))||[]; }catch(e){ syl=[]; } }
   let plan=setupPlan(s);
@@ -1932,7 +1942,7 @@ function openSetup(prefill){
   if(W.qual){ const q=setupQual(W.qual); if(q) W.cat=q.cat; }
   document.getElementById('setupModal').classList.add('active');
   document.getElementById('setupBody').innerHTML=`<div class="empty-note">${L('लोड हो रहा है…','Loading…')}</div>`;
-  loadSetupCfg().then(renderSetup);
+  loadSetupCfg().then(()=>{ W.exams=new Set([...W.exams].map(t=>RailwayMaths.target(t,setupQual(W.qual)))); renderSetup(); });
 }
 function setupGo(d){ const st=setupSteps(); W.step=Math.max(0,Math.min(st.length-1,W.step+d)); renderSetup(); }
 function setupCanNext(){ const k=setupSteps()[W.step], q=setupQual(W.qual);
@@ -1961,7 +1971,7 @@ function renderSetup(){
     if(q.stages&&W.status!=='passed') h+=`<h3 class="su-q" style="margin-top:16px">${L(`कौन-सा ${q.stages.label_hi}?`,`Which ${q.stages.label_en}?`)}</h3>
       <div class="su-chips">${q.stages.list.map(x=>`<button class="su-chip${W.stage===x?' on':''}" data-stage="${x}">${esc(x)}</button>`).join('')}</div>`; }
   if(k==='goals'){ const ex=(q.exams||[]).filter(e=>(e.status==='any'||W.status==='passed')&&examForState(e.target,W.state)), hasCourse=(q.course||[]).length>0;
-    h=`<h3 class="su-q">${L('आपको क्या-क्या पढ़ना है?','What do you want to study?')}</h3><p class="su-help">${L('जितने चाहें उतने चुनें। सिर्फ़ वही exam दिखे हैं जिनके लिए आपकी पढ़ाई योग्य है।','Pick as many as you like. Only exams your course makes you eligible for are listed.')}</p>
+    h=`<h3 class="su-q">${L('आपको क्या-क्या पढ़ना है?','What do you want to study?')}</h3><p class="su-help">${L('जितने चाहें उतने चुनें। ये परीक्षा की तैयारी के विकल्प हैं। आवेदन की पात्रता आधिकारिक अधिसूचना में देखें।','Pick as many as you like. These options are for exam preparation. See the official recruitment notice for application eligibility.')}</p>
       <label class="su-state"><span>📍 ${L('आपका राज्य (ऐच्छिक)','Your state (optional)')}</span><select id="suState"><option value="">${L('— सभी राज्य —','— All states —')}</option>${STATES.map(x=>`<option value="${x.c}"${W.state===x.c?' selected':''}>${esc(L(x.hi,x.en))}</option>`).join('')}</select></label>`;
     if(hasCourse) h+=opt(W.course,`📘 ${L('मेरा कोर्स','My course')} <small class="su-sub">${esc(L(q.hi,q.en))}</small>`,'data-course="1"');
     else h+=`<div class="su-note">${L('इस पढ़ाई के कोर्स की सामग्री अभी तैयार हो रही है।','Course content for this is being prepared.')}</div>`;
