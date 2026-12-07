@@ -448,6 +448,16 @@ body.lang-both .subtitle .en-part{display:block}
 .lvl-chip{display:inline-flex;align-items:center;gap:6px;margin:10px 0 0;padding:6px 12px;border-radius:100px;border:1px solid var(--accent);color:var(--accent);background:rgba(255,255,255,.04);font-size:12px;font-weight:800;cursor:pointer}
 .app-icon.sel .visual{outline:3px solid var(--accent);outline-offset:3px}
 </style>
+<script>
+  (() => {
+    if (new URLSearchParams(location.search).get('open') === 'web') return;
+    if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) return;
+    try {
+      if (JSON.parse(localStorage.getItem('diploma_boy_v4') || 'null')?.level) return;
+    } catch {}
+    location.replace(new URL('login.html', location.href));
+  })();
+</script>
 </head>
 <body data-theme="cafefocus" class="lang-hi">
 
@@ -462,6 +472,7 @@ body.lang-both .subtitle .en-part{display:block}
 <div class="settings-modal" id="settingsModal">
   <div class="settings-panel">
     <div class="settings-header"><h2>⚙️ <span class="hi-part">सेटिंग्स</span><span class="en-part">Settings</span></h2><button class="settings-close" id="settingsClose">✕</button></div>
+    <div class="settings-group"><a class="btn" href="login.html"><span class="hi-part">खाता और ऐप इंस्टॉल</span><span class="en-part">Account and app install</span></a></div>
     <div class="settings-group">
       <div class="settings-group-title">🎓 <span class="hi-part">मेरी पढ़ाई</span><span class="en-part">My level</span></div>
       <div class="toggle-row"><span id="qualNow"></span><button class="btn small" id="qualOpenBtn"><span class="hi-part">बदलें</span><span class="en-part">Change</span></button></div>
