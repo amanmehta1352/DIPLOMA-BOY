@@ -57,7 +57,7 @@ body{display:flex;flex-direction:column}
   };
   try{
     // chapters listed here have a newer theory book in ./theory/; the other four books stay as they are
-    const NEW_THEORY=['xi-phy-02','xi-phy-03','xi-phy-04','xi-phy-05','xi-phy-06','xi-phy-07'];
+    const NEW_THEORY=['xi-phy-02','xi-phy-03','xi-phy-04','xi-phy-05','xi-phy-06','xi-phy-07','xi-phy-08','xi-phy-09','xi-phy-10','xi-phy-11','xi-phy-12','xi-phy-13','xi-phy-14','xi-phy-15'];
     const base=key.replace(/-v\d+$/,'');
     const extra=NEW_THEORY.includes(base)?fetch('theory/'+base+'.html').then(r=>r.ok?r.text():null).catch(()=>null):Promise.resolve(null);
     const d=await asset(key);
