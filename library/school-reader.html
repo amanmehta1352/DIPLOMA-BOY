@@ -6,19 +6,37 @@
 <meta name="theme-color" content="#0a1f14">
 <title>Gradovia Academy · XI</title>
 <style>
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0a1f14;color:#fff;font:14px system-ui,sans-serif}
-#status{height:34px;display:flex;align-items:center;justify-content:center;padding:0 8px;background:#392d09;color:#ffe5a0;font-size:11px;font-weight:700;text-align:center}
-#book{display:block;width:100%;height:calc(100% - 34px);border:0;background:#0a1f14}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0b1224;color:#fff;font:14px "Noto Sans Devanagari","Nirmala UI",system-ui,sans-serif}
+body{display:flex;flex-direction:column}
+#head{flex:none;background:#0f1a33;border-bottom:1px solid rgba(255,255,255,.1)}
+#chrow{display:flex;align-items:center;gap:6px;padding:6px 8px 2px}
+#chrow .t{flex:1;min-width:0;font-weight:800;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center;color:#e2e8f0}
+#chrow button{flex:none;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#cbd5e1;border-radius:999px;padding:4px 10px;font:inherit;font-size:11.5px;font-weight:700;cursor:pointer}
+#chrow button[hidden]{display:block;visibility:hidden}
+#tabs{display:flex;gap:6px;overflow-x:auto;padding:6px 8px 8px;scrollbar-width:none;scroll-snap-type:x proximity}#tabs::-webkit-scrollbar{display:none}
+#tabs button{flex:none;scroll-snap-align:start;border:1.5px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#cbd5e1;border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;font-weight:800;cursor:pointer;white-space:nowrap}
+#tabs button.on{color:#fff;border-color:#e8c766;box-shadow:inset 0 0 0 1px rgba(232,199,102,.35)}
+#status{flex:none;padding:6px 8px;text-align:center;font-size:12px;color:#fde68a}
+#status:empty{display:none}
+#book{display:block;flex:1;width:100%;border:0;background:#0a1f14}
 </style>
 </head>
 <body>
-<div id="status">Supabase से किताब खुल रही है… / Loading from Supabase…</div>
+<div id="head" hidden>
+  <div id="chrow"><button id="prev" hidden></button><span class="t" id="ttl"></span><button id="next" hidden></button></div>
+  <div id="tabs" role="tablist"></div>
+</div>
+<div id="status">किताब खुल रही है… / Opening the book…</div>
 <iframe id="book" title="Class XI content" sandbox="allow-scripts allow-forms allow-modals" allowfullscreen></iframe>
 <script>
 (async function(){
-  const q=new URLSearchParams(location.search), key=q.get('asset')||'';
+  const q=new URLSearchParams(location.search), key=q.get('asset')||'', en=q.get('ui')==='en';
   const status=document.getElementById('status'), frame=document.getElementById('book');
   if(!/^xi-[a-z0-9-]+$/.test(key)){status.textContent='सामग्री नहीं मिली / Content not found';return;}
+  // the five books inside every Class XI chapter file (same order as the file's own book list)
+  const BOOKS=[['📖 सिद्धांत','📖 Theory','#1d3a8f'],['❓ प्रश्न बैंक','❓ Question Bank','#0b6e4f'],['⚡ रिवीज़न','⚡ Revision','#b45309'],['✍️ अभ्यास','✍️ Practice','#6d28d9'],['📝 मॉडल पेपर','📝 Model Paper','#b91c1c']];
+  let cur=Math.min(Math.max(parseInt(q.get('book')||'0',10)||0,0),BOOKS.length-1);
+  const host=(()=>{ try{ return window.parent!==window?window.parent:null; }catch(e){ return null; } })();
   const SB={url:'https://wobmtlcpszcntczkebtt.supabase.co',key:'sb_publishable_7ZZEUDULfYaMHSeLIxfluQ_fZWSCi8R'};
   try{
     const r=await fetch(SB.url+'/rest/v1/rpc/get_school_asset?p_asset_key='+encodeURIComponent(key),{headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Accept-Profile':'mtb'}});
@@ -26,7 +44,6 @@
     const d=await r.json();
     if(!d||!d.html) throw new Error('Content missing');
     document.title=(d.title_en||d.title_hi||'Class XI')+' · Gradovia Academy';
-    status.textContent=(d.title_hi||d.title_en||'Class XI')+' · Supabase में उपलब्ध · विषय-सत्यापन बाकी / Available in Supabase · syllabus review pending';
     frame.title=d.title_en||d.title_hi||'Class XI content';
     let markup=d.html;
     if(d.encoding==='gzip-base64'){
@@ -35,8 +52,30 @@
       const stream=new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'));
       markup=await new Response(stream).text();
     }
+    // chapter files built on the five-book engine: skip their own cover and book list, open the chosen book,
+    // and let the strip above switch books (the file's own content and design stay as they are)
+    const engine=markup.includes('id="cvb"')&&markup.includes('id="bhome"')&&markup.includes("data-act")&&markup.lastIndexOf('</body>')>0;
+    if(engine){
+      const bridge='<script>(function(){var $=function(i){return document.getElementById(i)};var cv=$("cvb");if(cv)cv.click();var hb=$("bhome");if(hb)hb.style.display="none";'
+        +'function open(i){var pg=$("pg");if(!pg)return;if(hb&&hb.onclick)hb.onclick();var b=document.createElement("button");b.setAttribute("data-act","book");b.setAttribute("data-b",String(i));b.style.display="none";pg.appendChild(b);b.click();if(b.parentNode)b.parentNode.removeChild(b);}'
+        +'open('+cur+');addEventListener("message",function(e){var d=e.data;if(d&&d.gaBook!=null)open(+d.gaBook)});})();<\/script>';
+      const at=markup.lastIndexOf('</body>');
+      markup=markup.slice(0,at)+bridge+markup.slice(at);
+      const tabs=document.getElementById('tabs');
+      tabs.innerHTML=BOOKS.map((b,i)=>`<button role="tab" data-i="${i}" style="--c:${b[2]}">${en?b[1]:b[0]}</button>`).join('');
+      const mark=()=>tabs.querySelectorAll('button').forEach(t=>{ const on=+t.dataset.i===cur; t.classList.toggle('on',on); t.setAttribute('aria-selected',on); t.style.background=on?t.style.getPropertyValue('--c'):''; if(on) t.scrollIntoView({block:'nearest',inline:'center'}); });
+      tabs.addEventListener('click',e=>{ const t=e.target.closest('button'); if(!t) return; cur=+t.dataset.i; mark();
+        try{ frame.contentWindow.postMessage({gaBook:cur},'*'); }catch(x){}
+        try{ host&&host.gaSchoolTab&&host.gaSchoolTab(cur); }catch(x){} });
+      const ttl=q.get('title'), prev=q.get('prev'), next=q.get('next');
+      document.getElementById('ttl').textContent=ttl||d.title_hi||d.title_en||'';
+      [['prev',prev,-1,'‹ '],['next',next,1,'']].forEach(([id,lab,dir,pre])=>{ const b=document.getElementById(id); if(!lab||!host) return;
+        b.hidden=false; b.textContent=dir<0?pre+lab:lab+' ›'; b.onclick=()=>{ try{ host.gaSchoolGo&&host.gaSchoolGo(dir); }catch(x){} }; });
+      document.getElementById('head').hidden=false; mark();
+    }
+    status.textContent='';
     frame.srcdoc=markup;
-  }catch(e){status.textContent='Supabase से सामग्री नहीं खुली / Could not load from Supabase';}
+  }catch(e){status.textContent='सामग्री नहीं खुली। इंटरनेट जाँचें। / Could not open. Check your internet.';}
 })();
 </script>
 </body>
