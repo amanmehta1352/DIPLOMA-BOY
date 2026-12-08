@@ -10,8 +10,29 @@ android {
         applicationId 'com.gradovia.academy'
         minSdk 24
         targetSdk 36
-        versionCode 1
-        versionName '1.0.0'
+        versionCode((System.getenv('ANDROID_VERSION_CODE') ?: '1') as int)
+        versionName(System.getenv('ANDROID_VERSION_NAME') ?: '1.0.0')
+    }
+
+    // Release signing for the directly shared APK (no Play Store). The key never lives in the repo:
+    // the Android release workflow writes it from GitHub secrets and passes its path here.
+    def keystoreFile = System.getenv('ANDROID_KEYSTORE_FILE')
+    signingConfigs {
+        if (keystoreFile) {
+            release {
+                storeFile file(keystoreFile)
+                storeType 'pkcs12'
+                storePassword System.getenv('ANDROID_KEYSTORE_PASSWORD')
+                keyAlias System.getenv('ANDROID_KEY_ALIAS')
+                keyPassword System.getenv('ANDROID_KEYSTORE_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (keystoreFile) signingConfig signingConfigs.release
+        }
     }
 }
 
