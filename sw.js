@@ -1,30 +1,28 @@
-/* Gradovia Academy service worker — db-v29.
+/* Gradovia Academy service worker — db-v30.
    App shell + Supabase content: stale-while-revalidate.
    First open after a level is picked downloads that level once (see
    warmOfflinePack() in index.html / next.html); later opens show the
    phone's saved copy instantly, even offline, and refresh in the
    background when the net is there. POSTs are never cached.
    Bump VERSION on every release so old caches are dropped. */
-const VERSION = 'db-v29';
+const VERSION = 'db-v30';
 const SHELL = 'shell-' + VERSION + '-gradovia-link', DATA = 'data-' + VERSION;
 const SHELL_FILES = ['./', './index.html', './next.html', './book.html', './level-book.html', './edition.html', './solve.html', './manifest.webmanifest', './privacy.html', './terms.html', './delete-data.html',
-  './icons/icon-32.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png', './icons/apple-touch-icon.png'];
+  './icons/icon-32.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png', './icons/apple-touch-icon.png',
+  './library/school-reader.html', './library/reader.html', './library/manifest.json'];
 
 const RAILWAY_MATHS = './library/railway-maths/';
-const RAILWAY_CATALOG = RAILWAY_MATHS + 'catalog.json';
 
+// Only the small app shell is saved at install. The Railway PYQ books (about 22 MB together)
+// are NOT downloaded up front any more: each book is saved on the phone the first time the
+// student opens it (stale-while-revalidate below), so a student only stores the books they read.
 async function cacheAppShell() {
-  const response = await fetch(RAILWAY_CATALOG, { cache: 'reload' });
-  if (!response.ok) throw new Error('Railway Maths catalog unavailable');
-  const books = await response.clone().json();
   const cache = await caches.open(SHELL);
   await cache.addAll([
     ...SHELL_FILES,
-    RAILWAY_MATHS + 'index.html',
+    RAILWAY_MATHS + 'catalog.json',
     RAILWAY_MATHS + 'exam-shelves.js',
-    ...books.map(book => RAILWAY_MATHS + book.file),
   ]);
-  await cache.put(RAILWAY_CATALOG, response);
 }
 
 self.addEventListener('install', e => {

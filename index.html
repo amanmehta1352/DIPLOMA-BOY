@@ -301,6 +301,7 @@ body.lang-both .subtitle .en-part{display:block}
 /* FOUNDATION (book reader) */
 #foundation-layer{position:fixed;inset:0;z-index:100;display:none;flex-direction:column;background:#0a1f14}
 #foundation-layer.active{display:flex;animation:viewIn .35s var(--ease)}
+#foundation-layer.nomode .mode-toggle{display:none}
 #foundation-layer.pg .foundation-topbar{display:none}   /* book mode reader has its own bar in the app's colours */
 .foundation-topbar{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;padding-top:calc(10px + env(safe-area-inset-top));background:rgba(13,36,25,.95);border-bottom:1px solid rgba(168,213,186,.2);flex-shrink:0;gap:8px}
 .back-to-lib{padding:7px 12px;border-radius:100px;background:rgba(168,213,186,.12);border:1px solid rgba(168,213,186,.3);color:#a8d5ba;font-size:11.5px;font-weight:700;font-family:'Kalam',cursive;cursor:pointer}
@@ -779,6 +780,17 @@ async function loadQualifications(){ if(QUAL) return QUAL; try{ QUAL=await sbGet
 function levelName(id){ const l=QUAL&&QUAL.levels.find(x=>x.id===id); return l?{hi:l.hi,en:l.en}:{hi:id||'',en:id||''}; }
 function qualLabel(){ return DB.qlabel||levelName(DB.level); }
 const avail=c=>c.atoms==null||c.atoms>0;
+/* Class XI (Supabase school assets): one shared chapter list, used by the level picker and by the "My course" shelves */
+function schoolChapters(sj){ const items=[...(sj.items||[]),...(sj.slots||[])];
+  return items.map((x,j)=>({n:j+1,no:x.available?(x.kind==='chapter'?x.no:({question_bank:'QB',model_paper:'MP',revision:'REV',practice:'PR'}[x.kind]||'•')):({chapter:'CH+',question_bank:'QB',model_paper:'MODEL',revision:'REVISION',practice:'PRACTICE'}[x.kind]||'PENDING'),assetKey:x.key||null,atoms:x.available?1:0,schoolState:x.state||'pending',schoolKind:x.kind,t:{hi:x.hi||x.title_hi||x.title_en||x.en,en:x.en||x.title_en||x.title_hi||x.hi},sh:{hi:x.hi||x.en,en:x.en||x.hi}})); }
+/* a Class 11 shelf of "My course" opens on the Class XI book of the same subject (the shelf itself, its id and place stay the same) */
+function attachSchool(cb,school){
+  if(!school||!school.length) return;
+  cb.forEach((b,i)=>{ if(!b.course||String(b.stage)!=='11'||b.lab==='lab'||b.lab==='project') return;
+    const slug=b.subject&&b.subject.slug, sj=slug&&school.find(x=>x.slug===slug);
+    if(!sj||!(sj.items||[]).some(x=>x.available)) return;
+    const chapters=schoolChapters(sj); if(!chapters.some(avail)) return;
+    const nb={...b,kind:'school',subject:{slug},chapters,emoji:SUBJ_EMOJI[slug]||({physics:'⚛️',chemistry:'🧪',biology:'🧬',mathematics:'📐'}[slug])||'📘',color:BOOK_COLORS[i%BOOK_COLORS.length]}; delete nb.only; cb[i]=nb; }); }
 async function loadBooks(){
   const lv=DB.level; if(!lv){ BOOKS=[]; SERVER_OK=true; return; }
   await RailwayMaths.load();
@@ -797,7 +809,7 @@ async function loadBooks(){
     (school||[]).forEach((sj,i)=>{ const items=[...(sj.items||[]),...(sj.slots||[])]; if(!items.length)return;
       const names={physics:['भौतिकी','Physics'],chemistry:['रसायन विज्ञान','Chemistry'],biology:['जीव विज्ञान','Biology'],mathematics:['गणित','Mathematics'],maths:['गणित','Mathematics'],history:['इतिहास','History'],'political-science':['राजनीति विज्ञान','Political Science'],'geography-arts':['भूगोल','Geography'],sociology:['समाजशास्त्र','Sociology'],psychology:['मनोविज्ञान','Psychology'],accountancy:['लेखाशास्त्र','Accountancy'],'business-studies':['व्यवसाय अध्ययन','Business Studies'],'economics-com':['अर्थशास्त्र','Economics'],'english-core':['अंग्रेज़ी (कोर)','English (Core)'],hindi:['हिंदी','Hindi']};
       const nm=names[sj.slug]||[sj.hi||sj.slug,sj.en||sj.slug];
-      const chapters=items.map((x,j)=>({n:j+1,no:x.available?(x.kind==='chapter'?x.no:x.kind.toUpperCase()):({chapter:'CH+',question_bank:'QB',model_paper:'MODEL',revision:'REVISION',practice:'PRACTICE'}[x.kind]||'PENDING'),assetKey:x.key||null,atoms:x.available?1:0,schoolState:x.state||'pending',schoolKind:x.kind,t:{hi:x.hi||x.title_hi||x.title_en||x.en,en:x.en||x.title_en||x.title_hi||x.hi},sh:{hi:x.hi||x.en,en:x.en||x.hi}}));
+      const chapters=schoolChapters(sj);
       out.push({id:'school:'+lv+':'+sj.slug,kind:'school',level:lv,subject:{slug:sj.slug},title:{hi:sj.hi||nm[0],en:sj.en||nm[1]},emoji:SUBJ_EMOJI[sj.slug]||'📘',color:BOOK_COLORS[(i+out.length)%BOOK_COLORS.length],owned:true,chapters});
     });
     if(DB.level!==lv) return;          // the student switched level while this was loading
@@ -883,7 +895,7 @@ function trackTick(){
   if(!STATE.focus.running && Date.now()-lastTouch>90000) sec='idle';
   if(!SECTIONS.includes(sec)) sec='dashboard';
   d.t[sec]=(d.t[sec]||0)+5;
-  if(sec==='book'){ const f=bookFrame(); let n=bookState.ch; try{ if(f&&f.contentWindow&&f.contentWindow.__curCh) n=+f.contentWindow.__curCh()||n; }catch(e){}
+  if(sec==='book'&&!bookState.ext){ const f=bookFrame(); let n=bookState.ch;   // a Railway PYQ book counts as reading time, but is not a chapter try{ if(f&&f.contentWindow&&f.contentWindow.__curCh) n=+f.contentWindow.__curCh()||n; }catch(e){}
     const key=chKey(bookState.bookId,n), r=DB.chapters[key]||(DB.chapters[key]={secs:0,first:Date.now()}); r.secs+=5; r.last=Date.now();
     if(!r.read && r.secs>=120){ r.read=true; r.lastRev=Date.now(); const bk=BOOKS.find(x=>x.id===bookState.bookId), cc=bk&&bk.chapters.find(x=>x.n===n), no=cc?cc.no:n;
       showReward(T(`📖 अध्याय ${no} पढ़ा गया · भूत में जुड़ा`,`📖 Chapter ${no} read · added to Ghost`)); }
@@ -964,8 +976,8 @@ function railwayMathsBooks(book){
 function railwayMathsPanel(book){
   const books=railwayMathsBooks(book);
   if(!books.length) return '';
-  return `<div class="lib-group">📖 ${L('गणित · पिछले वर्षों के प्रश्न','Mathematics · Previous-Year Questions')}</div><div class="ed-shelf">${books.map(b=>
-    `<a class="ed-card" data-railway-book="${esc(b.target)}" style="text-decoration:none;color:inherit" href="${RailwayMaths.root+encodeURIComponent(b.file)}"><span class="ed-e">📘</span><span class="ed-t"><b>${esc(b.title)}</b><small>${b.questions.toLocaleString('en-IN')} ${L('प्रश्न · किताब खोलें','questions · Open book')}</small></span></a>`).join('')}</div>`;
+  return `<div class="lib-group" style="padding-left:22px;padding-right:22px">📖 ${L('गणित · पिछले वर्षों के प्रश्न','Mathematics · Previous-Year Questions')}</div><div class="ed-shelf">${books.map(b=>
+    `<a class="ed-card" data-railway-book="${esc(b.target)}" data-railway-file="${esc(b.file)}" data-railway-title="${esc(b.title)}" style="text-decoration:none;color:inherit" href="${RailwayMaths.root+encodeURIComponent(b.file)}"><span class="ed-e">📘</span><span class="ed-t"><b>${esc(b.title)}</b><small>${b.questions.toLocaleString('en-IN')} ${L('प्रश्न · किताब खोलें','questions · Open book')}</small></span></a>`).join('')}</div>`;
 }
 function chapterStatus(b,c){
   const r=DB.chapters[chKey(b.id,c.n)]||null;
@@ -1042,13 +1054,14 @@ function renderLibrary(){
     if(ed) html=editionPanel(bk,ed);
     else if(bk&&pgOf(bk)) html=pagePanel(bk,pgOf(bk));   // a subject with a page-by-page book: the modes open on it
     else if(bk&&!(bk.kind==='soon'&&railwayMathsBooks(bk).length)){ const ready=bk.chapters.filter(avail), done=ready.filter(ch=>(DB.chapters[chKey(bk.id,ch.n)]||{}).read).length, soon=bk.chapters.length-ready.length;
-      const modes=(DB.setup&&DB.setup.qual&&bk.kind!=='soon')?`<div class="lib-modes">${[['book','📖','किताब','Book'],['notes','✦','नोट्स','Notes'],['teach','◉','क्लास','Class'],['formula','∑','सूत्र','Formulas']].map(m=>`<button class="lib-mode${(LIB.mode||'book')===m[0]?' on':''}" data-mode="${m[0]}"><b>${m[1]}</b>${L(m[2],m[3])}</button>`).join('')}</div>`:'';
+      const modes=(DB.setup&&DB.setup.qual&&bk.kind!=='soon'&&bk.kind!=='school')?`<div class="lib-modes">${[['book','📖','किताब','Book'],['notes','✦','नोट्स','Notes'],['teach','◉','क्लास','Class'],['formula','∑','सूत्र','Formulas']].map(m=>`<button class="lib-mode${(LIB.mode||'book')===m[0]?' on':''}" data-mode="${m[0]}"><b>${m[1]}</b>${L(m[2],m[3])}</button>`).join('')}</div>`:'';
       html=`<div class="sec-title"><h2>${bk.emoji} ${T(esc(bk.title.hi)+' · अध्याय',esc(bk.title.en)+' · Chapters')}</h2><div class="count-pill">${done}/${ready.length}${soon?` · 🔒 ${soon}`:''}</div></div>
         ${editionShelf(bk)}${modes}<div style="padding:0 22px">${bk.kind==='soon'?`<div class="empty-note" style="text-align:left;color:var(--text2);padding-left:0;padding-right:0">🔒 ${bk.lab==='lab'||bk.lab==='project'?L('यह प्रायोगिक / प्रोजेक्ट कार्य है: कॉलेज में किया जाता है।','This is practical / project work, done in college.'):L('इस विषय की किताब, नोट्स और सूत्र तैयार हो रहे हैं।','Book, notes and formulas for this subject are being prepared.')}</div>`:bk.chapters.map((ch,i)=>(ch.sec&&(!i||(bk.chapters[i-1].sec||{}).en!==ch.sec.en)?`<div class="lib-sec">${T(esc(ch.sec.hi),esc(ch.sec.en))}</div>`:'')+chapterRow(bk,ch)).join('')}</div>
         <div id="sylBox"></div>`; } }
   list.innerHTML=(q?'':railwayMathsPanel(books.find(x=>x.id===LIB.sel)))+html;
   { const bk=!q&&books.find(x=>x.id===LIB.sel); if(bk){ renderOutline(bk); wireEditions(bk); } }
   loadEditions(); loadPageBooks();
+  list.querySelectorAll('[data-railway-file]').forEach(el=>el.addEventListener('click',ev=>{ if(ev.ctrlKey||ev.metaKey||ev.shiftKey) return; ev.preventDefault(); Sound.tap(); openRailwayBook(LIB.sel,el.dataset.railwayFile,el.dataset.railwayTitle); }));
   list.querySelectorAll('[data-mode]').forEach(el=>el.addEventListener('click',()=>{ Sound.tap(); LIB.mode=el.dataset.mode; renderLibrary(); }));
   list.querySelectorAll('[data-ch]').forEach(el=>{ const go=()=>{ Sound.tap(); openBook(el.dataset.b,+el.dataset.ch,(DB.setup&&DB.setup.qual)?(LIB.mode||'book'):undefined); };
     el.addEventListener('click',go); el.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); go(); } }); });
@@ -1091,6 +1104,14 @@ function pagePanel(bk,pg){ const read=DB.edRead||{}, chs=pg.chapters, done=chs.f
 function openPageBook(bookId,i){ const b=BOOKS.find(x=>x.id===bookId), pg=pgOf(b), c=pg&&pg.chapters[i]; if(!c) return;
   bookState={bookId,pg:'library/reader.html?'+new URLSearchParams({f:c.file,t:L('अध्याय '+c.n+' · '+c.hi,'Ch '+c.n+' · '+c.en)}),ch:c.n,mode:'reader',tab:null};
   (DB.edRead||(DB.edRead={}))['pg:'+c.file]=Date.now(); saveState();
+  document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+  document.getElementById('foundation-layer').classList.add('active');
+  document.getElementById('bottomNavWrap').classList.add('hidden');
+  renderFoundation(true); haptic(10);
+  try{ history.pushState({book:1},''); }catch(e){} }
+/* a Railway PYQ book opens inside the app (back button, reading time counted), not as a separate page */
+function openRailwayBook(bookId,file,title){ const b=BOOKS.find(x=>x.id===bookId); if(!b||!file) return;
+  bookState={bookId,pg:RailwayMaths.root+encodeURIComponent(file),ext:title||file,ch:null,mode:'reader',tab:null};
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
   document.getElementById('foundation-layer').classList.add('active');
   document.getElementById('bottomNavWrap').classList.add('hidden');
@@ -1577,7 +1598,7 @@ let bookState={bookId:null,mode:'lecture',ch:1};
 function openBook(id,ch,tab){
   const b=BOOKS.find(x=>x.id===id); if(!b||!b.owned) return;
   if(ch!=null){ const cc=b.chapters.find(x=>x.n===ch); if(!cc||!avail(cc)) return; }
-  if(ch==null&&b.kind==='atoms'){ const f=b.chapters.find(avail); if(!f) return; ch=f.n; }
+  if(ch==null&&(b.kind==='atoms'||b.kind==='school')){ const f=b.chapters.find(avail); if(!f) return; ch=f.n; }
   const chosen=ch!=null?b.chapters.find(x=>x.n===ch):null;
   bookState={bookId:id,mode:tab==='notes'?'reader':'lecture',ch:ch||((DB.lastBook&&DB.lastBook.b===id)?DB.lastBook.ch:1),assetKey:b.kind==='school'&&chosen?chosen.assetKey:null,tab:tab||null};
   DB.lastBook={b:id,ch:bookState.ch}; saveState();
@@ -1594,7 +1615,8 @@ function renderFoundation(reload){
   document.getElementById('modeLecture').classList.toggle('on',bookState.mode==='lecture');
   document.getElementById('modeReader').classList.toggle('on',bookState.mode==='reader');
   document.getElementById('lecture-view').classList.add('hidden'); document.getElementById('reader-view').classList.add('hidden'); document.getElementById('readerNav').classList.add('hidden');
-  document.getElementById('foundation-layer').classList.toggle('pg',!!bookState.pg);
+  document.getElementById('foundation-layer').classList.toggle('pg',!!bookState.pg&&!bookState.ext);
+  document.getElementById('foundation-layer').classList.toggle('nomode',!!bookState.ext||b.kind==='school');   // Railway PYQ / Class XI books: keep the app's back bar, no Lecture/Reader switch (it does nothing there)
   const host=document.getElementById('foundationContent'); let f=bookFrame();
   if(reload||!f){
     if(f) f.remove();
@@ -1615,6 +1637,7 @@ function renderFoundation(reload){
     try{ const w=f.contentWindow; if(w.switchTab) w.switchTab(readerTab()); }catch(e){}
   }
   bookState.tab=null;
+  if(bookState.ext) return;
   const cn=b.chapters.find(x=>x.n===bookState.ch);
   document.getElementById('continueTitle').innerHTML=`${L(esc(b.title.hi),esc(b.title.en))} · ${L('अध्याय','Ch')} ${cn?cn.no:bookState.ch}`;
 }
@@ -1726,7 +1749,9 @@ async function bkAction(a){
 const OFF = { busy:false };
 const offKey = () => 'db_pack:' + (DB.setup ? JSON.stringify(DB.setup) : (DB.level || ''));
 function offGet(){ try { return JSON.parse(localStorage.getItem(offKey()) || 'null'); } catch(e){ return null; } }
-function offSet(v){ try { localStorage.setItem(offKey(), JSON.stringify(v)); } catch(e){} }
+function offSet(v){ try { const k = offKey();   // one saved-pack note per phone: notes of an older setup are dropped
+    Object.keys(localStorage).forEach(x => { if(x.startsWith('db_pack:') && x !== k) localStorage.removeItem(x); });
+    localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
 function offClear(){ try { localStorage.removeItem(offKey()); } catch(e){} }
 function offStatusText(){
   const s = offGet();
@@ -1743,7 +1768,7 @@ function renderOffline(){
 }
 async function offAction(a){
   Sound.tap();
-  if(a === 'clear'){ offClear(); if('caches' in window){ try { await caches.delete('data-db-v26'); } catch(e){} } renderOffline(); showReward(T('फोन की copy हट गई', 'Phone copy removed')); return; }
+  if(a === 'clear'){ offClear(); if('caches' in window){ try { for(const k of await caches.keys()) if(k.startsWith('data-')) await caches.delete(k); } catch(e){} } renderOffline(); showReward(T('फोन की copy हट गई', 'Phone copy removed')); return; }
   if(a === 'warm'){ await warmOfflinePack(false); return; }
 }
 async function warmOfflinePack(quiet){
@@ -1758,7 +1783,8 @@ async function warmOfflinePack(quiet){
     try { await loadEditions(); } catch(e){}
     const seen = new Set(); let done = 0;
     const jobs = [];
-    allChapters().forEach(x => { const k = x.b.level + ':' + x.c.n; if(seen.has(k)) return; seen.add(k); jobs.push({b:x.b, ch:x.c.n}); });
+    allChapters().forEach(x => { if(x.b.kind === 'school') return;   // Class XI chapters are whole books: saved when opened, not here
+      const k = x.b.level + ':' + x.c.n; if(seen.has(k)) return; seen.add(k); jobs.push({b:x.b, ch:x.c.n}); });
     for(const j of jobs){
       if(stamp !== offKey() || !BOOKS.length) return false;
       try { await chapterAtoms(j.ch); done++; } catch(e){}
@@ -1880,6 +1906,7 @@ async function loadBooksSetup(){
   try{
     const cats={}; await Promise.all(levels.map(async lv=>{ cats[lv]=await sbGet('rpc/get_level_catalog?p_level='+encodeURIComponent(lv)); }));
     const rows=needPhys?await sbGet('rpc/get_chapter_books?p_meta_only=true'):null;
+    let school=[]; if(syl.length&&q&&String(q.level||'').startsWith('class_11_12_')&&syl.some(r=>String(r.stage)==='11')){ try{ school=await sbGet('rpc/get_school_catalog?p_level='+encodeURIComponent(q.level))||[]; }catch(e){ school=[]; } }
     const out=[], seen=new Set(), phys=[]; let ci=0;
     const tagTxt=tags=>tags.map(t=>t.hi).join(' + '), tagTxtEn=tags=>tags.map(t=>t.en).join(' + ');
     const push=(lv,sj,units,tags)=>{ if(seen.has(lv+'|'+sj.slug)) return; seen.add(lv+'|'+sj.slug);
@@ -1920,7 +1947,7 @@ async function loadBooksSetup(){
     out.filter(b=>b.only).forEach(b=>b.chapters.forEach(c=>{ const nk=chKey(b.id,c.n), ok=chKey('s:'+b.level+':'+b.subject.slug,c.n);
       if(DB.chapters[ok]&&!DB.chapters[nk]) DB.chapters[nk]=DB.chapters[ok]; }));
     if(JSON.stringify(DB.setup)!==stamp) return;
-    const cb=courseBooks(q,syl,cats[q&&q.level]||[]), cur=String(s.stage||'');
+    const cb=courseBooks(q,syl,cats[q&&q.level]||[]), cur=String(s.stage||''); attachSchool(cb,school);
     // an exam shelf whose chapters are all inside a course book of this semester is the same book twice: keep the course book, give it the exam's tag
     const rest=out.filter(b=>{ if(b.kind!=='atoms') return true; const ids=b.chapters.map(c=>c.n);
       const hosts=cb.filter(h=>h.kind==='atoms'&&h.level===b.level&&(h.stage===cur||h.stage==='all')&&ids.every(id=>h.only.includes(id))); if(!hosts.length) return true;
