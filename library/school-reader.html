@@ -18,7 +18,8 @@ body{display:flex;flex-direction:column}
 #tabs button.on{color:#fff;border-color:#e8c766;box-shadow:inset 0 0 0 1px rgba(232,199,102,.35)}
 #status{flex:none;padding:6px 8px;text-align:center;font-size:12px;color:#fde68a}
 #status:empty{display:none}
-#book{display:block;flex:1;width:100%;border:0;background:#0a1f14}
+#book,#theory{display:block;flex:1;width:100%;border:0;background:#0a1f14}
+#book[hidden],#theory[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -28,6 +29,7 @@ body{display:flex;flex-direction:column}
 </div>
 <div id="status">किताब खुल रही है… / Opening the book…</div>
 <iframe id="book" title="Class XI content" sandbox="allow-scripts allow-forms allow-modals" allowfullscreen></iframe>
+<iframe id="theory" title="Class XI theory book" sandbox="allow-scripts allow-forms allow-modals" allowfullscreen hidden></iframe>
 <script>
 (async function(){
   const q=new URLSearchParams(location.search), key=q.get('asset')||'', en=q.get('ui')==='en';
@@ -38,13 +40,12 @@ body{display:flex;flex-direction:column}
   let cur=Math.min(Math.max(parseInt(q.get('book')||'0',10)||0,0),BOOKS.length-1);
   const host=(()=>{ try{ return window.parent!==window?window.parent:null; }catch(e){ return null; } })();
   const SB={url:'https://wobmtlcpszcntczkebtt.supabase.co',key:'sb_publishable_7ZZEUDULfYaMHSeLIxfluQ_fZWSCi8R'};
-  try{
-    const r=await fetch(SB.url+'/rest/v1/rpc/get_school_asset?p_asset_key='+encodeURIComponent(key),{headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Accept-Profile':'mtb'}});
+  const asset=async k=>{
+    const r=await fetch(SB.url+'/rest/v1/rpc/get_school_asset?p_asset_key='+encodeURIComponent(k),{headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Accept-Profile':'mtb'}});
     if(!r.ok) throw new Error('Supabase '+r.status);
-    const d=await r.json();
-    if(!d||!d.html) throw new Error('Content missing');
-    document.title=(d.title_en||d.title_hi||'Class XI')+' · Gradovia Academy';
-    frame.title=d.title_en||d.title_hi||'Class XI content';
+    return r.json();
+  };
+  const unpack=async d=>{
     let markup=d.html;
     if(d.encoding==='gzip-base64'){
       if(typeof DecompressionStream==='undefined') throw new Error('Gzip decoding is unavailable');
@@ -52,20 +53,38 @@ body{display:flex;flex-direction:column}
       const stream=new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'));
       markup=await new Response(stream).text();
     }
+    return markup;
+  };
+  try{
+    // chapters listed here have a newer theory book in ./theory/; the other four books stay as they are
+    const NEW_THEORY=['xi-phy-02','xi-phy-03','xi-phy-04','xi-phy-05','xi-phy-06','xi-phy-07'];
+    const base=key.replace(/-v\d+$/,'');
+    const extra=NEW_THEORY.includes(base)?fetch('theory/'+base+'.html').then(r=>r.ok?r.text():null).catch(()=>null):Promise.resolve(null);
+    const d=await asset(key);
+    if(!d||!d.html) throw new Error('Content missing');
+    document.title=(d.title_en||d.title_hi||'Class XI')+' · Gradovia Academy';
+    frame.title=d.title_en||d.title_hi||'Class XI content';
+    let markup=await unpack(d);
     // chapter files built on the five-book engine: skip their own cover and book list, open the chosen book,
     // and let the strip above switch books (the file's own content and design stay as they are)
-    const engine=markup.includes('id="cvb"')&&markup.includes('id="bhome"')&&markup.includes("data-act")&&markup.lastIndexOf('</body>')>0;
+    const isEngine=m=>m.includes('id="cvb"')&&m.includes('id="bhome"')&&m.includes("data-act")&&m.lastIndexOf('</body>')>0;
+    const engine=isEngine(markup);
     if(engine){
-      const bridge='<script>(function(){var $=function(i){return document.getElementById(i)};var cv=$("cvb");if(cv)cv.click();var hb=$("bhome");if(hb)hb.style.display="none";'
+      let theory=await extra; if(theory&&!isEngine(theory)) theory=null;
+      const withBridge=(m,start)=>{ const bridge='<script>(function(){var $=function(i){return document.getElementById(i)};var cv=$("cvb");if(cv)cv.click();var hb=$("bhome");if(hb)hb.style.display="none";'
         +'function open(i){var pg=$("pg");if(!pg)return;if(hb&&hb.onclick)hb.onclick();var b=document.createElement("button");b.setAttribute("data-act","book");b.setAttribute("data-b",String(i));b.style.display="none";pg.appendChild(b);b.click();if(b.parentNode)b.parentNode.removeChild(b);}'
-        +'open('+cur+');addEventListener("message",function(e){var d=e.data;if(d&&d.gaBook!=null)open(+d.gaBook)});})();<\/script>';
-      const at=markup.lastIndexOf('</body>');
-      markup=markup.slice(0,at)+bridge+markup.slice(at);
+        +'open('+start+');addEventListener("message",function(e){var d=e.data;if(d&&d.gaBook!=null)open(+d.gaBook)});})();<\/script>';
+        const at=m.lastIndexOf('</body>'); return m.slice(0,at)+bridge+m.slice(at); };
+      markup=withBridge(markup,cur);
+      const tframe=document.getElementById('theory');
+      if(theory) tframe.srcdoc=withBridge(theory,0);
+      const show=()=>{ const t=!!theory&&cur===0; tframe.hidden=!t; frame.hidden=t; };
+      show();
       const tabs=document.getElementById('tabs');
       tabs.innerHTML=BOOKS.map((b,i)=>`<button role="tab" data-i="${i}" style="--c:${b[2]}">${en?b[1]:b[0]}</button>`).join('');
       const mark=()=>tabs.querySelectorAll('button').forEach(t=>{ const on=+t.dataset.i===cur; t.classList.toggle('on',on); t.setAttribute('aria-selected',on); t.style.background=on?t.style.getPropertyValue('--c'):''; if(on) t.scrollIntoView({block:'nearest',inline:'center'}); });
-      tabs.addEventListener('click',e=>{ const t=e.target.closest('button'); if(!t) return; cur=+t.dataset.i; mark();
-        try{ frame.contentWindow.postMessage({gaBook:cur},'*'); }catch(x){}
+      tabs.addEventListener('click',e=>{ const t=e.target.closest('button'); if(!t) return; cur=+t.dataset.i; mark(); show();
+        if(!(theory&&cur===0)) try{ frame.contentWindow.postMessage({gaBook:cur},'*'); }catch(x){}
         try{ host&&host.gaSchoolTab&&host.gaSchoolTab(cur); }catch(x){} });
       const ttl=q.get('title'), prev=q.get('prev'), next=q.get('next');
       document.getElementById('ttl').textContent=ttl||d.title_hi||d.title_en||'';
