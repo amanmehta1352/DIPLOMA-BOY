@@ -346,6 +346,28 @@ body.lang-both .subtitle .en-part{display:block}
 .lib-modes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 22px 14px}.lib-mode{min-height:64px;border-radius:14px;border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--text);font:inherit;font-size:12px;font-weight:800;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}.lib-mode b{font-size:20px}.lib-mode.on{border-color:var(--accent);background:rgba(255,255,255,.12)}
 .su-cat{font-size:13px;font-weight:900;color:var(--text);margin:14px 0 6px}.su-sub2{font-size:11.5px;font-weight:800;color:var(--accent);margin:10px 0 6px}
 .app-icon.soon{opacity:.55}
+/* CLASS XI: one subject = a shelf of five books (cover design from the approved Gradovia cover system) */
+.xi-head{margin:0 22px 10px;font-size:15px;font-weight:900}.xi-head small{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-top:2px}
+.xi-shelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:4px 22px 14px}
+@media(min-width:700px){.xi-shelf{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.xi-bk{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:center;transition:transform .2s}.xi-bk:hover,.xi-bk:focus-visible{transform:translateY(-4px)}
+.xi-cv{position:relative;aspect-ratio:3/4.1;border-radius:8px 14px 14px 8px;overflow:hidden;color:#fff;box-shadow:0 12px 26px rgba(0,0,0,.38),inset 0 0 0 1px rgba(255,255,255,.15);display:flex;flex-direction:column}
+.xi-cv:before{content:"";position:absolute;left:0;top:0;bottom:0;width:11px;background:linear-gradient(90deg,rgba(0,0,0,.45),rgba(255,255,255,.18) 55%,rgba(0,0,0,.25));z-index:3}
+.xi-cv:after{content:"";position:absolute;right:0;top:6px;bottom:6px;width:4px;background:repeating-linear-gradient(#fff8e6 0 2px,#e9dcc0 2px 4px);opacity:.85;z-index:3}
+.xi-cv .fr{position:absolute;inset:8px 8px 8px 18px;border:1.5px solid rgba(232,199,102,.55);border-radius:7px;z-index:1}
+.xi-cv .wm{position:absolute;right:6px;bottom:-12px;font:900 92px/1 Georgia,serif;color:rgba(255,255,255,.09);z-index:1}
+.xi-cv .ln{position:absolute;left:24px;right:14px;bottom:40px;opacity:.16;z-index:1}
+.xi-cv .in{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:14px 12px 10px 22px}
+.xi-cv .br{font-size:8.5px;letter-spacing:.22em;font-weight:800;opacity:.95;white-space:nowrap}
+.xi-cv .ru{width:34px;height:2px;background:#e8c766;margin:6px 0;border-radius:2px}
+.xi-cv .sj{font-size:10.5px;letter-spacing:.05em;font-weight:700;opacity:.95;white-space:nowrap}
+.xi-cv .tt{font-family:Georgia,"Noto Serif Devanagari",serif;font-size:17px;font-weight:800;line-height:1.22;margin:5px 0 2px}
+.xi-cv .ch{margin-top:6px;border:1.5px solid #e8c766;color:#ffe9a8;border-radius:999px;padding:2px 9px;font-weight:800;letter-spacing:.12em;font-size:8.5px}
+.xi-cv .ft{margin-top:auto;font-size:8.5px;letter-spacing:.06em;opacity:.95}
+.xi-meta{margin-top:7px;font-size:12px;font-weight:700;color:var(--muted)}
+.xi-back{display:flex;align-items:center;gap:10px;margin:0 22px 10px;padding:10px 12px;border-radius:14px;border:1px solid var(--line2);background:var(--card);color:var(--text);font:inherit;font-weight:800;cursor:pointer;width:calc(100% - 44px);text-align:left}
+.xi-back .dot{width:30px;height:38px;border-radius:3px 6px 6px 3px;flex:none}
+.xi-back small{display:block;font-size:11px;font-weight:600;color:var(--muted)}
 /* EDITIONS: the books of one subject (app book + owner-made books, each in a teaching style) */
 .ed-head{margin:0 22px 8px;font-size:13px;font-weight:900}.ed-head small{display:block;font-size:11px;font-weight:600;color:var(--muted)}
 .ed-shelf{display:flex;gap:10px;overflow-x:auto;padding:2px 22px 12px;scrollbar-width:none;scroll-snap-type:x mandatory}.ed-shelf::-webkit-scrollbar{display:none}
@@ -982,7 +1004,7 @@ function railwayMathsPanel(book){
 function chapterStatus(b,c){
   const r=DB.chapters[chKey(b.id,c.n)]||null;
   if(!avail(c)) return {st:'soon',col:'var(--line2)',tag:L('🔒 जल्द','🔒 Soon')};
-  if(b.kind==='school') return {st:'part',col:'var(--yellow)',tag:c.assetKey?L('🟡 आयातित · जाँच बाकी','🟡 Imported · review pending'):L('🟡 सामग्री लंबित','🟡 Content pending')};
+  if(b.kind==='school') return r&&r.read?{st:'read',col:'var(--green)',tag:L('✓ पढ़ा','✓ Read')}:{st:r?'open':'new',col:r?'var(--orange)':'var(--accent)',tag:r?L('जारी रखें ›','Continue ›'):L('पढ़ें ›','Read ›')};   // students see a plain reading state, not the internal review state
   if(r&&r.read) return {st:'read',col:'var(--green)',tag:L('✓ पढ़ा','✓ Read')};
   if(r) return {st:'open',col:'var(--orange)',tag:M(mins(r.secs))};
   if(c.atoms!=null&&c.atoms<4) return {st:'part',col:'var(--yellow)',tag:L('🟡 अधूरा','🟡 Partial')};
@@ -992,6 +1014,35 @@ function chapterRow(b,c){ const k=chapterStatus(b,c), soon=k.st==='soon';
   return `<div class="item row" ${soon?'aria-disabled="true"':`data-ch="${c.n}" data-b="${esc(b.id)}" role="button" tabindex="0"`} style="cursor:${soon?'default':'pointer'};min-height:56px;border-left-color:${k.col};font-size:13px;${soon?'opacity:.55':''}">
     <span style="display:flex;gap:12px;align-items:center"><b style="font-size:18px;min-width:24px;color:${k.col}">${c.no}</b><span><b>${T(esc(noNum(c.t.hi)),esc(noNum(c.t.en)))}</b></span></span>
     <span class="pct" style="font-size:12px;color:${k.col};white-space:nowrap">${k.tag}</span></div>`; }
+/* Class XI: every chapter file holds the same five books, so a subject is shown as a shelf of five books.
+   Colours and marks follow the approved Gradovia cover system (Drive: GA cover prototype v5). */
+const XI_BOOKS=[
+  {hi:'पूर्ण सिद्धांत पुस्तक',en:'Complete Theory Book',tab:['📖 सिद्धांत','📖 Theory'],c1:'#1d3a8f',c2:'#0f2060',m:'book'},
+  {hi:'पूर्ण प्रश्न बैंक',en:'Complete Question Bank',tab:['❓ प्रश्न बैंक','❓ Question Bank'],c1:'#0b6e4f',c2:'#06402e',m:'target'},
+  {hi:'पूर्ण रिवीज़न पुस्तक',en:'Complete Revision Book',tab:['⚡ रिवीज़न','⚡ Revision'],c1:'#b45309',c2:'#7c2d12',m:'cycle'},
+  {hi:'पूर्ण अभ्यास पुस्तक',en:'Complete Practice Book',tab:['✍️ अभ्यास','✍️ Practice'],c1:'#6d28d9',c2:'#3b1470',m:'pen'},
+  {hi:'मॉडल पेपर पुस्तक',en:'Model Paper Book',tab:['📝 मॉडल पेपर','📝 Model Paper'],c1:'#b91c1c',c2:'#5f0d0d',m:'seal'}];
+function xiMotif(k){ const g='#e8c766', p={
+  book:`<path d="M32 14 C24 8 14 8 8 11 V46 C14 43 24 43 32 49 C40 43 50 43 56 46 V11 C50 8 40 8 32 14 Z" fill="none" stroke="${g}" stroke-width="3"/><path d="M32 14 V49" stroke="${g}" stroke-width="3"/>`,
+  target:`<circle cx="32" cy="32" r="22" fill="none" stroke="${g}" stroke-width="3"/><circle cx="32" cy="32" r="13" fill="none" stroke="${g}" stroke-width="3"/><circle cx="32" cy="32" r="4.5" fill="${g}"/>`,
+  cycle:`<path d="M48 22 A18 18 0 1 0 50 38" fill="none" stroke="${g}" stroke-width="3.4" stroke-linecap="round"/><path d="M51 12 L50 24 L39 20 Z" fill="${g}"/>`,
+  pen:`<path d="M32 8 L44 30 L32 54 L20 30 Z" fill="none" stroke="${g}" stroke-width="3" stroke-linejoin="round"/><circle cx="32" cy="32" r="4" fill="${g}"/><path d="M32 36 V50" stroke="${g}" stroke-width="3"/>`,
+  seal:`<rect x="15" y="9" width="34" height="42" rx="3" fill="none" stroke="${g}" stroke-width="3"/><path d="M22 20 H42 M22 28 H42 M22 36 H34" stroke="${g}" stroke-width="2.6" stroke-linecap="round"/><circle cx="42" cy="45" r="8" fill="none" stroke="${g}" stroke-width="2.6"/>`};
+  return `<svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true">${p[k]||p.book}</svg>`; }
+function xiCover(bk,i){ const x=XI_BOOKS[i];
+  return `<div class="xi-cv" style="background:linear-gradient(160deg,${x.c1},${x.c2})"><div class="fr"></div><div class="wm">${i+1}</div><svg class="ln" height="30" width="100%" aria-hidden="true"><path d="M0 6 H1000 M0 16 H1000 M0 26 H1000" stroke="#e8c766" stroke-width="1.4"/></svg>
+    <div class="in"><div class="br">GRADOVIA ACADEMY</div><div class="ru"></div>${xiMotif(x.m)}<div class="sj">${L(esc(bk.title.hi)+' · कक्षा 11',esc(bk.title.en)+' · Class 11')}</div>
+    <div class="tt">${L(x.hi,x.en)}</div><div class="ch">${L('पुस्तक','BOOK')} 0${i+1}</div><div class="ft">BSEB · ${L('सत्र','Session')} 2026–27</div></div></div>`; }
+const xiChapters=bk=>bk.chapters.filter(c=>c.schoolKind==='chapter'&&avail(c));
+function xiPanel(bk){ const chs=xiChapters(bk), tests=bk.chapters.filter(c=>c.schoolKind==='model_paper'&&avail(c)), sb=(LIB.sb||{})[bk.id];
+  if(sb==null){
+    return `<div class="xi-head">${bk.emoji} ${L('आपको इस विषय में मिल रहा है','What you get in this subject')}<small>${L(`5 किताबें · ${chs.length} अध्याय · हिंदी + English`,`5 books · ${chs.length} chapters · Hindi + English`)}</small></div>
+      <div class="xi-shelf">${XI_BOOKS.map((x,i)=>`<button class="xi-bk" data-xib="${i}" aria-label="${esc(L(x.hi,x.en))}">${xiCover(bk,i)}<div class="xi-meta">${chs.length} ${L('अध्याय','chapters')}</div></button>`).join('')}</div>
+      ${tests.length?`<div class="xi-head" style="margin-top:6px">📝 ${L('टेस्ट पेपर','Test papers')}<small>${L('पूरे विषय के अभ्यास प्रश्नपत्र','Practice papers for the whole subject')}</small></div><div style="padding:0 22px">${tests.map(c=>chapterRow(bk,c)).join('')}</div>`:''}`; }
+  const x=XI_BOOKS[sb], done=chs.filter(ch=>(DB.chapters[chKey(bk.id,ch.n)]||{}).read).length;
+  return `<button class="xi-back" data-xib="-1"><span class="dot" style="background:linear-gradient(160deg,${x.c1},${x.c2})"></span><span>‹ ${L(x.hi,x.en)}<small>${L(esc(bk.title.hi)+' · सभी 5 किताबें देखें',esc(bk.title.en)+' · See all 5 books')}</small></span></button>
+    <div class="sec-title"><h2>${L('अध्याय चुनें','Choose a chapter')}</h2><div class="count-pill">${done}/${chs.length}</div></div>
+    <div style="padding:0 22px">${chs.map(c=>chapterRow(bk,c)).join('')}</div>`; }
 function renderLibrary(){
   const q=LOWER(document.getElementById('searchInput').value.trim()), books=BOOKS.filter(b=>b.owned);
   const grid=document.getElementById('appGrid'), list=document.getElementById('chapterList');
@@ -1053,6 +1104,7 @@ function renderLibrary(){
     if(bk&&eSel&&!ed) LIB.ed[bk.id]=0;
     if(ed) html=editionPanel(bk,ed);
     else if(bk&&pgOf(bk)) html=pagePanel(bk,pgOf(bk));   // a subject with a page-by-page book: the modes open on it
+    else if(bk&&bk.kind==='school'&&xiChapters(bk).length) html=xiPanel(bk);   // Class XI: shelf of five books → chapters
     else if(bk&&!(bk.kind==='soon'&&railwayMathsBooks(bk).length)){ const ready=bk.chapters.filter(avail), done=ready.filter(ch=>(DB.chapters[chKey(bk.id,ch.n)]||{}).read).length, soon=bk.chapters.length-ready.length;
       const modes=(DB.setup&&DB.setup.qual&&bk.kind!=='soon'&&bk.kind!=='school')?`<div class="lib-modes">${[['book','📖','किताब','Book'],['notes','✦','नोट्स','Notes'],['teach','◉','क्लास','Class'],['formula','∑','सूत्र','Formulas']].map(m=>`<button class="lib-mode${(LIB.mode||'book')===m[0]?' on':''}" data-mode="${m[0]}"><b>${m[1]}</b>${L(m[2],m[3])}</button>`).join('')}</div>`:'';
       html=`<div class="sec-title"><h2>${bk.emoji} ${T(esc(bk.title.hi)+' · अध्याय',esc(bk.title.en)+' · Chapters')}</h2><div class="count-pill">${done}/${ready.length}${soon?` · 🔒 ${soon}`:''}</div></div>
@@ -1063,7 +1115,11 @@ function renderLibrary(){
   loadEditions(); loadPageBooks();
   list.querySelectorAll('[data-railway-file]').forEach(el=>el.addEventListener('click',ev=>{ if(ev.ctrlKey||ev.metaKey||ev.shiftKey) return; ev.preventDefault(); Sound.tap(); openRailwayBook(LIB.sel,el.dataset.railwayFile,el.dataset.railwayTitle); }));
   list.querySelectorAll('[data-mode]').forEach(el=>el.addEventListener('click',()=>{ Sound.tap(); LIB.mode=el.dataset.mode; renderLibrary(); }));
-  list.querySelectorAll('[data-ch]').forEach(el=>{ const go=()=>{ Sound.tap(); openBook(el.dataset.b,+el.dataset.ch,(DB.setup&&DB.setup.qual)?(LIB.mode||'book'):undefined); };
+  list.querySelectorAll('[data-xib]').forEach(el=>el.addEventListener('click',()=>{ Sound.tap(); const i=+el.dataset.xib; (LIB.sb||(LIB.sb={}))[LIB.sel]=i<0?null:i; renderLibrary();
+    if(i>=0){ const t=document.getElementById('chapterList'); if(t&&t.scrollIntoView&&innerWidth<1024) t.scrollIntoView({behavior:'smooth',block:'start'}); } }));
+  list.querySelectorAll('[data-ch]').forEach(el=>{ const go=()=>{ Sound.tap(); const bb=BOOKS.find(x=>x.id===el.dataset.b);
+      if(bb&&bb.kind==='school'){ openBook(el.dataset.b,+el.dataset.ch,undefined,(LIB.sb||{})[el.dataset.b]); return; }
+      openBook(el.dataset.b,+el.dataset.ch,(DB.setup&&DB.setup.qual)?(LIB.mode||'book'):undefined); };
     el.addEventListener('click',go); el.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); go(); } }); });
 }
 /* the subject's full syllabus (units → topics) from content/course-syllabus/outline.json, loaded once, on demand */
@@ -1595,12 +1651,12 @@ document.getElementById('formulaSearch').addEventListener('input',e=>{ formulaQ=
 
 // ═══ BOOK READER (book.html keeps the original Physics book format; data comes from the server) ═══
 let bookState={bookId:null,mode:'lecture',ch:1};
-function openBook(id,ch,tab){
+function openBook(id,ch,tab,sb){
   const b=BOOKS.find(x=>x.id===id); if(!b||!b.owned) return;
   if(ch!=null){ const cc=b.chapters.find(x=>x.n===ch); if(!cc||!avail(cc)) return; }
   if(ch==null&&(b.kind==='atoms'||b.kind==='school')){ const f=b.chapters.find(avail); if(!f) return; ch=f.n; }
   const chosen=ch!=null?b.chapters.find(x=>x.n===ch):null;
-  bookState={bookId:id,mode:tab==='notes'?'reader':'lecture',ch:ch||((DB.lastBook&&DB.lastBook.b===id)?DB.lastBook.ch:1),assetKey:b.kind==='school'&&chosen?chosen.assetKey:null,tab:tab||null};
+  bookState={bookId:id,mode:tab==='notes'?'reader':'lecture',ch:ch||((DB.lastBook&&DB.lastBook.b===id)?DB.lastBook.ch:1),assetKey:b.kind==='school'&&chosen?chosen.assetKey:null,tab:tab||null,sb:b.kind==='school'?(sb!=null?sb:(DB.xiTab||0)):null};
   DB.lastBook={b:id,ch:bookState.ch}; saveState();
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
   document.getElementById('foundation-layer').classList.add('active');
@@ -1609,6 +1665,15 @@ function openBook(id,ch,tab){
   haptic(10);
   try{ history.pushState({book:1},''); }catch(e){}
 }
+/* Class XI reader: the five books of the open chapter sit in a horizontal strip; ‹ › move to the neighbouring chapter */
+function xiReaderParams(b){ const chs=xiChapters(b), i=chs.findIndex(c=>c.n===bookState.ch), c=chs[i], nm=x=>x?L('अध्याय ','Ch ')+x.no:'';
+  const p={asset:bookState.assetKey||'',book:String(bookState.sb==null?0:bookState.sb),ui:Settings.lang==='en'?'en':'hi'};
+  if(c){ p.title=`${L(b.title.hi,b.title.en)} · ${nm(c)} · ${L(noNum(c.t.hi),noNum(c.t.en))}`; if(chs[i-1]) p.prev=nm(chs[i-1]); if(chs[i+1]) p.next=nm(chs[i+1]); }
+  return p; }
+window.gaSchoolTab=i=>{ i=+i; if(!(i>=0&&i<XI_BOOKS.length)) return; DB.xiTab=i; bookState.sb=i; saveState(); };
+window.gaSchoolGo=d=>{ const b=BOOKS.find(x=>x.id===bookState.bookId); if(!b||b.kind!=='school') return; const chs=xiChapters(b), i=chs.findIndex(c=>c.n===bookState.ch), nx=chs[i+(d<0?-1:1)];
+  if(!nx) return; openBookSame(b,nx); };
+function openBookSame(b,c){ bookState.ch=c.n; bookState.assetKey=c.assetKey; DB.lastBook={b:b.id,ch:c.n}; saveState(); renderFoundation(true); }
 function readerTab(){ return bookState.tab||(bookState.mode==='lecture'?'teach':'notes'); }
 function renderFoundation(reload){
   const b=BOOKS.find(x=>x.id===bookState.bookId); if(!b) return;
@@ -1627,7 +1692,7 @@ function renderFoundation(reload){
       : bookState.ed
       ? 'edition.html?'+new URLSearchParams({e:bookState.ed,ch:bookState.ch,ui:Settings.lang==='en'?'en':'hi'})   // an owner-made book (edition) of this subject
       : b.kind==='school'
-      ? 'library/school-reader.html?'+new URLSearchParams({asset:bookState.assetKey||''})   // Class XI books are served from Supabase, never Drive
+      ? 'library/school-reader.html?'+new URLSearchParams(xiReaderParams(b))   // Class XI books are served from Supabase, never Drive
       : b.kind==='atoms'
       ? 'level-book.html?'+new URLSearchParams({l:b.level,s:b.subject.slug,ch:bookState.ch,tab:readerTab(),ui:Settings.lang==='en'?'en':'hi',ln:L(qualLabel().hi,qualLabel().en),...(b.only?{only:b.only.join(',')}:{})})   // every level's chapters, drawn like the Physics book
       : 'book.html?'+new URLSearchParams({b:b.id,ch:bookState.ch,tab:readerTab()});   // study content keeps the book's own language buttons
