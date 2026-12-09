@@ -679,6 +679,7 @@ body.lang-both .subtitle .en-part{display:block}
 </div>
 
 <script src="library/railway-maths/exam-shelves.js"></script>
+<script src="library/pyq/shelves.js"></script>
 <script>
 // ═══ HELPERS ═══
 const T = (hi, en) => `<span class="hi-part">${hi}</span><span class="en-part">${en}</span>`;
@@ -815,7 +816,7 @@ function attachSchool(cb,school){
     const nb={...b,kind:'school',subject:{slug},chapters,emoji:SUBJ_EMOJI[slug]||({physics:'⚛️',chemistry:'🧪',biology:'🧬',mathematics:'📐'}[slug])||'📘',color:BOOK_COLORS[i%BOOK_COLORS.length]}; delete nb.only; cb[i]=nb; }); }
 async function loadBooks(){
   const lv=DB.level; if(!lv){ BOOKS=[]; SERVER_OK=true; return; }
-  await RailwayMaths.load();
+  await Promise.all([RailwayMaths.load(),PyqBooks.load()]);
   try{
     const jobs=[sbGet('rpc/get_level_catalog?p_level='+encodeURIComponent(lv))];
     if(PHYS_LEVELS.includes(lv)) jobs.push(sbGet('rpc/get_chapter_books?p_meta_only=true'));
@@ -1001,6 +1002,20 @@ function railwayMathsPanel(book){
   return `<div class="lib-group" style="padding-left:22px;padding-right:22px">📖 ${L('गणित · पिछले वर्षों के प्रश्न','Mathematics · Previous-Year Questions')}</div><div class="ed-shelf">${books.map(b=>
     `<a class="ed-card" data-railway-book="${esc(b.target)}" data-railway-file="${esc(b.file)}" data-railway-title="${esc(b.title)}" style="text-decoration:none;color:inherit" href="${RailwayMaths.root+encodeURIComponent(b.file)}"><span class="ed-e">📘</span><span class="ed-t"><b>${esc(b.title)}</b><small>${b.questions.toLocaleString('en-IN')} ${L('प्रश्न · किताब खोलें','questions · Open book')}</small></span></a>`).join('')}</div>`;
 }
+/* database PYQ books (mtb.pyq_*): one card per published chapter, same shelf style as the app */
+function pyqPanel(book){
+  const items=PyqBooks.list(book, DB.setup, DB.exam);
+  if(!items.length) return '';
+  return `<div class="lib-group" style="padding-left:22px;padding-right:22px">📖 ${L('पिछले वर्षों के प्रश्न — अध्यायवार','Previous-Year Questions — Chapterwise')}</div><div class="ed-shelf">${items.map(c=>
+    `<a class="ed-card" data-pyq-href="${esc(PyqBooks.href(c))}" data-pyq-title="${esc(L(c.book.title_hi+' · '+c.title_hi,c.book.title_en+' · '+c.title_en))}" style="text-decoration:none;color:inherit" href="${esc(PyqBooks.href(c))}"><span class="ed-e">📗</span><span class="ed-t"><b>${T(esc(c.title_hi),esc(c.title_en))}</b><small>${T(esc(c.book.title_hi),esc(c.book.title_en))} · ${Number(c.q_visible).toLocaleString('en-IN')} ${L('प्रश्न','questions')}</small></span></a>`).join('')}</div>`;
+}
+function openPyqBook(bookId,href,title){ const b=BOOKS.find(x=>x.id===bookId); if(!b||!href) return;
+  bookState={bookId,pg:href,ext:title||href,ch:null,mode:'reader',tab:null};
+  document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+  document.getElementById('foundation-layer').classList.add('active');
+  document.getElementById('bottomNavWrap').classList.add('hidden');
+  renderFoundation(true); haptic(10);
+  try{ history.pushState({book:1},''); }catch(e){} }
 function chapterStatus(b,c){
   const r=DB.chapters[chKey(b.id,c.n)]||null;
   if(!avail(c)) return {st:'soon',col:'var(--line2)',tag:L('🔒 जल्द','🔒 Soon')};
@@ -1110,9 +1125,10 @@ function renderLibrary(){
       html=`<div class="sec-title"><h2>${bk.emoji} ${T(esc(bk.title.hi)+' · अध्याय',esc(bk.title.en)+' · Chapters')}</h2><div class="count-pill">${done}/${ready.length}${soon?` · 🔒 ${soon}`:''}</div></div>
         ${editionShelf(bk)}${modes}<div style="padding:0 22px">${bk.kind==='soon'?`<div class="empty-note" style="text-align:left;color:var(--text2);padding-left:0;padding-right:0">🔒 ${bk.lab==='lab'||bk.lab==='project'?L('यह प्रायोगिक / प्रोजेक्ट कार्य है: कॉलेज में किया जाता है।','This is practical / project work, done in college.'):L('इस विषय की किताब, नोट्स और सूत्र तैयार हो रहे हैं।','Book, notes and formulas for this subject are being prepared.')}</div>`:bk.chapters.map((ch,i)=>(ch.sec&&(!i||(bk.chapters[i-1].sec||{}).en!==ch.sec.en)?`<div class="lib-sec">${T(esc(ch.sec.hi),esc(ch.sec.en))}</div>`:'')+chapterRow(bk,ch)).join('')}</div>
         <div id="sylBox"></div>`; } }
-  list.innerHTML=(q?'':railwayMathsPanel(books.find(x=>x.id===LIB.sel)))+html;
+  list.innerHTML=(q?'':railwayMathsPanel(books.find(x=>x.id===LIB.sel))+pyqPanel(books.find(x=>x.id===LIB.sel)))+html;
   { const bk=!q&&books.find(x=>x.id===LIB.sel); if(bk){ renderOutline(bk); wireEditions(bk); } }
   loadEditions(); loadPageBooks();
+  list.querySelectorAll('[data-pyq-href]').forEach(el=>el.addEventListener('click',ev=>{ if(ev.ctrlKey||ev.metaKey||ev.shiftKey) return; ev.preventDefault(); Sound.tap(); openPyqBook(LIB.sel,el.dataset.pyqHref,el.dataset.pyqTitle); }));
   list.querySelectorAll('[data-railway-file]').forEach(el=>el.addEventListener('click',ev=>{ if(ev.ctrlKey||ev.metaKey||ev.shiftKey) return; ev.preventDefault(); Sound.tap(); openRailwayBook(LIB.sel,el.dataset.railwayFile,el.dataset.railwayTitle); }));
   list.querySelectorAll('[data-mode]').forEach(el=>el.addEventListener('click',()=>{ Sound.tap(); LIB.mode=el.dataset.mode; renderLibrary(); }));
   list.querySelectorAll('[data-xib]').forEach(el=>el.addEventListener('click',()=>{ Sound.tap(); const i=+el.dataset.xib; (LIB.sb||(LIB.sb={}))[LIB.sel]=i<0?null:i; renderLibrary();

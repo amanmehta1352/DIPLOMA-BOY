@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Gradovia — PYQ Book</title>
+
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--bg:#e8eef7;--page:#fff;--ink:#16233a;--mut:#51607a;--line:#cbd5e1;--soft:#f6f9fd;--h:#1e40af;--a1:#0ea5e9;--a2:#2563eb;--ok:#15803d;--okb:#dcfce7;--no:#b91c1c;--nob:#fee2e2;--fs:16.5px}
+body.dark{--bg:#070d1a;--page:#0f172a;--ink:#e5ecf6;--mut:#a3b1c6;--line:#334155;--soft:#17223a;--h:#93c5fd;--ok:#86efac;--okb:#12351f;--no:#fca5a5;--nob:#3b1414}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font-family:Georgia,"Noto Serif Devanagari","Nirmala UI","Mangal",serif;font-size:var(--fs);line-height:1.65;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px}
+button:focus-visible,[tabindex]:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+body.hi .e,body.en .h{display:none}
+body.both .e{display:block;color:var(--mut);font-size:.92em;font-style:italic}
+sup,sub{font-size:.7em;line-height:0}
+#app{height:100dvh;display:flex;flex-direction:column;max-width:760px;margin:0 auto;background:var(--page);box-shadow:0 0 40px rgba(15,23,42,.12)}
+#top{display:flex;align-items:center;gap:4px;padding:6px 8px;background:var(--page);flex:none;flex-wrap:wrap}
+#top .sp{flex:1;min-width:90px;font-size:13.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:Arial,sans-serif}
+.nfbtn{width:42px;min-height:46px;border:none;background:none;color:#2563eb;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0;border-radius:10px}
+.nfbtn .ic{width:31px;height:31px;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:bold}
+.nfbtn .lb{font-size:10.5px;font-family:Arial,"Noto Sans Devanagari",sans-serif;font-weight:bold;line-height:1.1}
+.nfbtn.on{color:#fff;background:linear-gradient(90deg,var(--a1),var(--a2))}
+body.dark .nfbtn{color:#93c5fd}
+#bar{height:3px;background:var(--line);flex:none}#bar i{display:block;height:100%;background:linear-gradient(90deg,var(--a1),var(--a2))}
+#pg{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:22px 20px 34px}
+#pg.flip{animation:fl .28s ease}@keyframes fl{from{opacity:.4}to{opacity:1}}
+#nav{margin:0 14px 10px;border:1px solid var(--line);border-radius:999px;padding:5px 8px;background:var(--page);box-shadow:0 6px 20px rgba(15,23,42,.10);display:flex;align-items:center;gap:8px;flex:none}
+#nav .ib{min-width:42px;min-height:42px;border-radius:50%;border:1px solid var(--line);background:var(--soft);padding:0 10px;font-family:Arial,"Noto Sans Devanagari",sans-serif;font-size:14.5px;font-weight:bold}
+#nav .ib.on{background:linear-gradient(90deg,var(--a1),var(--a2));color:#fff;border-color:transparent}
+#nav .ib:disabled{opacity:.4;cursor:default}
+#nav .mid{flex:1;text-align:center;font-family:Arial,"Noto Sans Devanagari",sans-serif;font-size:13.5px;font-weight:bold;color:var(--mut)}
+#nav #btoc{border-radius:999px}
+#yfilter{display:none;gap:6px;padding:6px 8px;border-bottom:1px solid var(--line);background:var(--page);overflow-x:auto;scrollbar-width:none;flex:none}
+#yfilter::-webkit-scrollbar{display:none}
+.yflt{flex:none;border:1.5px solid var(--a2);background:var(--page);color:var(--h);border-radius:999px;padding:5px 13px;font:bold 13px Arial,"Noto Sans Devanagari",sans-serif;min-height:36px;white-space:nowrap}
+.yflt.on{background:linear-gradient(90deg,var(--a1),var(--a2));color:#fff;border-color:transparent}
+.ytypebar{background:linear-gradient(115deg,#102a56,#1d4ed8 55%,#102a56);color:#fff;border-bottom:3px solid #facc15;text-align:center;font-weight:bold;font-size:1.08em;padding:9px 10px;margin:0 0 14px;letter-spacing:.4px;line-height:1.45;border-radius:12px;font-family:Arial,"Noto Sans Devanagari",sans-serif}
+.ytypebar .e{color:#dbeafe !important}
+.yqhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:2px 0 10px}
+.yqcount{font:bold 13px Arial,"Noto Sans Devanagari",sans-serif;color:var(--mut);white-space:normal;line-height:1.35;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:3px 12px}
+.ycycle{font:bold 11.5px Arial,"Noto Sans Devanagari",sans-serif;letter-spacing:.8px;color:var(--mut);text-transform:uppercase}
+.yqblk{margin:0 0 18px;background:var(--page);border:1px solid var(--line);border-radius:18px;padding:24px 22px 18px;box-shadow:0 4px 18px rgba(15,23,42,.06);line-height:1.65}
+.yq{font-weight:bold;font-size:1.12em;margin:0 0 16px}
+.yopts{display:grid;grid-template-columns:1fr !important;gap:12px;margin:0 0 10px}
+button.yopt{display:block;width:100%;text-align:left;background:var(--page);border:1.5px solid var(--line);border-radius:14px;padding:15px 16px;min-height:60px;font:inherit;font-size:1.02em;color:inherit}
+button.yopt:hover{border-color:var(--a2);background:var(--soft)}
+button.yopt.ok{background:var(--okb);border-color:#16a34a;color:var(--ok);font-weight:bold}
+button.yopt.bad{background:var(--nob);border-color:#dc2626;color:var(--no);font-weight:bold}
+button.yopt:disabled{cursor:default;opacity:1}
+.yoptl{display:inline-block;background:var(--soft);border:1px solid var(--line);border-radius:50%;width:28px;height:28px;line-height:28px;text-align:center;margin-right:10px;font-size:.9em}
+button.yopt.ok .yoptl{background:#16a34a;color:#fff;border-color:#16a34a}
+button.yopt.bad .yoptl{background:#dc2626;color:#fff;border-color:#dc2626}
+body.both .yopt .e{display:inline;font-size:.94em}
+body.both .yopt .e::before{content:" / "}
+.ysrc{text-align:right;font-weight:bold;font-size:.84em;margin:6px 0 14px;color:var(--mut)}
+.yact{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 8px}
+.ysolbtn{background:linear-gradient(90deg,var(--a1),var(--a2));color:#fff;border:none;border-radius:22px;padding:9px 22px;font:bold 14px Arial,"Noto Sans Devanagari",sans-serif;min-height:44px}
+.yreset{background:none;border:1px solid var(--line);border-radius:22px;padding:8px 16px;font:13px Arial,"Noto Sans Devanagari",sans-serif;min-height:44px;color:var(--mut)}
+.nfhintbtn{background:none;border:1.5px solid #f59e0b;border-radius:22px;padding:8px 16px;font:bold 13px Arial,"Noto Sans Devanagari",sans-serif;min-height:40px;color:#92400e}
+body.dark .nfhintbtn{color:#fcd34d}
+.nftimer{font:bold 13px Arial,sans-serif;color:var(--mut);background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:4px 12px}
+.nfhint{margin:8px 0 0;padding:10px 14px;background:#fffbeb;border:1px solid #fcd34d;border-radius:12px;font-size:.95em;color:#78350f;line-height:1.5}
+body.dark .nfhint{background:#2a1f08;color:#fde68a;border-color:#92600a}
+.yfeed{font-weight:bold;font-size:.92em}
+.yfeed.ok{color:var(--ok)}.yfeed.bad{color:var(--no)}
+.yans{border:none;border-left:4px solid var(--a2);border-radius:0 12px 12px 0;padding:14px 18px;background:var(--soft);line-height:1.7}
+.yansbox{border:2px solid #16a34a;background:var(--okb);color:var(--ok);border-radius:12px;padding:13px 16px;font-weight:bold;margin:12px 0}
+.yerr{border:1.5px dashed #f59e0b;background:#fffbeb;color:#78350f;border-radius:12px;padding:10px 14px;font-size:.93em;margin:12px 0}
+body.dark .yerr{background:#2a1f08;color:#fde68a}
+.pid{display:flex;align-items:center;justify-content:center;gap:10px;font-family:Georgia,"Times New Roman",serif;font-size:11.5px;font-weight:700;letter-spacing:3px;color:#16324f;white-space:nowrap;margin:26px auto 2px}
+body.dark .pid{color:#cbd5e1}
+.pid::before,.pid::after{content:"";height:1px;width:52px;flex:none;background:linear-gradient(90deg,transparent,#c9a227)}
+.pid::after{background:linear-gradient(90deg,#c9a227,transparent)}
+.pid .pidd{color:#c9a227;font-size:8px;letter-spacing:0}
+.yidx{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+.yidx th,.yidx td{border:1px solid var(--line);padding:9px 12px;text-align:left}
+.yidx th{background:var(--soft)}
+.gxrow{cursor:pointer}.gxrow:hover{background:var(--soft)}
+.kbd-note{font-size:.88em;color:var(--mut)}
+.yscore{display:inline-block;background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:4px 14px;margin:0 0 14px;font:bold 14px Arial,"Noto Sans Devanagari",sans-serif;color:var(--h)}
+.yfinal{border:1px solid var(--line);border-radius:18px;padding:26px 20px;background:var(--soft);text-align:center;font-size:1.08em;line-height:1.8;margin:0 0 16px}
+.qgrid{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}
+.qgrid button{min-width:44px;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--soft);font:bold 14px Arial,sans-serif;padding:0 8px}
+.qgrid button.done-ok{background:var(--okb);border-color:#16a34a;color:var(--ok)}
+.qgrid button.done-bad{background:var(--nob);border-color:#dc2626;color:var(--no)}
+.qgrid button.cur{outline:3px solid #f59e0b;outline-offset:1px}
+.ib{min-width:44px;min-height:44px;border-radius:22px;border:1px solid var(--line);background:var(--soft);padding:0 10px;font-family:Arial,"Noto Sans Devanagari",sans-serif;font-size:14.5px;font-weight:bold}
+.ib.on{background:linear-gradient(90deg,var(--a1),var(--a2));color:#fff;border-color:transparent}
+.ib:disabled{opacity:.4;cursor:default}
+#sheet{position:fixed;inset:0;background:rgba(2,6,23,.55);display:none;z-index:50;align-items:flex-end;justify-content:center}
+#sheet.open{display:flex}
+#sheetc{background:var(--page);color:var(--ink);width:100%;max-width:760px;max-height:82dvh;overflow-y:auto;border-radius:18px 18px 0 0;padding:18px 18px 26px}
+#sheetc h3{margin:4px 0 12px;color:var(--h)}
+.sheetrow{display:flex;flex-direction:column;gap:8px}
+.sheetrow .ib{text-align:left;border-radius:12px;padding:10px 14px}
+.sheetclose{float:right}
+#rough{position:fixed;inset:0;background:var(--page);z-index:60;display:none;flex-direction:column}
+#rough.open{display:flex}
+.rbar{display:flex;gap:6px;flex-wrap:wrap;padding:10px;border-bottom:1px solid var(--line)}
+.rbar button{border:1px solid var(--line);background:var(--soft);border-radius:12px;padding:6px 12px;font-size:13.5px;font-family:Arial,"Noto Sans Devanagari",sans-serif}
+.rbar button.on{background:linear-gradient(90deg,var(--a1),var(--a2));color:#fff}
+#rcanvas{flex:1;touch-action:none;background:var(--page)}
+.rnote{padding:8px 12px;font-size:13px;color:var(--mut);border-top:1px solid var(--line)}
+.gcv{text-align:center;padding:10px 4px 4px}
+.gcv-logo{display:inline-block;width:64px;height:64px;line-height:64px;border-radius:50%;background:linear-gradient(115deg,#102a56,#1d4ed8);color:#facc15;font-size:38px;font-weight:bold;font-family:Georgia,serif}
+.gcv-name{font:bold 20px Arial,"Noto Sans Devanagari",sans-serif;letter-spacing:3px;color:#102a56;margin-top:10px}
+body.dark .gcv-name{color:#93c5fd}
+.gcv-vol{font:12px Arial,sans-serif;letter-spacing:2px;color:var(--mut)}
+.gcv-series{font:bold 12px Arial,sans-serif;letter-spacing:2.5px;color:#b91c1c;margin-top:14px}
+.gcv-title{font-size:30px;font-weight:bold;line-height:1.2;margin:8px 0 4px;color:var(--ink)}
+.gcv-sub{font-weight:bold;color:var(--h)}
+.gcv-chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+.gcv-chip{background:var(--soft);border:1.5px solid var(--a2);color:var(--h);border-radius:999px;padding:5px 14px;font:bold 13.5px Arial,"Noto Sans Devanagari",sans-serif}
+.gcv-stats{display:flex;gap:10px;justify-content:center;margin:14px 0}
+.gcv-stats div{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
+.gcv-stats b{display:block;font-size:22px;color:var(--h)}
+.gcv-stats span{font-size:12.5px;color:var(--mut);font-family:Arial,sans-serif}
+.gcv-clean{font-size:12.5px;color:var(--mut);margin-top:12px;font-family:Arial,sans-serif}
+.ysol h3{color:var(--h);margin:18px 0 6px;font-size:1.05em}
+.ysol p{margin:6px 0}
+.ysolopts{margin:8px 0 4px;font-size:.98em}
+.ysolopts .ok{color:var(--ok);font-weight:bold}
+.yqnav{display:flex;gap:10px;margin:16px 0 4px}
+.yqprev{flex:1;background:var(--soft);border:1.5px solid var(--line);border-radius:28px;padding:12px;font:bold 15px Arial,"Noto Sans Devanagari",sans-serif;min-height:56px}
+.yqnext{flex:2;background:linear-gradient(90deg,var(--a1),var(--a2));color:#fff;border:none;border-radius:28px;padding:12px;font:bold 16px Arial,"Noto Sans Devanagari",sans-serif;min-height:56px}
+.jinput{display:flex;gap:8px;margin:10px 0}
+.jinput input{flex:1;min-height:48px;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;font:inherit;background:var(--page);color:var(--ink)}
+.jmsg{font-size:.95em;color:var(--mut);margin:8px 0}
+.jmsg.bad{color:var(--no);font-weight:bold}
+.fr{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle;margin:0 2px;line-height:1.15;font-size:.92em}
+.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.fr>span:last-child{padding:0 4px}
+#pg:has(.yqblk){overflow:hidden;display:flex;flex-direction:column;padding:8px 10px 10px}
+#pg:has(.yqblk)>*{flex:none}
+#pg:has(.yqblk) .ytypebar{padding:6px 12px;margin-bottom:6px;font-size:.92em;line-height:1.35}
+#pg:has(.yqblk) .yscore{margin:0 0 6px;padding:1px 12px;font-size:12.5px}
+#pg:has(.yqblk) .yqhead{margin:0 0 6px}
+#pg:has(.yqblk) .yqblk{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;padding:12px 14px 10px;margin-bottom:0;overflow-y:auto}
+#pg:has(.yqblk) .yq{font-size:1.05em;line-height:1.45;margin-bottom:10px;max-height:32dvh;overflow-y:auto;flex:none}
+#pg:has(.yqblk) .yopts{gap:7px;margin-bottom:6px;flex:none}
+#pg:has(.yqblk) .yopt{min-height:42px;padding:7px 12px;font-size:.98em;line-height:1.32}
+#pg:has(.yqblk) .ysrc{margin:2px 0 6px;font-size:.8em;line-height:1.35;flex:none}
+#pg:has(.yqblk) .yact{flex-wrap:wrap;gap:6px;flex:none}
+#pg:has(.yqblk) .ysolbtn,#pg:has(.yqblk) .yreset,#pg:has(.yqblk) .nfhintbtn{min-height:38px;padding:6px 16px}
+#pg:has(.yqblk) .nftimer{padding:3px 10px}
+#pg:has(.yqblk) .nfhint{flex:none;max-height:18dvh;overflow-y:auto;margin:6px 0 0;padding:8px 12px;line-height:1.45}
+@media(max-width:430px){
+  #pg{padding:14px 14px 18px}
+  .yq{font-size:1em}
+  button.yopt{min-height:46px;padding:8px 10px;font-size:.96em}
+  .yoptl{width:24px;height:24px;line-height:24px;margin-right:7px}
+  body.both #pg:has(.yqblk) .yq{font-size:.98em;max-height:23dvh}
+  body.both #pg:has(.yqblk) .yopt{font-size:.93em;min-height:40px;padding:6px 11px}
+}
+@media print{#top,#bar,#nav,#yfilter{display:none !important}body{background:#fff;font-size:14px}#app{box-shadow:none;max-width:100%}}
+/* --- full-book additions (v1.0): F1 fix --- */
+#pg:has(.yqblk) .yrecap{flex:none !important;overflow:visible !important;max-height:none !important}
+
+/* --- v1.1 copyright/mobile finishing overrides --- */
+#top{padding:2px 6px;flex-wrap:nowrap;border-bottom:1px solid var(--line)}
+#top .sp{min-width:0;font-size:12.5px}
+.nfbtn{width:40px;min-height:44px;flex:none}
+.nfbtn .ic{width:28px;height:26px;font-size:17px}
+.nfbtn .lb{font-size:10px}
+#yfilter{padding:5px 8px;gap:6px}
+.yflt{min-height:40px;padding:5px 12px;font-size:13px}
+#pg:has(.yqblk) .ytypebar{padding:5px 10px;font-size:.88em;margin-bottom:5px}
+.gquick{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.gquick .ib{min-height:48px;border-radius:14px}
+.gscope{text-align:left;background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--a2);border-radius:0 12px 12px 0;padding:10px 14px;margin:14px 0;font-size:.94em;line-height:1.6}
+.gscope p{margin:4px 0}
+.gsrcnote{font-size:12px;color:var(--mut);line-height:1.55;text-align:left;margin:10px 2px}
+.gcv-title{font-size:27px}
+
+#sheetc{max-height:86dvh}
+.yidx td,.yidx th{padding:8px 10px}
+
+@media(max-width:430px){.gcv-stats div{padding:8px 12px}.gcv-title{font-size:25px}}
+</style>
+</head>
+<body class="hi">
+<div id="app">
+<div id="top"><span class="sp" id="crumb">GRADOVIA ACADEMY</span><button class="nfbtn" id="nfch" type="button" aria-label="अध्याय / Chapter"><span class="ic">▤</span><span class="lb">अध्याय</span></button><button class="nfbtn" id="nfty" type="button" aria-label="टाइप / Type"><span class="ic">▦</span><span class="lb">टाइप</span></button><button class="nfbtn" id="nflg" type="button" aria-label="भाषा / Language"><span class="ic">हिं</span><span class="lb">हिं</span></button><button class="nfbtn" id="bset" type="button" aria-label="अक्षर और रंग / Text and theme"><span class="ic">Aa</span><span class="lb">Aa</span></button><button class="nfbtn" id="nfrf" type="button" aria-label="रफ / Rough"><span class="ic">✎</span><span class="lb">रफ</span></button><button class="nfbtn" id="nfst" type="button" aria-label="तारा / Bookmark"><span class="ic">★</span><span class="lb">तारा</span></button></div>
+<div id="bar"><i></i></div>
+<main id="pg" tabindex="-1"></main>
+<div id="nav"><button class="ib" id="bprev" type="button" aria-label="पिछला पन्ना / Previous page">‹</button><button class="ib" id="btoc" type="button">सूची</button><span class="mid" id="pind"></span><button class="ib on" id="bnext" type="button" aria-label="अगला पन्ना / Next page">›</button></div>
+</div>
+<div id="sheet"><div id="sheetc"></div></div>
+<div id="rough" role="dialog" aria-label="Rough page / रफ पेज"><div class="rbar"><button id="rclose" type="button" onclick="closeRough()">✕ बंद</button><button id="rpen" type="button" class="on" onclick="rTool('pen',this)">✎ पेन</button><button id="rerase" type="button" onclick="rTool('erase',this)">⌫ इरेज़र</button><button id="rundo" type="button" onclick="rUndo()">↩ Undo</button><button id="rclear" type="button" onclick="rClear()">साफ़ करो</button><button id="rnew" type="button" onclick="rNew()">+ नया पेज</button></div><canvas id="rcanvas"></canvas><div class="rnote" id="rnote">लिखते ही अपने-आप save हो जाता है। + दबाकर नया rough page बनाओ — पुराना भी रहेगा।</div></div>
+<script>
+/* Rebuilds RRB question + solution pages from compact JSON rows with the
+   exact markup of the Gradovia Foundation book (design untouched). */
+(function(root){
+var PID='<div class="pid"><span class="pidd">◆</span>GRADOVIA ACADEMY<span class="pidd">◆</span></div>';
+var L='abcd';
+function he(x){return '<span class="h">'+x.h+'</span><span class="e">'+x.e+'</span>';}
+function head(q,n,T,sol){
+  return '<div class="ytypebar">'+he(q.chapter)+'</div><div class="yqhead"><span class="ycycle">'+q.cycle+'</span><span class="yqcount'+(sol?' ysolqhead':'')+'">'+
+    (sol?'<span class="h">प्रश्न '+n+' / '+T+' का हल • '+q.ch+' Q'+q.qn+'</span><span class="e">Solution of Question '+n+' / '+T+' • '+q.ch+' Q'+q.qn+'</span>'
+        :'<span class="h">प्रश्न '+n+' / '+T+' • '+q.ch+' Q'+q.qn+'</span><span class="e">Question '+n+' / '+T+' • '+q.ch+' Q'+q.qn+'</span>')+'</span></div>';
+}
+function qPage(q,n,T){
+  var opts=q.opts.map(function(o,i){var l=L[i];return '<button type="button" class="yopt" data-l="'+l+'" onclick="pick(this,\'q'+n+'\',\''+l+'\')"><span class="yoptl">'+l+'</span>'+he(o)+'</button>';}).join('');
+  return {h:'प्रश्न '+n+' / '+T+' — '+q.ch+' Q'+q.qn, e:'Question '+n+' / '+T+' — '+q.ch+' Q'+q.qn,
+   html: head(q,n,T,false)+'<div class="yqblk" id="q'+n+'" data-ans="'+L[q.ans]+'"><p class="yq">'+he(q.stem)+'</p><div class="yopts">'+opts+'</div><p class="ysrc">'+q.src+'</p>'+
+   '<div class="yact"><button type="button" class="ysolbtn" onclick="gotoSol('+n+')"><span class="h">हल देखें</span><span class="e">See Solution</span></button><button type="button" class="yreset" onclick="resetQ(this)"><span class="h">फिर से कोशिश</span><span class="e">Try Again</span></button><button type="button" class="nfhintbtn" onclick="toggleHint(this)">💡 <span class="h">हिंट</span><span class="e">Hint</span></button><span class="nftimer">⏱ 0:00</span></div>'+
+   '<div class="nfhint" hidden>'+he(q.hint)+'</div><div class="yfeed"></div></div>'+PID};
+}
+function sPage(q,n,T){
+  var opts=q.opts.map(function(o,i){return i===q.ans?'<div class="ok">('+L[i]+') '+he(o)+' ✓</div>':'<div>('+L[i]+') '+he(o)+'</div>';}).join('');
+  return {h:'प्रश्न '+n+' का हल — '+q.ch+' Q'+q.qn, e:'Solution of Question '+n+' — '+q.ch+' Q'+q.qn,
+   html: head(q,n,T,true)+'<div class="yqblk yrecap"><p class="yq">'+he(q.stem)+'</p><div class="ysolopts">'+opts+'</div><p class="ysrc">'+q.src+'</p></div>'+
+   '<div class="ysol">'+q.sol+'<div class="yqnav"><button type="button" class="yqprev" onclick="gotoQ('+n+')"><span class="h">‹ प्रश्न पर वापस</span><span class="e">‹ Back to Question</span></button><button type="button" class="yqnext" onclick="nextQ('+n+')"><span class="h">अगला प्रश्न ›</span><span class="e">Next Question ›</span></button></div></div>'+PID};
+}
+/* frame = {pre:[pages], post:[pages], vars:{...}}; rows in book order */
+function build(frame, rows){
+  var P=frame.pre.slice(), T=rows.length, QP={},SP={},QPAGE={},SPAGE={},GID={};
+  rows.forEach(function(q,i){var n=i+1;
+    QP[P.length]=n;QPAGE[n]=P.length;P.push(qPage(q,n,T));
+    SP[P.length]=n;SPAGE[n]=P.length;P.push(sPage(q,n,T));
+    GID[n]={ch:q.ch,bq:q.qn};});
+  var KEY=P.length; P=P.concat(frame.post);
+  return {PAGES:P,QP:QP,SP:SP,QPAGE:QPAGE,SPAGE:SPAGE,GIDMETA:GID,TOTAL:T,KEY_PAGE:KEY,COMPLETE_PAGE:KEY+frame.post.length-1};
+}
+root.GradoviaRRB={build:build,qPage:qPage,sPage:sPage};
+})(typeof window!=='undefined'?window:globalThis);
+
+
+/* Gradovia PYQ reader: content comes from the database (mtb.pyq_*), design and
+   engine are the locked Foundation book. Nothing here changes the design. */
+var SB='https://wobmtlcpszcntczkebtt.supabase.co/rest/v1/', KEY='sb_publishable_7ZZEUDULfYaMHSeLIxfluQ_fZWSCi8R';
+function sbGet(p){return fetch(SB+p,{headers:{apikey:KEY,Authorization:'Bearer '+KEY,'Accept-Profile':'mtb'}}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();});}
+function runEngine(D){
+var PAGES=D.PAGES, QP=D.QP, SP=D.SP, QPAGE=D.QPAGE, SPAGE=D.SPAGE, GIDMETA=D.GIDMETA;
+function qlabel(n){var m=GIDMETA[n];return m?m.ch+' Q'+m.bq:'Q'+n}
+var EXAM_LIST=D.vars.EXAM_LIST, DROPPEDMAP=D.vars.DROPPEDMAP;
+var KEY_PAGE=D.KEY_PAGE, COMPLETE_PAGE=D.COMPLETE_PAGE, JUMP_PAGE=2, CH_PAGE=1;
+var scope=D.scope; var TOTAL=D.TOTAL;
+function sget(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}}
+function sset(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var S={pg:sget('gradovia-resume-'+scope,0)||0,lang:sget('gradovia-lang-'+scope,'hi'),
+  fs:sget('gradovia-fs-'+scope,16.5),dark:!!sget('gradovia-dark-'+scope,false),
+  att:sget('gradovia-att-'+scope,{}),stars:sget('gradovia-bookmarks-'+scope,{}),flt:'ALL'};
+if(S.pg<0||S.pg>=PAGES.length)S.pg=0;
+var strip=document.createElement('div');strip.id='yfilter';
+var FLT_LABEL=D.vars.FLT_LABEL;
+var FLT_COUNT=D.vars.FLT_COUNT;
+var EXAM_KEYS=D.vars.EXAM_KEYS;
+strip.innerHTML=EXAM_KEYS.map(function(k){
+  return '<button type="button" class="yflt" data-f="'+k+'" onclick="setFilter(\''+k+'\')">'+FLT_LABEL[k]+' ('+FLT_COUNT[k]+')</button>';
+}).join('')+'<button type="button" class="yflt" onclick="resetFilters()">Reset</button>';
+var top=document.getElementById('top');top.parentNode.insertBefore(strip,top.nextSibling);
+function fltList(){return S.flt==='ALL'?EXAM_LIST.ALL.slice():EXAM_LIST[S.flt].slice()}
+function isQPage(p){return QP[p]!=null}
+function isSPage(p){return SP[p]!=null}
+function curQn(){if(isQPage(S.pg))return QP[S.pg];if(isSPage(S.pg))return SP[S.pg];return null}
+function pageQn(p){if(QP[p]!=null)return QP[p];if(SP[p]!=null)return SP[p];return null}
+var timerInt=null,t0=0;
+function stopTimer(){if(timerInt){clearInterval(timerInt);timerInt=null}}
+function fmtT(s){var m=Math.floor(s/60),ss=s%60;return m+':'+(ss<10?'0':'')+ss}
+function startTimer(){
+  stopTimer();var el=document.querySelector('.nftimer');if(!el)return;
+  var qn=curQn();if(!qn)return;
+  if(S.att['q'+qn]){el.textContent='⏱ '+fmtT(S.att['q'+qn].t||0);return}
+  t0=Date.now();el.textContent='⏱ 0:00';
+  timerInt=setInterval(function(){
+    var e2=document.querySelector('.nftimer');if(!e2){stopTimer();return}
+    e2.textContent='⏱ '+fmtT(Math.floor((Date.now()-t0)/1000));
+  },1000);
+}
+function paintScore(){
+  var att=Object.keys(S.att).length,good=Object.keys(S.att).filter(function(k){return S.att[k].good}).length;
+  var sl=document.getElementById('scoreLine');
+  if(sl){var h=sl.querySelector('.h'),e=sl.querySelector('.e');
+    if(h)h.textContent='कोशिश किए '+att+' · सही '+good;if(e)e.textContent='Attempted '+att+' · Correct '+good;}
+}
+function draw(){
+  stopTimer();
+  var pg=document.getElementById('pg');
+  pg.innerHTML=PAGES[S.pg].html;
+  pg.classList.remove('flip');void pg.offsetWidth;pg.classList.add('flip');
+  document.getElementById('crumb').textContent=PAGES[S.pg].h;
+  var bar=document.getElementById('bar').firstChild;
+  if(bar)bar.style.width=((S.pg+1)/PAGES.length*100)+'%';
+  var qn=curQn(),onQ=isQPage(S.pg),onS=isSPage(S.pg);
+  strip.style.display=(onQ||onS||S.pg===CH_PAGE)?'flex':'none';
+  strip.querySelectorAll('.yflt').forEach(function(b){var f=b.getAttribute('data-f');if(f)b.classList.toggle('on',f===S.flt)});
+  var pind=document.getElementById('pind');
+  var bp=document.getElementById('bprev'),bn=document.getElementById('bnext');
+  var en=S.lang==='en';
+  if(onQ||onS){
+    var list=fltList(),pos=list.indexOf(qn)+1,label=FLT_LABEL[S.flt];
+    if(pos<1){list=EXAM_LIST.ALL;pos=list.indexOf(qn)+1;}
+    var mainH=onS?('हल '+pos+' / '+list.length):('प्रश्न '+pos+' / '+list.length);
+    var mainE=onS?('Solution '+pos+' / '+list.length):('Question '+pos+' / '+list.length);
+    if(S.flt!=='ALL'){mainH+=' — '+label;mainE+=' — '+label;}
+    
+    if(pind)pind.textContent=en?mainE:mainH;
+    if(onQ){
+      var qc=document.querySelector('.yqcount');
+      if(qc){var qh=qc.querySelector('.h'),qe=qc.querySelector('.e');
+        if(qh)qh.textContent=mainH+' • '+qlabel(qn);if(qe)qe.textContent=mainE+' • '+qlabel(qn);}
+      var blk=document.querySelector('.yqblk');
+      if(blk&&S.att['q'+qn])restoreQ(blk,'q'+qn);
+      if(bp)bp.disabled=(S.flt!=='ALL'?pos<=1:S.pg===0);
+      if(bn)bn.disabled=(S.flt!=='ALL'?pos>=list.length:S.pg===PAGES.length-1);
+      startTimer();
+    }else{
+      var sq=document.querySelector('.ysolqhead');
+      if(sq){var sh=sq.querySelector('.h'),se=sq.querySelector('.e');
+        if(sh)sh.textContent='प्रश्न '+pos+' / '+list.length+' का हल • '+qlabel(qn)+(S.flt!=='ALL'?' — '+label:'');
+        if(se)se.textContent='Solution of Question '+pos+' / '+list.length+' • '+qlabel(qn)+(S.flt!=='ALL'?' — '+label:'');}
+      if(bp)bp.disabled=false;
+      if(bn)bn.disabled=(S.flt!=='ALL'&&pos>=list.length);
+    }
+  }else{
+    if(pind)pind.textContent=(S.pg+1)+' / '+PAGES.length;
+    if(bp)bp.disabled=(S.pg===0);
+    if(bn)bn.disabled=(S.pg===PAGES.length-1);
+  }
+  paintScore();paintStar();
+  if(S.pg===KEY_PAGE)renderKey();
+  if(S.pg===JUMP_PAGE)renderJump();
+  if(S.pg===COMPLETE_PAGE)paintFinal();
+  sset('gradovia-resume-'+scope,S.pg);
+  pg.scrollTop=0;
+}
+function restoreQ(blk,id){
+  var rec=S.att[id];if(!rec)return;blk.dataset.done='1';
+  blk.querySelectorAll('.yopt').forEach(function(o){
+    o.disabled=true;
+    if(o.getAttribute('data-l')===rec.ans){o.classList.add('ok');o.innerHTML+=' ✓ सही';}
+    else if(o.getAttribute('data-l')===rec.pick){o.classList.add('bad');o.innerHTML+=' ✗ गलत';}
+  });
+  var feed=blk.querySelector('.yfeed');
+  if(feed){feed.textContent=rec.good?'✓ सही!':'✗ गलत — सही उत्तर ('+rec.ans+') है।';feed.className='yfeed '+(rec.good?'ok':'bad');}
+}
+window.jumpTo=function(i){if(i<0)i=0;if(i>=PAGES.length)i=PAGES.length-1;S.pg=i;draw()};
+window.gotoQ=function(n){if(QPAGE[n]!=null)jumpTo(QPAGE[n])};
+window.gotoSol=function(n){if(SPAGE[n]!=null)jumpTo(SPAGE[n])};
+window.nextQ=function(n){
+  var list=fltList(),i=list.indexOf(n);
+  if(i>=0&&i<list.length-1)gotoQ(list[i+1]);else if(i<0)gotoQ(list[0]);
+};
+window.go=function(d){
+  var qn=curQn();
+  if(qn!=null){
+    var list=fltList(),i=list.indexOf(qn);
+    if(isSPage(S.pg)){
+      if(d<0)return gotoQ(qn);
+      if(i<0||i>=list.length-1)return;
+      return gotoQ(list[i+1]);
+    }
+    if(i<0)return gotoQ(d>0?list[0]:list[list.length-1]);
+    var j=i+d;if(j<0||j>=list.length)return;
+    return gotoQ(list[j]);
+  }
+  jumpTo(S.pg+d);
+};
+window.setFilter=function(k){
+  S.flt=k;
+  if(k==='ALL'){jumpTo(CH_PAGE);return}
+  var list=fltList();if(list.length)gotoQ(list[0]);
+};
+;
+;
+window.resetFilters=function(){S.flt='ALL';closeS();jumpTo(CH_PAGE);};
+window.resumeGo=function(){var rp=sget('gradovia-resume-'+scope,0);jumpTo((typeof rp==='number'&&rp>0&&rp<PAGES.length)?rp:1);};
+;
+;
+window.pick=function(btn,id,letter){
+  var blk=btn.closest('.yqblk');if(!blk||blk.dataset.done)return;
+  var ans=blk.getAttribute('data-ans');
+  var good=(letter===ans);
+  var elapsed=0;
+  var el=document.querySelector('.nftimer');
+  if(el){var m=el.textContent.match(/(\d+):(\d+)/);if(m)elapsed=(+m[1])*60+(+m[2]);}
+  stopTimer();
+  S.att[id]={good:good,pick:letter,ans:ans,t:elapsed};
+  sset('gradovia-att-'+scope,S.att);
+  blk.dataset.done='1';
+  blk.querySelectorAll('.yopt').forEach(function(o){
+    o.disabled=true;
+    if(o.getAttribute('data-l')===ans){o.classList.add('ok');o.innerHTML+=' ✓ सही';}
+    else if(o===btn){o.classList.add('bad');o.innerHTML+=' ✗ गलत';}
+  });
+  var feed=blk.querySelector('.yfeed');
+  if(feed){feed.textContent=good?'✓ सही!':'✗ गलत — सही उत्तर ('+ans+') है।';feed.className='yfeed '+(good?'ok':'bad');}
+  if(el)el.textContent='⏱ '+fmtT(elapsed);
+  paintScore();
+};
+window.resetQ=function(btn){
+  var blk=btn.closest('.yqblk');if(!blk)return;
+  delete blk.dataset.done;delete S.att[blk.id];
+  sset('gradovia-att-'+scope,S.att);
+  blk.querySelectorAll('.yopt').forEach(function(o){o.disabled=false;o.classList.remove('ok','bad');
+    o.innerHTML=o.innerHTML.replace(/ ✓ सही| ✗ गलत/g,'');});
+  var feed=blk.querySelector('.yfeed');if(feed){feed.textContent='';feed.className='yfeed'}
+  paintScore();startTimer();
+};
+window.toggleHint=function(btn){
+  var h=btn.closest('.yqblk').querySelector('.nfhint');if(!h)return;
+  h.hidden=!h.hidden;
+};
+window.retryWrong=function(){
+  var wrong=Object.keys(S.att).filter(function(k){return !S.att[k].good}).sort(function(a,b){return (+a.slice(1))-(+b.slice(1))});
+  if(!wrong.length){jumpTo(JUMP_PAGE);return}
+  var id=wrong[0];delete S.att[id];sset('gradovia-att-'+scope,S.att);gotoQ(+id.slice(1));
+};
+window.restartChapter=function(){S.att={};sset('gradovia-att-'+scope,S.att);gotoQ(EXAM_LIST.ALL[0])};
+function paintFinal(){
+  var box=document.getElementById('finalbox');if(!box)return;
+  var att=Object.keys(S.att).length,good=Object.keys(S.att).filter(function(k){return S.att[k].good}).length;
+  var bad=att-good,pct=att?Math.round(good/att*100):0;
+  box.innerHTML='Attempted <b>'+att+'</b> of '+TOTAL+' questions<br>✓ Correct <b>'+good+'</b> &nbsp; ✗ Wrong <b>'+bad+'</b><br>Score: <b>'+pct+'%</b><br><span style="font-size:.9em;color:var(--mut)">किताब पूरी हुई — Gradovia Railway Science PYQ Master</span>';
+}
+function renderKey(){
+  var grid=document.getElementById('ykeygrid');if(!grid)return;
+  grid.querySelectorAll('button').forEach(function(b){
+    var id='q'+b.getAttribute('data-q'),rec=S.att[id];
+    b.classList.toggle('done-ok',!!(rec&&rec.good));
+    b.classList.toggle('done-bad',!!(rec&&!rec.good));
+  });
+  document.querySelectorAll('.ybartrack i').forEach(function(bar){
+    var k=bar.getAttribute('data-exam'),list=EXAM_LIST[k]||[];
+    var att=list.filter(function(n){return S.att['q'+n]}).length;
+    bar.style.width=(list.length?Math.round(att/list.length*100):0)+'%';
+    var num=document.querySelector('[data-exam-num="'+k+'"]');
+    if(num)num.textContent=att+' / '+list.length;
+  });
+}
+function renderJump(){
+  var w=document.getElementById('yjumpwrong');if(!w)return;
+  var wrong=Object.keys(S.att).filter(function(k){return !S.att[k].good}).sort(function(a,b){return (+a.slice(1))-(+b.slice(1))});
+  var wc=document.getElementById('yjumpwrongcount');if(wc)wc.textContent='('+wrong.length+')';
+  w.innerHTML=wrong.length?wrong.map(function(id){
+    var n=+id.slice(1);
+    return '<button type="button" class="ib yjump-wrong" onclick="gotoQ('+n+')">'+qlabel(n)+' • फिर से करें / Try again</button>';
+  }).join(''):'<p>अभी कोई गलत प्रश्न नहीं है। / No wrong questions yet.</p>';
+  var bm=document.getElementById('yjumpbm');if(!bm)return;
+  var rp=sget('gradovia-resume-'+scope,0),html='';
+  if(typeof rp==='number'&&rp>=0&&rp<PAGES.length){
+    var rq=pageQn(rp);
+    html+='<button type="button" class="ib yjump-resume" onclick="jumpTo('+rp+')">★ Resume: जहाँ छोड़ा था, वहीं से'+(rq?' — '+qlabel(rq):'')+'</button>';
+  }
+  var ids=Object.keys(S.stars).sort(function(a,b){return (+a.slice(1))-(+b.slice(1))});
+  if(ids.length){
+    html+='<p>तारे वाले प्रश्न: / Starred questions:</p>'+ids.map(function(id){
+      var n=+id.slice(1);
+      return '<button type="button" class="ib" onclick="gotoQ('+n+')">★ '+qlabel(n)+'</button>';
+    }).join('');
+  }else html+='<p>अभी कोई तारे वाला प्रश्न नहीं है। / No starred question yet.</p>';
+  bm.innerHTML=html;
+}
+window.jumpGo=function(){
+  var sel=document.getElementById('jumpch'),inp=document.getElementById('jumpnum'),msg=document.getElementById('jumpmsg');
+  var code=sel?sel.value:'';
+  var n=(inp.value||'').trim();
+  if(!n){msg.textContent='प्रश्न संख्या डालो। / Enter a question number.';msg.className='jmsg bad';return}
+  var exl=EXLMAP[code]||[];
+  var drp=(typeof DROPPEDMAP!=='undefined'&&DROPPEDMAP[code])?DROPPEDMAP[code][n]||DROPPEDMAP[code][n.toUpperCase()]:null;
+  if(drp!=null){if(typeof drp==='string'){var kp=drp.split(':');msg.textContent='Book Q'+n+' ('+code+') v1.3 में हटाया गया — उसी परीक्षा/शिफ्ट का दोहरा प्रश्न है; पहली प्रति '+kp[0]+' अध्याय में है (Book Q'+kp[1]+')। / Book Q'+n+' was removed in v1.3 — it duplicates a question from the same exam/shift; the first copy is in chapter '+kp[0]+' (Book Q'+kp[1]+').';}else if(drp>0){msg.textContent='Book Q'+n+' ('+code+') v1.3 में हटाया गया — उसी परीक्षा/शिफ्ट का दोहरा प्रश्न है; पहली प्रति '+qlabel(drp)+' देखें। / Book Q'+n+' was removed in v1.3 — it duplicates a question from the same exam/shift; see the first copy '+qlabel(drp)+'.';}else{msg.textContent='Book Q'+n+' ('+code+') v1.3 में हटाया गया — इसके विकल्पों में कोई सही उत्तर नहीं है। / Book Q'+n+' was removed in v1.3 — none of its options is correct.';}msg.className='jmsg bad';return}
+  if(exl.indexOf(n)>=0||exl.indexOf(n.toUpperCase())>=0){msg.textContent='Book Q'+n+' ('+code+') इस प्रश्न को स्रोत में सत्यापित नहीं किया जा सका — शामिल नहीं है। / Book Q'+n+' could not be verified in the source — not included.';msg.className='jmsg bad';return}
+  var map=CHQMAP[code]||{},g=map[n]!=null?map[n]:map[n.toUpperCase()];
+  if(g!=null){gotoQ(g);return}
+  msg.textContent='Book Q'+n+' ('+code+') नहीं मिला — संख्या जाँचो। / Book Q'+n+' not found — check the number.';msg.className='jmsg bad';
+};
+/* ---- sheets ---- */
+function sheet(html){
+  var s=document.getElementById('sheet'),c=document.getElementById('sheetc');
+  c.innerHTML='<button type="button" class="ib sheetclose" aria-label="बंद करो / Close" onclick="closeS()">✕</button>'+html;
+  s.classList.add('open');
+}
+window.closeS=function(){document.getElementById('sheet').classList.remove('open')};
+document.getElementById('sheet').addEventListener('click',function(e){if(e.target===this)closeS()});
+function applyLang(){
+  document.body.classList.remove('hi','en','both');
+  document.body.classList.add(S.lang==='hi'?'hi':S.lang==='en'?'en':'both');
+  sset('gradovia-lang-'+scope,S.lang);draw();
+}
+function applyFs(){
+  document.documentElement.style.setProperty('--fs',S.fs+'px');
+  sset('gradovia-fs-'+scope,S.fs);
+}
+function applyDark(){
+  document.body.classList.toggle('dark',S.dark);
+  sset('gradovia-dark-'+scope,S.dark);
+}
+window.setLang=function(l){S.lang=l;applyLang()};
+window.setFs=function(d){
+  S.fs=Math.min(21,Math.max(14,S.fs+d));applyFs();
+  var el=document.getElementById('fsshow');if(el)el.textContent=S.fs+'px';
+};
+window.toggleDark=function(){S.dark=!S.dark;applyDark();
+  var el=document.getElementById('darkshow');if(el)el.textContent=S.dark?'Dark':'Light';};
+function paintStar(){
+  var b=document.getElementById('nfst');if(!b)return;
+  var qn=curQn();b.classList.toggle('on',!!(qn&&S.stars['q'+qn]));
+}
+window.toggleStar=function(){
+  var qn=curQn();if(!qn){sheet('<h3>तारा / Star</h3><p>किसी प्रश्न के पेज पर जाकर तारा दबाओ — वह प्रश्न यहाँ सूची में आएगा।</p>');return}
+  var id='q'+qn;
+  if(S.stars[id])delete S.stars[id];else S.stars[id]=1;
+  sset('gradovia-bookmarks-'+scope,S.stars);paintStar();
+};
+window.openChapterSheet=function(){
+  var html='<h3>अध्याय / Chapter</h3>',sec='';
+  CHLIST.forEach(function(c){
+    if(c.sec!==sec){sec=c.sec;html+='<h3 style="margin-top:14px">'+sec+'</h3>';}
+    if(c.n>0)html+='<button type="button" class="ib" onclick="closeS();jumpTo('+c.pg+')">अध्याय '+c.no+' — '+c.title+' ('+c.n+' PYQ)</button>';
+    else html+='<button type="button" class="ib" disabled>अध्याय '+c.no+' — '+c.title+' (जल्द आ रहा है)</button>';
+  });
+  sheet('<div class="sheetrow">'+html+'</div>');
+};
+window.openTypeSheet=function(){
+  var qn=curQn(),m=qn!=null?GIDMETA[qn]:null;
+  if(!m){sheet('<h3>टाइप / Sub-topic</h3><p>किसी प्रश्न के पेज पर जाकर टाइप दबाओ — उस अध्याय के उप-विषय यहाँ दिखेंगे।</p>');return}
+  var subs=SUBFIRST[m.ch]||[];
+  var html='<h3>टाइप / Sub-topic — '+m.ch+'</h3><div class="sheetrow">'+subs.map(function(s){
+    return '<button type="button" class="ib" onclick="closeS();gotoQ('+s.g+')">'+s.t+' — '+m.ch+' Q'+s.bq+' से</button>';
+  }).join('')+'</div>';
+  sheet(html);
+};
+window.openLangSheet=function(){
+  var ids=Object.keys(S.stars).sort(function(a,b){return (+a.slice(1))-(+b.slice(1))});
+  var stars=ids.length?ids.map(function(id){var n=+id.slice(1);return '<button type="button" class="ib" onclick="closeS();gotoQ('+n+')">★ '+qlabel(n)+'</button>'}).join(''):'<p>अभी कोई तारे वाला प्रश्न नहीं है।</p>';
+  sheet('<h3>भाषा / Language</h3><div class="sheetrow">'
+  +'<button type="button" class="ib'+(S.lang==='hi'?' on':'')+'" onclick="setLang(\'hi\');closeS()">हिंदी — सिर्फ हिंदी</button>'
+  +'<button type="button" class="ib'+(S.lang==='en'?' on':'')+'" onclick="setLang(\'en\');closeS()">English — only English</button>'
+  +'<button type="button" class="ib'+(S.lang==='both'?' on':'')+'" onclick="setLang(\'both\');closeS()">दोनों — Hindi + English</button></div>'
+  +'<h3>★ तारे वाले प्रश्न</h3><div class="sheetrow">'+stars+'</div>');
+};
+window.openSettings=function(){
+  sheet('<h3>अक्षर और रंग / Text and Theme</h3><div class="sheetrow">'
+  +'<div><button type="button" class="ib" onclick="setFs(-1)">A− छोटा</button> <button type="button" class="ib" onclick="setFs(1)">A+ बड़ा</button> <span id="fsshow">'+S.fs+'px</span> <span style="color:var(--mut);font-size:.9em">(14–21)</span></div>'
+  +'<button type="button" class="ib" onclick="toggleDark()">Dark / Light — अभी: <span id="darkshow">'+(S.dark?'Dark':'Light')+'</span></button></div>');
+};
+window.openToc=function(){
+  var items=[];
+  items.push('<button type="button" class="ib" onclick="closeS();jumpTo(0)">कवर / Cover</button>');
+  items.push('<button type="button" class="ib" onclick="closeS();jumpTo(1)">सूची-पत्र / Contents</button>');
+  items.push('<button type="button" class="ib" onclick="closeS();jumpTo(2)">जल्दी पहुँचो / Quick Jump</button>');
+  var sec='';
+  CHLIST.forEach(function(c){
+    if(c.sec!==sec){sec=c.sec;items.push('<h3>'+sec+'</h3>');}
+    if(c.n>0)items.push('<button type="button" class="ib" onclick="closeS();jumpTo('+c.pg+')">अध्याय '+c.no+' — '+c.title+' ('+c.n+')</button>');
+    else items.push('<button type="button" class="ib" disabled>अध्याय '+c.no+' — '+c.title+' (जल्द आ रहा है)</button>');
+  });
+  items.push('<button type="button" class="ib" onclick="closeS();jumpTo('+KEY_PAGE+')">Answer Key</button>');
+  items.push('<button type="button" class="ib" onclick="closeS();jumpTo('+COMPLETE_PAGE+')">किताब पूरी हुई — परिणाम / Book Complete</button>');
+  sheet('<h3>सूची / Contents</h3><div class="sheetrow">'+items.join('')+'</div>');
+};
+/* ---- rough ---- */
+var rctx=null,rpts=[],rundo=[],rmode='pen';
+window.openRough=function(){
+  document.getElementById('rough').classList.add('open');
+  var cv=document.getElementById('rcanvas');
+  if(!rctx){rctx=cv.getContext('2d');sizeCanvas();}
+  var saved=sget('gradovia-rough-'+scope,null);
+  if(saved){var img=new Image();img.onload=function(){rctx.clearRect(0,0,cv.width,cv.height);rctx.drawImage(img,0,0)};img.src=saved;}
+};
+function sizeCanvas(){
+  var cv=document.getElementById('rcanvas');
+  cv.width=cv.clientWidth*2;cv.height=cv.clientHeight*2;
+  if(rctx){rctx.lineWidth=3;rctx.lineCap='round';rctx.strokeStyle='#16233a';}
+}
+window.closeRough=function(){document.getElementById('rough').classList.remove('open')};
+function saveRough(){var cv=document.getElementById('rcanvas');try{sset('gradovia-rough-'+scope,cv.toDataURL())}catch(e){}}
+function rpos(e){var cv=document.getElementById('rcanvas'),r=cv.getBoundingClientRect();var t=e.touches?e.touches[0]:e;return [ (t.clientX-r.left)*2,(t.clientY-r.top)*2 ]}
+document.getElementById('rcanvas').addEventListener('pointerdown',function(e){
+  if(!rctx)return;rundo.push(document.getElementById('rcanvas').toDataURL());if(rundo.length>20)rundo.shift();
+  rpts=[rpos(e)];this.setPointerCapture(e.pointerId);
+  rctx.beginPath();rctx.moveTo(rpts[0][0],rpts[0][1]);
+  rctx.strokeStyle=rmode==='erase'?'#ffffff':'#16233a';
+  rctx.globalCompositeOperation=rmode==='erase'?'destination-out':'source-over';
+  var mv=function(ev){var p=rpos(ev);rctx.lineTo(p[0],p[1]);rctx.stroke();};
+  var up=function(){this.removeEventListener('pointermove',mv);this.removeEventListener('pointerup',up);saveRough();};
+  this.addEventListener('pointermove',mv);this.addEventListener('pointerup',up);
+});
+window.rTool=function(m,btn){
+  rmode=m;
+  document.querySelectorAll('.rbar button').forEach(function(b){b.classList.remove('on')});
+  if(btn)btn.classList.add('on');
+};
+window.rUndo=function(){if(!rundo.length)return;var cv=document.getElementById('rcanvas');var img=new Image();img.onload=function(){rctx.clearRect(0,0,cv.width,cv.height);rctx.drawImage(img,0,0);saveRough()};img.src=rundo.pop()};
+window.rClear=function(){var cv=document.getElementById('rcanvas');if(rctx){rctx.clearRect(0,0,cv.width,cv.height);saveRough()}};
+window.rNew=function(){rClear();document.getElementById('rnote').textContent='नया rough page — पुराना साफ़ हो गया। लिखते ही अपने-आप save हो जाता है।'};
+/* ---- top bar buttons ---- */
+document.getElementById('bprev').addEventListener('click',function(){go(-1)});
+document.getElementById('bnext').addEventListener('click',function(){go(1)});
+document.getElementById('btoc').addEventListener('click',openToc);
+document.getElementById('nfch').addEventListener('click',openChapterSheet);
+document.getElementById('nfty').addEventListener('click',openTypeSheet);
+document.getElementById('nflg').addEventListener('click',openLangSheet);
+document.getElementById('bset').addEventListener('click',openSettings);
+document.getElementById('nfrf').addEventListener('click',openRough);
+document.getElementById('nfst').addEventListener('click',toggleStar);
+document.addEventListener('keydown',function(e){
+  var tg=e.target&&e.target.tagName;
+  if(tg==='INPUT'||tg==='SELECT'||tg==='TEXTAREA'){return}
+  if(e.key==='ArrowRight')go(1);
+  else if(e.key==='ArrowLeft')go(-1);
+  else if(e.key==='Escape')closeS();
+});
+applyFs();applyDark();
+document.body.classList.remove('hi','en','both');
+document.body.classList.add(S.lang==='hi'?'hi':S.lang==='en'?'en':'both');
+draw();
+
+}
+function soon(msgH,msgE){document.getElementById('pg').innerHTML='<h2><span class="h">'+msgH+'</span><span class="e">'+msgE+'</span></h2><div class="pid"><span class="pidd">◆</span>GRADOVIA ACADEMY<span class="pidd">◆</span></div>';}
+(function(){
+  var q=new URLSearchParams(location.search), book=q.get('book')||'rrb-science', ch=q.get('ch')||'Phys-01';
+  var inline=window.PYQ_INLINE;
+  var load=inline?Promise.resolve(inline):Promise.all([
+    sbGet('pyq_chapters?book_key=eq.'+encodeURIComponent(book)+'&ch_key=eq.'+encodeURIComponent(ch)+'&select=frame'),
+    sbGet('pyq_items?book_key=eq.'+encodeURIComponent(book)+'&ch_key=eq.'+encodeURIComponent(ch)+'&select=gid,data&order=gid.asc&limit=2000')
+  ]).then(function(r){return {frame:(r[0][0]||{}).frame,rows:r[1].map(function(x){return x.data;})};});
+  load.then(function(X){
+    var f=X.frame;
+    // the book is shown only when every question of the chapter is cleared and published
+    if(!f||!X.rows.length||X.rows.length!==f.vars.FLT_COUNT.ALL){soon('यह अध्याय जल्द आ रहा है','This chapter is coming soon');return;}
+    var D=GradoviaRRB.build(f,X.rows); D.vars=f.vars; D.scope='gradovia-app-'+book+'-'+ch;
+    runEngine(D);
+  }).catch(function(){soon('इंटरनेट जाँचें और फिर खोलें','Check your internet and open again');});
+})();
+</script>
+</body>
+</html>
