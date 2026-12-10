@@ -53,16 +53,21 @@ const RailwayMaths = (() => {
     return id === ntpc ? (graduateQualification(qual) ? graduate : undergraduate) : id;
   }
 
+  // A book is for one exam (target) or several (targets); subject defaults to maths.
+  const bookTargets = book => book.targets || [book.target];
+
   function books(subject, setup, legacyExam, examFilter) {
-    if (subject?.subject?.slug !== 'maths') return [];
+    const slug = subject?.subject?.slug;
+    const shelf = catalog.filter(book => (book.subject || 'maths') === slug);
+    if (!shelf.length) return [];
     if (setup?.qual) {
       const targets = new Set((subject.forTags || [])
         .filter(tag => !examFilter || tag.en === examFilter).map(tag => tag.target));
-      return catalog.filter(book => targets.has(book.target));
+      return shelf.filter(book => bookTargets(book).some(t => targets.has(t)));
     }
     const legacyTarget = (legacyExam || '').startsWith('exam:') ? legacyExam.slice(5) : '';
-    return catalog.filter(book => book.target === legacyTarget ||
-      (legacyTarget === ntpc && [graduate, undergraduate].includes(book.target)));
+    return shelf.filter(book => bookTargets(book).some(t => t === legacyTarget ||
+      (legacyTarget === ntpc && [graduate, undergraduate].includes(t))));
   }
 
   return { root, load, configure, target, books };

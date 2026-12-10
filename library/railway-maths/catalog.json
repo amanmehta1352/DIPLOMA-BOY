@@ -64,5 +64,13 @@
     "questions": 124,
     "file": "ministerial-isolated-maths-cbt-complete-book.html",
     "target": "rrb-ministerial-isolated"
+  },
+  {
+    "title": "Railway Science PYQ — Physics 01: मात्रक और मापन / Units & Measurement",
+    "questions": 136,
+    "file": "rrb-science-phys-01-unit-measurement.html",
+    "subject": "general-science",
+    "target": "rrb-group-d",
+    "targets": ["rrb-group-d", "rrb-ntpc-graduate", "rrb-ntpc-undergraduate", "rrb-alp", "rrb-technician", "rrb-je", "rpf-si", "rpf-constable"]
   }
 ]
