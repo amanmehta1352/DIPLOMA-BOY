@@ -6,6 +6,7 @@ const RailwayMaths = (() => {
   const graduateQualification = qual => ['graduation', 'postgrad'].includes(qual?.cat);
   let catalog = [];
   let loading;
+  let families = {};
 
   function load() {
     return loading || (loading = fetch(root + 'catalog.json')
@@ -46,6 +47,7 @@ const RailwayMaths = (() => {
       }
       qual.exams = expanded;
     }
+    families = config.families;
     return config;
   }
 
@@ -55,19 +57,31 @@ const RailwayMaths = (() => {
 
   // A book is for one exam (target) or several (targets); subject defaults to maths.
   const bookTargets = book => book.targets || [book.target];
+  // One copy of a book serves every exam at its own level. Its level is the content level of the exams it
+  // was made for (or book.levels). It is never shown at a school level: exam questions do not go down to a class.
+  const isSchool = level => String(level || '').startsWith('class_');
+  const bookLevels = book => book.levels ||
+    [...new Set(bookTargets(book).map(t => families[t]?.level).filter(Boolean))];
 
+  // Returns the books for a subject shelf; own = made for one of the student's exams, otherwise
+  // shown for practice because it is at the same level as one of them.
   function books(subject, setup, legacyExam, examFilter) {
     const slug = subject?.subject?.slug;
     const shelf = catalog.filter(book => (book.subject || 'maths') === slug);
     if (!shelf.length) return [];
     if (setup?.qual) {
-      const targets = new Set((subject.forTags || [])
-        .filter(tag => !examFilter || tag.en === examFilter).map(tag => tag.target));
-      return shelf.filter(book => bookTargets(book).some(t => targets.has(t)));
+      const targets = [...new Set((subject.forTags || [])
+        .filter(tag => !examFilter || tag.en === examFilter).map(tag => tag.target))];
+      const levels = targets.map(t => families[t]?.level).filter(level => level && !isSchool(level));
+      return shelf.map(book => {
+        const own = bookTargets(book).some(t => targets.includes(t));
+        const same = !own && bookLevels(book).some(level => levels.includes(level));
+        return own || same ? { ...book, own } : null;
+      }).filter(Boolean).sort((a, b) => b.own - a.own);
     }
     const legacyTarget = (legacyExam || '').startsWith('exam:') ? legacyExam.slice(5) : '';
     return shelf.filter(book => bookTargets(book).some(t => t === legacyTarget ||
-      (legacyTarget === ntpc && [graduate, undergraduate].includes(t))));
+      (legacyTarget === ntpc && [graduate, undergraduate].includes(t)))).map(book => ({ ...book, own: true }));
   }
 
   return { root, load, configure, target, books };
