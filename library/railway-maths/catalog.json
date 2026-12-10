@@ -72,5 +72,21 @@
     "subject": "general-science",
     "target": "rrb-group-d",
     "targets": ["rrb-group-d", "rrb-ntpc-graduate", "rrb-ntpc-undergraduate", "rrb-alp", "rrb-technician", "rrb-je", "rpf-si", "rpf-constable", "rrb-paramedical"]
+  },
+  {
+    "title": "Railway Science PYQ — Comp-06: डेटा निरूपण और संख्या पद्धति / Data Representation and Numerical System",
+    "questions": 31,
+    "file": "rrb-science-comp-06-data-representation-number-system.html",
+    "subject": "general-science",
+    "target": "rrb-group-d",
+    "targets": ["rrb-group-d", "rrb-ntpc-graduate", "rrb-ntpc-undergraduate", "rrb-alp", "rrb-technician", "rrb-je", "rpf-si", "rpf-constable", "rrb-paramedical"]
+  },
+  {
+    "title": "Railway Science PYQ — Comp-10: एम.एस. ऑफिस / M.S. Office",
+    "questions": 58,
+    "file": "rrb-science-comp-10-ms-office.html",
+    "subject": "general-science",
+    "target": "rrb-group-d",
+    "targets": ["rrb-group-d", "rrb-ntpc-graduate", "rrb-ntpc-undergraduate", "rrb-alp", "rrb-technician", "rrb-je", "rpf-si", "rpf-constable", "rrb-paramedical"]
   }
 ]
