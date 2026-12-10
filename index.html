@@ -998,8 +998,12 @@ function railwayMathsBooks(book){
 function railwayMathsPanel(book){
   const books=railwayMathsBooks(book);
   if(!books.length) return '';
-  return `<div class="lib-group" style="padding-left:22px;padding-right:22px">📖 ${book?.subject?.slug==='general-science'?L('सामान्य विज्ञान · पिछले वर्षों के प्रश्न','General Science · Previous-Year Questions'):L('गणित · पिछले वर्षों के प्रश्न','Mathematics · Previous-Year Questions')}</div><div class="ed-shelf">${books.map(b=>
-    `<a class="ed-card" data-railway-book="${esc(b.target)}" data-railway-file="${esc(b.file)}" data-railway-title="${esc(b.title)}" style="text-decoration:none;color:inherit" href="${RailwayMaths.root+encodeURIComponent(b.file)}"><span class="ed-e">📘</span><span class="ed-t"><b>${esc(b.title)}</b><small>${b.questions.toLocaleString('en-IN')} ${L('प्रश्न · किताब खोलें','questions · Open book')}</small></span></a>`).join('')}</div>`;
+  const sci=book?.subject?.slug==='general-science';
+  const card=b=>`<a class="ed-card" data-railway-book="${esc(b.target)}" data-railway-file="${esc(b.file)}" data-railway-title="${esc(b.title)}" style="text-decoration:none;color:inherit" href="${RailwayMaths.root+encodeURIComponent(b.file)}"><span class="ed-e">📘</span><span class="ed-t"><b>${esc(b.title)}</b><small>${b.questions.toLocaleString('en-IN')} ${L('प्रश्न · किताब खोलें','questions · Open book')}</small></span></a>`;
+  // own exam's books first; books of other exams at the same level follow as practice
+  const group=(head,list)=>list.length?`<div class="lib-group" style="padding-left:22px;padding-right:22px">${head}</div><div class="ed-shelf">${list.map(card).join('')}</div>`:'';
+  return group(`📖 ${sci?L('सामान्य विज्ञान · पिछले वर्षों के प्रश्न','General Science · Previous-Year Questions'):L('गणित · पिछले वर्षों के प्रश्न','Mathematics · Previous-Year Questions')}`,books.filter(b=>b.own))
+    +group(`🔁 ${L('अभ्यास · इसी स्तर की दूसरी परीक्षाओं के प्रश्न','Practice · Questions from other exams at this level')}`,books.filter(b=>!b.own));
 }
 function chapterStatus(b,c){
   const r=DB.chapters[chKey(b.id,c.n)]||null;

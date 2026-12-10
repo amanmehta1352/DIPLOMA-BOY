@@ -5,7 +5,7 @@
    phone's saved copy instantly, even offline, and refresh in the
    background when the net is there. POSTs are never cached.
    Bump VERSION on every release so old caches are dropped. */
-const VERSION = 'db-v33';
+const VERSION = 'db-v34';
 const SHELL = 'shell-' + VERSION + '-gradovia-link', DATA = 'data-' + VERSION;
 const SHELL_FILES = ['./', './index.html', './next.html', './book.html', './level-book.html', './edition.html', './solve.html', './manifest.webmanifest', './privacy.html', './terms.html', './delete-data.html',
   './icons/icon-32.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png', './icons/apple-touch-icon.png',
