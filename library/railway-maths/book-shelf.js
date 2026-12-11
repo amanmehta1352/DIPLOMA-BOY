@@ -12,7 +12,7 @@ const GradoviaBooks = (() => {
   const ROOT = 'library/railway-maths/';
   const LOGO = 'icons/icon-192.png'; // Gradovia Academy app logo, already in the repo
   /* Real file sizes on 11 Dec 2026, for the offline-download label only. */
-  const SIZES = {"rrb-je-maths-complete-book.html": 6107388, "rrb-ntpc-graduate-maths-cbt1-complete-book.html": 3225481, "rrb-ntpc-undergraduate-maths-cbt1-complete-book.html": 2097544, "rrb-group-d-maths-cbt-complete-book.html": 3328744, "rrb-alp-maths-cbt1-complete-book.html": 1204491, "rrb-technician-maths-cbt-complete-book.html": 1207122, "rpf-si-maths-cbt-complete-book.html": 1060351, "rpf-constable-maths-cbt-complete-book.html": 1037496, "section-controller-maths-cbt-complete-book.html": 1682925, "paramedical-maths-cbt-complete-book.html": 558884, "ministerial-isolated-maths-cbt-complete-book.html": 587125, "rrb-science-phys-01-unit-measurement.html": 901078, "rrb-science-comp-06-data-representation-number-system.html": 262610, "rrb-science-comp-10-ms-office.html": 429096, "rrb-science-phys-02-mechanics.html": 3146646, "rrb-science-phys-03-gravitation.html": 853882, "rrb-science-phys-04-properties-of-matter.html": 501026, "rrb-science-phys-05-heat.html": 591205, "rrb-science-phys-06-wave.html": 425544, "rrb-science-phys-08-light.html": 1287641, "rrb-science-phys-09-electricity.html": 1634538, "rrb-science-phys-10-magnetism.html": 185348, "rrb-science-phys-11-electronics.html": 164835, "rrb-science-phys-12-modern-physics.html": 98138, "rrb-science-phys-13-nuclear-physics.html": 373789, "rrb-science-phys-14-invention.html": 276174, "rrb-science-phys-15-miscellaneous.html": 410212, "rrb-science-chem-01-chemistry-an-introduction.html": 1359337, "rrb-science-chem-02-atomic-structure.html": 917773, "rrb-science-chem-03-radioactivity-and-nuclear-energy.html": 158613, "rrb-science-chem-04-valency-chemical-bonding.html": 297728, "rrb-science-chem-05-oxidation-and-reduction.html": 163047, "rrb-science-chem-06-electrolysis-electro-chemical-series.html": 137108, "rrb-science-chem-07-acid-base-and-salt.html": 809320, "rrb-science-chem-11-fuel.html": 278683, "rrb-science-chem-12-alloy.html": 229661, "rrb-science-chem-13-ores-and-metallurgy.html": 199530, "rrb-science-bio-11-human-disease-symptoms-and-treatment.html": 1041380, "rrb-science-bio-12-plant-kingdom.html": 682223, "rrb-science-bio-13-plant-morphology.html": 288104, "rrb-science-bio-14-plant-physiology.html": 504419, "rrb-science-bio-15-reproduction-in-plants.html": 242114, "rrb-science-bio-16-economical-importance-of-animals-and-plants.html": 235204, "rrb-science-bio-17-genetic-engineering-and-biotechnology.html": 154297, "rrb-science-bio-18-major-biologist-inventions.html": 192255, "rrb-science-bio-19-miscellaneous.html": 481841, "rrb-science-comp-01-computer-introduction.html": 399650, "rrb-science-comp-03-input-output-devices.html": 544512, "rrb-science-comp-05-design-tools-and-programming-languages.html": 274205, "rrb-science-comp-08-data-transmission.html": 409143, "rrb-science-comp-12-abbreviation.html": 288920, "rrb-science-env-03-environmental-conservation-global-efforts.html": 327692, "rrb-science-env-06-ozone-layer.html": 242077, "rrb-science-env-10-environment-miscellaneous.html": 282098, "bseb10-l1-science-v1.1.html": 2719020, "bseb10-l1-maths-v1.0.html": 2207618, "bseb10-l1-sst-v1.0.html": 1447676, "bseb10-l1-hindi-v1.0.html": 1383513, "bseb10-l1-english-v1.0.html": 934141, "bseb10-l1-sanskrit-v1.0.html": 1193722, "bseb10-pyq-science-ch01-v1.1.html": 491442, "bseb10-pyq-science-ch03-v1.1.html": 609273, "bseb10-pyq-science-ch09-v1.1.html": 1079597, "bseb10-pyq-science-ch10-v1.1.html": 580151, "bseb10-pyq-science-ch11-v1.1.html": 744329, "bseb10-pyq-science-ch12-v1.1.html": 474367, "bseb10-pyq-science-ch13-v1.1.html": 412008, "bseb10-practice-sst-v1.0.html": 1003068, "bseb10-practice-hindi-v1.0.html": 1005002, "bseb10-practice-english-v1.0.html": 708021, "bseb10-practice-maths-v1.0.html": 313457, "bseb10-practice-science-v1.0.html": 395478};
+  const SIZES = {"rrb-je-maths-complete-book.html": 6107388, "rrb-ntpc-graduate-maths-cbt1-complete-book.html": 3225481, "rrb-ntpc-undergraduate-maths-cbt1-complete-book.html": 2097544, "rrb-group-d-maths-cbt-complete-book.html": 3328744, "rrb-alp-maths-cbt1-complete-book.html": 1204491, "rrb-technician-maths-cbt-complete-book.html": 1207122, "rpf-si-maths-cbt-complete-book.html": 1060351, "rpf-constable-maths-cbt-complete-book.html": 1037496, "section-controller-maths-cbt-complete-book.html": 1682925, "paramedical-maths-cbt-complete-book.html": 558884, "ministerial-isolated-maths-cbt-complete-book.html": 587125, "rrb-science-phys-01-unit-measurement.html": 848008, "rrb-science-comp-06-data-representation-number-system.html": 247226, "rrb-science-comp-10-ms-office.html": 400694, "rrb-science-phys-02-mechanics.html": 2969161, "rrb-science-phys-03-gravitation.html": 810248, "rrb-science-phys-04-properties-of-matter.html": 470628, "rrb-science-phys-05-heat.html": 555113, "rrb-science-phys-06-wave.html": 400078, "rrb-science-phys-08-light.html": 1217877, "rrb-science-phys-09-electricity.html": 1545145, "rrb-science-phys-10-magnetism.html": 176970, "rrb-science-phys-11-electronics.html": 156339, "rrb-science-phys-12-modern-physics.html": 94614, "rrb-science-phys-13-nuclear-physics.html": 351778, "rrb-science-phys-14-invention.html": 258752, "rrb-science-phys-15-miscellaneous.html": 390013, "rrb-science-chem-01-chemistry-an-introduction.html": 1265619, "rrb-science-chem-02-atomic-structure.html": 859053, "rrb-science-chem-03-radioactivity-and-nuclear-energy.html": 149027, "rrb-science-chem-04-valency-chemical-bonding.html": 280748, "rrb-science-chem-05-oxidation-and-reduction.html": 153925, "rrb-science-chem-06-electrolysis-electro-chemical-series.html": 130841, "rrb-science-chem-07-acid-base-and-salt.html": 759970, "rrb-science-chem-11-fuel.html": 259888, "rrb-science-chem-12-alloy.html": 211304, "rrb-science-chem-13-ores-and-metallurgy.html": 188702, "rrb-science-bio-11-human-disease-symptoms-and-treatment.html": 948544, "rrb-science-bio-12-plant-kingdom.html": 617296, "rrb-science-bio-13-plant-morphology.html": 258608, "rrb-science-bio-14-plant-physiology.html": 460538, "rrb-science-bio-15-reproduction-in-plants.html": 221318, "rrb-science-bio-16-economical-importance-of-animals-and-plants.html": 217099, "rrb-science-bio-17-genetic-engineering-and-biotechnology.html": 146552, "rrb-science-bio-18-major-biologist-inventions.html": 178985, "rrb-science-bio-19-miscellaneous.html": 434163, "rrb-science-comp-01-computer-introduction.html": 375528, "rrb-science-comp-03-input-output-devices.html": 519567, "rrb-science-comp-05-design-tools-and-programming-languages.html": 261192, "rrb-science-comp-08-data-transmission.html": 382768, "rrb-science-comp-12-abbreviation.html": 272271, "rrb-science-env-03-environmental-conservation-global-efforts.html": 311712, "rrb-science-env-06-ozone-layer.html": 229292, "rrb-science-env-10-environment-miscellaneous.html": 267636, "bseb10-l1-science-v1.1.html": 2691491, "bseb10-l1-maths-v1.0.html": 2179595, "bseb10-l1-sst-v1.0.html": 1419011, "bseb10-l1-hindi-v1.0.html": 1362284, "bseb10-l1-english-v1.0.html": 915940, "bseb10-l1-sanskrit-v1.0.html": 1173533, "bseb10-pyq-science-ch01-v1.1.html": 448527, "bseb10-pyq-science-ch03-v1.1.html": 561525, "bseb10-pyq-science-ch09-v1.1.html": 996129, "bseb10-pyq-science-ch10-v1.1.html": 527220, "bseb10-pyq-science-ch11-v1.1.html": 685818, "bseb10-pyq-science-ch12-v1.1.html": 425282, "bseb10-pyq-science-ch13-v1.1.html": 380794, "bseb10-practice-sst-v1.0.html": 1003458, "bseb10-practice-hindi-v1.0.html": 1005392, "bseb10-practice-english-v1.0.html": 708411, "bseb10-practice-maths-v1.0.html": 313847, "bseb10-practice-science-v1.0.html": 395868};
   const GROUPS = {
     phys: { hi: 'भौतिकी', en: 'Physics', series: 'Railway Science PYQ', c1: '#1d4ed8', c2: '#0f2060', mark: '⚛️', examFilter: true },
     chem: { hi: 'रसायन विज्ञान', en: 'Chemistry', series: 'Railway Science PYQ', c1: '#6d28d9', c2: '#2e1065', mark: '🧪', examFilter: true },
@@ -47,6 +47,7 @@ const GradoviaBooks = (() => {
   const EXAM_CHIPS = [['ALL', 'सभी', 'All'], ['GROUPD', 'Group D', 'Group D'], ['NTPC', 'NTPC', 'NTPC'],
     ['JE', 'RRB JE', 'RRB JE'], ['ALP', 'ALP', 'ALP'], ['RPF', 'RPF', 'RPF']];
   let CTX = null;
+  let LAST_SEL = null, LAST_EXAM = 'ALL'; // open subject book, restored when the library is drawn again
   const ROOTS = new WeakMap(), PENDING = {}; // root element -> {sections, state} so two shelves can live on one page
 
   const ls = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
@@ -128,13 +129,20 @@ const GradoviaBooks = (() => {
     const L = CTX.L, esc = CTX.esc;
     const sub = g.whole ? (g.chapters[0].e.chapters ? g.chapters[0].e.chapters + ' ' + L('अध्याय', 'chapters') : L('पूरी किताब', 'Complete book'))
       : g.chapters.length + ' ' + L('अध्याय', 'chapters');
+    // long whole-book titles ("exam — subject") put the exam on the small line so the title never runs into the footer
+    const cut = g.whole ? g.title.indexOf(' — ') : -1;
+    const series = cut > 0 ? g.title.slice(0, cut) : g.series;
+    const title = cut > 0 ? g.title.slice(cut + 3) : g.title;
+    // Level-1 school books exist in one language only; say exactly which
+    const file = g.chapters[0].e.file;
+    const langs = /^bseb10-l1-english/.test(file) ? 'English' : /^bseb10-l1-/.test(file) ? L('हिंदी', 'Hindi') : L('हिंदी + English', 'Hindi + English');
     return `<span class="xi-cv gb-cv" style="background:linear-gradient(160deg,${g.c1},${g.c2})"><span class="fr"></span>
       <span class="in"><img class="gb-logo" src="${LOGO}" alt="" loading="lazy">
       <span class="br">GRADOVIA ACADEMY</span><span class="ru"></span>
-      ${g.series ? `<span class="sj">${esc(g.series)}</span>` : ''}
-      <span class="tt">${esc(g.title)}</span>
+      ${series ? `<span class="sj">${esc(series)}</span>` : ''}
+      <span class="tt"${title.length > 28 ? ' style="font-size:13.5px;line-height:1.18"' : ''}>${esc(title)}</span>
       <span class="ch">${sub} · ${g.questions.toLocaleString('en-IN')} ${L('प्रश्न', 'Q')}</span>
-      <span class="ft">${g.meta && g.meta.mark ? g.meta.mark + ' ' : ''}${L('हिंदी + English', 'Hindi + English')}</span></span></span>`;
+      <span class="ft">${g.meta && g.meta.mark ? g.meta.mark + ' ' : ''}${langs}</span></span></span>`;
   }
   function allChapters(SECTIONS) { return SECTIONS.flatMap(s => s.groups.flatMap(g => g.chapters.map(c => ({ ...c, g })))); }
   function todayCount(totalAttempted) {
@@ -259,7 +267,7 @@ const GradoviaBooks = (() => {
   function wire(root) {
     const { sections, state } = ROOTS.get(root);
     root.querySelectorAll('[data-gb-book]').forEach(el => el.addEventListener('click', () => {
-      state.sel = el.dataset.gbBook || null; state.q = ''; state.list = null; render(root);
+      state.sel = LAST_SEL = el.dataset.gbBook || null; state.q = ''; state.list = null; render(root);
       root.scrollIntoView && root.scrollIntoView({ block: 'start' });
     }));
     root.querySelectorAll('[data-gb-list]').forEach(el => el.addEventListener('click', () => {
@@ -268,7 +276,7 @@ const GradoviaBooks = (() => {
     root.querySelectorAll('[data-gb-open]').forEach(el => el.addEventListener('click', () =>
       openChapter(root, el.dataset.gbOpen, el.dataset.gbQ ? +el.dataset.gbQ : null)));
     root.querySelectorAll('[data-gb-exam]').forEach(el => el.addEventListener('click', () => {
-      state.exam = el.dataset.gbExam; render(root);
+      state.exam = LAST_EXAM = el.dataset.gbExam; render(root);
     }));
     const inp = root.querySelector('[data-gb-search]');
     if (inp) inp.addEventListener('input', () => {
@@ -287,7 +295,8 @@ const GradoviaBooks = (() => {
       CTX = ctx;
       const built = sections.map(s => ({ head: s.head, groups: buildGroups(s.entries) })).filter(s => s.groups.length);
       const id = 'gb' + Math.random().toString(36).slice(2, 9);
-      PENDING[id] = { sections: built, state: { sel: null, exam: 'ALL', q: '', list: null } };
+      const sel = built.some(s => s.groups.some(g => g.key === LAST_SEL)) ? LAST_SEL : null;
+      PENDING[id] = { sections: built, state: { sel, exam: sel ? LAST_EXAM : 'ALL', q: '', list: null } };
       return '<div data-gb-root="' + id + '"></div>';
     },
     mount(scopeEl) {
@@ -329,6 +338,7 @@ const GradoviaClass10 = (() => {
     { id: 'urdu', en: 'URDU', hi: 'उर्दू', label: 'Urdu', slugs: ['urdu'] },
   ];
   let CTX = null;
+  let LAST = null; // filters chosen on this shelf, kept when the library is drawn again (Back from a book)
   const ROOTS = new WeakMap(), PENDING = {};
   const ls = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
   const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
@@ -364,7 +374,7 @@ const GradoviaClass10 = (() => {
       ${v.cat.id === 'qb' ? '<span class="c10-qbstrip"></span>' : ''}
       <span class="c10-covtop"><span class="c10-logo">◆ GRADOVIA<br>ACADEMY</span><span class="c10-class">CLASS 10</span></span>
       <span class="c10-series">${esc(v.ser.short)}</span>
-      <span class="c10-subject">${esc(v.subj.en)}</span>
+      <span class="c10-subject"${v.subj.en.length > 8 ? ' style="font-size:20px;line-height:1.05"' : ''}>${esc(v.subj.en)}</span>
       <span class="c10-category">${esc(v.cat.name)}</span>
       <span class="c10-tag">${esc(v.cat.tag)}</span>${motif(v.cat)}
       <span class="c10-covfoot"><span>BIHAR BOARD</span><span class="c10-year">2027</span></span></span>`;
@@ -374,7 +384,10 @@ const GradoviaClass10 = (() => {
     if (!v.content) return L('जल्द आ रहा है', 'Coming Soon');
     const base = (v.content.chapters ? v.content.chapters + ' ' + L('अध्याय', 'chapters') + ' · ' : '') +
       (v.content.questions || 0).toLocaleString('en-IN') + ' ' + L('प्रश्न', 'Q');
-    return v.content.state === 'partial' ? base + ' · ' + L('अभी इतना तैयार है', 'ready so far') : base;
+    // say which language the book is in: Level-1 guides exist in one language only
+    const file = v.content.file || '';
+    const lang = /^bseb10-l1-english/.test(file) ? 'English' : /^bseb10-l1-/.test(file) ? L('हिंदी', 'Hindi') : L('हिंदी + English', 'Hindi + English');
+    return base + ' · ' + lang + (v.content.state === 'partial' ? ' · ' + L('अभी इतना तैयार है', 'ready so far') : '');
   }
   function render(root) {
     const { views, state } = ROOTS.get(root), L = CTX.L, esc = CTX.esc;
@@ -434,7 +447,8 @@ const GradoviaClass10 = (() => {
       CTX = ctx;
       const subj = SUBJECTS.find(s => s.slugs.includes(initialSlug)) || SUBJECTS[0];
       const id = 'c10' + Math.random().toString(36).slice(2, 9);
-      PENDING[id] = { views: buildViews(catalog || []), state: { subject: subj.id, cat: 'all', series: 'all', selected: null } };
+      if (!LAST || LAST.slug !== initialSlug) LAST = { slug: initialSlug, state: { subject: subj.id, cat: 'all', series: 'all', selected: null } };
+      PENDING[id] = { views: buildViews(catalog || []), state: LAST.state };
       return '<div data-c10-root="' + id + '"></div>';
     },
     mount(scopeEl) {
