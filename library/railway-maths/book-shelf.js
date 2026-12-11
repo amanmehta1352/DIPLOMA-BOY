@@ -300,3 +300,150 @@ const GradoviaBooks = (() => {
     _groups: buildGroups, _classify: classify,
   };
 })();
+
+/* Gradovia Class 10 series shelf (AMAN approved prototype, 11 Dec 2026).
+   7 subjects x 4 own series x 5 categories = 140 cover views over ONE content
+   database: ready views link the existing book files (same file from all 4
+   series), unfinished views honestly show Coming Soon. No publisher names. */
+const GradoviaClass10 = (() => {
+  const SERIES = [
+    { id: 'champion', name: 'Champion Series', short: 'CHAMPION', bg: 'linear-gradient(150deg,#071d3d,#1450a0 58%,#d99a00)' },
+    { id: 'rank', name: 'Rank Booster Series', short: 'RANK BOOSTER', bg: 'linear-gradient(150deg,#6d0000,#d90429 55%,#ff8500)' },
+    { id: 'concept', name: 'Concept Pro Series', short: 'CONCEPT PRO', bg: 'linear-gradient(150deg,#003b46,#008f7a 58%,#70d000)' },
+    { id: 'practice', name: 'Practice Master Series', short: 'PRACTICE MASTER', bg: 'linear-gradient(150deg,#2b0754,#7b2cbf 58%,#ff5d8f)' },
+  ];
+  const CATS = [
+    { id: 'guide', name: 'Complete Guide', tag: 'THEORY + SUBJECTIVE', motif: '▤' },
+    { id: 'qb', name: 'Question Bank', tag: 'PYQ · CHAPTERWISE', motif: '?' },
+    { id: 'obj', name: 'Objective Master', tag: 'MCQ + OMR PRACTICE', motif: 'omr' },
+    { id: 'model', name: 'Model Papers', tag: 'EXAM PATTERN SETS', motif: 'paper' },
+    { id: 'guess', name: 'Exam Guess Master', tag: 'IMPORTANT QUESTIONS', motif: '★' },
+  ];
+  const SUBJECTS = [
+    { id: 'maths', en: 'MATHS', hi: 'गणित', label: 'Maths', slugs: ['mathematics', 'maths'] },
+    { id: 'science', en: 'SCIENCE', hi: 'विज्ञान', label: 'Science', slugs: ['science', 'general-science'] },
+    { id: 'sst', en: 'SOCIAL SCIENCE', hi: 'सामाजिक विज्ञान', label: 'Social Science', slugs: ['social-science', 'social-science-history-geography-political-science-economics'] },
+    { id: 'hindi', en: 'HINDI', hi: 'हिंदी', label: 'Hindi', slugs: ['hindi'] },
+    { id: 'english', en: 'ENGLISH', hi: 'अंग्रेज़ी', label: 'English', slugs: ['english'] },
+    { id: 'sanskrit', en: 'SANSKRIT', hi: 'संस्कृत', label: 'Sanskrit', slugs: ['sanskrit'] },
+    { id: 'urdu', en: 'URDU', hi: 'उर्दू', label: 'Urdu', slugs: ['urdu'] },
+  ];
+  let CTX = null;
+  const ROOTS = new WeakMap(), PENDING = {};
+  const ls = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+
+  function contentFor(catalog, subj, catId) {
+    const mine = catalog.filter(b => b.school && (b.subjects || [b.subject]).some(s => subj.slugs.includes(s)));
+    if (catId === 'guide') { const b = mine.find(x => x.kind === 'book'); return b ? { state: 'ready', file: b.file, title: b.title, chapters: b.chapters, questions: b.questions } : null; }
+    if (catId === 'obj') { const b = mine.find(x => x.kind === 'practice'); return b ? { state: 'ready', file: b.file, title: b.title, chapters: b.chapters, questions: b.questions } : null; }
+    if (catId === 'qb' && subj.id === 'science') {
+      const chs = mine.filter(x => x.kind === 'pyq').sort((a, b) => a.file.localeCompare(b.file));
+      if (chs.length) return { state: 'partial', chaptersList: chs, chapters: chs.length, questions: chs.reduce((a, c) => a + (c.questions || 0), 0) };
+    }
+    return null;
+  }
+  function buildViews(catalog) {
+    const views = [];
+    SUBJECTS.forEach(subj => SERIES.forEach(ser => CATS.forEach(cat => {
+      const content = contentFor(catalog, subj, cat.id);
+      views.push({ id: subj.id + '-' + ser.id + '-' + cat.id, subj, ser, cat, content,
+        name: 'Gradovia ' + ser.name + ' ' + subj.label + ' ' + cat.name });
+    })));
+    return views;
+  }
+  function motif(cat) {
+    if (cat.motif === 'omr') return '<span class="c10-omr">' + Array.from({ length: 12 }, (_, i) => '<i class="' + (i === 1 || i === 6 ? 'on' : '') + '"></i>').join('') + '</span>';
+    if (cat.motif === 'paper') return '<span class="c10-paper"><i></i><i></i><i></i><i></i><i></i></span>';
+    return '<span class="c10-motif">' + cat.motif + '</span>';
+  }
+  function cover(v) {
+    const esc = CTX.esc;
+    return `<span class="c10-cover" style="background:${v.ser.bg}">
+      <span class="c10-shine s1"></span><span class="c10-shine s2"></span>
+      ${v.cat.id === 'qb' ? '<span class="c10-qbstrip"></span>' : ''}
+      <span class="c10-covtop"><span class="c10-logo">◆ GRADOVIA<br>ACADEMY</span><span class="c10-class">CLASS 10</span></span>
+      <span class="c10-series">${esc(v.ser.short)}</span>
+      <span class="c10-subject">${esc(v.subj.en)}</span>
+      <span class="c10-category">${esc(v.cat.name)}</span>
+      <span class="c10-tag">${esc(v.cat.tag)}</span>${motif(v.cat)}
+      <span class="c10-covfoot"><span>BIHAR BOARD</span><span class="c10-year">2027</span></span></span>`;
+  }
+  function statusText(v) {
+    const L = CTX.L;
+    if (!v.content) return L('जल्द आ रहा है', 'Coming Soon');
+    const base = (v.content.chapters ? v.content.chapters + ' ' + L('अध्याय', 'chapters') + ' · ' : '') +
+      (v.content.questions || 0).toLocaleString('en-IN') + ' ' + L('प्रश्न', 'Q');
+    return v.content.state === 'partial' ? base + ' · ' + L('अभी इतना तैयार है', 'ready so far') : base;
+  }
+  function render(root) {
+    const { views, state } = ROOTS.get(root), L = CTX.L, esc = CTX.esc;
+    const followed = ls('gradovia-c10-followed', []) || [];
+    const list = views.filter(v => v.subj.id === state.subject &&
+      (state.cat === 'all' || v.cat.id === state.cat) && (state.series === 'all' || v.ser.id === state.series));
+    const sel = views.find(v => v.id === state.selected);
+    const chip = (group, id, label) => `<button class="lib-chip${state[group] === id ? ' on' : ''}" data-c10-${group}="${id}">${esc(label)}</button>`;
+    let h = `<div class="c10-head"><b>📚 ${L('बिहार बोर्ड कक्षा 10 · सभी Series Books', 'Bihar Board Class 10 · All Series Books')}</b>
+      <small>${L('4 series × 5 category · अपनी पसंद की book follow करो', '4 series × 5 categories · follow the book you like')}</small>
+      <small class="c10-mine">⭐ ${L('मेरी पसंद', 'Meri Pasand')}: ${followed.length} ${L('books', 'books')}</small></div>
+      <div class="gb-chips c10-chips">${SUBJECTS.map(s => chip('subject', s.id, L(s.hi, s.label))).join('')}</div>
+      <div class="gb-chips c10-chips">${chip('cat', 'all', L('सभी Category', 'All Categories'))}${CATS.map(c => chip('cat', c.id, c.name)).join('')}</div>
+      <div class="gb-chips c10-chips">${chip('series', 'all', L('सभी Series', 'All Series'))}${SERIES.map(s => chip('series', s.id, s.name)).join('')}</div>
+      <div class="lib-group" style="padding-left:22px;padding-right:22px">${list.length} ${L('books दिख रही हैं', 'books showing')}</div>
+      <div class="c10-grid">${list.map(v => `<div class="c10-card">
+        <button class="c10-open" data-c10-open="${v.id}" aria-label="${esc(v.name)}">${cover(v)}
+          <span class="c10-name">${esc(v.name)}</span>
+          <span class="c10-status${v.content ? '' : ' soon'}">${v.content ? '▶ ' : '🔒 '}${esc(statusText(v))}</span></button>
+        <button class="c10-follow${followed.includes(v.id) ? ' done' : ''}" data-c10-follow="${v.id}">${followed.includes(v.id) ? 'Following ✓' : L('Follow करें', 'Follow')}</button>
+      </div>`).join('')}</div>`;
+    if (sel) {
+      h += `<div class="c10-detail" data-c10-detail><b>${esc(sel.name)}</b><small>${esc(statusText(sel))}</small>`;
+      if (!sel.content) h += `<p>${L('इस book का content अभी तैयार हो रहा है। Cover तैयार है, content आते ही यहीं खुल जाएगा।', 'Content for this book is being prepared. The cover is ready; it will open here as soon as content arrives.')}</p>`;
+      else if (sel.content.state === 'partial') h += sel.content.chaptersList.map(c =>
+        `<button class="gb-chrow" data-c10-chapter="${esc(c.file)}" data-c10-title="${esc(c.title)}"><span><b>${esc(c.title)}</b></span><span class="gb-qn">${(c.questions || 0).toLocaleString('en-IN')} ${L('प्रश्न', 'Q')} ›</span></button>`).join('');
+      h += `</div>`;
+    }
+    root.innerHTML = h;
+    wire(root);
+  }
+  function wire(root) {
+    const { views, state } = ROOTS.get(root);
+    ['subject', 'cat', 'series'].forEach(group => root.querySelectorAll('[data-c10-' + group + ']').forEach(el =>
+      el.addEventListener('click', () => { state[group] = el.dataset['c10' + group[0].toUpperCase() + group.slice(1)]; state.selected = null; render(root); })));
+    root.querySelectorAll('[data-c10-follow]').forEach(el => el.addEventListener('click', () => {
+      const id = el.dataset.c10Follow, cur = ls('gradovia-c10-followed', []) || [];
+      lsSet('gradovia-c10-followed', cur.includes(id) ? cur.filter(x => x !== id) : [...cur, id]);
+      render(root);
+    }));
+    root.querySelectorAll('[data-c10-open]').forEach(el => el.addEventListener('click', () => {
+      const v = views.find(x => x.id === el.dataset.c10Open); if (!v) return;
+      if (v.content && v.content.state === 'ready') { lsSet('gradovia-shelf-last', { file: v.content.file, ts: Date.now() }); CTX.open(v.content.file, v.name); return; }
+      state.selected = v.id; render(root);
+      const d = root.querySelector('[data-c10-detail]'); if (d && d.scrollIntoView) d.scrollIntoView({ block: 'nearest' });
+    }));
+    root.querySelectorAll('[data-c10-chapter]').forEach(el => el.addEventListener('click', () => {
+      const file = el.dataset.c10Chapter, m = file.match(/ch(\d+)/);
+      if (m) { const k = 'gradovia-resume-gradovia-bseb10-sci-' + m[1] + '-v1-1', cur = ls(k, 0);
+        if (!(typeof cur === 'number' && cur >= 3)) lsSet(k, 3); }
+      lsSet('gradovia-shelf-last', { file, ts: Date.now() });
+      CTX.open(file, el.dataset.c10Title);
+    }));
+  }
+  return {
+    panel(catalog, ctx, initialSlug) {
+      CTX = ctx;
+      const subj = SUBJECTS.find(s => s.slugs.includes(initialSlug)) || SUBJECTS[0];
+      const id = 'c10' + Math.random().toString(36).slice(2, 9);
+      PENDING[id] = { views: buildViews(catalog || []), state: { subject: subj.id, cat: 'all', series: 'all', selected: null } };
+      return '<div data-c10-root="' + id + '"></div>';
+    },
+    mount(scopeEl) {
+      if (!scopeEl) return;
+      scopeEl.querySelectorAll('[data-c10-root]').forEach(root => {
+        const data = PENDING[root.dataset.c10Root];
+        if (data) { ROOTS.set(root, data); delete PENDING[root.dataset.c10Root]; render(root); }
+      });
+    },
+    _views: buildViews,
+  };
+})();
