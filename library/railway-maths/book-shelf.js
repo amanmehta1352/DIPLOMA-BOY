@@ -389,11 +389,28 @@ const GradoviaClass10 = (() => {
     const lang = /^bseb10-l1-english/.test(file) ? 'English' : /^bseb10-l1-/.test(file) ? L('हिंदी', 'Hindi') : L('हिंदी + English', 'Hindi + English');
     return base + ' · ' + lang + (v.content.state === 'partial' ? ' · ' + L('अभी इतना तैयार है', 'ready so far') : '');
   }
+  function card(v, followed) {
+    const L = CTX.L, esc = CTX.esc;
+    return `<div class="c10-card">
+        <button class="c10-open" data-c10-open="${v.id}" aria-label="${esc(v.name)}">${cover(v)}
+          <span class="c10-name">${esc(v.name)}</span>
+          <span class="c10-status${v.content ? '' : ' soon'}">${v.content ? '▶ ' : '🔒 '}${esc(statusText(v))}</span>
+          ${v.content ? `<span class="c10-same">${L('अभी सब series में same content', 'Same content in all series for now')}</span>` : ''}</button>
+        <button class="c10-follow${followed.includes(v.id) ? ' done' : ''}" data-c10-follow="${v.id}">${followed.includes(v.id) ? 'Following ✓' : L('Follow करें', 'Follow')}</button>
+      </div>`;
+  }
   function render(root) {
     const { views, state } = ROOTS.get(root), L = CTX.L, esc = CTX.esc;
     const followed = ls('gradovia-c10-followed', []) || [];
+    // shelf order: subject (filter) -> category -> series; ready/partial first,
+    // Coming Soon in a collapsed section below (roadmap section 3, PR-A)
+    const catOrder = id => CATS.findIndex(c => c.id === id);
+    const serOrder = id => SERIES.findIndex(s => s.id === id);
     const list = views.filter(v => v.subj.id === state.subject &&
-      (state.cat === 'all' || v.cat.id === state.cat) && (state.series === 'all' || v.ser.id === state.series));
+      (state.cat === 'all' || v.cat.id === state.cat) && (state.series === 'all' || v.ser.id === state.series))
+      .sort((a, b) => catOrder(a.cat.id) - catOrder(b.cat.id) || serOrder(a.ser.id) - serOrder(b.ser.id));
+    const ready = list.filter(v => v.content);
+    const soon = list.filter(v => !v.content);
     const sel = views.find(v => v.id === state.selected);
     const chip = (group, id, label) => `<button class="lib-chip${state[group] === id ? ' on' : ''}" data-c10-${group}="${id}">${esc(label)}</button>`;
     let h = `<div class="c10-head"><b>📚 ${L('बिहार बोर्ड कक्षा 10 · सभी Series Books', 'Bihar Board Class 10 · All Series Books')}</b>
@@ -402,18 +419,22 @@ const GradoviaClass10 = (() => {
       <div class="gb-chips c10-chips">${SUBJECTS.map(s => chip('subject', s.id, L(s.hi, s.label))).join('')}</div>
       <div class="gb-chips c10-chips">${chip('cat', 'all', L('सभी Category', 'All Categories'))}${CATS.map(c => chip('cat', c.id, c.name)).join('')}</div>
       <div class="gb-chips c10-chips">${chip('series', 'all', L('सभी Series', 'All Series'))}${SERIES.map(s => chip('series', s.id, s.name)).join('')}</div>
-      <div class="lib-group" style="padding-left:22px;padding-right:22px">${list.length} ${L('books दिख रही हैं', 'books showing')}</div>
-      <div class="c10-grid">${list.map(v => `<div class="c10-card">
-        <button class="c10-open" data-c10-open="${v.id}" aria-label="${esc(v.name)}">${cover(v)}
-          <span class="c10-name">${esc(v.name)}</span>
-          <span class="c10-status${v.content ? '' : ' soon'}">${v.content ? '▶ ' : '🔒 '}${esc(statusText(v))}</span></button>
-        <button class="c10-follow${followed.includes(v.id) ? ' done' : ''}" data-c10-follow="${v.id}">${followed.includes(v.id) ? 'Following ✓' : L('Follow करें', 'Follow')}</button>
-      </div>`).join('')}</div>`;
+      <div class="lib-group" style="padding-left:22px;padding-right:22px">${list.length} ${L('books दिख रही हैं', 'books showing')}</div>`;
+    if (ready.length) h += `<div class="c10-note">ℹ️ ${L('अभी सब series में same content है — चारों series वही book खोलती हैं। Series-wise अलग content तैयार हो रहा है।', 'Same content in all series for now — all four series open the same book. Series-wise different content is being prepared.')}</div>
+      <div class="c10-section">✅ ${L('तैयार books', 'Ready books')} (${ready.length})</div>
+      <div class="c10-grid">${ready.map(v => card(v, followed)).join('')}</div>`;
+    if (soon.length) {
+      h += `<button class="c10-soon-toggle" data-c10-soon aria-expanded="${state.showSoon ? 'true' : 'false'}">🔒 ${L('जल्द आ रहा है', 'Coming Soon')} (${soon.length}) <span>${state.showSoon ? '▾' : '▸'}</span></button>`;
+      if (state.showSoon) h += `<div class="c10-grid">${soon.map(v => card(v, followed)).join('')}</div>`;
+    }
     if (sel) {
       h += `<div class="c10-detail" data-c10-detail><b>${esc(sel.name)}</b><small>${esc(statusText(sel))}</small>`;
       if (!sel.content) h += `<p>${L('इस book का content अभी तैयार हो रहा है। Cover तैयार है, content आते ही यहीं खुल जाएगा।', 'Content for this book is being prepared. The cover is ready; it will open here as soon as content arrives.')}</p>`;
-      else if (sel.content.state === 'partial') h += sel.content.chaptersList.map(c =>
-        `<button class="gb-chrow" data-c10-chapter="${esc(c.file)}" data-c10-title="${esc(c.title)}"><span><b>${esc(c.title)}</b></span><span class="gb-qn">${(c.questions || 0).toLocaleString('en-IN')} ${L('प्रश्न', 'Q')} ›</span></button>`).join('');
+      else {
+        h += `<p>${L('अभी सब series में same content है — चारों series वही book खोलती हैं।', 'Same content in all series for now — all four series open the same book.')}</p>`;
+        if (sel.content.state === 'partial') h += sel.content.chaptersList.map(c =>
+          `<button class="gb-chrow" data-c10-chapter="${esc(c.file)}" data-c10-title="${esc(c.title)}"><span><b>${esc(c.title)}</b></span><span class="gb-qn">${(c.questions || 0).toLocaleString('en-IN')} ${L('प्रश्न', 'Q')} ›</span></button>`).join('');
+      }
       h += `</div>`;
     }
     root.innerHTML = h;
@@ -422,7 +443,8 @@ const GradoviaClass10 = (() => {
   function wire(root) {
     const { views, state } = ROOTS.get(root);
     ['subject', 'cat', 'series'].forEach(group => root.querySelectorAll('[data-c10-' + group + ']').forEach(el =>
-      el.addEventListener('click', () => { state[group] = el.dataset['c10' + group[0].toUpperCase() + group.slice(1)]; state.selected = null; render(root); })));
+      el.addEventListener('click', () => { state[group] = el.dataset['c10' + group[0].toUpperCase() + group.slice(1)]; state.selected = null; state.showSoon = false; render(root); })));
+    root.querySelectorAll('[data-c10-soon]').forEach(el => el.addEventListener('click', () => { state.showSoon = !state.showSoon; render(root); }));
     root.querySelectorAll('[data-c10-follow]').forEach(el => el.addEventListener('click', () => {
       const id = el.dataset.c10Follow, cur = ls('gradovia-c10-followed', []) || [];
       lsSet('gradovia-c10-followed', cur.includes(id) ? cur.filter(x => x !== id) : [...cur, id]);
