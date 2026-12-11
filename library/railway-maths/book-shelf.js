@@ -344,7 +344,7 @@ const GradoviaClass10 = (() => {
   const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 
   function contentFor(catalog, subj, catId) {
-    const mine = catalog.filter(b => b.school && (b.subjects || [b.subject]).some(s => subj.slugs.includes(s)));
+    const mine = catalog.filter(b => b.school && b.classes?.includes(10) && (b.subjects || [b.subject]).some(s => subj.slugs.includes(s)));
     if (catId === 'guide') { const b = mine.find(x => x.kind === 'book'); return b ? { state: 'ready', file: b.file, title: b.title, chapters: b.chapters, questions: b.questions } : null; }
     if (catId === 'obj') { const b = mine.find(x => x.kind === 'practice'); return b ? { state: 'ready', file: b.file, title: b.title, chapters: b.chapters, questions: b.questions } : null; }
     if (catId === 'qb' && subj.id === 'science') {
@@ -443,7 +443,8 @@ const GradoviaClass10 = (() => {
     }));
   }
   return {
-    panel(catalog, ctx, initialSlug) {
+    panel(catalog, ctx, initialSlug, qual) {
+      if (qual !== 'class-10') return '';
       CTX = ctx;
       const subj = SUBJECTS.find(s => s.slugs.includes(initialSlug)) || SUBJECTS[0];
       const id = 'c10' + Math.random().toString(36).slice(2, 9);

@@ -205,6 +205,30 @@ const check = (name, v) => (v ? ok : bad).push(name);
     check('general awareness / general science: one book each', await ps2.evaluate(() => ['general-awareness', 'general-science'].every(s => BOOKS.filter(b => !b.course && b.subject && b.subject.slug === s).length <= 1)));
     check('my course: no chapter in two semesters', await ps2.evaluate(() => { const seen = {}; return BOOKS.filter(b => b.course && b.kind === 'atoms').every(b => b.chapters.every(c => { const k = c.n; if (seen[k] && seen[k] !== b.stage) return false; seen[k] = b.stage; return true; })); }));
     await c2.close(); }
+  // Both school courses use the same RPC level but only Class 10 has Bihar Board books.
+  for (const [entry, grade] of [['index.html', 9], ['index.html', 10], ['next.html', 9], ['next.html', 10]]) {
+    const school = await b.newPage({ viewport: { width: 393, height: 844 } });
+    await school.goto(URL + entry);
+    const next = () => school.click('#suNext');
+    await next(); await next(); await school.click('[data-cat=school]'); await next();
+    await school.click(`[data-qual=class-${grade}]`); await next();
+    if (grade === 10) await next();
+    await next(); await next();
+    await school.click('.nav-item[data-view=library]');
+    await school.waitForSelector('#appGrid [data-book]');
+    if (grade === 9) {
+      await school.locator('#appGrid [data-book]').first().click();
+      check(`${entry}: Class 9 subjects show a coming-soon state`, /जल्द आ रहा है/.test(await school.innerText('#chapterList')));
+      check(`${entry}: Class 9 library excludes Class 10`, !/कक्षा 10|class 10/i.test(await school.innerText('#library-view')) &&
+        await school.evaluate(() => BOOKS.every(book => RailwayMaths.books(book, DB.setup).every(item => !item.classes?.includes(10)))));
+    } else {
+      const subject = school.locator('#appGrid [data-book]').filter({ hasText: 'गणित' }).first();
+      await subject.click();
+      await school.locator('[data-c10-open=maths-champion-guide]').click();
+      check(`${entry}: Class 10 opens its Bihar Board book`, await school.waitForSelector('iframe[src*="bseb10-l1-maths"]', { state: 'attached' }).then(Boolean));
+    }
+    await school.close();
+  }
   await b.close(); srv.close();
   console.log('PASS', ok.length, ok.join(' | '));
   if (bad.length) { console.log('FAIL', bad.length, bad.join(' | ')); if (errs.length) console.log('errors:', errs); process.exit(1); }
