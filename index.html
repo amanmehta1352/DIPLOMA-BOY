@@ -425,6 +425,33 @@ button.gb-act{cursor:pointer}
 .gb-chips{display:flex;gap:7px;flex-wrap:wrap;align-items:center;padding:0 22px 12px}
 .gb-chips small{color:var(--muted);font-size:11.5px}
 .gb-openwhole{display:block;width:calc(100% - 44px);margin:0 22px 12px;cursor:pointer;font:inherit;font-weight:800;font-size:14px;padding:13px;border-radius:12px;border:0;background:var(--accent);color:#111}
+
+/* GRADOVIA CLASS 10 SERIES COVERS: 4 series x 5 categories, approved prototype design */
+.c10-head{padding:2px 22px 10px}.c10-head b{display:block;font-size:16px}.c10-head small{display:block;color:var(--muted);font-size:12px;margin-top:2px}.c10-mine{font-weight:800;color:#e8c766!important}
+.c10-chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}.c10-chips::-webkit-scrollbar{display:none}.c10-chips .lib-chip{white-space:nowrap;flex:none}
+.c10-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:4px 22px 14px}
+@media(min-width:700px){.c10-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.c10-card{min-width:0}.c10-open{display:block;width:100%;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}
+.c10-cover{position:relative;display:flex;flex-direction:column;height:238px;border-radius:7px 16px 16px 7px;overflow:hidden;color:#fff;padding:13px 12px 11px 18px;box-shadow:5px 7px 16px rgba(0,0,0,.3);isolation:isolate}
+.c10-cover:before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:linear-gradient(90deg,rgba(0,0,0,.38),rgba(255,255,255,.28),rgba(0,0,0,.18));z-index:3}
+.c10-cover:after{content:"";position:absolute;inset:-40% -70%;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.32) 50%,transparent 58%);transform:rotate(8deg);z-index:2;pointer-events:none}
+.c10-shine{position:absolute;border-radius:50%;opacity:.55;z-index:0}.c10-shine.s1{width:150px;height:150px;right:-55px;top:-45px;background:rgba(255,255,255,.22)}.c10-shine.s2{width:110px;height:110px;left:-45px;bottom:-35px;background:rgba(255,215,94,.28)}
+.c10-qbstrip{position:absolute;z-index:1;left:0;right:0;bottom:52px;height:34px;background:linear-gradient(90deg,#8f001d,#ff1744,#ff8500);opacity:.92}
+.c10-covtop{position:relative;z-index:4;display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
+.c10-logo{font-size:9px;font-weight:900;letter-spacing:1.2px;line-height:1.35}.c10-class{background:#ffd75e;color:#231600;border-radius:999px;padding:4px 7px;font-size:9px;font-weight:900;white-space:nowrap}
+.c10-series{position:relative;z-index:4;margin-top:16px;font-size:11px;font-weight:900;letter-spacing:1.4px;color:#ffe89a}
+.c10-subject{position:relative;z-index:4;font-size:27px;line-height:.98;font-weight:950;margin-top:3px;text-shadow:0 2px 8px rgba(0,0,0,.3);overflow-wrap:break-word}
+.c10-category{position:relative;z-index:4;font-size:17px;line-height:1.08;font-weight:950;margin-top:6px}
+.c10-tag{position:relative;z-index:4;align-self:flex-start;margin-top:9px;background:rgba(255,255,255,.94);color:#10233f;border-radius:7px;padding:5px 7px;font-size:9px;font-weight:900}
+.c10-motif{position:absolute;z-index:1;right:8px;bottom:34px;font-size:54px;font-weight:950;opacity:.24;line-height:1}
+.c10-omr{position:absolute;z-index:1;right:13px;bottom:42px;display:grid;grid-template-columns:repeat(4,15px);gap:5px}.c10-omr i{width:15px;height:15px;border:2px solid rgba(255,255,255,.75);border-radius:50%}.c10-omr i.on{background:#ffd75e;border-color:#ffd75e}
+.c10-paper{position:absolute;z-index:1;right:13px;bottom:38px;width:62px;height:76px;background:rgba(255,255,255,.92);border-radius:5px;transform:rotate(6deg);padding:10px 8px}.c10-paper i{display:block;height:4px;background:#9db4cc;border-radius:4px;margin:6px 0}
+.c10-covfoot{position:absolute;z-index:4;left:18px;right:11px;bottom:10px;display:flex;justify-content:space-between;align-items:center;font-size:9px;font-weight:900}
+.c10-year{background:#fff;color:#111;border-radius:5px;padding:3px 6px}
+.c10-name{display:block;font-size:13px;font-weight:900;line-height:1.25;margin-top:8px}
+.c10-status{display:block;font-size:11.5px;font-weight:700;color:var(--muted);margin-top:2px}.c10-status.soon{color:#e8c766}
+.c10-follow{margin-top:7px;width:100%;border:0;border-radius:9px;padding:8px;background:#f2b705;color:#201600;font:inherit;font-weight:900;cursor:pointer}.c10-follow.done{background:#16834a;color:#fff}
+.c10-detail{margin:0 22px 16px;border:1px solid var(--line2);border-radius:14px;padding:14px;background:rgba(255,255,255,.04)}.c10-detail b{display:block;font-size:15px}.c10-detail small{display:block;color:var(--muted);margin-top:2px}.c10-detail p{font-size:13px;line-height:1.55}.c10-detail .gb-chrow{width:100%;margin:7px 0 0}
 .ed-about{margin:0 22px 12px;font-size:12.5px;color:var(--text2);line-height:1.5}
 .ed-badge{position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);font-size:9px;font-weight:900;padding:1px 6px;border-radius:8px;background:rgba(10,10,18,.92);border:1px solid var(--line2);white-space:nowrap}
 .ed-styles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
@@ -1050,9 +1077,7 @@ function railwayMathsPanel(book){
   if(!books.length) return '';
   const sci=book?.subject?.slug==='general-science', school=books.some(b=>b.school);
   // every group is shown as subject-wise books with covers (book-shelf.js), never as loose chapter cards
-  if(school) return GradoviaBooks.panel([
-    {head:`📖 ${L('किताबें · बिहार बोर्ड कक्षा 10','Books · Bihar Board Class 10')}`,entries:books.filter(b=>b.kind!=='pyq')},
-    {head:`📝 ${L('बोर्ड के पिछले वर्षों के प्रश्न (PYQ)','Board previous-year questions (PYQ)')}`,entries:books.filter(b=>b.kind==='pyq')}],gbCtx());
+  if(school) return GradoviaClass10.panel(RailwayMaths.catalog(),gbCtx(),book?.subject?.slug);
   return GradoviaBooks.panel([
     {head:`📖 ${sci?L('रेलवे विज्ञान · विषयवार किताबें','Railway Science · Subject-wise books'):L('गणित · पिछले वर्षों के प्रश्न','Mathematics · Previous-Year Questions')}`,entries:books.filter(b=>b.own)},
     {head:`🔁 ${L('अभ्यास · इसी स्तर की दूसरी परीक्षाओं के प्रश्न','Practice · Questions from other exams at this level')}`,entries:books.filter(b=>!b.own)}],gbCtx());
@@ -1178,7 +1203,7 @@ function renderLibrary(){
         <div id="sylBox"></div>`; } }
   const selBk=books.find(x=>x.id===LIB.sel);
   list.innerHTML=(q?'':railwayMathsPanel(selBk))+html+(q?'':scienceDiscoverPanel(selBk));
-  GradoviaBooks.mount(list);
+  GradoviaBooks.mount(list); GradoviaClass10.mount(list);
   { const bk=!q&&books.find(x=>x.id===LIB.sel); if(bk){ renderOutline(bk); wireEditions(bk); } }
   loadEditions(); loadPageBooks();
   list.querySelectorAll('[data-railway-file]').forEach(el=>el.addEventListener('click',ev=>{ if(ev.ctrlKey||ev.metaKey||ev.shiftKey) return; ev.preventDefault(); Sound.tap(); openRailwayBook(LIB.sel,el.dataset.railwayFile,el.dataset.railwayTitle); }));
