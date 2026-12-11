@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH14",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "River depth",
+          "hi": "नदी की गहराई"
+        },
+        {
+          "en": "Temperature",
+          "hi": "तापमान"
+        },
+        {
+          "en": "Plant species",
+          "hi": "पौधों की प्रजाति"
+        },
+        {
+          "en": "Elevation",
+          "hi": "ऊँचाई"
+        }
+      ],
+      "q": {
+        "en": "What do two points on the same contour line have in common?",
+        "hi": "एक समोच्च रेखा के दो बिंदुओं में क्या समान है?"
+      },
+      "solution": {
+        "en": "A contour joins places at the same elevation.",
+        "hi": "रेखा समान ऊँचाई के स्थानों को जोड़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.contour-line",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "25 metres",
+          "hi": "25 मीटर"
+        },
+        {
+          "en": "50 metres",
+          "hi": "50 मीटर"
+        },
+        {
+          "en": "325 metres",
+          "hi": "325 मीटर"
+        },
+        {
+          "en": "75 metres",
+          "hi": "75 मीटर"
+        }
+      ],
+      "q": {
+        "en": "What is the interval between the 300, 325 and 350 metre contours?",
+        "hi": "300, 325 और 350 मीटर की रेखाओं का अंतराल क्या है?"
+      },
+      "solution": {
+        "en": "Both 325 minus 300 and 350 minus 325 equal 25.",
+        "hi": "325 − 300 और 350 − 325 दोनों 25 हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.contour-interval",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "A gentle slope",
+          "hi": "मंद ढाल"
+        },
+        {
+          "en": "A steep slope",
+          "hi": "तीव्र ढाल"
+        },
+        {
+          "en": "More rainfall",
+          "hi": "अधिक वर्षा"
+        },
+        {
+          "en": "A broad flat plain at the same elevation",
+          "hi": "समान ऊँचाई का चौड़ा मैदान"
+        }
+      ],
+      "q": {
+        "en": "On a map with a uniform contour interval, what do closer contours indicate?",
+        "hi": "समान अंतराल पर अधिक पास बनी समोच्च रेखाएँ क्या दिखाती हैं?"
+      },
+      "solution": {
+        "en": "Elevation changes more over a short horizontal distance.",
+        "hi": "छोटी क्षैतिज दूरी में अधिक ऊँचाई परिवर्तन होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.steep-slope",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "A hill",
+          "hi": "पहाड़ी"
+        },
+        {
+          "en": "A level sea surface",
+          "hi": "समतल समुद्र"
+        },
+        {
+          "en": "A river valley",
+          "hi": "नदी की घाटी"
+        },
+        {
+          "en": "A depression",
+          "hi": "निम्न गर्त"
+        }
+      ],
+      "q": {
+        "en": "Closed contour values are 80, 100 and 120 from outside to inside. What feature is likely?",
+        "hi": "बंद रेखाओं के अंक बाहर से भीतर 80, 100, 120 हैं। कौन-सी आकृति संभव है?"
+      },
+      "solution": {
+        "en": "Elevation increasing toward the centre indicates a raised landform.",
+        "hi": "केंद्र की ओर बढ़ती ऊँचाई उठी हुई आकृति दिखाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.hill-contours",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Always north",
+          "hi": "सदा उत्तर दिशा में"
+        },
+        {
+          "en": "Toward higher ground or the source",
+          "hi": "ऊँचे भाग या उद्गम की ओर"
+        },
+        {
+          "en": "Down toward the sea",
+          "hi": "नीचे की ओर समुद्र की दिशा में"
+        },
+        {
+          "en": "Always west",
+          "hi": "सदा पश्चिम दिशा में"
+        }
+      ],
+      "q": {
+        "en": "Which way does the pointed end of a contour V usually face in a valley?",
+        "hi": "घाटी में समोच्च का V सामान्यतः किस ओर खुलने के विपरीत नुकीला होता है?"
+      },
+      "solution": {
+        "en": "Where contours cross a stream valley, the V points upstream.",
+        "hi": "नदी से गुजरते हुए V का सिरा ऊपर की ओर इशारा करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.valley-v",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Layer colouring",
+          "hi": "परत रंग"
+        },
+        {
+          "en": "Spot height",
+          "hi": "स्पॉट ऊँचाई"
+        },
+        {
+          "en": "Hachures",
+          "hi": "हैश्यूर"
+        },
+        {
+          "en": "Linear scale",
+          "hi": "रेखीय मापक"
+        }
+      ],
+      "q": {
+        "en": "Which method draws short lines in the direction of the slope?",
+        "hi": "किस विधि में ढाल की दिशा में छोटी रेखाएँ बनती हैं?"
+      },
+      "solution": {
+        "en": "The pattern of the lines gives a visual indication of slope.",
+        "hi": "रेखाओं की बनावट से ढाल का संकेत दिया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.hachures",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Drainage",
+          "hi": "जल निकासी"
+        },
+        {
+          "en": "Population census",
+          "hi": "जनगणना"
+        },
+        {
+          "en": "Relief representation",
+          "hi": "उच्चावच निरूपण"
+        },
+        {
+          "en": "Soil classification",
+          "hi": "मृदा वर्गीकरण"
+        }
+      ],
+      "q": {
+        "en": "What is the process of showing three-dimensional features such as hills and valleys on a flat map?",
+        "hi": "समतल मानचित्र पर पहाड़ी और घाटी जैसी त्रिआयामी आकृतियाँ दिखाने की प्रक्रिया क्या कहलाती है?"
+      },
+      "solution": {
+        "en": "Relief representation shows the height and slope of landforms on a flat surface.",
+        "hi": "उच्चावच निरूपण में समतल सतह पर भू-आकृतियों की ऊँचाई और ढाल दिखाई जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.relief",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Hill shading",
+          "hi": "पर्वतीय छायांकन"
+        },
+        {
+          "en": "Spot height",
+          "hi": "स्पॉट ऊँचाई"
+        },
+        {
+          "en": "Layer colouring",
+          "hi": "परत रंग"
+        },
+        {
+          "en": "Hachures",
+          "hi": "हैश्यूर"
+        }
+      ],
+      "q": {
+        "en": "Which map symbol gives the measured elevation of a single location most directly?",
+        "hi": "किस चिह्न से किसी एक स्थान की मापी हुई ऊँचाई सबसे सीधे पढ़ेंगे?"
+      },
+      "solution": {
+        "en": "A spot height gives the elevation of one point.",
+        "hi": "स्पॉट ऊँचाई एक बिंदु की ऊँचाई का अंक देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.spot-height",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Layer colour and hill shading",
+          "hi": "परत रंग और पर्वतीय छायांकन"
+        },
+        {
+          "en": "Spot height and contour line",
+          "hi": "स्पॉट ऊँचाई और समोच्च रेखा"
+        },
+        {
+          "en": "Contour interval and hachures",
+          "hi": "समोच्च अंतराल और हैश्यूर"
+        },
+        {
+          "en": "Contour line and spot height",
+          "hi": "समोच्च रेखा और स्पॉट ऊँचाई"
+        }
+      ],
+      "q": {
+        "en": "A number gives the elevation of a bend in a road, and a nearby line joins points at a common elevation. What are they, in order?",
+        "hi": "मानचित्र पर एक अंक सड़क के मोड़ की ऊँचाई बताता है और पास की रेखा समान ऊँचाई के बिंदु जोड़ती है। दोनों क्रम से क्या हैं?"
+      },
+      "solution": {
+        "en": "A spot height measures one point. A contour joins multiple points at the same elevation.",
+        "hi": "स्पॉट ऊँचाई किसी बिंदु की माप है। समोच्च रेखा समान ऊँचाई वाले कई बिंदु जोड़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.spot-versus-contour",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Layer colouring",
+          "hi": "परत रंग विधि"
+        },
+        {
+          "en": "Hachures",
+          "hi": "हैश्यूर"
+        },
+        {
+          "en": "Spot heights",
+          "hi": "स्पॉट ऊँचाई"
+        },
+        {
+          "en": "Hill shading",
+          "hi": "पर्वतीय छायांकन"
+        }
+      ],
+      "q": {
+        "en": "Different elevation bands are shown in different colours on a map. Which method is used?",
+        "hi": "मानचित्र में अलग-अलग ऊँचाई वर्गों को अलग रंग दिए गए हैं। कौन-सी विधि उपयोग हुई है?"
+      },
+      "solution": {
+        "en": "Each layer colour represents an elevation band.",
+        "hi": "परत रंगों में हर रंग ऊँचाई के एक वर्ग को दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.layer-colouring",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "From the north arrow",
+          "hi": "उत्तर दिशा दिखाने वाले तीर से"
+        },
+        {
+          "en": "From the title alone",
+          "hi": "मानचित्र के शीर्षक से ही"
+        },
+        {
+          "en": "From a street name",
+          "hi": "सड़क के नाम से"
+        },
+        {
+          "en": "From the legend",
+          "hi": "दिग्दर्शिका से"
+        }
+      ],
+      "q": {
+        "en": "Where can you find the elevation range represented by a colour on a layer-coloured map?",
+        "hi": "परत रंग वाले मानचित्र में किसी रंग की ऊँचाई सीमा कहाँ से जानेंगे?"
+      },
+      "solution": {
+        "en": "The legend explains which elevation ranges the colours represent.",
+        "hi": "दिग्दर्शिका रंगों और ऊँचाई सीमाओं का संबंध बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.map-legend",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Green shows exactly the same elevation on every map.",
+          "hi": "हरा हर मानचित्र में ठीक वही ऊँचाई दिखाता है।"
+        },
+        {
+          "en": "Green directly gives the contour interval.",
+          "hi": "हरे से सीधा समोच्च अंतराल पता चलता है।"
+        },
+        {
+          "en": "Green may mean something different on each map.",
+          "hi": "दोनों में हरे का अर्थ अलग हो सकता है।"
+        },
+        {
+          "en": "A legend cannot assign different meanings to a colour.",
+          "hi": "दिग्दर्शिका से रंग का अर्थ नहीं बदल सकता।"
+        }
+      ],
+      "q": {
+        "en": "Two maps both use green but have different legends. What is the sound assumption?",
+        "hi": "दो मानचित्रों में हरा रंग है, पर दोनों की दिग्दर्शिका अलग है। क्या मानना उचित है?"
+      },
+      "solution": {
+        "en": "The meaning of an elevation colour comes from the legend of that map.",
+        "hi": "ऊँचाई के लिए रंग का अर्थ उस मानचित्र की दिग्दर्शिका से मिलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.different-legends",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Names of rivers",
+          "hi": "नदियों के नाम"
+        },
+        {
+          "en": "The measured height of just one spot",
+          "hi": "केवल एक स्थान की मापी हुई ऊँचाई"
+        },
+        {
+          "en": "Settlement populations",
+          "hi": "बस्तियों की आबादी"
+        },
+        {
+          "en": "Imagined illumination and shadow",
+          "hi": "काल्पनिक प्रकाश और छाया"
+        }
+      ],
+      "q": {
+        "en": "What gives the impression of shape in hill shading?",
+        "hi": "पर्वतीय छायांकन में भू-आकृति का आभास किससे बनाया जाता है?"
+      },
+      "solution": {
+        "en": "The visual contrast between light and shadow conveys the shape of the terrain.",
+        "hi": "प्रकाश और छाया का दृश्य अंतर धरातल की आकृति दिखाने में मदद करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.shading",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mean sea depth",
+          "hi": "समुद्र की औसत गहराई"
+        },
+        {
+          "en": "An open, flat plateau top",
+          "hi": "खुला समतल पठार शीर्ष"
+        },
+        {
+          "en": "A steep slope",
+          "hi": "तीव्र ढाल"
+        },
+        {
+          "en": "An elevation colour band",
+          "hi": "ऊँचाई का रंग वर्ग"
+        }
+      ],
+      "q": {
+        "en": "Some lines on a hachure map are dense and thick. What does that usually indicate?",
+        "hi": "हैश्यूर मानचित्र पर कुछ रेखाएँ घनी और मोटी हैं। यह आम तौर पर क्या दर्शाता है?"
+      },
+      "solution": {
+        "en": "Dense or thick hachures indicate steep slopes.",
+        "hi": "हैश्यूर में तीखी ढाल को घनी या मोटी रेखाओं से दिखाया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.hachure-density",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "The soil types at both sites",
+          "hi": "दोनों स्थानों के मिट्टी के प्रकार"
+        },
+        {
+          "en": "The difference in population",
+          "hi": "लोगों की संख्या में अंतर"
+        },
+        {
+          "en": "The elevation difference between the sites",
+          "hi": "दोनों स्थलों की ऊँचाई का अंतर"
+        },
+        {
+          "en": "The rainfall that day",
+          "hi": "उस दिन की वर्षा"
+        }
+      ],
+      "q": {
+        "en": "Two sites lie on different labelled contours. What can the labels tell you more directly than hill shading can?",
+        "hi": "दो स्थान अलग-अलग चिन्हित समोच्च रेखाओं पर हैं। पर्वतीय छायांकन की तुलना में अंकित समोच्च से कौन-सी जानकारी अधिक सीधे मिलती है?"
+      },
+      "solution": {
+        "en": "Subtracting the labelled contour elevations gives the difference.",
+        "hi": "समोच्च पर लिखे ऊँचाई मानों को घटाकर अंतर निकाल सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.quantitative-comparison",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only from east to west",
+          "hi": "केवल पूर्व-पश्चिम दिशा में"
+        },
+        {
+          "en": "Only from north to south",
+          "hi": "केवल उत्तर-दक्षिण दिशा में"
+        },
+        {
+          "en": "Horizontal",
+          "hi": "क्षैतिज"
+        },
+        {
+          "en": "Vertical",
+          "hi": "ऊर्ध्वाधर"
+        }
+      ],
+      "q": {
+        "en": "In which dimension does a contour interval measure a difference?",
+        "hi": "समोच्च अंतराल किस दिशा में ऊँचाई का फर्क बताता है?"
+      },
+      "solution": {
+        "en": "The contour interval is the difference between the elevations assigned to the lines.",
+        "hi": "समोच्च अंतराल रेखाओं पर दर्ज ऊँचाइयों का फर्क है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.interval-versus-spacing",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "440 metres",
+          "hi": "440 मीटर"
+        },
+        {
+          "en": "260 metres",
+          "hi": "260 मीटर"
+        },
+        {
+          "en": "230 metres",
+          "hi": "230 मीटर"
+        },
+        {
+          "en": "240 metres",
+          "hi": "240 मीटर"
+        }
+      ],
+      "q": {
+        "en": "Successive contours are 180, 200 and 220 metres. What is the next higher contour value?",
+        "hi": "क्रमागत समोच्च रेखाएँ 180, 200 और 220 मीटर हैं। ऊपर की अगली रेखा का मान क्या होगा?"
+      },
+      "solution": {
+        "en": "The elevation rises by 20 metres each time, so add 20 to 220.",
+        "hi": "हर रेखा पर ऊँचाई 20 मीटर बढ़ रही है, इसलिए 220 में 20 जोड़ते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.next-contour",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Two",
+          "hi": "दो"
+        },
+        {
+          "en": "Four",
+          "hi": "चार"
+        },
+        {
+          "en": "Six",
+          "hi": "छह"
+        },
+        {
+          "en": "Three",
+          "hi": "तीन"
+        }
+      ],
+      "q": {
+        "en": "On a map with a 20-metre contour interval, how many intervals separate the 160 and 220 metre contours?",
+        "hi": "20 मीटर के समोच्च अंतराल वाले मानचित्र में 160 और 220 मीटर की रेखाओं के बीच कितने अंतराल हैं?"
+      },
+      "solution": {
+        "en": "The 60-metre difference divided by 20 gives three intervals.",
+        "hi": "220 और 160 मीटर का फर्क 60 मीटर है। इसे 20 से भाग देने पर तीन अंतराल मिलते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.accumulated-elevation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "They necessarily have the same gradient.",
+          "hi": "दोनों की ढाल अनिवार्य रूप से एक है।"
+        },
+        {
+          "en": "The gradient depends only on the map colour.",
+          "hi": "ढाल केवल नक्शे के रंग से तय होगी।"
+        },
+        {
+          "en": "The path that gains it over a greater horizontal distance",
+          "hi": "अधिक क्षैतिज दूरी में वह ऊँचाई पाने वाली"
+        },
+        {
+          "en": "The path that gains it over a shorter horizontal distance",
+          "hi": "कम क्षैतिज दूरी में वह ऊँचाई पाने वाली"
+        }
+      ],
+      "q": {
+        "en": "Two paths on the same map gain the same elevation. Which has the gentler average gradient?",
+        "hi": "एक ही मानचित्र पर दो पगडंडियाँ समान ऊँचाई बढ़ाती हैं। कौन-सी पगडंडी की औसत ढाल कम होगी?"
+      },
+      "solution": {
+        "en": "The same climb spread over more horizontal distance has a gentler average gradient.",
+        "hi": "समान चढ़ाई अधिक क्षैतिज दूरी पर फैले तो औसत ढाल कम होगी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.gentle-slope",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "The east slope is steeper than the west slope.",
+          "hi": "पूर्वी ढाल पश्चिमी ढाल से तीव्र है।"
+        },
+        {
+          "en": "Both slopes are always identical.",
+          "hi": "दोनों ढाल हमेशा बराबर हैं।"
+        },
+        {
+          "en": "The east slope is gentler than the west slope.",
+          "hi": "पूर्वी ढाल पश्चिमी ढाल से मंद है।"
+        },
+        {
+          "en": "Knowing directions makes slope comparison impossible.",
+          "hi": "दिशा जानने से ढाल की तुलना असंभव है।"
+        }
+      ],
+      "q": {
+        "en": "Contours are close on a hill’s west side and spaced farther apart on its east side. With a uniform interval, which conclusion is correct?",
+        "hi": "किसी पहाड़ी पर पश्चिम की ओर समोच्च पास और पूर्व की ओर दूर हैं। समान अंतराल होने पर कौन-सा निष्कर्ष सही है?"
+      },
+      "solution": {
+        "en": "More widely spaced contours show a gentler slope.",
+        "hi": "दूर-दूर की रेखाएँ कम तीव्र ढाल दिखाती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.mixed-slopes",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Their scales and contour intervals",
+          "hi": "दोनों के मापक और समोच्च अंतराल"
+        },
+        {
+          "en": "Only the year of publication",
+          "hi": "दोनों मानचित्रों की छपाई का वर्ष ही"
+        },
+        {
+          "en": "Only the colour of the paper",
+          "hi": "कागज का रंग ही"
+        },
+        {
+          "en": "The length of their titles",
+          "hi": "दोनों मानचित्रों के नामों की लंबाई"
+        }
+      ],
+      "q": {
+        "en": "Contours on two maps have the same spacing on paper. What should you check before comparing the slopes?",
+        "hi": "दो अलग मानचित्रों की समोच्च रेखाएँ कागज पर बराबर दूरी पर हैं। ढाल की तुलना से पहले किसकी जाँच जरूरी है?"
+      },
+      "solution": {
+        "en": "Equal paper spacing need not represent the same ground distance. The contour intervals can differ too.",
+        "hi": "कागज की बराबर दूरी वास्तविक धरातल पर बराबर दूरी जरूरी नहीं बताती। समोच्च अंतराल भी अलग हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.map-comparison",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Waterfall",
+          "hi": "जलप्रपात"
+        },
+        {
+          "en": "Plateau",
+          "hi": "पठार"
+        },
+        {
+          "en": "Valley",
+          "hi": "घाटी"
+        },
+        {
+          "en": "Sea floor",
+          "hi": "समुद्र तल"
+        }
+      ],
+      "q": {
+        "en": "Which landform has a relatively flat top that stands above the surrounding terrain?",
+        "hi": "किस भू-आकृति का शीर्ष आसपास के क्षेत्र से ऊँचा और अपेक्षाकृत समतल होता है?"
+      },
+      "solution": {
+        "en": "A plateau has an elevated, relatively flat top.",
+        "hi": "पठार की पहचान उसके ऊँचे, अपेक्षाकृत समतल शीर्ष से होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.plateau",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "They will have identical spacing in every case.",
+          "hi": "वे हर स्थिति में एक ही दूरी पर होंगी।"
+        },
+        {
+          "en": "They will indicate only the river direction.",
+          "hi": "वे केवल नदी की दिशा बताएँगी।"
+        },
+        {
+          "en": "They will always be farther apart.",
+          "hi": "वे हमेशा ज्यादा दूर होंगी।"
+        },
+        {
+          "en": "They will be closer together.",
+          "hi": "वे ज्यादा पास होंगी।"
+        }
+      ],
+      "q": {
+        "en": "How will contours on a plateau’s steep edge generally compare with those on its flat top?",
+        "hi": "किसी पठार की तेज ढाल वाली सीमा पर समोच्च रेखाएँ उसके समतल शीर्ष की अपेक्षा कैसी होंगी?"
+      },
+      "solution": {
+        "en": "At the same interval, a steep edge changes elevation over a shorter horizontal distance.",
+        "hi": "समान अंतराल पर तेज ढाल में ऊँचाई कम क्षैतिज दूरी में बदलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.plateau-edges",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only the river’s name changes.",
+          "hi": "केवल नदी का नाम बदल जाए।"
+        },
+        {
+          "en": "Both banks are the same elevation.",
+          "hi": "नदी के दोनों किनारों की ऊँचाई बराबर हो।"
+        },
+        {
+          "en": "Elevation barely changes over a long distance.",
+          "hi": "लंबी दूरी तक ऊँचाई लगभग न बदले।"
+        },
+        {
+          "en": "Elevation drops sharply over a short distance.",
+          "hi": "कम दूरी पर ऊँचाई तेजी से घटे।"
+        }
+      ],
+      "q": {
+        "en": "What change along a river’s course suggests a possible waterfall?",
+        "hi": "नदी मार्ग पर किस बदलाव से जलप्रपात की संभावना का संकेत मिलता है?"
+      },
+      "solution": {
+        "en": "A steep elevation drop can indicate a possible waterfall along a river.",
+        "hi": "तेजी से गिरती ऊँचाई नदी मार्ग में जलप्रपात की संभावना दिखा सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.waterfall",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "South",
+          "hi": "दक्षिण की ओर"
+        },
+        {
+          "en": "North",
+          "hi": "उत्तर की ओर"
+        },
+        {
+          "en": "West",
+          "hi": "पश्चिम की ओर"
+        },
+        {
+          "en": "East",
+          "hi": "पूर्व की ओर"
+        }
+      ],
+      "q": {
+        "en": "The pointed side of a valley’s contour V faces east. Which way would the stream generally flow?",
+        "hi": "घाटी में समोच्च V का नुकीला सिरा पूर्व की तरफ है। धारा सामान्यतः किस तरफ बहेगी?"
+      },
+      "solution": {
+        "en": "The V points upstream. The stream flows downhill in the opposite direction.",
+        "hi": "V का सिरा ऊपर की ओर है। धारा उसके विपरीत नीचे की ओर बहती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.stream-flow",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "100 metres",
+          "hi": "100 मीटर"
+        },
+        {
+          "en": "60 metres",
+          "hi": "60 मीटर"
+        },
+        {
+          "en": "260 metres",
+          "hi": "260 मीटर"
+        },
+        {
+          "en": "160 metres",
+          "hi": "160 मीटर"
+        }
+      ],
+      "q": {
+        "en": "A hill’s outer contour is at 100 metres and a contour inside it is at 160 metres. How much elevation is gained between them?",
+        "hi": "पहाड़ी के बाहरी समोच्च का मान 100 मीटर और अंदर के एक समोच्च का मान 160 मीटर है। पहले से दूसरे तक ऊँचाई कितनी बढ़ी?"
+      },
+      "solution": {
+        "en": "The gain is 160 minus 100, or 60 metres.",
+        "hi": "ऊँचाई लाभ 160 में से 100 घटाने पर 60 मीटर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.hill-ascent",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "214 metres",
+          "hi": "214 मीटर"
+        },
+        {
+          "en": "414 metres",
+          "hi": "414 मीटर"
+        },
+        {
+          "en": "14 metres",
+          "hi": "14 मीटर"
+        },
+        {
+          "en": "200 metres",
+          "hi": "200 मीटर"
+        }
+      ],
+      "q": {
+        "en": "A contour is labelled 200 metres. A separate spot marker nearby is labelled 214 metres. Which number gives the elevation of that marked point?",
+        "hi": "एक समोच्च रेखा पर 200 मीटर लिखा है। उसके पास एक अलग चिह्न पर 214 मीटर लिखा है। कौन-सा अंक उस चिह्नित बिंदु की ऊँचाई है?"
+      },
+      "solution": {
+        "en": "The 214-metre label is the spot height at that location.",
+        "hi": "बिंदु पर लिखा 214 मीटर उसका स्पॉट ऊँचाई मान है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.combined-reading",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Recognizing different elevation bands at a glance",
+          "hi": "एक नज़र में अलग-अलग ऊँचाई पट्टियाँ पहचानना"
+        },
+        {
+          "en": "Reading the exact elevation of one isolated point",
+          "hi": "एक अकेले बिंदु की ठीक-ठीक ऊँचाई पढ़ना"
+        },
+        {
+          "en": "Drawing short lines in the direction of a slope",
+          "hi": "ढलान की दिशा में छोटी रेखाएँ बनाना"
+        },
+        {
+          "en": "Determining stream direction from colour alone",
+          "hi": "घाटी में धारा के बहाव की दिशा केवल रंग से तय करना"
+        }
+      ],
+      "q": {
+        "en": "Which task is layer colouring best suited to?",
+        "hi": "किस काम के लिए परत रंग सबसे सीधे उपयोगी है?"
+      },
+      "solution": {
+        "en": "A layer colour represents an elevation band.",
+        "hi": "एक रंग एक ऊँचाई वर्ग बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.paired-methods",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Contour elevations and interval",
+          "hi": "रेखाओं के ऊँचाई मान और समोच्च अंतराल"
+        },
+        {
+          "en": "The ink colour alone",
+          "hi": "केवल रेखाओं की स्याही का रंग"
+        },
+        {
+          "en": "The mapmaker’s name alone",
+          "hi": "केवल मानचित्र बनाने वाले का नाम"
+        },
+        {
+          "en": "The thickness of the paper alone",
+          "hi": "केवल मानचित्र के कागज की मोटाई"
+        }
+      ],
+      "q": {
+        "en": "After inferring a landform from contour shapes, what information should you check?",
+        "hi": "रेखाओं का आकार देखकर किसी भू-आकृति का अनुमान लगाने के बाद किस जानकारी से जाँच करनी चाहिए?"
+      },
+      "solution": {
+        "en": "The elevations and interval let you check the inference drawn from the shapes.",
+        "hi": "ऊँचाई मान और अंतराल रेखाओं के आकार से लगाए गए अनुमान को जाँचने में मदद करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.terrain-verification",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH14-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "It rose by 40 metres.",
+          "hi": "40 मीटर बढ़ी।"
+        },
+        {
+          "en": "It fell by 40 metres.",
+          "hi": "40 मीटर घटी।"
+        },
+        {
+          "en": "It fell by 20 metres.",
+          "hi": "20 मीटर घटी।"
+        },
+        {
+          "en": "It rose by 480 metres.",
+          "hi": "480 मीटर बढ़ी।"
+        }
+      ],
+      "q": {
+        "en": "A route crosses contours marked 260 metres and then 220 metres. How did elevation change?",
+        "hi": "दो समोच्च रेखाओं पर चलते हुए पहले 260 मीटर और फिर 220 मीटर का मान मिलता है। ऊँचाई में क्या बदलाव हुआ?"
+      },
+      "solution": {
+        "en": "The later elevation is 40 metres lower.",
+        "hi": "बाद का मान पहले से 40 मीटर कम है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH14.rise-or-fall",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Map Study",
+    "hi": "मानचित्र अध्ययन"
+  },
+  "version": "1.0"
+}

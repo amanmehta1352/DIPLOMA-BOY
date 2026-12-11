@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH31",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only a cable-based meeting",
+          "hi": "केवल केबल आधारित बैठक"
+        },
+        {
+          "en": "A message on a dead phone",
+          "hi": "एक बंद फोन पर संदेश"
+        },
+        {
+          "en": "Only an internet video call",
+          "hi": "सिर्फ इंटरनेट वीडियो कॉल"
+        },
+        {
+          "en": "A broadcast received on battery-powered radios",
+          "hi": "बैटरी वाले रेडियो पर प्रसारण"
+        }
+      ],
+      "q": {
+        "en": "The mobile network is down. What can deliver a bulletin to the public at once?",
+        "hi": "मोबाइल नेटवर्क बंद है। जनता को एक साथ बुलेटिन देने का विकल्प कौन-सा है?"
+      },
+      "solution": {
+        "en": "Radios can receive terrestrial broadcasts without mobile data.",
+        "hi": "रेडियो स्थलीय मोबाइल डेटा के बिना भी प्रसारण ग्रहण कर सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.radio-broadcast",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Printing a newspaper far away",
+          "hi": "दूर का अखबार छपने देना"
+        },
+        {
+          "en": "A dead landline",
+          "hi": "बंद लैंडलाइन"
+        },
+        {
+          "en": "Walkie-talkies",
+          "hi": "वॉकी-टॉकी"
+        },
+        {
+          "en": "Only taking photographs",
+          "hi": "केवल तस्वीर खींचना"
+        }
+      ],
+      "q": {
+        "en": "What can a rescue team use to coordinate over a short distance?",
+        "hi": "बचाव टीम के पास छोटी दूरी के समन्वय का विकल्प क्या है?"
+      },
+      "solution": {
+        "en": "Two-way radio can carry messages between team members.",
+        "hi": "दोतरफा वायरलेस दल के सदस्यों में संदेश पहुँचा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.team-radio",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Anyone who pays an electricity bill",
+          "hi": "सिर्फ बिजली बिल जमा करना"
+        },
+        {
+          "en": "Only television viewers",
+          "hi": "केवल टीवी दर्शक"
+        },
+        {
+          "en": "Licensed radio operators",
+          "hi": "लाइसेंसधारी रेडियो संचालक"
+        },
+        {
+          "en": "Everyone is automatically authorized",
+          "hi": "हर व्यक्ति की स्वतः अनुमति"
+        }
+      ],
+      "q": {
+        "en": "Who operates amateur radio?",
+        "hi": "हैम रेडियो का संचालन किससे जुड़ा है?"
+      },
+      "solution": {
+        "en": "Appropriate licensing, equipment and training make communication reliable.",
+        "hi": "उचित लाइसेंस, उपकरण और प्रशिक्षण संचार को भरोसेमंद बनाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.ham-radio",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "The nickname of an unknown place",
+          "hi": "एक अज्ञात जगह का उपनाम"
+        },
+        {
+          "en": "An old photo without a source",
+          "hi": "बिना स्रोत की पुरानी फोटो"
+        },
+        {
+          "en": "A message with the place, time, event and help needed",
+          "hi": "स्थान, समय, घटना और माँगी गई मदद वाला"
+        },
+        {
+          "en": "Only “Come quickly”",
+          "hi": "सिर्फ ‘जल्दी आओ’"
+        }
+      ],
+      "q": {
+        "en": "Which message is most useful for rescue?",
+        "hi": "कौन-सा संदेश बचाव के लिए सबसे उपयोगी है?"
+      },
+      "solution": {
+        "en": "Clear details help teams select the right location and resources.",
+        "hi": "स्पष्ट विवरण से टीम सही साधन और स्थल चुनती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.message-format",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Send it to every group without checking",
+          "hi": "बिना जाँच हर समूह में भेजें"
+        },
+        {
+          "en": "Add guesses to the message",
+          "hi": "जानकारी में अनुमान जोड़ें"
+        },
+        {
+          "en": "Remove the date of the original message",
+          "hi": "मूल संदेश की तारीख हटाएँ"
+        },
+        {
+          "en": "Verify it with an official source",
+          "hi": "अधिकृत स्रोत से पुष्टि करें"
+        }
+      ],
+      "q": {
+        "en": "What should you do when you receive a rumour?",
+        "hi": "अफवाह मिलने पर क्या करें?"
+      },
+      "solution": {
+        "en": "Verification reduces the risk of unnecessary evacuation and wasted resources.",
+        "hi": "पुष्टि से गलत निकासी और संसाधन बर्बादी का जोखिम घटता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.verification",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Use both audible and visual signals",
+          "hi": "ध्वनि और दृश्य दोनों प्रकार के संकेत दें"
+        },
+        {
+          "en": "Write notices only in a pale colour",
+          "hi": "सिर्फ हल्के रंग में सूचना लिखें"
+        },
+        {
+          "en": "Send a code only to a closed group",
+          "hi": "केवल बंद समूह में कोड भेजें"
+        },
+        {
+          "en": "Rely on just one medium",
+          "hi": "किसी एक माध्यम पर निर्भर रहें"
+        }
+      ],
+      "q": {
+        "en": "How can warnings accommodate differing sight and hearing needs?",
+        "hi": "दृष्टि और सुनने की अलग जरूरतों को ध्यान में रखकर क्या करें?"
+      },
+      "solution": {
+        "en": "Multiple accessible formats reach more people.",
+        "hi": "कई सुलभ रूपों से अधिक लोगों तक संदेश पहुँचता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.accessibility",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Authorized satellite communication",
+          "hi": "अधिकृत उपग्रह संचार"
+        },
+        {
+          "en": "Written notice board",
+          "hi": "लिखित सूचना-पट्ट"
+        },
+        {
+          "en": "Loudspeaker",
+          "hi": "लाउडस्पीकर"
+        },
+        {
+          "en": "Siren",
+          "hi": "सायरन"
+        }
+      ],
+      "q": {
+        "en": "Which device alerts a settlement immediately with a prearranged warning tone?",
+        "hi": "बस्ती में पहले से तय ध्वनि संकेत बजाकर तुरंत सतर्क करने का उपकरण कौन-सा है?"
+      },
+      "solution": {
+        "en": "A siren can sound the agreed warning tone immediately.",
+        "hi": "सायरन तय ध्वनि संकेत तुरंत प्रसारित करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.local-warning",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Authorized satellite communication",
+          "hi": "अधिकृत उपग्रह संचार"
+        },
+        {
+          "en": "Siren",
+          "hi": "सायरन"
+        },
+        {
+          "en": "Loudspeaker",
+          "hi": "लाउडस्पीकर"
+        },
+        {
+          "en": "Written notice board",
+          "hi": "लिखित सूचना-पट्ट"
+        }
+      ],
+      "q": {
+        "en": "Which device can give spoken evacuation directions in the local language to people on the street?",
+        "hi": "सड़क पर मौजूद लोगों को स्थानीय भाषा में मौखिक निकासी निर्देश किससे दें?"
+      },
+      "solution": {
+        "en": "A loudspeaker carries speech across a local area.",
+        "hi": "लाउडस्पीकर आवाज को बड़े स्थानीय क्षेत्र तक पहुँचाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.spoken-warning",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Loudspeaker",
+          "hi": "लाउडस्पीकर"
+        },
+        {
+          "en": "Written notice board",
+          "hi": "लिखित सूचना-पट्ट"
+        },
+        {
+          "en": "Authorized satellite communication",
+          "hi": "अधिकृत उपग्रह संचार"
+        },
+        {
+          "en": "Siren",
+          "hi": "सायरन"
+        }
+      ],
+      "q": {
+        "en": "What authorized medium can officials use to contact an isolated area when terrestrial networks fail?",
+        "hi": "स्थलीय नेटवर्क कटने पर प्रशासन दूर के सेवाहीन क्षेत्र से किस अधिकृत माध्यम से संपर्क कर सकता है?"
+      },
+      "solution": {
+        "en": "Satellite communication offers an alternative independent of local towers and cables.",
+        "hi": "उपग्रह संपर्क स्थानीय टावर और केबल से स्वतंत्र विकल्प देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.remote-link",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Written notice board",
+          "hi": "लिखित सूचना-पट्ट"
+        },
+        {
+          "en": "Siren",
+          "hi": "सायरन"
+        },
+        {
+          "en": "Loudspeaker",
+          "hi": "लाउडस्पीकर"
+        },
+        {
+          "en": "Authorized satellite communication",
+          "hi": "अधिकृत उपग्रह संचार"
+        }
+      ],
+      "q": {
+        "en": "Where can a person with hearing difficulties directly read the location of the relief camp?",
+        "hi": "सुनने में कठिनाई वाले लोग राहत शिविर का पता किस माध्यम पर सीधे पढ़ सकते हैं?"
+      },
+      "solution": {
+        "en": "A written notice can be read without hearing an announcement.",
+        "hi": "लिखित सूचना बिना ध्वनि सुने पढ़ी जा सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.visual-warning",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "A charged spare battery",
+          "hi": "चार्ज की हुई अतिरिक्त बैटरी"
+        },
+        {
+          "en": "An alternate channel",
+          "hi": "वैकल्पिक चैनल"
+        },
+        {
+          "en": "A designated control point",
+          "hi": "निर्धारित नियंत्रण बिंदु"
+        },
+        {
+          "en": "An up-to-date contact list",
+          "hi": "अद्यतन संपर्क सूची"
+        }
+      ],
+      "q": {
+        "en": "Hours into an outage, a radio battery is running low. Which preparation helps?",
+        "hi": "बिजली कटने के कई घंटे बाद वायरलेस की बैटरी खत्म हो रही है। कौन-सी तैयारी काम आएगी?"
+      },
+      "solution": {
+        "en": "A charged spare can power the radio again.",
+        "hi": "तैयार अतिरिक्त बैटरी उपकरण को फिर से चला सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.power-backup",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "A charged spare battery",
+          "hi": "चार्ज की हुई अतिरिक्त बैटरी"
+        },
+        {
+          "en": "An up-to-date contact list",
+          "hi": "अद्यतन संपर्क सूची"
+        },
+        {
+          "en": "A designated control point",
+          "hi": "निर्धारित नियंत्रण बिंदु"
+        },
+        {
+          "en": "An alternate channel",
+          "hi": "वैकल्पिक चैनल"
+        }
+      ],
+      "q": {
+        "en": "The new shelter lead’s number is missing from an outdated list. What document is needed?",
+        "hi": "नए आश्रय प्रभारी का नंबर बिगड़ी हुई पुरानी सूची में नहीं है। कौन-सा दस्तावेज चाहिए?"
+      },
+      "solution": {
+        "en": "A current list provides the right contact for the role.",
+        "hi": "अद्यतन सूची से सही जिम्मेदार व्यक्ति का नंबर मिलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.contacts",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "A charged spare battery",
+          "hi": "चार्ज की हुई अतिरिक्त बैटरी"
+        },
+        {
+          "en": "A designated control point",
+          "hi": "निर्धारित नियंत्रण बिंदु"
+        },
+        {
+          "en": "An up-to-date contact list",
+          "hi": "अद्यतन संपर्क सूची"
+        },
+        {
+          "en": "An alternate channel",
+          "hi": "वैकल्पिक चैनल"
+        }
+      ],
+      "q": {
+        "en": "What arrangement can keep teams in contact if their assigned frequency fails?",
+        "hi": "यदि टीम की तय आवृत्ति काम करना बंद कर दे, तो किस अग्रिम व्यवस्था से संपर्क जारी रह सकता है?"
+      },
+      "solution": {
+        "en": "Teams can switch to the prearranged alternate channel.",
+        "hi": "पहले से तय दूसरा चैनल इस्तेमाल किया जा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.redundancy",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "An alternate channel",
+          "hi": "वैकल्पिक चैनल"
+        },
+        {
+          "en": "A designated control point",
+          "hi": "निर्धारित नियंत्रण बिंदु"
+        },
+        {
+          "en": "A charged spare battery",
+          "hi": "चार्ज की हुई अतिरिक्त बैटरी"
+        },
+        {
+          "en": "An up-to-date contact list",
+          "hi": "अद्यतन संपर्क सूची"
+        }
+      ],
+      "q": {
+        "en": "What should be designated to collect reports from different teams in one place for decisions?",
+        "hi": "अलग-अलग दलों की सूचनाएँ एक जगह जमा कर निर्णय लेने के लिए क्या तय करें?"
+      },
+      "solution": {
+        "en": "A control point collects and forwards information.",
+        "hi": "नियंत्रण बिंदु सूचनाएँ जुटाने और आगे भेजने का केंद्र है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.coordination",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Location",
+          "hi": "स्थान"
+        },
+        {
+          "en": "Time of the incident",
+          "hi": "घटना का समय"
+        },
+        {
+          "en": "Help requested",
+          "hi": "माँगी गई सहायता"
+        },
+        {
+          "en": "Source of the message",
+          "hi": "संदेश का स्रोत"
+        }
+      ],
+      "q": {
+        "en": "“Two people are trapped and need a boat.” What must be added to direct the team there?",
+        "hi": "‘दो लोग फँसे हैं, नाव चाहिए’ में दल को सही जगह पहुँचाने के लिए क्या जोड़ें?"
+      },
+      "solution": {
+        "en": "A village name and a landmark help the team find the site.",
+        "hi": "गाँव और पहचान-चिह्न से दल सही स्थान ढूँढ सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.location-detail",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Help requested",
+          "hi": "माँगी गई सहायता"
+        },
+        {
+          "en": "Time of the incident",
+          "hi": "घटना का समय"
+        },
+        {
+          "en": "Location",
+          "hi": "स्थान"
+        },
+        {
+          "en": "Source of the message",
+          "hi": "संदेश का स्रोत"
+        }
+      ],
+      "q": {
+        "en": "What detail helps distinguish the newer of two reports about the same place?",
+        "hi": "कौन-सी जानकारी समान जगह की दो रिपोर्टों में नई रिपोर्ट पहचानने में मदद करती है?"
+      },
+      "solution": {
+        "en": "Time lets responders assess how recent the information is.",
+        "hi": "समय देखकर घटनाक्रम और सूचना की ताजगी समझी जा सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.time-detail",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Help requested",
+          "hi": "माँगी गई सहायता"
+        },
+        {
+          "en": "Source of the message",
+          "hi": "संदेश का स्रोत"
+        },
+        {
+          "en": "Location",
+          "hi": "स्थान"
+        },
+        {
+          "en": "Time of the incident",
+          "hi": "घटना का समय"
+        }
+      ],
+      "q": {
+        "en": "Officials noted which officer provided an alert. What message detail did they record?",
+        "hi": "प्रशासन ने सूचना किस अधिकारी से आई यह दर्ज किया। उसने संदेश का कौन-सा विवरण दर्ज किया?"
+      },
+      "solution": {
+        "en": "The officer’s name identifies the source.",
+        "hi": "अधिकारी का नाम सूचना के स्रोत की पहचान करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.source-detail",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Help requested",
+          "hi": "माँगी गई सहायता"
+        },
+        {
+          "en": "Time of the incident",
+          "hi": "घटना का समय"
+        },
+        {
+          "en": "Source of the message",
+          "hi": "संदेश का स्रोत"
+        },
+        {
+          "en": "Location",
+          "hi": "स्थान"
+        }
+      ],
+      "q": {
+        "en": "A team has to choose whether to send a boat or an ambulance. Which message detail directly helps?",
+        "hi": "दल को तय करना है कि नाव भेजे या एम्बुलेंस। संदेश का कौन-सा हिस्सा सीधे मदद करेगा?"
+      },
+      "solution": {
+        "en": "The request identifies the resources needed.",
+        "hi": "माँगी गई सहायता से जरूरी साधन चुनने में मदद मिलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.resource-request",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Official bulletin",
+          "hi": "अधिकृत बुलेटिन"
+        },
+        {
+          "en": "Receipt confirmation",
+          "hi": "प्राप्ति की पुष्टि"
+        },
+        {
+          "en": "Broadcast timestamp",
+          "hi": "प्रसारण की समय-मुहर"
+        },
+        {
+          "en": "Communication drill",
+          "hi": "संचार अभ्यास"
+        }
+      ],
+      "q": {
+        "en": "After hearing a message, a team repeats the village name and headcount. What is this?",
+        "hi": "संदेश पाकर दल ने गाँव का नाम और लोगों की संख्या दोहराई। यह क्या है?"
+      },
+      "solution": {
+        "en": "Repeating details lets the sender correct what was misheard.",
+        "hi": "विवरण दोहराने से प्रेषक गलत सुनाई पड़ी बात सुधार सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.readback",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Official bulletin",
+          "hi": "अधिकृत बुलेटिन"
+        },
+        {
+          "en": "Communication drill",
+          "hi": "संचार अभ्यास"
+        },
+        {
+          "en": "Broadcast timestamp",
+          "hi": "प्रसारण की समय-मुहर"
+        },
+        {
+          "en": "Receipt confirmation",
+          "hi": "प्राप्ति की पुष्टि"
+        }
+      ],
+      "q": {
+        "en": "In what form would the latest public warning from district authorities be heard on a working radio?",
+        "hi": "काम कर रहे रेडियो पर जिला प्रशासन की नवीनतम सार्वजनिक चेतावनी किस रूप में मिलेगी?"
+      },
+      "solution": {
+        "en": "An official bulletin carries verified information from the authorities.",
+        "hi": "अधिकृत बुलेटिन प्रशासन की सत्यापित जानकारी देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.official-source",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Communication drill",
+          "hi": "संचार अभ्यास"
+        },
+        {
+          "en": "Receipt confirmation",
+          "hi": "प्राप्ति की पुष्टि"
+        },
+        {
+          "en": "Official bulletin",
+          "hi": "अधिकृत बुलेटिन"
+        },
+        {
+          "en": "Broadcast timestamp",
+          "hi": "प्रसारण की समय-मुहर"
+        }
+      ],
+      "q": {
+        "en": "Before a disaster, town teams take turns sending messages on a backup channel. What activity is this?",
+        "hi": "आपदा से पहले नगर दल बैकअप चैनल पर बारी-बारी से संदेश भेजते हैं। यह कौन-सी गतिविधि है?"
+      },
+      "solution": {
+        "en": "A drill tests both the channel and the teams’ readiness.",
+        "hi": "अभ्यास से चैनल और टीम की तैयारी दोनों जाँची जाती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.test-plan",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Communication drill",
+          "hi": "संचार अभ्यास"
+        },
+        {
+          "en": "Receipt confirmation",
+          "hi": "प्राप्ति की पुष्टि"
+        },
+        {
+          "en": "Official bulletin",
+          "hi": "अधिकृत बुलेटिन"
+        },
+        {
+          "en": "Broadcast timestamp",
+          "hi": "प्रसारण की समय-मुहर"
+        }
+      ],
+      "q": {
+        "en": "A radio message is logged with 07:30. What is this detail?",
+        "hi": "रेडियो संदेश के साथ 07:30 दर्ज किया गया। यह किस विवरण का उदाहरण है?"
+      },
+      "solution": {
+        "en": "A timestamp records when the message was broadcast.",
+        "hi": "समय-मुहर प्रसारण का समय बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.timestamp",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Door-to-door local notices",
+          "hi": "घर-घर स्थानीय सूचना"
+        },
+        {
+          "en": "Assignment of responsibilities",
+          "hi": "जिम्मेदारियों का बँटवारा"
+        },
+        {
+          "en": "An agreed emergency signal",
+          "hi": "तय आपात संकेत"
+        },
+        {
+          "en": "Plain local-language wording",
+          "hi": "सरल स्थानीय भाषा"
+        }
+      ],
+      "q": {
+        "en": "How can a plan reach homes without phones or radios that are also out of loudspeaker range?",
+        "hi": "संचार योजना उन घरों तक कैसे पहुँचे जिनके पास फोन या रेडियो नहीं है और जो लाउडस्पीकर से भी दूर हैं?"
+      },
+      "solution": {
+        "en": "Trained local messengers can deliver the alert directly to homes.",
+        "hi": "प्रशिक्षित स्थानीय सूचनाकर्मी सीधे घरों तक संदेश पहुँचा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.offline-families",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Door-to-door local notices",
+          "hi": "घर-घर स्थानीय सूचना"
+        },
+        {
+          "en": "Assignment of responsibilities",
+          "hi": "जिम्मेदारियों का बँटवारा"
+        },
+        {
+          "en": "An agreed emergency signal",
+          "hi": "तय आपात संकेत"
+        },
+        {
+          "en": "Plain local-language wording",
+          "hi": "सरल स्थानीय भाषा"
+        }
+      ],
+      "q": {
+        "en": "Residents do not understand the technical name for a safe area. What should improve the message?",
+        "hi": "लोग सुरक्षित स्थान का तकनीकी नाम नहीं समझते। संदेश में क्या सुधार करें?"
+      },
+      "solution": {
+        "en": "Familiar words make the instructions easier to understand.",
+        "hi": "परिचित शब्दों से निर्देश समझने में आसानी होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.message-language",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Plain local-language wording",
+          "hi": "सरल स्थानीय भाषा"
+        },
+        {
+          "en": "An agreed emergency signal",
+          "hi": "तय आपात संकेत"
+        },
+        {
+          "en": "Assignment of responsibilities",
+          "hi": "जिम्मेदारियों का बँटवारा"
+        },
+        {
+          "en": "Door-to-door local notices",
+          "hi": "घर-घर स्थानीय सूचना"
+        }
+      ],
+      "q": {
+        "en": "A long tone is assigned the meaning “Go to the shelter” in advance. What is this in the plan?",
+        "hi": "लंबी ध्वनि को ‘आश्रय की ओर जाएँ’ का पहले से तय अर्थ दिया गया। योजना में यह क्या है?"
+      },
+      "solution": {
+        "en": "An agreed signal tells people what action to take as soon as they hear it.",
+        "hi": "तय अर्थ वाला संकेत सुनते ही लोग उचित कदम पहचानते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.prearranged-signal",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Plain local-language wording",
+          "hi": "सरल स्थानीय भाषा"
+        },
+        {
+          "en": "An agreed emergency signal",
+          "hi": "तय आपात संकेत"
+        },
+        {
+          "en": "Assignment of responsibilities",
+          "hi": "जिम्मेदारियों का बँटवारा"
+        },
+        {
+          "en": "Door-to-door local notices",
+          "hi": "घर-घर स्थानीय सूचना"
+        }
+      ],
+      "q": {
+        "en": "What arrangement records in advance who will sound the siren and who will log messages?",
+        "hi": "कौन सायरन बजाएगा और कौन संदेश दर्ज करेगा, यह पहले लिखना किस व्यवस्था का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Clear roles help essential tasks get done on time.",
+        "hi": "भूमिका स्पष्ट होने पर आवश्यक काम समय पर किए जा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.roles",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Lack of backup power",
+          "hi": "बैकअप ऊर्जा का अभाव"
+        },
+        {
+          "en": "A severed cable",
+          "hi": "केबल का टूटना"
+        },
+        {
+          "en": "Shared dependence on one tower",
+          "hi": "एक ही टावर पर साझा निर्भरता"
+        },
+        {
+          "en": "Ambiguous location details",
+          "hi": "स्थान की अस्पष्ट पहचान"
+        }
+      ],
+      "q": {
+        "en": "Two mobile networks use the same mast, which collapses. Why do both fail?",
+        "hi": "दो फ़ोन नेटवर्क एक ही मस्तूल पर लगे हैं और मस्तूल गिर जाता है। दोनों के रुकने का साझा कारण क्या है?"
+      },
+      "solution": {
+        "en": "Two network services can fail together when they share the same infrastructure.",
+        "hi": "दो उपलब्ध नाम भी एक साझा ढाँचे के टूटने से बंद हो सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.single-point",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Lack of backup power",
+          "hi": "बैकअप ऊर्जा का अभाव"
+        },
+        {
+          "en": "Ambiguous location details",
+          "hi": "स्थान की अस्पष्ट पहचान"
+        },
+        {
+          "en": "A severed cable",
+          "hi": "केबल का टूटना"
+        },
+        {
+          "en": "Shared dependence on one tower",
+          "hi": "एक ही टावर पर साझा निर्भरता"
+        }
+      ],
+      "q": {
+        "en": "Flooding snapped a telephone line. What directly cut off communication?",
+        "hi": "बाढ़ ने टेलीफोन लाइन का तार काट दिया। संपर्क टूटने का प्रत्यक्ष कारण क्या है?"
+      },
+      "solution": {
+        "en": "A severed cable stops the signal travelling along the line.",
+        "hi": "केबल टूटने से तार के जरिए संकेत आगे नहीं जाता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.wired-failure",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Shared dependence on one tower",
+          "hi": "एक ही टावर पर साझा निर्भरता"
+        },
+        {
+          "en": "Lack of backup power",
+          "hi": "बैकअप ऊर्जा का अभाव"
+        },
+        {
+          "en": "Ambiguous location details",
+          "hi": "स्थान की अस्पष्ट पहचान"
+        },
+        {
+          "en": "A severed cable",
+          "hi": "केबल का टूटना"
+        }
+      ],
+      "q": {
+        "en": "A loudspeaker stopped during a power cut and no charged supply was available. What shortcoming prevented its use?",
+        "hi": "बिजली कटते ही लाउडस्पीकर बंद हो गया और चार्ज स्रोत मौजूद नहीं था। किस कमी ने उपयोग रोका?"
+      },
+      "solution": {
+        "en": "Backup power can keep equipment operating when mains power fails.",
+        "hi": "बैकअप ऊर्जा होने पर बिजली कटने के बावजूद उपकरण चल सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.failure-analysis",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH31-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "A severed cable",
+          "hi": "केबल का टूटना"
+        },
+        {
+          "en": "Shared dependence on one tower",
+          "hi": "एक ही टावर पर साझा निर्भरता"
+        },
+        {
+          "en": "Lack of backup power",
+          "hi": "बैकअप ऊर्जा का अभाव"
+        },
+        {
+          "en": "Ambiguous location details",
+          "hi": "स्थान की अस्पष्ट पहचान"
+        }
+      ],
+      "q": {
+        "en": "The message said “big bridge,” and the team went to a different village’s big bridge. What was wrong with the message?",
+        "hi": "सूचना में ‘बड़ा पुल’ कहा गया और दल दूसरे गाँव के बड़े पुल पर चला गया। मूल संदेश में क्या समस्या थी?"
+      },
+      "solution": {
+        "en": "A specific village or landmark would reduce confusion between similar place names.",
+        "hi": "विशिष्ट गाँव या पहचान-चिह्न बताने से समान नामों का भ्रम घटता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH31.routing-error",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Alternative Communication During Disasters",
+    "hi": "आपदा काल में वैकल्पिक संचार व्यवस्था"
+  },
+  "version": "1.0"
+}

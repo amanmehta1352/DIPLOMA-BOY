@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH14",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Unreliable supply",
+          "hi": "अस्थिर आपूर्ति"
+        },
+        {
+          "en": "More smoke",
+          "hi": "अधिक धुआँ"
+        },
+        {
+          "en": "Excess waste",
+          "hi": "अत्यधिक अपशिष्ट"
+        },
+        {
+          "en": "Easy to transport",
+          "hi": "आसानी से परिवहन योग्य"
+        }
+      ],
+      "q": {
+        "en": "Which property of a fuel matters when choosing it for a remote village to minimise transport cost?",
+        "hi": "दूरस्थ गाँव के लिए ईंधन चुनते समय कम परिवहन लागत किस गुण से जुड़ी है?"
+      },
+      "solution": {
+        "en": "Convenient transport makes an energy source practical.",
+        "hi": "सुविधाजनक परिवहन ऊर्जा स्रोत को व्यावहारिक बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.energy",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Refractive index",
+          "hi": "अपवर्तनांक"
+        },
+        {
+          "en": "Magnification",
+          "hi": "आवर्धन"
+        },
+        {
+          "en": "Electrical resistance",
+          "hi": "विद्युत प्रतिरोध"
+        },
+        {
+          "en": "Calorific value",
+          "hi": "ऊष्मीय मान"
+        }
+      ],
+      "q": {
+        "en": "Two fuels have equal mass; one yields more heat. Which property is higher?",
+        "hi": "समान द्रव्यमान के दो ईंधनों में अधिक ऊष्मा देने वाले का कौन-सा गुण अधिक है?"
+      },
+      "solution": {
+        "en": "Calorific value is heat obtained per unit mass.",
+        "hi": "ऊष्मीय मान प्रति इकाई द्रव्यमान प्राप्त ऊष्मा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.energy",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "They are never used",
+          "hi": "उनका उपयोग नहीं होता"
+        },
+        {
+          "en": "They form instantly in sunlight",
+          "hi": "वे सूर्य के प्रकाश से तुरंत बनते हैं"
+        },
+        {
+          "en": "They form over geological timescales",
+          "hi": "इनका निर्माण भूवैज्ञानिक समय में होता है"
+        },
+        {
+          "en": "They regenerate each season",
+          "hi": "वे हर मौसम में फिर बनते हैं"
+        }
+      ],
+      "q": {
+        "en": "Why are coal reserves considered non-renewable?",
+        "hi": "कोयले के भंडार को नवीकरणीय क्यों नहीं मानते?"
+      },
+      "solution": {
+        "en": "Formation is far slower than human consumption.",
+        "hi": "निर्माण की दर मानव खपत से बहुत कम है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.fossil",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "CO₂",
+          "hi": "CO₂"
+        },
+        {
+          "en": "Ne",
+          "hi": "Ne"
+        },
+        {
+          "en": "O₂",
+          "hi": "O₂"
+        },
+        {
+          "en": "He",
+          "hi": "He"
+        }
+      ],
+      "q": {
+        "en": "Which major climate-affecting gas is released when coal burns?",
+        "hi": "कोयला जलाने से जलवायु पर प्रभाव डालने वाली प्रमुख गैस कौन-सी निकलती है?"
+      },
+      "solution": {
+        "en": "Combustion of carbon produces carbon dioxide.",
+        "hi": "कार्बन का दहन कार्बन डाइऑक्साइड देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.fossil",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "He",
+          "hi": "He"
+        },
+        {
+          "en": "Ne",
+          "hi": "Ne"
+        },
+        {
+          "en": "SO₂",
+          "hi": "SO₂"
+        },
+        {
+          "en": "H₂",
+          "hi": "H₂"
+        }
+      ],
+      "q": {
+        "en": "Which air pollutant may be released when sulfur-containing coal burns?",
+        "hi": "गंधकयुक्त कोयले के दहन से कौन-सा वायु प्रदूषक निकल सकता है?"
+      },
+      "solution": {
+        "en": "Oxidation of sulfur can produce sulfur dioxide.",
+        "hi": "गंधक के ऑक्सीकरण से सल्फर डाइऑक्साइड बन सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.fossil",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Create coal",
+          "hi": "कोयला बनाना"
+        },
+        {
+          "en": "Regenerate fuel",
+          "hi": "ईंधन को पुनः बनाना"
+        },
+        {
+          "en": "Block sunlight",
+          "hi": "सौर प्रकाश रोकना"
+        },
+        {
+          "en": "Turn the turbine",
+          "hi": "टरबाइन घुमाना"
+        }
+      ],
+      "q": {
+        "en": "What is the main role of steam in a coal-fired thermal power plant?",
+        "hi": "कोयला आधारित ताप विद्युत संयंत्र में भाप का मुख्य कार्य क्या है?"
+      },
+      "solution": {
+        "en": "Steam energy drives turbine rotation.",
+        "hi": "भाप की ऊर्जा टरबाइन के घूर्णन में बदलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.thermal",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "No turbine is needed",
+          "hi": "टरबाइन की जरूरत समाप्त"
+        },
+        {
+          "en": "Smoke necessarily becomes zero",
+          "hi": "धुआँ अनिवार्यतः शून्य"
+        },
+        {
+          "en": "Coal becomes renewable",
+          "hi": "कोयला नवीकरणीय बनता है"
+        },
+        {
+          "en": "Fuel transport may be reduced",
+          "hi": "ईंधन ढुलाई घट सकती है"
+        }
+      ],
+      "q": {
+        "en": "What is a practical benefit of siting a thermal power plant near a coal mine?",
+        "hi": "ताप विद्युत संयंत्र को कोयला खदान के निकट लगाने का व्यावहारिक लाभ?"
+      },
+      "solution": {
+        "en": "Proximity can reduce fuel transport.",
+        "hi": "निकटता से ईंधन परिवहन कम हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.thermal",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Light energy only",
+          "hi": "केवल प्रकाश ऊर्जा"
+        },
+        {
+          "en": "Nuclear energy only",
+          "hi": "केवल नाभिकीय ऊर्जा"
+        },
+        {
+          "en": "Gravitational potential energy",
+          "hi": "गुरुत्वीय स्थितिज ऊर्जा"
+        },
+        {
+          "en": "Sound energy only",
+          "hi": "केवल ध्वनि ऊर्जा"
+        }
+      ],
+      "q": {
+        "en": "What energy does water stored at elevation possess?",
+        "hi": "ऊँचाई पर संग्रहित जल में कौन-सी ऊर्जा होती है?"
+      },
+      "solution": {
+        "en": "Elevation gives water potential energy.",
+        "hi": "ऊँचाई के कारण जल में स्थितिज ऊर्जा होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.hydro",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Prism",
+          "hi": "प्रिज्म"
+        },
+        {
+          "en": "Turbine",
+          "hi": "टरबाइन"
+        },
+        {
+          "en": "Solar cell",
+          "hi": "सौर सेल"
+        },
+        {
+          "en": "Battery",
+          "hi": "बैटरी"
+        }
+      ],
+      "q": {
+        "en": "In hydropower, which device is turned by falling water?",
+        "hi": "जलविद्युत में गिरते जल से किस यंत्र को घुमाया जाता है?"
+      },
+      "solution": {
+        "en": "Moving water turns the turbine.",
+        "hi": "जल की गति टरबाइन को घुमाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.hydro",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Automatic employment for everyone",
+          "hi": "सभी का स्वतः रोजगार"
+        },
+        {
+          "en": "Infinite fuel reserves",
+          "hi": "ईंधन का अनंत भंडार"
+        },
+        {
+          "en": "Displacement of people",
+          "hi": "लोगों का विस्थापन"
+        },
+        {
+          "en": "Complete control of rainfall",
+          "hi": "वर्षा का पूर्ण नियंत्रण"
+        }
+      ],
+      "q": {
+        "en": "What is a possible social cost of a large hydropower reservoir?",
+        "hi": "बड़े जलविद्युत जलाशय की एक संभावित सामाजिक लागत क्या है?"
+      },
+      "solution": {
+        "en": "Inundation may displace settlements.",
+        "hi": "जलमग्न भूमि से बस्तियों का विस्थापन हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.hydro",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Geothermal energy",
+          "hi": "भू-तापीय ऊर्जा"
+        },
+        {
+          "en": "Biomass energy",
+          "hi": "जैवमात्रा ऊर्जा"
+        },
+        {
+          "en": "Tidal energy",
+          "hi": "ज्वारीय ऊर्जा"
+        },
+        {
+          "en": "Nuclear energy",
+          "hi": "नाभिकीय ऊर्जा"
+        }
+      ],
+      "q": {
+        "en": "Energy from agricultural residues belongs to which category?",
+        "hi": "कृषि अवशेषों से प्राप्त ऊर्जा किस श्रेणी में आती है?"
+      },
+      "solution": {
+        "en": "Organic materials are sources of biomass energy.",
+        "hi": "जैविक पदार्थ जैवमात्रा ऊर्जा का स्रोत हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.biomass",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "In absence of oxygen",
+          "hi": "ऑक्सीजन की अनुपस्थिति में"
+        },
+        {
+          "en": "Only in a vacuum",
+          "hi": "निर्वात में ही"
+        },
+        {
+          "en": "Only in frozen water",
+          "hi": "केवल जमे पानी में"
+        },
+        {
+          "en": "In pure oxygen",
+          "hi": "शुद्ध ऑक्सीजन में"
+        }
+      ],
+      "q": {
+        "en": "Under what condition does dung decompose to form biogas?",
+        "hi": "गोबर से बायोगैस बनने के लिए अपघटन किस दशा में होता है?"
+      },
+      "solution": {
+        "en": "Biogas forms by anaerobic microbial decomposition.",
+        "hi": "बायोगैस अवायवीय सूक्ष्मजीवी अपघटन से बनती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.biogas",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Helium",
+          "hi": "हीलियम"
+        },
+        {
+          "en": "Methane",
+          "hi": "मीथेन"
+        },
+        {
+          "en": "Nitrogen",
+          "hi": "नाइट्रोजन"
+        },
+        {
+          "en": "Water vapour",
+          "hi": "जलवाष्प"
+        }
+      ],
+      "q": {
+        "en": "Which is the principal combustible component of biogas?",
+        "hi": "बायोगैस का प्रमुख ज्वलनशील घटक कौन है?"
+      },
+      "solution": {
+        "en": "Methane is the main fuel component in biogas.",
+        "hi": "मीथेन बायोगैस में प्रमुख ईंधन घटक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.biogas",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Nuclear fuel",
+          "hi": "नाभिकीय ईंधन"
+        },
+        {
+          "en": "Metal casting",
+          "hi": "धातु की ढलाई"
+        },
+        {
+          "en": "Manure",
+          "hi": "खाद"
+        },
+        {
+          "en": "Lens making",
+          "hi": "लेंस निर्माण"
+        }
+      ],
+      "q": {
+        "en": "What can the residual organic slurry from a biogas plant be used for?",
+        "hi": "बायोगैस संयंत्र का बचा जैविक घोल किस काम आ सकता है?"
+      },
+      "solution": {
+        "en": "The remaining material can contain plant nutrients.",
+        "hi": "अपघटन के बाद बचे पदार्थ में पौधों के पोषक तत्त्व हो सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.biogas",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Kinetic energy of wind",
+          "hi": "हवा की गतिज ऊर्जा"
+        },
+        {
+          "en": "Energy of stationary water",
+          "hi": "स्थिर जल की ऊर्जा"
+        },
+        {
+          "en": "Nuclear energy of ground",
+          "hi": "भूमि की नाभिकीय ऊर्जा"
+        },
+        {
+          "en": "Battery chemical energy only",
+          "hi": "बैटरी की रासायनिक ऊर्जा ही"
+        }
+      ],
+      "q": {
+        "en": "Which energy moves wind turbine blades?",
+        "hi": "पवन टरबाइन की पत्तियों को किस ऊर्जा से गति मिलती है?"
+      },
+      "solution": {
+        "en": "Moving air exerts force on blades.",
+        "hi": "गतिशील हवा पत्तियों पर बल लगाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.wind",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Soil colour",
+          "hi": "मिट्टी का रंग"
+        },
+        {
+          "en": "Rock brightness",
+          "hi": "चट्टान की चमक"
+        },
+        {
+          "en": "Water taste",
+          "hi": "जल का स्वाद"
+        },
+        {
+          "en": "Wind speed through the year",
+          "hi": "वर्ष भर की पवन गति"
+        }
+      ],
+      "q": {
+        "en": "Which measurement is most relevant when choosing a wind farm site?",
+        "hi": "पवन फार्म का स्थान चुनते समय कौन-सा मापन सबसे प्रासंगिक है?"
+      },
+      "solution": {
+        "en": "Adequate and regular wind supports generation.",
+        "hi": "पर्याप्त और नियमित हवा विद्युत उत्पादन में सहायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.wind",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Identical wind everywhere",
+          "hi": "सभी स्थानों पर समान हवा"
+        },
+        {
+          "en": "Wind speed changes",
+          "hi": "पवन गति बदलती है"
+        },
+        {
+          "en": "Air always has zero mass",
+          "hi": "हवा का द्रव्यमान हमेशा शून्य"
+        },
+        {
+          "en": "Generator never rotates",
+          "hi": "जनित्र कभी नहीं घूमता"
+        }
+      ],
+      "q": {
+        "en": "What is the main reason wind electricity output can vary?",
+        "hi": "पवन से बिजली उत्पादन में अनियमितता का मुख्य कारण क्या है?"
+      },
+      "solution": {
+        "en": "Wind availability and speed vary over time.",
+        "hi": "पवन की उपलब्धता और गति समय के साथ बदलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.wind",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Chemical energy of coal",
+          "hi": "कोयले की रासायनिक ऊर्जा"
+        },
+        {
+          "en": "Falling water energy",
+          "hi": "गिरते जल की ऊर्जा"
+        },
+        {
+          "en": "Sound energy",
+          "hi": "ध्वनि ऊर्जा"
+        },
+        {
+          "en": "Light energy",
+          "hi": "प्रकाश ऊर्जा"
+        }
+      ],
+      "q": {
+        "en": "Which energy does a solar cell directly convert into electricity?",
+        "hi": "सौर सेल सीधे किस ऊर्जा को विद्युत ऊर्जा में बदलता है?"
+      },
+      "solution": {
+        "en": "Photovoltaic conversion produces electricity from light.",
+        "hi": "फोटोवोल्टिक प्रभाव से प्रकाश से विद्युत मिलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.solar",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Absorbs more solar radiation",
+          "hi": "अधिक सौर विकिरण अवशोषित करती है"
+        },
+        {
+          "en": "Prevents heating",
+          "hi": "ऊष्मा उत्पन्न नहीं होने देती"
+        },
+        {
+          "en": "Reflects all light",
+          "hi": "सारा प्रकाश परावर्तित करती है"
+        },
+        {
+          "en": "Immediately makes ice",
+          "hi": "तुरंत बर्फ बनाती है"
+        }
+      ],
+      "q": {
+        "en": "Why is a dark surface useful inside a solar cooker?",
+        "hi": "सौर कुकर के भीतर गहरे रंग की सतह क्यों उपयोगी है?"
+      },
+      "solution": {
+        "en": "Dark surfaces absorb more radiation and heat up.",
+        "hi": "गहरी सतह प्रकाश को अधिक अवशोषित कर गर्म होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.solar",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sunlight is unavailable",
+          "hi": "सूर्य का प्रकाश उपलब्ध नहीं"
+        },
+        {
+          "en": "Sun loses its mass",
+          "hi": "सूर्य का द्रव्यमान समाप्त"
+        },
+        {
+          "en": "Water refractive index changes",
+          "hi": "जल का अपवर्तनांक बदलता है"
+        },
+        {
+          "en": "Earth stops rotating",
+          "hi": "पृथ्वी रुक जाती है"
+        }
+      ],
+      "q": {
+        "en": "Why is direct electricity production from a solar cell low at night?",
+        "hi": "रात में सौर सेल से सीधे विद्युत उत्पादन कम होने का कारण?"
+      },
+      "solution": {
+        "en": "Solar cells require light.",
+        "hi": "सौर सेल को प्रकाश की आवश्यकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.solar",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sound",
+          "hi": "ध्वनि"
+        },
+        {
+          "en": "Nuclear energy",
+          "hi": "नाभिकीय ऊर्जा"
+        },
+        {
+          "en": "Heat",
+          "hi": "ऊष्मा"
+        },
+        {
+          "en": "Magnetic field",
+          "hi": "चुंबकीय क्षेत्र"
+        }
+      ],
+      "q": {
+        "en": "What is the useful energy output of a solar water heater?",
+        "hi": "सौर जल तापक में उपयोगी ऊर्जा का रूप क्या है?"
+      },
+      "solution": {
+        "en": "Solar radiation heats water.",
+        "hi": "सौर विकिरण जल को गर्म करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.solar",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Coal combustion",
+          "hi": "कोयले का दहन"
+        },
+        {
+          "en": "Deforestation",
+          "hi": "वनों की कटाई"
+        },
+        {
+          "en": "Rainfall over land",
+          "hi": "भूमि पर वर्षा"
+        },
+        {
+          "en": "Rise and fall of sea level",
+          "hi": "समुद्र के जल स्तर का उठना-गिरना"
+        }
+      ],
+      "q": {
+        "en": "Tidal energy is mainly associated with which recurring phenomenon?",
+        "hi": "ज्वारीय ऊर्जा का संबंध मुख्यतः किस आवर्ती घटना से है?"
+      },
+      "solution": {
+        "en": "Tides cause periodic changes in sea level.",
+        "hi": "ज्वार-भाटा समुद्री जल स्तर में आवर्ती बदलाव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.tidal",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Motion of ocean waves",
+          "hi": "समुद्री लहरों की गति"
+        },
+        {
+          "en": "Still air",
+          "hi": "स्थिर वायु"
+        },
+        {
+          "en": "Forest wood",
+          "hi": "वन की लकड़ी"
+        },
+        {
+          "en": "Underground coal",
+          "hi": "भूमिगत कोयला"
+        }
+      ],
+      "q": {
+        "en": "What is exploited in ocean wave energy?",
+        "hi": "समुद्री तरंग ऊर्जा के लिए किसका उपयोग किया जाता है?"
+      },
+      "solution": {
+        "en": "Mechanical energy of waves is used.",
+        "hi": "लहरों की यांत्रिक ऊर्जा उपयोग की जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.wave",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only from tides",
+          "hi": "समुद्री ज्वार से ही"
+        },
+        {
+          "en": "Only from electric wires",
+          "hi": "विद्युत तार से ही"
+        },
+        {
+          "en": "From the Moon's surface",
+          "hi": "चंद्रमा की सतह से"
+        },
+        {
+          "en": "From inside Earth",
+          "hi": "पृथ्वी के अंदर से"
+        }
+      ],
+      "q": {
+        "en": "Where does geothermal heat originate?",
+        "hi": "भू-तापीय ऊर्जा में ऊष्मा कहाँ से आती है?"
+      },
+      "solution": {
+        "en": "Heat within Earth is the geothermal source.",
+        "hi": "पृथ्वी के भीतर की ऊष्मा भू-तापीय स्रोत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.geothermal",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Nuclear fission",
+          "hi": "नाभिकीय विखंडन"
+        },
+        {
+          "en": "Freezing water",
+          "hi": "पानी का जमना"
+        },
+        {
+          "en": "Air scattering",
+          "hi": "वायु का प्रकीर्णन"
+        },
+        {
+          "en": "Wood combustion",
+          "hi": "लकड़ी का दहन"
+        }
+      ],
+      "q": {
+        "en": "What is the principal energy source in a nuclear power plant?",
+        "hi": "नाभिकीय विद्युत संयंत्र में ऊर्जा का प्रमुख स्रोत क्या है?"
+      },
+      "solution": {
+        "en": "Controlled fission releases heat.",
+        "hi": "नियंत्रित विखंडन से ऊष्मा प्राप्त होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.nuclear",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only measuring wind direction",
+          "hi": "पवन दिशा का मापन ही"
+        },
+        {
+          "en": "Colour of solar panels",
+          "hi": "सौर पैनल का रंग"
+        },
+        {
+          "en": "Safe management of radioactive waste",
+          "hi": "रेडियोधर्मी अपशिष्ट का सुरक्षित प्रबंधन"
+        },
+        {
+          "en": "Collecting dung daily",
+          "hi": "हर दिन गोबर इकट्ठा करना"
+        }
+      ],
+      "q": {
+        "en": "What is a distinctive management challenge of nuclear energy?",
+        "hi": "नाभिकीय ऊर्जा की एक विशिष्ट प्रबंधन चुनौती?"
+      },
+      "solution": {
+        "en": "Radioactive waste must be safely isolated.",
+        "hi": "रेडियोधर्मी अपशिष्ट को सुरक्षित अलग रखना जरूरी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.nuclear",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Yes, in every case",
+          "hi": "हाँ, हर स्थिति में"
+        },
+        {
+          "en": "Yes, only in large plants",
+          "hi": "हाँ, केवल बड़े संयंत्रों में"
+        },
+        {
+          "en": "No, local impacts are possible",
+          "hi": "नहीं, स्थानीय प्रभाव हो सकते हैं"
+        },
+        {
+          "en": "Yes, only at night",
+          "hi": "हाँ, केवल रात में"
+        }
+      ],
+      "q": {
+        "en": "Does renewable energy always guarantee zero environmental impact?",
+        "hi": "नवीकरणीय स्रोत का उपयोग क्या सदैव शून्य पर्यावरणीय प्रभाव सुनिश्चित करता है?"
+      },
+      "solution": {
+        "en": "Construction and operation impacts must also be assessed.",
+        "hi": "निर्माण और संचालन के प्रभावों का भी मूल्यांकन चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.environment",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Uranium and diesel",
+          "hi": "यूरेनियम और डीजल"
+        },
+        {
+          "en": "Solar and wind",
+          "hi": "सौर और पवन"
+        },
+        {
+          "en": "Coal and petroleum",
+          "hi": "कोयला और पेट्रोलियम"
+        },
+        {
+          "en": "Natural gas and coal",
+          "hi": "प्राकृतिक गैस और कोयला"
+        }
+      ],
+      "q": {
+        "en": "Which pair consists of renewable energy sources?",
+        "hi": "किस जोड़ी में दोनों नवीकरणीय ऊर्जा स्रोत हैं?"
+      },
+      "solution": {
+        "en": "Sunlight and wind are continually replenished by natural processes.",
+        "hi": "सूर्य और पवन प्राकृतिक प्रक्रियाओं से उपलब्ध होते रहते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.environment",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Wasting electricity",
+          "hi": "बिजली की बर्बादी"
+        },
+        {
+          "en": "Energy conservation",
+          "hi": "ऊर्जा बचत"
+        },
+        {
+          "en": "Blocking light",
+          "hi": "प्रकाश रोकना"
+        },
+        {
+          "en": "Increasing fuel use",
+          "hi": "ईंधन खपत बढ़ाना"
+        }
+      ],
+      "q": {
+        "en": "What is the benefit of choosing a bulb using less electricity for the same light?",
+        "hi": "एक ही रोशनी के लिए कम बिजली लेने वाला बल्ब चुनने का लाभ?"
+      },
+      "solution": {
+        "en": "Efficiency uses less energy for the same useful service.",
+        "hi": "ऊर्जा दक्षता समान उपयोगी सेवा में कम ऊर्जा लेती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.conservation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH14-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Where all devices are switched off",
+          "hi": "जहाँ सभी उपकरण बंद हों"
+        },
+        {
+          "en": "Where both resources are adequately available",
+          "hi": "जहाँ दोनों संसाधन पर्याप्त उपलब्ध हों"
+        },
+        {
+          "en": "Where both sun and wind are absent",
+          "hi": "जहाँ सूर्य और हवा दोनों अनुपस्थित हों"
+        },
+        {
+          "en": "Where no energy is needed",
+          "hi": "जहाँ ऊर्जा की आवश्यकता न हो"
+        }
+      ],
+      "q": {
+        "en": "Where may combined use of solar and wind sources be beneficial?",
+        "hi": "किस क्षेत्र में सौर और पवन स्रोतों का संयुक्त उपयोग उपयोगी हो सकता है?"
+      },
+      "solution": {
+        "en": "Local availability guides source selection.",
+        "hi": "स्थानीय उपलब्धता स्रोत के चुनाव का आधार है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH14.energy",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Sources of Energy",
+    "hi": "ऊर्जा के स्रोत"
+  },
+  "version": "1.0"
+}

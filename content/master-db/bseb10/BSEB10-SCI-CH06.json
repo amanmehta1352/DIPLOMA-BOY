@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH06",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Reproduction only",
+          "hi": "केवल जनन"
+        },
+        {
+          "en": "Excretion only",
+          "hi": "केवल उत्सर्जन"
+        },
+        {
+          "en": "Cellular respiration",
+          "hi": "कोशिकीय श्वसन"
+        },
+        {
+          "en": "Circulation only",
+          "hi": "केवल परिसंचरण"
+        }
+      ],
+      "q": {
+        "en": "Which process supplies usable energy for cellular activities?",
+        "hi": "कौन-सी प्रक्रिया कोशिकीय कार्यों के लिए उपयोगी ऊर्जा देती है?"
+      },
+      "solution": {
+        "en": "Respiration releases energy from food.",
+        "hi": "श्वसन भोजन से ऊर्जा मुक्त करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.life_processes",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Saprotrophic",
+          "hi": "मृतोपजीवी"
+        },
+        {
+          "en": "Inorganic only",
+          "hi": "केवल अकार्बनिक"
+        },
+        {
+          "en": "Photoautotrophic",
+          "hi": "प्रकाश स्वपोषी"
+        },
+        {
+          "en": "No nutrition",
+          "hi": "पोषण नहीं"
+        }
+      ],
+      "q": {
+        "en": "A mushroom obtains organic nutrients from decaying matter. Which nutrition mode fits?",
+        "hi": "मशरूम सड़ते पदार्थ से कार्बनिक पोषक लेता है। कौन-सा पोषण प्रकार उचित है?"
+      },
+      "solution": {
+        "en": "Saprotrophs obtain nutrients from dead organic matter.",
+        "hi": "मृतोपजीवी मृत कार्बनिक पदार्थ से पोषक लेते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.nutrition",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "They need no nutrients",
+          "hi": "उन्हें पोषक नहीं चाहिए"
+        },
+        {
+          "en": "Diffusion alone is too slow over long distances",
+          "hi": "लंबी दूरी पर केवल विसरण बहुत धीमा है"
+        },
+        {
+          "en": "They have no cells",
+          "hi": "उनमें कोशिकाएँ नहीं हैं"
+        },
+        {
+          "en": "Every cell touches the outside",
+          "hi": "प्रत्येक कोशिका बाहर से संपर्क में है"
+        }
+      ],
+      "q": {
+        "en": "Why do large multicellular organisms need specialised transport systems?",
+        "hi": "बड़े बहुकोशिकीय जीवों को विशेष परिवहन तंत्र क्यों चाहिए?"
+      },
+      "solution": {
+        "en": "Internal cells need efficient delivery and waste removal.",
+        "hi": "आंतरिक कोशिकाओं को कुशल आपूर्ति और अपशिष्ट निष्कासन चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.nutrition",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Carbon dioxide",
+          "hi": "कार्बन डाइऑक्साइड"
+        },
+        {
+          "en": "Water only",
+          "hi": "केवल जल"
+        },
+        {
+          "en": "Oxygen",
+          "hi": "ऑक्सीजन"
+        },
+        {
+          "en": "Nitrogen gas",
+          "hi": "नाइट्रोजन गैस"
+        }
+      ],
+      "q": {
+        "en": "Which raw material supplies carbon atoms for photosynthetic glucose?",
+        "hi": "प्रकाश संश्लेषण में ग्लूकोज के कार्बन परमाणु किस कच्चे पदार्थ से आते हैं?"
+      },
+      "solution": {
+        "en": "Carbon dioxide is fixed into carbohydrates.",
+        "hi": "कार्बन डाइऑक्साइड कार्बोहाइड्रेट में स्थिर की जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.photosynthesis",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "CO₂",
+          "hi": "CO₂"
+        },
+        {
+          "en": "H₂",
+          "hi": "H₂"
+        },
+        {
+          "en": "He",
+          "hi": "He"
+        },
+        {
+          "en": "Cl₂",
+          "hi": "Cl₂"
+        }
+      ],
+      "q": {
+        "en": "Which gas enters a leaf through stomata for photosynthesis?",
+        "hi": "प्रकाश संश्लेषण के लिए रंध्रों से कौन-सी गैस पत्ती में आती है?"
+      },
+      "solution": {
+        "en": "Carbon dioxide is used to make sugars.",
+        "hi": "कार्बन डाइऑक्साइड शर्करा बनाने में प्रयुक्त होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.photosynthesis",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "To dissolve chlorophyll in soil",
+          "hi": "मिट्टी में क्लोरोफिल घोलने के लिए"
+        },
+        {
+          "en": "To allow new starch formation by photosynthesis",
+          "hi": "प्रकाश संश्लेषण से नया स्टार्च बनने देने के लिए"
+        },
+        {
+          "en": "To stop all metabolism",
+          "hi": "सारा उपापचय रोकने के लिए"
+        },
+        {
+          "en": "To remove all water",
+          "hi": "पूरा जल हटाने के लिए"
+        }
+      ],
+      "q": {
+        "en": "Why is a destarched plant kept in sunlight before testing a leaf for starch?",
+        "hi": "स्टार्च रहित पौधे को पत्ती में स्टार्च की जाँच से पहले धूप में क्यों रखते हैं?"
+      },
+      "solution": {
+        "en": "Light enables synthesis of carbohydrates stored as starch.",
+        "hi": "प्रकाश कार्बोहाइड्रेट संश्लेषण संभव करता है जो स्टार्च के रूप में संचित होते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.photosynthesis",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Blue-black",
+          "hi": "नीला-काला"
+        },
+        {
+          "en": "Orange only",
+          "hi": "केवल नारंगी"
+        },
+        {
+          "en": "Bright pink",
+          "hi": "चमकीला गुलाबी"
+        },
+        {
+          "en": "White",
+          "hi": "सफेद"
+        }
+      ],
+      "q": {
+        "en": "In a leaf starch test, which colour indicates starch after adding iodine?",
+        "hi": "पत्ती के स्टार्च परीक्षण में आयोडीन मिलाने पर कौन-सा रंग स्टार्च दर्शाता है?"
+      },
+      "solution": {
+        "en": "Iodine forms a blue-black complex with starch.",
+        "hi": "आयोडीन स्टार्च से नीला-काला संकुल बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.photosynthesis",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Formation of bones",
+          "hi": "हड्डियाँ बनना"
+        },
+        {
+          "en": "Increased root length instantly",
+          "hi": "जड़ की लंबाई तुरंत बढ़ना"
+        },
+        {
+          "en": "Loss of all chlorophyll instantly",
+          "hi": "सारा क्लोरोफिल तुरंत नष्ट होना"
+        },
+        {
+          "en": "Reduced gas exchange",
+          "hi": "गैस विनिमय कम होना"
+        }
+      ],
+      "q": {
+        "en": "What is one direct effect of stomatal closure on a leaf?",
+        "hi": "रंध्र बंद होने का पत्ती पर एक प्रत्यक्ष प्रभाव क्या है?"
+      },
+      "solution": {
+        "en": "Closed pores restrict exchange with air.",
+        "hi": "बंद छिद्र वायु से विनिमय सीमित करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.stomata",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "It enters the lungs",
+          "hi": "वह फेफड़ों में जाता है"
+        },
+        {
+          "en": "It is filtered into urine",
+          "hi": "वह मूत्र में छनता है"
+        },
+        {
+          "en": "Muscular waves push it downward",
+          "hi": "पेशीय तरंगें उसे नीचे धकेलती हैं"
+        },
+        {
+          "en": "It is converted entirely into blood",
+          "hi": "वह पूरा रक्त बन जाता है"
+        }
+      ],
+      "q": {
+        "en": "What happens to the food bolus as it moves through the oesophagus?",
+        "hi": "ग्रासनली से गुजरते समय खाद्य ग्रास के साथ क्या होता है?"
+      },
+      "solution": {
+        "en": "Peristalsis moves food along the alimentary canal.",
+        "hi": "क्रमाकुंचन आहार नाल में भोजन आगे बढ़ाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.digestion",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mineral salts",
+          "hi": "खनिज लवण"
+        },
+        {
+          "en": "Water",
+          "hi": "जल"
+        },
+        {
+          "en": "Proteins",
+          "hi": "प्रोटीन"
+        },
+        {
+          "en": "Starch",
+          "hi": "स्टार्च"
+        }
+      ],
+      "q": {
+        "en": "Which nutrient starts chemical digestion in the mouth through salivary amylase?",
+        "hi": "मुख में लार के ऐमाइलेज से किस पोषक का रासायनिक पाचन शुरू होता है?"
+      },
+      "solution": {
+        "en": "Amylase acts on starch.",
+        "hi": "ऐमाइलेज स्टार्च पर कार्य करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.digestion",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Lipase only",
+          "hi": "केवल लाइपेज"
+        },
+        {
+          "en": "Amylase",
+          "hi": "ऐमाइलेज"
+        },
+        {
+          "en": "Maltase",
+          "hi": "माल्टेज"
+        },
+        {
+          "en": "Pepsin",
+          "hi": "पेप्सिन"
+        }
+      ],
+      "q": {
+        "en": "Which stomach enzyme acts mainly on proteins?",
+        "hi": "आमाशय का कौन-सा एंजाइम मुख्यतः प्रोटीन पर कार्य करता है?"
+      },
+      "solution": {
+        "en": "Pepsin breaks down proteins in acidic conditions.",
+        "hi": "पेप्सिन अम्लीय दशा में प्रोटीन तोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.digestion",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "It changes pepsin into bile",
+          "hi": "यह पेप्सिन को पित्त बनाता है"
+        },
+        {
+          "en": "It provides a suitable pH",
+          "hi": "यह उपयुक्त pH देता है"
+        },
+        {
+          "en": "It makes pepsin a mineral",
+          "hi": "यह पेप्सिन को खनिज बनाता है"
+        },
+        {
+          "en": "It prevents every enzyme action",
+          "hi": "यह हर एंजाइम क्रिया रोकता है"
+        }
+      ],
+      "q": {
+        "en": "Why is acidic medium in the stomach useful for pepsin?",
+        "hi": "आमाशय का अम्लीय माध्यम पेप्सिन के लिए क्यों उपयोगी है?"
+      },
+      "solution": {
+        "en": "Pepsin functions effectively in acidic conditions.",
+        "hi": "पेप्सिन अम्लीय दशा में प्रभावी कार्य करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.digestion",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gall bladder",
+          "hi": "पित्ताशय"
+        },
+        {
+          "en": "Urinary bladder",
+          "hi": "मूत्राशय"
+        },
+        {
+          "en": "Lung",
+          "hi": "फेफड़ा"
+        },
+        {
+          "en": "Heart",
+          "hi": "हृदय"
+        }
+      ],
+      "q": {
+        "en": "Which organ stores bile before release into the small intestine?",
+        "hi": "छोटी आंत में छोड़ने से पहले पित्त किस अंग में संचित होता है?"
+      },
+      "solution": {
+        "en": "Bile produced by the liver is stored in the gall bladder.",
+        "hi": "यकृत में बना पित्त पित्ताशय में संचित होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.digestion",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Amylase",
+          "hi": "ऐमाइलेज"
+        },
+        {
+          "en": "Pepsin",
+          "hi": "पेप्सिन"
+        },
+        {
+          "en": "Lipase",
+          "hi": "लाइपेज"
+        },
+        {
+          "en": "Trypsin",
+          "hi": "ट्रिप्सिन"
+        }
+      ],
+      "q": {
+        "en": "Which enzyme helps digest fat in the small intestine?",
+        "hi": "छोटी आंत में वसा पचाने में कौन-सा एंजाइम मदद करता है?"
+      },
+      "solution": {
+        "en": "Lipase breaks fats into fatty acids and glycerol.",
+        "hi": "लाइपेज वसा को वसीय अम्ल और ग्लिसरॉल में तोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.digestion",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Absorption of remaining water",
+          "hi": "शेष जल का अवशोषण"
+        },
+        {
+          "en": "Producing sperm",
+          "hi": "शुक्राणु बनाना"
+        },
+        {
+          "en": "Pumping oxygenated blood",
+          "hi": "ऑक्सीजनयुक्त रक्त पंप करना"
+        },
+        {
+          "en": "Making bile",
+          "hi": "पित्त बनाना"
+        }
+      ],
+      "q": {
+        "en": "What is a major function of the large intestine?",
+        "hi": "बड़ी आंत का प्रमुख कार्य क्या है?"
+      },
+      "solution": {
+        "en": "The large intestine reabsorbs water from undigested material.",
+        "hi": "बड़ी आंत अपचित पदार्थ से जल पुनः अवशोषित करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.digestion",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Carbon dioxide",
+          "hi": "कार्बन डाइऑक्साइड"
+        },
+        {
+          "en": "Urea",
+          "hi": "यूरिया"
+        },
+        {
+          "en": "Starch",
+          "hi": "स्टार्च"
+        },
+        {
+          "en": "Pyruvate",
+          "hi": "पाइरुवेट"
+        }
+      ],
+      "q": {
+        "en": "What is the first three-carbon product of glucose breakdown in glycolysis?",
+        "hi": "ग्लूकोज के ग्लाइकोलिसिस में बनने वाला तीन-कार्बन उत्पाद क्या है?"
+      },
+      "solution": {
+        "en": "Glycolysis splits glucose into pyruvate molecules.",
+        "hi": "ग्लाइकोलिसिस ग्लूकोज को पाइरुवेट अणुओं में तोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.respiration",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Alcoholic fermentation",
+          "hi": "ऐल्कोहॉली किण्वन"
+        },
+        {
+          "en": "Lactic fermentation",
+          "hi": "लैक्टिक किण्वन"
+        },
+        {
+          "en": "No glucose breakdown",
+          "hi": "ग्लूकोज विघटन नहीं"
+        },
+        {
+          "en": "Aerobic respiration",
+          "hi": "वायवीय श्वसन"
+        }
+      ],
+      "q": {
+        "en": "Which route releases more energy per glucose molecule under ordinary cellular conditions?",
+        "hi": "सामान्य कोशिकीय दशा में ग्लूकोज के प्रति अणु किस मार्ग से अधिक ऊर्जा मिलती है?"
+      },
+      "solution": {
+        "en": "Aerobic respiration oxidises glucose more completely.",
+        "hi": "वायवीय श्वसन ग्लूकोज का अधिक पूर्ण उपचयन करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.respiration",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Muscles stop using energy",
+          "hi": "पेशियाँ ऊर्जा लेना बंद करती हैं"
+        },
+        {
+          "en": "Lungs make food",
+          "hi": "फेफड़े भोजन बनाते हैं"
+        },
+        {
+          "en": "Blood stops moving",
+          "hi": "रक्त चलना बंद करता है"
+        },
+        {
+          "en": "Muscles need more oxygen and release more CO₂",
+          "hi": "पेशियों को अधिक ऑक्सीजन चाहिए और अधिक CO₂ निकलती है"
+        }
+      ],
+      "q": {
+        "en": "Why does the breathing rate increase during running?",
+        "hi": "दौड़ते समय श्वसन दर क्यों बढ़ती है?"
+      },
+      "solution": {
+        "en": "Active muscles have increased respiratory demand.",
+        "hi": "सक्रिय पेशियों की श्वसन आवश्यकता बढ़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.respiration",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Thick dry walls",
+          "hi": "मोटी सूखी दीवारें"
+        },
+        {
+          "en": "Absence of capillaries",
+          "hi": "केशिकाओं का अभाव"
+        },
+        {
+          "en": "Thin walls and large surface area",
+          "hi": "पतली दीवारें और बड़ा सतह क्षेत्र"
+        },
+        {
+          "en": "Bone covering",
+          "hi": "हड्डी का आवरण"
+        }
+      ],
+      "q": {
+        "en": "Which feature of alveoli promotes rapid diffusion of gases?",
+        "hi": "कूपिकाओं का कौन-सा गुण गैसों के तेज विसरण में सहायक है?"
+      },
+      "solution": {
+        "en": "Thin moist surfaces and capillaries support gas exchange.",
+        "hi": "पतली नम सतह और केशिकाएँ गैस विनिमय में सहायक हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.respiration",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "It relaxes upward",
+          "hi": "यह ऊपर शिथिल होता है"
+        },
+        {
+          "en": "It contracts and flattens",
+          "hi": "यह संकुचित होकर चपटा होता है"
+        },
+        {
+          "en": "It stops existing",
+          "hi": "यह समाप्त हो जाता है"
+        },
+        {
+          "en": "It becomes bone",
+          "hi": "यह हड्डी बनता है"
+        }
+      ],
+      "q": {
+        "en": "During normal inhalation, what happens to the diaphragm?",
+        "hi": "सामान्य अंतःश्वसन में डायाफ्राम का क्या होता है?"
+      },
+      "solution": {
+        "en": "Contraction increases chest cavity volume.",
+        "hi": "संकुचन वक्ष गुहा का आयतन बढ़ाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.respiration",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Plasma water only",
+          "hi": "केवल प्लाज्मा जल"
+        },
+        {
+          "en": "Haemoglobin alone",
+          "hi": "केवल हीमोग्लोबिन"
+        },
+        {
+          "en": "Red blood cells",
+          "hi": "लाल रक्त कोशिकाएँ"
+        },
+        {
+          "en": "Platelets",
+          "hi": "प्लेटलेट्स"
+        }
+      ],
+      "q": {
+        "en": "Which blood component primarily helps clot a wound?",
+        "hi": "घाव में रक्त का थक्का बनाने में कौन-सा घटक मुख्यतः मदद करता है?"
+      },
+      "solution": {
+        "en": "Platelets participate in clot formation.",
+        "hi": "प्लेटलेट्स थक्का निर्माण में भाग लेते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.blood",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Enamel",
+          "hi": "इनेमल"
+        },
+        {
+          "en": "Plasma",
+          "hi": "प्लाज्मा"
+        },
+        {
+          "en": "Cartilage",
+          "hi": "उपास्थि"
+        },
+        {
+          "en": "Bone marrow",
+          "hi": "अस्थि मज्जा"
+        }
+      ],
+      "q": {
+        "en": "Which blood component transports many dissolved nutrients?",
+        "hi": "रक्त का कौन-सा घटक अनेक घुले पोषक पदार्थ पहुँचाता है?"
+      },
+      "solution": {
+        "en": "Plasma is the liquid transport medium of blood.",
+        "hi": "प्लाज्मा रक्त का द्रव परिवहन माध्यम है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.blood",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Right ventricle",
+          "hi": "दायाँ निलय"
+        },
+        {
+          "en": "Left ventricle",
+          "hi": "बायाँ निलय"
+        },
+        {
+          "en": "Right atrium",
+          "hi": "दायाँ आलिंद"
+        },
+        {
+          "en": "Left atrium",
+          "hi": "बायाँ आलिंद"
+        }
+      ],
+      "q": {
+        "en": "Which chamber pumps blood into the aorta?",
+        "hi": "कौन-सा हृदय कक्ष रक्त को महाधमनी में पंप करता है?"
+      },
+      "solution": {
+        "en": "The left ventricle supplies systemic circulation.",
+        "hi": "बायाँ निलय शरीर के परिसंचरण को रक्त देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.circulation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vena cava",
+          "hi": "महाशिरा"
+        },
+        {
+          "en": "Aorta",
+          "hi": "महाधमनी"
+        },
+        {
+          "en": "Pulmonary artery",
+          "hi": "फुफ्फुसीय धमनी"
+        },
+        {
+          "en": "Pulmonary vein",
+          "hi": "फुफ्फुसीय शिरा"
+        }
+      ],
+      "q": {
+        "en": "Which vessel carries blood from the heart to the lungs?",
+        "hi": "कौन-सी वाहिका हृदय से फेफड़ों तक रक्त ले जाती है?"
+      },
+      "solution": {
+        "en": "The right ventricle pumps blood into the pulmonary artery.",
+        "hi": "दायाँ निलय रक्त फुफ्फुसीय धमनी में पंप करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.circulation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Nephrons",
+          "hi": "नेफ्रॉन"
+        },
+        {
+          "en": "Valves",
+          "hi": "कपाट"
+        },
+        {
+          "en": "Villi",
+          "hi": "रसांकुर"
+        },
+        {
+          "en": "Alveoli",
+          "hi": "कूपिकाएँ"
+        }
+      ],
+      "q": {
+        "en": "What prevents backward flow of blood between heart chambers?",
+        "hi": "हृदय कक्षों के बीच रक्त का उल्टा प्रवाह कौन रोकता है?"
+      },
+      "solution": {
+        "en": "Valves open in one direction and prevent backflow.",
+        "hi": "कपाट एक दिशा में खुलते और उल्टा प्रवाह रोकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.circulation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Stomach acid",
+          "hi": "जठर अम्ल"
+        },
+        {
+          "en": "Transpiration pull",
+          "hi": "वाष्पोत्सर्जन खिंचाव"
+        },
+        {
+          "en": "Heartbeat",
+          "hi": "हृदय स्पंदन"
+        },
+        {
+          "en": "Urine pressure",
+          "hi": "मूत्र दबाव"
+        }
+      ],
+      "q": {
+        "en": "What helps pull water up the xylem in a transpiring plant?",
+        "hi": "वाष्पोत्सर्जन करते पौधे में जाइलम से जल ऊपर खींचने में क्या मदद करता है?"
+      },
+      "solution": {
+        "en": "Evaporation from leaves creates tension in the water column.",
+        "hi": "पत्तियों से वाष्पन जल स्तंभ में तनाव बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.plant_transport",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sugars",
+          "hi": "शर्कराएँ"
+        },
+        {
+          "en": "Urea only",
+          "hi": "केवल यूरिया"
+        },
+        {
+          "en": "Sand",
+          "hi": "रेत"
+        },
+        {
+          "en": "Oxygen gas only",
+          "hi": "केवल ऑक्सीजन गैस"
+        }
+      ],
+      "q": {
+        "en": "Which material is mainly translocated from photosynthetic leaves through phloem?",
+        "hi": "प्रकाश संश्लेषी पत्तियों से फ्लोएम द्वारा मुख्यतः कौन-सा पदार्थ स्थानांतरित होता है?"
+      },
+      "solution": {
+        "en": "Phloem transports soluble products of photosynthesis.",
+        "hi": "फ्लोएम प्रकाश संश्लेषण के विलेय उत्पादों का परिवहन करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.plant_transport",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cellulose",
+          "hi": "सेल्यूलोज"
+        },
+        {
+          "en": "Chlorophyll",
+          "hi": "क्लोरोफिल"
+        },
+        {
+          "en": "Urea",
+          "hi": "यूरिया"
+        },
+        {
+          "en": "Starch",
+          "hi": "स्टार्च"
+        }
+      ],
+      "q": {
+        "en": "Which nitrogenous waste is mainly excreted in human urine?",
+        "hi": "मानव मूत्र में मुख्यतः कौन-सा नाइट्रोजनी अपशिष्ट निकलता है?"
+      },
+      "solution": {
+        "en": "Urea is a major nitrogenous waste of humans.",
+        "hi": "यूरिया मानव का प्रमुख नाइट्रोजनी अपशिष्ट है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.excretion",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "It removes every blood cell",
+          "hi": "यह हर रक्त कोशिका हटाता है"
+        },
+        {
+          "en": "It converts urine into bones",
+          "hi": "यह मूत्र को हड्डी बनाता है"
+        },
+        {
+          "en": "It returns useful substances to blood",
+          "hi": "यह उपयोगी पदार्थ रक्त में लौटाता है"
+        },
+        {
+          "en": "It stops filtration permanently",
+          "hi": "यह निस्यंदन स्थायी रूप से रोकता है"
+        }
+      ],
+      "q": {
+        "en": "Why is selective reabsorption important in the nephron?",
+        "hi": "नेफ्रॉन में चयनात्मक पुनरवशोषण क्यों महत्वपूर्ण है?"
+      },
+      "solution": {
+        "en": "Useful water and solutes are recovered from filtrate.",
+        "hi": "निस्यंद से उपयोगी जल और विलेय वापस लिए जाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.excretion",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH06-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Blood clotting",
+          "hi": "रक्त का थक्का बनना"
+        },
+        {
+          "en": "Formation of teeth",
+          "hi": "दाँत बनना"
+        },
+        {
+          "en": "Leaf fall",
+          "hi": "पत्ती झड़ना"
+        },
+        {
+          "en": "Urination through kidneys",
+          "hi": "वृक्कों से मूत्रत्याग"
+        }
+      ],
+      "q": {
+        "en": "Which process can help a plant discard stored wastes in old leaves?",
+        "hi": "कौन-सी प्रक्रिया पौधे को पुरानी पत्तियों में संचित अपशिष्ट हटाने में मदद करती है?"
+      },
+      "solution": {
+        "en": "Wastes stored in leaves can be removed when they fall.",
+        "hi": "पत्तियों में संचित अपशिष्ट उनके झड़ने पर हट सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH06.plant_excretion",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Life Processes",
+    "hi": "जैव प्रक्रम"
+  },
+  "version": "1.0"
+}

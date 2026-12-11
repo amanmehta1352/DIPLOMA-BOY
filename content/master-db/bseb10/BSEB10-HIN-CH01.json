@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH01",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "A family’s caste determines its occupation.",
+          "hi": "जब परिवार की जाति से पेशा तय हो"
+        },
+        {
+          "en": "Someone learns a new skill.",
+          "hi": "जब कोई व्यक्ति नया कौशल सीखे"
+        },
+        {
+          "en": "People divide work according to their interests.",
+          "hi": "जब लोग काम अपनी रुचि से बाँटें"
+        },
+        {
+          "en": "People choose jobs after training.",
+          "hi": "जब लोग प्रशिक्षण के बाद काम चुनें"
+        }
+      ],
+      "q": {
+        "en": "In which situation does Ambedkar’s main objection apply?",
+        "hi": "किस स्थिति पर अंबेडकर की मुख्य आपत्ति लागू होती है?"
+      },
+      "solution": {
+        "en": "Assigning an occupation by birth restricts freedom of choice.",
+        "hi": "जन्म के आधार पर पेशा तय करने से चुनाव की स्वतंत्रता घटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.hereditary-work",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Taking up new work as demand changes",
+          "hi": "बदली हुई माँग के अनुसार नया काम अपनाना"
+        },
+        {
+          "en": "Giving everyone the same job",
+          "hi": "हर व्यक्ति को एक जैसा काम देना"
+        },
+        {
+          "en": "Assigning status by birth",
+          "hi": "जन्म से दर्जा तय करना"
+        },
+        {
+          "en": "Keeping demand for labour permanently fixed",
+          "hi": "काम की माँग को हमेशा स्थिर रखना"
+        }
+      ],
+      "q": {
+        "en": "What is a direct benefit of being free to change occupations?",
+        "hi": "पेशा बदलने की स्वतंत्रता का सीधा लाभ क्या है?"
+      },
+      "solution": {
+        "en": "A different occupation can provide a livelihood when opportunities in the old one decline.",
+        "hi": "पुराने पेशे में अवसर घटें तो दूसरे पेशे से आजीविका मिल सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.changing-demand",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Keeping social groups apart",
+          "hi": "समूहों को अलग रखने से"
+        },
+        {
+          "en": "Open contact and cooperation across groups",
+          "hi": "समूहों के बीच खुला संपर्क और साझेदारी"
+        },
+        {
+          "en": "Treating one group as superior",
+          "hi": "एक समूह की श्रेष्ठता मानने से"
+        },
+        {
+          "en": "Drawing up a list of occupations",
+          "hi": "सिर्फ पेशों की सूची बनाने से"
+        }
+      ],
+      "q": {
+        "en": "What helps foster fraternity, according to the lesson?",
+        "hi": "पाठ के अनुसार बंधुत्व किससे बढ़ेगा?"
+      },
+      "solution": {
+        "en": "Shared experiences develop understanding and a sense of belonging.",
+        "hi": "साझा अनुभवों से समझ और अपनत्व बढ़ते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.fraternity",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Breaking work into small tasks",
+          "hi": "कार्य को छोटे हिस्सों में बाँटने पर"
+        },
+        {
+          "en": "Setting the length of training",
+          "hi": "प्रशिक्षण का समय तय करने पर"
+        },
+        {
+          "en": "Keeping wage records",
+          "hi": "वेतन का हिसाब रखने पर"
+        },
+        {
+          "en": "Placing people in hereditary groups ranked as higher or lower",
+          "hi": "लोगों को वंशानुगत ऊँच-नीच वाले समूहों में रखने पर"
+        }
+      ],
+      "q": {
+        "en": "What does Ambedkar emphasise by calling caste a division of labourers?",
+        "hi": "जाति को श्रमिकों का विभाजन कहने में जोर किस पर है?"
+      },
+      "solution": {
+        "en": "Caste assigns people social rank on the basis of birth.",
+        "hi": "जाति में लोगों को जन्म से सामाजिक दर्जा दे दिया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.worker-division",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Acharya Ramchandra Shukla",
+          "hi": "आचार्य रामचंद्र शुक्ल"
+        },
+        {
+          "en": "Dr B. R. Ambedkar",
+          "hi": "डॉ. भीमराव अंबेडकर"
+        },
+        {
+          "en": "Jawaharlal Nehru",
+          "hi": "जवाहरलाल नेहरू"
+        },
+        {
+          "en": "Mahatma Gandhi",
+          "hi": "महात्मा गांधी"
+        }
+      ],
+      "q": {
+        "en": "Who wrote this analytical essay?",
+        "hi": "इस विचारप्रधान पाठ के लेखक कौन हैं?"
+      },
+      "solution": {
+        "en": "Ambedkar examines the social and economic effects of caste in this essay.",
+        "hi": "इस निबंध में अंबेडकर जाति-व्यवस्था की सामाजिक और आर्थिक समीक्षा करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.author",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Reasoned examination of a social system",
+          "hi": "सामाजिक व्यवस्था का तर्कपूर्ण परीक्षण"
+        },
+        {
+          "en": "A day-by-day travel account",
+          "hi": "यात्रा का दिनवार वर्णन"
+        },
+        {
+          "en": "Dialogue written for performance",
+          "hi": "अभिनय के लिए लिखे गए संवाद"
+        },
+        {
+          "en": "Recollections of childhood events",
+          "hi": "बचपन की घटनाओं की स्मृतियाँ"
+        }
+      ],
+      "q": {
+        "en": "Which feature helps identify the genre of the lesson?",
+        "hi": "इस पाठ की विधा पहचानने के लिए किस विशेषता पर ध्यान देना चाहिए?"
+      },
+      "solution": {
+        "en": "The author develops his argument through questions and reasoning.",
+        "hi": "लेखक प्रश्न उठाकर और कारण देकर अपना विचार स्पष्ट करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.genre",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Predetermination of occupation",
+          "hi": "पेशे का पूर्वनिर्धारण"
+        },
+        {
+          "en": "Division of labour by task",
+          "hi": "कार्यों का श्रम विभाजन"
+        },
+        {
+          "en": "Hereditary hierarchy",
+          "hi": "वंशानुगत पदक्रम"
+        },
+        {
+          "en": "Social segregation",
+          "hi": "सामाजिक अलगाव"
+        }
+      ],
+      "q": {
+        "en": "A hospital assigns treatment, testing and record-keeping to trained staff. What does this illustrate?",
+        "hi": "अस्पताल में इलाज, जाँच और अभिलेख के काम प्रशिक्षित लोगों में बाँटे जाते हैं। यह किसका उदाहरण है?"
+      },
+      "solution": {
+        "en": "Different roles are assigned to meet different needs of the hospital.",
+        "hi": "अस्पताल की अलग आवश्यकताओं के अनुसार अलग भूमिकाएँ बाँटी गई हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.labour-division",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "A group’s social prestige",
+          "hi": "समूह की सामाजिक प्रतिष्ठा से"
+        },
+        {
+          "en": "The duration of a family occupation",
+          "hi": "पारिवारिक पेशे की अवधि से"
+        },
+        {
+          "en": "The ability to do a job well",
+          "hi": "काम अच्छी तरह करने की क्षमता से"
+        },
+        {
+          "en": "The total number of employees",
+          "hi": "कर्मचारियों की कुल संख्या से"
+        }
+      ],
+      "q": {
+        "en": "What does ‘work efficiency’ refer to in the lesson?",
+        "hi": "पाठ में ‘कार्यकुशलता’ का संबंध किससे है?"
+      },
+      "solution": {
+        "en": "Work efficiency refers to how effectively a job can be done.",
+        "hi": "कार्यकुशलता काम करने की क्षमता बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.efficiency",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Passed down through generations",
+          "hi": "पीढ़ी-दर-पीढ़ी चला आने वाला"
+        },
+        {
+          "en": "Created by changing needs",
+          "hi": "बदलती जरूरत से पैदा हुआ"
+        },
+        {
+          "en": "Chosen out of personal interest",
+          "hi": "व्यक्तिगत रुचि से चुना हुआ"
+        },
+        {
+          "en": "Learned through regular training",
+          "hi": "नियमित प्रशिक्षण से सीखा हुआ"
+        }
+      ],
+      "q": {
+        "en": "What does ‘hereditary’ mean in ‘hereditary occupation’?",
+        "hi": "‘वंशानुगत पेशा’ में ‘वंशानुगत’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "Something hereditary passes from one generation of a family to another.",
+        "hi": "वंशानुगत चीज़ परिवार की एक पीढ़ी से दूसरी पीढ़ी तक पहुँचती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.heredity",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "The person tried several roles and preferred one.",
+          "hi": "अलग भूमिकाएँ आज़माने के बाद एक भूमिका पसंद आई।"
+        },
+        {
+          "en": "A worker changed roles based on experience.",
+          "hi": "कार्यकर्ता ने अनुभव के आधार पर भूमिका बदली।"
+        },
+        {
+          "en": "The role was fixed before the person was old enough to choose.",
+          "hi": "चुनाव की उम्र आने से पहले ही भूमिका तय कर दी गई।"
+        },
+        {
+          "en": "After training, the person chose among open options.",
+          "hi": "प्रशिक्षण के बाद व्यक्ति ने खुले विकल्पों से भूमिका चुनी।"
+        }
+      ],
+      "q": {
+        "en": "In which case has a role been predetermined?",
+        "hi": "किस स्थिति में भूमिका का पूर्वनिर्धारण हुआ है?"
+      },
+      "solution": {
+        "en": "Predetermination means making the decision in advance.",
+        "hi": "पूर्वनिर्धारण का अर्थ है पहले से फैसला कर देना।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.predetermination",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Work done to earn a living",
+          "hi": "आजीविका कमाने का काम"
+        },
+        {
+          "en": "A social group’s rank",
+          "hi": "किसी समूह का सामाजिक दर्जा"
+        },
+        {
+          "en": "An activity done for relaxation",
+          "hi": "आराम के लिए की जाने वाली गतिविधि"
+        },
+        {
+          "en": "The address of a workplace",
+          "hi": "काम की जगह का पता"
+        }
+      ],
+      "q": {
+        "en": "What does ‘occupation’ mean in the lesson?",
+        "hi": "पाठ में ‘व्यवसाय’ का आशय क्या है?"
+      },
+      "solution": {
+        "en": "Here an occupation is a means of earning a livelihood.",
+        "hi": "यहाँ व्यवसाय व्यक्ति के जीवन-निर्वाह का साधन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.livelihood",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cooperation",
+          "hi": "सहयोग"
+        },
+        {
+          "en": "Restriction",
+          "hi": "रोक"
+        },
+        {
+          "en": "Opportunity",
+          "hi": "अवसर"
+        },
+        {
+          "en": "Suggestion",
+          "hi": "सुझाव"
+        }
+      ],
+      "q": {
+        "en": "What is the closest meaning of ‘बंधन’ in the phrase about changing occupations?",
+        "hi": "‘पेशा बदलने पर बंधन’ में ‘बंधन’ का निकटतम अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "A restriction places an obstacle in the person’s way.",
+        "hi": "बंधन व्यक्ति के सामने एक रुकावट पैदा करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.restriction",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "The family’s social prestige",
+          "hi": "परिवार की सामाजिक प्रतिष्ठा"
+        },
+        {
+          "en": "The group’s hereditary rank",
+          "hi": "समूह का वंशानुगत दर्जा"
+        },
+        {
+          "en": "Ability relevant to the job",
+          "hi": "काम से जुड़ी योग्यता"
+        },
+        {
+          "en": "The family’s traditional occupation",
+          "hi": "परिवार का पारंपरिक काम"
+        }
+      ],
+      "q": {
+        "en": "Applicants are given the same practical task. What will their performance help assess?",
+        "hi": "भर्ती में उम्मीदवारों को एक ही व्यावहारिक काम दिया गया। उसके प्रदर्शन से क्या परखा जाएगा?"
+      },
+      "solution": {
+        "en": "A practical demonstration provides evidence of skills needed for the role.",
+        "hi": "काम करने का प्रदर्शन पद के लिए आवश्यक कौशल का प्रमाण देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.training",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "The legal right to apply for work",
+          "hi": "काम माँगने का कानूनी अधिकार"
+        },
+        {
+          "en": "The traditional identity of every occupation",
+          "hi": "सभी पेशों की पारंपरिक पहचान"
+        },
+        {
+          "en": "The need for a variety of jobs",
+          "hi": "अलग-अलग कामों की आवश्यकता"
+        },
+        {
+          "en": "The benefit of that person’s talent",
+          "hi": "उस व्यक्ति की प्रतिभा से मिलने वाला लाभ"
+        }
+      ],
+      "q": {
+        "en": "What can society lose when a capable person cannot do work that suits their abilities?",
+        "hi": "योग्य व्यक्ति को उसकी क्षमता का काम न मिलने से पूरे समाज को क्या नुकसान हो सकता है?"
+      },
+      "solution": {
+        "en": "Matching skills to work can provide better services to society.",
+        "hi": "काम और क्षमता के मेल से समाज को बेहतर सेवाएँ मिल सकती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.talent-loss",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Jobs exist, but rules prevent unemployed people from taking them.",
+          "hi": "काम उपलब्ध है, पर नियम बेरोजगारों को उसे अपनाने से रोकते हैं।"
+        },
+        {
+          "en": "Workers regularly do the work they chose.",
+          "hi": "कामगार अपनी पसंद का काम नियमित रूप से करते हैं।"
+        },
+        {
+          "en": "Jobs exist and people take them after training.",
+          "hi": "काम उपलब्ध है और लोग प्रशिक्षण के बाद उसे अपना लेते हैं।"
+        },
+        {
+          "en": "Employees are on leave for a few days.",
+          "hi": "कर्मचारी कुछ दिनों के लिए छुट्टी पर हैं।"
+        }
+      ],
+      "q": {
+        "en": "In which situation do social rules contribute to unemployment?",
+        "hi": "किस परिस्थिति में सामाजिक नियम बेरोजगारी की वजह बनते हैं?"
+      },
+      "solution": {
+        "en": "A social barrier can keep people out of work even when new opportunities exist.",
+        "hi": "नए अवसर होने पर भी सामाजिक रोक से लोग काम के बाहर रह सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.unemployment",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Freedom to switch jobs → new work available → permanent unemployment for everyone",
+          "hi": "पेशा बदलने की आज़ादी → नए काम की उपलब्धता → सबके लिए स्थायी बेरोजगारी"
+        },
+        {
+          "en": "Training → open hiring → social barriers to changing jobs",
+          "hi": "प्रशिक्षण → खुली भर्ती → पेशा बदलने पर सामाजिक रोक"
+        },
+        {
+          "en": "Less work in the old occupation → barriers to moving → unemployment",
+          "hi": "पुराने काम में कमी → दूसरे पेशे में जाने की रोक → बेरोजगारी"
+        },
+        {
+          "en": "Less work in the old occupation → more hiring → unemployment",
+          "hi": "पुराने काम में कमी → अधिक भर्ती → बेरोजगारी"
+        }
+      ],
+      "q": {
+        "en": "Which sequence from falling demand to unemployment matches the essay’s argument?",
+        "hi": "काम की माँग घटने से बेरोजगारी तक पहुँचने का कौन-सा क्रम पाठ के तर्क से मेल खाता है?"
+      },
+      "solution": {
+        "en": "Barriers to changing occupations make it harder to recover from the loss of old work.",
+        "hi": "पेशा बदलने की रोक पुराने काम में आई कमी की भरपाई कठिन बनाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.cause-chain",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "People can learn new skills through training.",
+          "hi": "व्यक्ति प्रशिक्षण से नया कौशल सीख सकता है।"
+        },
+        {
+          "en": "Work matters for earning a living.",
+          "hi": "आजीविका कमाने के लिए काम जरूरी होता है।"
+        },
+        {
+          "en": "Demand for work and the nature of jobs always stay the same.",
+          "hi": "काम की जरूरत और उसका स्वरूप सदा एक जैसे रहते हैं।"
+        },
+        {
+          "en": "A society needs different services.",
+          "hi": "एक समाज को अलग-अलग सेवाओं की जरूरत होती है।"
+        }
+      ],
+      "q": {
+        "en": "Which assumption does the example of changing industries call into question?",
+        "hi": "उद्योगों का उदाहरण देकर लेखक किस धारणा पर प्रश्न उठाते हैं?"
+      },
+      "solution": {
+        "en": "As industries change, demand for particular skills and jobs changes as well.",
+        "hi": "उद्योग बदलते हैं, इसलिए अलग कौशल और कामों की माँग भी बदलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.labour-demand",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Reserve every place for a few families",
+          "hi": "कुछ परिवारों के लिए सभी स्थान आरक्षित करना"
+        },
+        {
+          "en": "Allow applications based on hereditary occupation",
+          "hi": "आवेदन का अधिकार पुराने पेशे के आधार पर देना"
+        },
+        {
+          "en": "Allow only selected castes to sit the qualifying test",
+          "hi": "योग्यता परीक्षा केवल चुनिंदा जातियों के लिए खोलना"
+        },
+        {
+          "en": "Apply the same eligibility criteria to applicants from all backgrounds",
+          "hi": "सभी पृष्ठभूमियों के आवेदकों पर एक जैसे पात्रता मानदंड लागू करना"
+        }
+      ],
+      "q": {
+        "en": "Which admission rule at a training centre would promote equal opportunity?",
+        "hi": "प्रशिक्षण केंद्र का कौन-सा प्रवेश नियम समान अवसर बढ़ाएगा?"
+      },
+      "solution": {
+        "en": "Equal opportunity calls for the same eligibility rules regardless of background.",
+        "hi": "समान अवसर के लिए पृष्ठभूमि से स्वतंत्र, समान पात्रता आवश्यक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.equal-opportunity",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Liberty",
+          "hi": "स्वतंत्रता"
+        },
+        {
+          "en": "Hereditary entitlement",
+          "hi": "वंशानुगत अधिकार"
+        },
+        {
+          "en": "Fraternity",
+          "hi": "बंधुत्व"
+        },
+        {
+          "en": "Social hierarchy",
+          "hi": "सामाजिक पदक्रम"
+        }
+      ],
+      "q": {
+        "en": "A student qualifies for a centre open to everyone and chooses a course that interests her. Which value does the act of choosing directly express?",
+        "hi": "छात्र पात्र है और केंद्र सबके लिए खुला है। वह अपनी रुचि के अनुसार पाठ्यक्रम चुनता है। इस चुनाव में कौन-सा मूल्य सीधे व्यक्त हुआ?"
+      },
+      "solution": {
+        "en": "Liberty includes room to make decisions about one’s life and work.",
+        "hi": "स्वतंत्रता में अपने जीवन और काम के बारे में निर्णय लेने की गुंजाइश होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.freedom",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Liberty, lineage and hierarchy",
+          "hi": "स्वतंत्रता, वंश और पदक्रम"
+        },
+        {
+          "en": "Liberty, equality and fraternity",
+          "hi": "स्वतंत्रता, समानता और बंधुत्व"
+        },
+        {
+          "en": "Discipline, segregation and prestige",
+          "hi": "अनुशासन, अलगाव और प्रतिष्ठा"
+        },
+        {
+          "en": "Competition, segregation and lineage",
+          "hi": "प्रतिस्पर्धा, अलगाव और वंश"
+        }
+      ],
+      "q": {
+        "en": "Which three values underpin Ambedkar’s ideal society?",
+        "hi": "अंबेडकर के आदर्श समाज के तीन आधार कौन-से हैं?"
+      },
+      "solution": {
+        "en": "In the ideal society, people can make choices, access opportunities and connect with others.",
+        "hi": "आदर्श समाज में व्यक्ति निर्णय ले सकता है, अवसर पा सकता है और दूसरों से जुड़ सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.ideal-society",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "When one group imposes its views on others.",
+          "hi": "जब एक समूह अपनी बात दूसरों पर थोपता है।"
+        },
+        {
+          "en": "When people from different backgrounds take part in shared decisions.",
+          "hi": "जब लोग अलग पृष्ठभूमियों के साथ साझा फैसलों में भाग लेते हैं।"
+        },
+        {
+          "en": "When people are forbidden to discuss common problems.",
+          "hi": "जब साझा समस्याओं पर बात करने की मनाही होती है।"
+        },
+        {
+          "en": "When public opportunities are limited to a few families.",
+          "hi": "जब सार्वजनिक अवसर कुछ परिवारों तक सीमित होते हैं।"
+        }
+      ],
+      "q": {
+        "en": "Where does democracy as a social way of life appear in Ambedkar’s account?",
+        "hi": "अंबेडकर के विचार में लोकतंत्र का सामाजिक रूप कहाँ दिखता है?"
+      },
+      "solution": {
+        "en": "Participation brings democratic practice into everyday social life.",
+        "hi": "साझा जीवन में भागीदारी लोकतंत्र को रोजमर्रा के व्यवहार में उतारती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.democracy",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Recognising the local currency",
+          "hi": "स्थानीय मुद्रा पहचानने में"
+        },
+        {
+          "en": "Observing changes in the weather",
+          "hi": "मौसम के बदलाव देखने में"
+        },
+        {
+          "en": "Knowing the names of their own occupations",
+          "hi": "अपने-अपने पेशे का नाम जानने में"
+        },
+        {
+          "en": "Understanding each other’s problems",
+          "hi": "एक-दूसरे की समस्याएँ समझने में"
+        }
+      ],
+      "q": {
+        "en": "Residents of two neighbourhoods never attend each other’s meetings. What will this most directly make harder?",
+        "hi": "दो बस्तियों के लोग कभी एक-दूसरे की बैठकों में शामिल नहीं होते। इससे किस बात में सबसे सीधी कठिनाई आएगी?"
+      },
+      "solution": {
+        "en": "Opportunities for conversation help people hear and understand others’ experiences.",
+        "hi": "दूसरे समूह के अनुभव सुनने और समझने के लिए संवाद के अवसर चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.distance",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Admission is open to all, but the family occupation determines what they study.",
+          "hi": "प्रवेश सबके लिए हो, पर पढ़ाई परिवार के पेशे से तय हो।"
+        },
+        {
+          "en": "Families determine both admission and subject choice.",
+          "hi": "प्रवेश और विषय दोनों परिवार तय करे।"
+        },
+        {
+          "en": "Admissions rules are the same, and each student can choose what to study.",
+          "hi": "प्रवेश के समान नियम हों और हर छात्र अपनी पढ़ाई चुन सके।"
+        },
+        {
+          "en": "Students can choose subjects, but only one caste is admitted.",
+          "hi": "विषय चुन सकते हों, पर केवल एक जाति को प्रवेश मिले।"
+        }
+      ],
+      "q": {
+        "en": "Which policy combines liberty and equality?",
+        "hi": "किस नीति में स्वतंत्रता और समानता दोनों साथ दिखती हैं?"
+      },
+      "solution": {
+        "en": "Common rules provide equal opportunity, and choice provides liberty.",
+        "hi": "एक जैसे नियम समान अवसर देते हैं और विकल्प चुनना स्वतंत्रता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.participation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "How many times is the author’s name printed?",
+          "hi": "लेखक का नाम कितनी बार छपा है?"
+        },
+        {
+          "en": "How many words are in the essay’s title?",
+          "hi": "निबंध के शीर्षक में कितने शब्द हैं?"
+        },
+        {
+          "en": "How does this system affect occupational choice and employment?",
+          "hi": "यह व्यवस्था काम चुनने और रोज़गार पाने पर क्या असर डालती है?"
+        },
+        {
+          "en": "Where does the word ‘caste’ belong alphabetically?",
+          "hi": "‘जाति’ शब्द को वर्णमाला में कहाँ रखना है?"
+        }
+      ],
+      "q": {
+        "en": "Which question examines the practical effect of caste in the way the lesson does?",
+        "hi": "किस प्रश्न का उत्तर खोजकर पाठ जाति-प्रथा के व्यावहारिक प्रभाव की जाँच करता है?"
+      },
+      "solution": {
+        "en": "The lesson examines what social rules do to people’s work and livelihoods.",
+        "hi": "पाठ सामाजिक नियमों के लोगों के काम और आजीविका पर पड़ने वाले असर का परीक्षण करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.evaluation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Everyone doing the work has an equal say in decisions.",
+          "hi": "हर काम करने वाले को फैसलों में बराबर हिस्सा मिला है।"
+        },
+        {
+          "en": "All workers can change their roles.",
+          "hi": "सभी कामगार अपनी भूमिका बदल सकते हैं।"
+        },
+        {
+          "en": "Valuing the work does not automatically secure equality for workers.",
+          "hi": "काम को जरूरी मानने से कामगारों की बराबरी अपने आप सुनिश्चित नहीं होती।"
+        },
+        {
+          "en": "Efficiency is the only basis for assigning roles.",
+          "hi": "भूमिकाएँ बाँटने का एकमात्र आधार कार्यकुशलता है।"
+        }
+      ],
+      "q": {
+        "en": "An institution says all jobs matter but excludes some workers from meetings. What does this show?",
+        "hi": "एक संस्था सभी भूमिकाएँ जरूरी बताती है लेकिन कुछ काम करने वालों को बैठकों के बाहर रखती है। इससे क्या पता चलता है?"
+      },
+      "solution": {
+        "en": "Excluding people from meetings preserves inequality in participation.",
+        "hi": "बैठक से बाहर रखे जाने पर भागीदारी में असमानता बनी रहती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.hierarchy",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Every role has a rank set at birth.",
+          "hi": "हर भूमिका का दर्जा जन्म से तय होता है।"
+        },
+        {
+          "en": "People must do the same job to vote.",
+          "hi": "मत देने के लिए सबका काम एक होना चाहिए।"
+        },
+        {
+          "en": "Cooperation is impossible when work is divided.",
+          "hi": "बँटे हुए काम में सहयोग संभव नहीं है।"
+        },
+        {
+          "en": "Different roles can coexist with equal participation.",
+          "hi": "अलग भूमिकाओं के साथ बराबर सामाजिक हिस्सा संभव है।"
+        }
+      ],
+      "q": {
+        "en": "Project roles differ, but everyone gets an equal vote. What does this show?",
+        "hi": "एक परियोजना में भूमिकाएँ अलग हैं, लेकिन सभी को फैसलों में समान मत मिलता है। इससे कौन-सी बात स्पष्ट होती है?"
+      },
+      "solution": {
+        "en": "Differences in job responsibilities do not prevent equal participation.",
+        "hi": "काम की जिम्मेदारियों का फर्क बराबरी की भागीदारी को नहीं रोकता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.work-and-rank",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Her ability will be assumed to match her family’s earlier work.",
+          "hi": "उसकी क्षमता वही मानी जाएगी जो पहले परिवार में थी।"
+        },
+        {
+          "en": "All trainees will develop the same interests.",
+          "hi": "सभी प्रशिक्षुओं की रुचि एक जैसी हो जाएगी।"
+        },
+        {
+          "en": "Training will no longer be needed for different jobs.",
+          "hi": "अलग कामों के लिए प्रशिक्षण की जरूरत खत्म हो जाएगी।"
+        },
+        {
+          "en": "She can choose work that suits her abilities and interests.",
+          "hi": "वह अपनी क्षमता और रुचि के अनुसार काम चुन सकती है।"
+        }
+      ],
+      "q": {
+        "en": "A trainee tries different kinds of work to discover her strengths. What is the benefit from the lesson’s perspective?",
+        "hi": "कोई प्रशिक्षु अलग काम आज़माकर अपनी ताकतें पहचानता है। पाठ की दृष्टि से इस प्रक्रिया का क्या लाभ है?"
+      },
+      "solution": {
+        "en": "Trying different jobs lets a person identify their skills and preferences.",
+        "hi": "अलग कामों का अनुभव व्यक्ति को अपने कौशल और पसंद पहचानने देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.aptitude",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Enforce the hereditary rule more strictly",
+          "hi": "नियम को पहले से अधिक कठोर बनाना"
+        },
+        {
+          "en": "Open the position to all trained applicants",
+          "hi": "पद को सभी प्रशिक्षित उम्मीदवारों के लिए खोलना"
+        },
+        {
+          "en": "Keep the position reserved for the same family",
+          "hi": "उसी परिवार के लोगों के लिए पद सुरक्षित करना"
+        },
+        {
+          "en": "Use family name in place of training",
+          "hi": "प्रशिक्षण की जगह परिवार का नाम देखना"
+        }
+      ],
+      "q": {
+        "en": "If appointment to a job is hereditary, which reform would make training matter?",
+        "hi": "अगर किसी काम में नियुक्ति वंश से तय होती है, तो कौन-सा बदलाव प्रशिक्षण को सार्थक बनाएगा?"
+      },
+      "solution": {
+        "en": "Considering skills and training lets applicants put what they learn to use.",
+        "hi": "जब पद के लिए कौशल और प्रशिक्षण देखे जाते हैं, तो सीखी हुई योग्यता का उपयोग संभव होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.reform",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "It tells a story and then lists dates for its events.",
+          "hi": "पहले कहानी सुनाता है, फिर घटनाओं की तारीखें देता है।"
+        },
+        {
+          "en": "It examines the effects of a problem, then sets out values for a better social order.",
+          "hi": "पहले समस्या के परिणाम बताता है, फिर बेहतर सामाजिक व्यवस्था के मूल्य रखता है।"
+        },
+        {
+          "en": "It describes a country, then introduces its travellers.",
+          "hi": "पहले देश का वर्णन करता है, फिर यात्रियों का परिचय देता है।"
+        },
+        {
+          "en": "It adopts an ideal society, then discards equality.",
+          "hi": "पहले आदर्श समाज को स्वीकारता है, फिर समानता को हटा देता है।"
+        }
+      ],
+      "q": {
+        "en": "How does the lesson move from division of labour to the ideal society?",
+        "hi": "काम के बँटवारे की चर्चा से आदर्श समाज की चर्चा तक पाठ कैसे आगे बढ़ता है?"
+      },
+      "solution": {
+        "en": "The argument moves from social and economic criticism to a proposal grounded in liberty, equality and fraternity.",
+        "hi": "तर्क सामाजिक और आर्थिक आलोचना से स्वतंत्रता, समानता और बंधुत्व के प्रस्ताव तक जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH01-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Social ranking by descent",
+          "hi": "वंश के आधार पर सामाजिक क्रम"
+        },
+        {
+          "en": "A ban on changing occupations",
+          "hi": "व्यवसाय बदलने की मनाही"
+        },
+        {
+          "en": "Rivalry for a position",
+          "hi": "पद के लिए आपसी होड़"
+        },
+        {
+          "en": "Solidarity and a sense of belonging with others",
+          "hi": "एक-दूसरे के प्रति भाईचारा और अपनापन"
+        }
+      ],
+      "q": {
+        "en": "Which expression most clearly conveys ‘fraternity’?",
+        "hi": "किस अभिव्यक्ति से ‘बंधुत्व’ का भाव सबसे स्पष्ट होता है?"
+      },
+      "solution": {
+        "en": "Fraternity is the value of mutual belonging in society.",
+        "hi": "बंधुत्व समाज में पारस्परिक अपनत्व का मूल्य है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH01.fraternity-meaning",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Division of Labour and the Caste System",
+    "hi": "श्रम विभाजन और जाति-प्रथा"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH07",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "All capital goes into farming.",
+          "hi": "सारी पूँजी खेती में लगना"
+        },
+        {
+          "en": "Crop prices stabilize in every country.",
+          "hi": "फसलों के दाम हर देश में स्थिर"
+        },
+        {
+          "en": "It becomes easier to sell goods in distant markets.",
+          "hi": "दूर के बाजारों में माल बेचना आसान"
+        },
+        {
+          "en": "Movement between countries stops.",
+          "hi": "देशों में आवागमन बंद"
+        }
+      ],
+      "q": {
+        "en": "What may be a direct result of cheaper sea freight?",
+        "hi": "समुद्री ढुलाई सस्ती होने का सीधा असर क्या हो सकता है?"
+      },
+      "solution": {
+        "en": "Lower freight costs reduce the barrier posed by distance.",
+        "hi": "कम ढुलाई लागत से माल की दूरी संबंधी बाधा घटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.shipping-cost",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "A trade tax exemption",
+          "hi": "व्यापार कर में छूट"
+        },
+        {
+          "en": "A World Bank scholarship",
+          "hi": "विश्व बैंक की छात्रवृत्ति"
+        },
+        {
+          "en": "Military recruitment",
+          "hi": "सैन्य भर्ती"
+        },
+        {
+          "en": "A labour contract",
+          "hi": "श्रम अनुबंध"
+        }
+      ],
+      "q": {
+        "en": "On what basis did indentured labourers go overseas?",
+        "hi": "गिरमिटिया मजदूर किस आधार पर विदेश जाते थे?"
+      },
+      "solution": {
+        "en": "The labour arrangement was based on a contract for a fixed period.",
+        "hi": "उनकी श्रम व्यवस्था एक निश्चित अवधि के समझौते पर आधारित थी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.indenture",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "1914",
+          "hi": "1914"
+        },
+        {
+          "en": "1929",
+          "hi": "1929"
+        },
+        {
+          "en": "1871",
+          "hi": "1871"
+        },
+        {
+          "en": "1944",
+          "hi": "1944"
+        }
+      ],
+      "q": {
+        "en": "What year is generally taken as the start of the Great Depression?",
+        "hi": "महामंदी की शुरुआत किस वर्ष मानी जाती है?"
+      },
+      "solution": {
+        "en": "A widespread economic downturn followed 1929.",
+        "hi": "1929 के बाद व्यापक आर्थिक गिरावट फैली।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.great-depression",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "The same crop pays the debt off sooner.",
+          "hi": "इतनी ही फसल से कर्ज जल्दी चुक जाएगा"
+        },
+        {
+          "en": "Cash income rises.",
+          "hi": "नकद आय बढ़ेगी"
+        },
+        {
+          "en": "The burden of repaying the debt grows.",
+          "hi": "कर्ज चुकाने का बोझ बढ़ेगा"
+        },
+        {
+          "en": "The debt is cancelled automatically.",
+          "hi": "कर्ज अपने-आप माफ होगा"
+        }
+      ],
+      "q": {
+        "en": "A crop price falls while the farmer’s debt stays the same. What happens?",
+        "hi": "फसल की कीमत गिरती है और किसान का कर्ज उतना ही रहता है। क्या असर होगा?"
+      },
+      "solution": {
+        "en": "Lower income makes the existing debt harder to repay.",
+        "hi": "कम आय से पुरानी देनदारी अदा करना कठिन होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.farm-debt",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Joint electorates",
+          "hi": "संयुक्त निर्वाचक मंडल"
+        },
+        {
+          "en": "International Monetary Fund",
+          "hi": "अंतरराष्ट्रीय मुद्रा कोष"
+        },
+        {
+          "en": "Viet Minh",
+          "hi": "वियत मिन्ह"
+        },
+        {
+          "en": "Zollverein",
+          "hi": "जॉलवेराइन"
+        }
+      ],
+      "q": {
+        "en": "Which institution is linked to Bretton Woods?",
+        "hi": "ब्रेटन वुड्स से जुड़ी संस्था कौन-सी है?"
+      },
+      "solution": {
+        "en": "The conference set out a framework for postwar monetary cooperation.",
+        "hi": "सम्मेलन में युद्धोत्तर मौद्रिक सहयोग का ढाँचा बना।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.bretton-woods-imf",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Trade in industrial goods stopped.",
+          "hi": "औद्योगिक माल का व्यापार बंद"
+        },
+        {
+          "en": "Borrowing ceased entirely.",
+          "hi": "ऋण का उपयोग पूर्णतः बंद"
+        },
+        {
+          "en": "Raw materials were exported from the colonies.",
+          "hi": "उपनिवेश से कच्चे माल का निर्यात"
+        },
+        {
+          "en": "Every kind of good was imported by the colonies.",
+          "hi": "उपनिवेश से हर वस्तु का आयात"
+        }
+      ],
+      "q": {
+        "en": "What was a common pattern of colonial trade?",
+        "hi": "औपनिवेशिक व्यापार का एक सामान्य स्वरूप कौन-सा था?"
+      },
+      "solution": {
+        "en": "Colonial raw materials often supplied the industries of the imperial power.",
+        "hi": "औपनिवेशिक अर्थव्यवस्थाओं में कच्चा माल अक्सर साम्राज्य के उद्योगों के लिए जाता था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.colonial-trade",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only local election results",
+          "hi": "सिर्फ स्थानीय चुनाव परिणाम"
+        },
+        {
+          "en": "Ideas and technology",
+          "hi": "विचार और तकनीक"
+        },
+        {
+          "en": "Only treasury tax lists",
+          "hi": "केवल राजकोष की कर सूचियाँ"
+        },
+        {
+          "en": "Only written debt receipts",
+          "hi": "केवल ऋण की लिखित रसीदें"
+        }
+      ],
+      "q": {
+        "en": "What travelled along older long-distance trade routes besides merchandise?",
+        "hi": "पुराने लंबी दूरी के व्यापार मार्गों से माल के अलावा क्या फैलता था?"
+      },
+      "solution": {
+        "en": "Trade routes linked people and helped spread ideas and technology.",
+        "hi": "व्यापार मार्ग लोगों को जोड़ते थे और विचारों व तकनीक के प्रसार में मदद करते थे।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.trade-and-ideas",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Asia and Europe",
+          "hi": "एशिया और यूरोप"
+        },
+        {
+          "en": "North and South America",
+          "hi": "उत्तर और दक्षिण अमेरिका"
+        },
+        {
+          "en": "Europe and South America",
+          "hi": "यूरोप और दक्षिण अमेरिका"
+        },
+        {
+          "en": "Africa and Australia",
+          "hi": "अफ्रीका और ऑस्ट्रेलिया"
+        }
+      ],
+      "q": {
+        "en": "The Silk Routes connected regions in which two continents?",
+        "hi": "रेशम मार्गों ने किन दो महाद्वीपों के क्षेत्रों को जोड़ा?"
+      },
+      "solution": {
+        "en": "The chapter describes the Silk Routes as historical trade links between Asia and Europe.",
+        "hi": "पाठ रेशम मार्गों को एशिया और यूरोप के बीच पुराने व्यापारिक संपर्क से जोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.silk-routes",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Aeroplanes and motor buses",
+          "hi": "हवाई जहाज और मोटर बस"
+        },
+        {
+          "en": "Sailing boats and postal runners",
+          "hi": "पाल नौका और पैदल डाकिया"
+        },
+        {
+          "en": "Steamships and railways",
+          "hi": "भापपोत और रेल"
+        },
+        {
+          "en": "Bicycles and handcarts",
+          "hi": "साइकिल और हाथगाड़ी"
+        }
+      ],
+      "q": {
+        "en": "Which pair helped speed up freight transport by sea and land in the nineteenth century?",
+        "hi": "उन्नीसवीं सदी में समुद्र और स्थल पर माल तेजी से ढोने के लिए कौन-सी जोड़ी महत्त्वपूर्ण थी?"
+      },
+      "solution": {
+        "en": "Steamships and railways sped up long-distance shipping on their respective routes.",
+        "hi": "भापपोत और रेल ने अलग-अलग मार्गों पर लंबी दूरी की ढुलाई तेज की।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.steam-and-rail",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Better communications",
+          "hi": "बेहतर संचार"
+        },
+        {
+          "en": "An end to trade news",
+          "hi": "व्यापारिक समाचारों का बंद होना"
+        },
+        {
+          "en": "A ban on messages between markets",
+          "hi": "बाजारों के बीच संदेश भेजने पर रोक"
+        },
+        {
+          "en": "Cutting ports off from domestic markets",
+          "hi": "बंदरगाहों को घरेलू बाजारों से काट देना"
+        }
+      ],
+      "q": {
+        "en": "What improvement alongside railways and steamships helped nineteenth-century trade links?",
+        "hi": "उन्नीसवीं सदी में रेल और भापपोत के साथ किस सुधार ने व्यापारिक संपर्क में मदद की?"
+      },
+      "solution": {
+        "en": "Better communications eased coordination across distant trading links.",
+        "hi": "बेहतर संचार ने दूर के व्यापारिक संपर्क और समन्वय को आसान किया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.communications",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "A flow of goods",
+          "hi": "वस्तु प्रवाह"
+        },
+        {
+          "en": "Capital investment",
+          "hi": "पूँजी निवेश"
+        },
+        {
+          "en": "Domestic tax collection",
+          "hi": "घरेलू कर संग्रह"
+        },
+        {
+          "en": "Labour migration",
+          "hi": "श्रम प्रवास"
+        }
+      ],
+      "q": {
+        "en": "Selling and shipping tea from India to another country illustrates what kind of flow?",
+        "hi": "भारत से दूसरे देश को चाय बेचकर भेजना किस प्रवाह का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Tea is a good. Its cross-border sale and shipment are a flow of goods.",
+        "hi": "चाय एक वस्तु है। सीमा पार उसकी बिक्री और ढुलाई वस्तु प्रवाह है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.goods-flow",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "An export of agricultural goods",
+          "hi": "कृषि वस्तुओं का निर्यात"
+        },
+        {
+          "en": "Labour migration",
+          "hi": "श्रम प्रवास"
+        },
+        {
+          "en": "Local retail sales",
+          "hi": "स्थानीय खुदरा बिक्री"
+        },
+        {
+          "en": "A flow of capital",
+          "hi": "पूँजी प्रवाह"
+        }
+      ],
+      "q": {
+        "en": "A merchant invests money in a railway project abroad. Which flow does this illustrate?",
+        "hi": "कोई व्यापारी दूसरे देश की रेल परियोजना में पैसा लगाता है। यह किस प्रवाह का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Putting money into a project overseas is cross-border capital investment.",
+        "hi": "किसी दूसरे देश में परियोजना पर धन लगाना सीमा-पार पूँजी निवेश है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.capital-flow",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "A merchant ships cotton to another country.",
+          "hi": "व्यापारी दूसरे देश में कपास भेजता है।"
+        },
+        {
+          "en": "A bank opens a branch in the same city.",
+          "hi": "बैंक उसी शहर में एक शाखा खोलता है।"
+        },
+        {
+          "en": "A worker moves to another country for a job.",
+          "hi": "श्रमिक दूसरे देश में काम करने जाता है।"
+        },
+        {
+          "en": "A company invests in a railway project overseas.",
+          "hi": "कंपनी विदेश में रेल परियोजना में पैसा लगाती है।"
+        }
+      ],
+      "q": {
+        "en": "Which situation illustrates cross-border labour migration?",
+        "hi": "किस स्थिति में सीमा पार श्रम का प्रवास हो रहा है?"
+      },
+      "solution": {
+        "en": "Labour migration involves people crossing national borders for work.",
+        "hi": "काम के लिए लोगों का देश की सीमा पार जाना श्रम प्रवास है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.labour-migration",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Raw materials and foodstuffs",
+          "hi": "कच्चा माल और खाद्य पदार्थ"
+        },
+        {
+          "en": "Village council services alone",
+          "hi": "केवल गाँव की पंचायत सेवाएँ"
+        },
+        {
+          "en": "Domestic office rentals alone",
+          "hi": "सिर्फ घरेलू कार्यालय किराया"
+        },
+        {
+          "en": "Local bus tickets alone",
+          "hi": "सिर्फ स्थानीय बस टिकट"
+        }
+      ],
+      "q": {
+        "en": "Which products faced growing cross-border demand as large international markets expanded?",
+        "hi": "बड़े अंतरराष्ट्रीय बाज़ारों के बढ़ने पर किन वस्तुओं की सीमा-पार माँग बढ़ी?"
+      },
+      "solution": {
+        "en": "Larger markets increased demand for food and raw materials from elsewhere.",
+        "hi": "बड़े बाज़ारों ने दूसरे क्षेत्रों से खाद्य और कच्चे माल की माँग बढ़ाई।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.market-demand",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Raw materials alone, with all finished goods excluded",
+          "hi": "सिर्फ कच्चा माल, किसी तरह का तैयार सामान नहीं"
+        },
+        {
+          "en": "Only crops the colonies already exported",
+          "hi": "केवल वे फसलें जिन्हें उपनिवेश पहले से बाहर भेजते थे"
+        },
+        {
+          "en": "Local wages alone",
+          "hi": "केवल स्थानीय मेहनताना"
+        },
+        {
+          "en": "Manufactured goods",
+          "hi": "निर्मित वस्तुएँ"
+        }
+      ],
+      "q": {
+        "en": "In colonial trade, what kind of goods commonly entered colonial markets from outside?",
+        "hi": "औपनिवेशिक व्यापार में उपनिवेशों के बाजार में बाहर से सामान्यतः किस तरह का माल आता था?"
+      },
+      "solution": {
+        "en": "Colonies sent out raw and agricultural materials while manufactured goods entered their markets.",
+        "hi": "उपनिवेशों से कच्चे और कृषि उत्पाद बाहर जाते थे और उनके बाजारों में निर्मित वस्तुएँ आती थीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.colonial-imports",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Austria, Prussia and Italy",
+          "hi": "ऑस्ट्रिया, प्रशा और इटली"
+        },
+        {
+          "en": "China, Japan and Korea",
+          "hi": "चीन, जापान और कोरिया"
+        },
+        {
+          "en": "Switzerland, Denmark and Norway",
+          "hi": "स्विट्ज़रलैंड, डेनमार्क और नॉर्वे"
+        },
+        {
+          "en": "Mauritius, Fiji and the Caribbean",
+          "hi": "मॉरीशस, फ़िजी और कैरेबियन"
+        }
+      ],
+      "q": {
+        "en": "Which group consists of destinations of Indian indentured workers named in the chapter?",
+        "hi": "भारत से गए गिरमिटिया मजदूरों के गंतव्यों का कौन-सा समूह पाठ में है?"
+      },
+      "solution": {
+        "en": "The chapter names Mauritius, Fiji and the Caribbean as destinations for Indian indentured workers.",
+        "hi": "पाठ मॉरीशस, फ़िजी और कैरेबियन क्षेत्रों में अनुबंधित भारतीय श्रमिकों के जाने का उल्लेख करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.indenture-destinations",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Workers did no work abroad.",
+          "hi": "मजदूरों को विदेश में कोई काम करना ही नहीं पड़ा।"
+        },
+        {
+          "en": "Every worker received more freedom and better housing than promised.",
+          "hi": "हर श्रमिक को वादे से अधिक आजादी और बेहतर आवास मिला।"
+        },
+        {
+          "en": "Work obligations were abolished for everyone.",
+          "hi": "काम की अवधि सभी के लिए समाप्त कर दी गई थी।"
+        },
+        {
+          "en": "Actual working and living conditions were harder.",
+          "hi": "काम और रहने की वास्तविक दशाएँ अधिक कठिन थीं।"
+        }
+      ],
+      "q": {
+        "en": "How did indentured workers’ experiences often differ from recruitment promises?",
+        "hi": "गिरमिटिया मजदूरों के अनुभव और भर्ती के वादों के बीच क्या फर्क था?"
+      },
+      "solution": {
+        "en": "Working and housing conditions were often harsher than those promised at recruitment.",
+        "hi": "वास्तविक कार्य और आवास की दशाएँ अक्सर भर्ती के समय बताए गए वादों से कठिन थीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.indenture-promises",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Freedom of movement",
+          "hi": "आने-जाने की स्वतंत्रता"
+        },
+        {
+          "en": "Freedom to set taxes abroad",
+          "hi": "दूसरे देश में कर की दर निर्धारित करने की स्वतंत्रता"
+        },
+        {
+          "en": "Freedom to change national borders",
+          "hi": "देश की सीमा बदलने की स्वतंत्रता"
+        },
+        {
+          "en": "Freedom to determine international monetary policy",
+          "hi": "अंतरराष्ट्रीय मुद्रा नीति तय करने की स्वतंत्रता"
+        }
+      ],
+      "q": {
+        "en": "Besides work and housing, which freedom could indentured workers have restricted by strict rules?",
+        "hi": "काम और आवास के अलावा, गिरमिटिया मजदूरों की किस स्वतंत्रता पर कभी-कभी कड़े नियम थे?"
+      },
+      "solution": {
+        "en": "The chapter describes strict rules governing workers’ movements.",
+        "hi": "पाठ में मजदूरों की आवाजाही पर कड़े नियमों का उल्लेख है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.worker-mobility",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Names of rural crops alone",
+          "hi": "केवल ग्रामीण फसल के नाम"
+        },
+        {
+          "en": "Debt, production and trade",
+          "hi": "ऋण, उत्पादन और व्यापार"
+        },
+        {
+          "en": "The daily hours of retail shops alone",
+          "hi": "केवल दैनिक खुदरा दुकान समय"
+        },
+        {
+          "en": "Local road signs alone",
+          "hi": "केवल स्थानीय सड़क संकेत"
+        }
+      ],
+      "q": {
+        "en": "Which aspects of the world economy were reorganized by the First World War?",
+        "hi": "प्रथम विश्वयुद्ध ने विश्व अर्थव्यवस्था के किन पहलुओं की व्यवस्था बदली?"
+      },
+      "solution": {
+        "en": "The First World War affected global debt relationships, production and trade.",
+        "hi": "प्रथम विश्वयुद्ध से वैश्विक ऋण संबंध, उत्पादन और व्यापार प्रभावित हुए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.first-world-war",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Both rose steadily.",
+          "hi": "दोनों लगातार बढ़े।"
+        },
+        {
+          "en": "Output rose and employment stayed steady.",
+          "hi": "उत्पादन बढ़ा और रोजगार स्थिर रहा।"
+        },
+        {
+          "en": "Both declined.",
+          "hi": "दोनों घटे।"
+        },
+        {
+          "en": "Output stayed steady and employment rose.",
+          "hi": "उत्पादन स्थिर रहा और रोजगार बढ़ा।"
+        }
+      ],
+      "q": {
+        "en": "As demand fell in the Great Depression, what happened to output and jobs?",
+        "hi": "महामंदी में माँग घटने के साथ उत्पादन और रोजगार किस दिशा में गए?"
+      },
+      "solution": {
+        "en": "When demand falls, producers make less and job opportunities may decline.",
+        "hi": "कम माँग के दौर में उत्पादक कम माल बनाते हैं और काम के अवसर घट सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.demand-and-depression",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Prices doubled for many agricultural products.",
+          "hi": "कई कृषि उत्पादों के दाम दोगुने हो गए।"
+        },
+        {
+          "en": "Every farmer received the same cash payment.",
+          "hi": "हर किसान को समान नकद सहायता मिली।"
+        },
+        {
+          "en": "Higher prices were fixed for crops.",
+          "hi": "फसलों के लिए ऊँचे दाम तय हो गए।"
+        },
+        {
+          "en": "Prices fell for many agricultural products.",
+          "hi": "कई कृषि उत्पादों की कीमतें गिर गईं।"
+        }
+      ],
+      "q": {
+        "en": "What change directly reduced cash income for Indian farmers during the Great Depression?",
+        "hi": "महामंदी के दौरान भारतीय किसानों की नकद आमदनी पर किस बदलाव ने सीधा दबाव डाला?"
+      },
+      "solution": {
+        "en": "Lower sale prices for farm produce reduced cash income.",
+        "hi": "खेती की उपज कम दाम में बिकने से नकद आमदनी घट गई।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.indian-crop-prices",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Half as much as before",
+          "hi": "पहले की आधी"
+        },
+        {
+          "en": "Twice as much as before",
+          "hi": "पहले से दोगुनी"
+        },
+        {
+          "en": "Four times as much as before",
+          "hi": "पहले की चार गुनी"
+        },
+        {
+          "en": "The same as before",
+          "hi": "पहले जितनी"
+        }
+      ],
+      "q": {
+        "en": "If the crop price halves while cash rent stays fixed, how much produce must be sold to pay the rent?",
+        "hi": "फसल की कीमत आधी हो जाए और नकद लगान पहले जितना ही रहे, तो लगान भरने के लिए कितनी उपज बेचनी होगी?"
+      },
+      "solution": {
+        "en": "Each unit earns half as much cash, so twice as many units are needed to cover the same rent.",
+        "hi": "हर इकाई से आधी नकद रकम मिलती है। उसी लगान के लिए दोगुनी इकाइयाँ बेचनी होंगी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.lagan-and-prices",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Through international trading links",
+          "hi": "अंतरराष्ट्रीय व्यापारिक संबंधों के जरिए"
+        },
+        {
+          "en": "Only after all countries adopted the same currency",
+          "hi": "केवल सभी देश एक ही मुद्रा अपनाने के बाद"
+        },
+        {
+          "en": "Only where local farming methods were identical",
+          "hi": "स्थानीय खेती की विधि एक होने पर ही"
+        },
+        {
+          "en": "Only through a shared language",
+          "hi": "साझा भाषा होने पर ही"
+        }
+      ],
+      "q": {
+        "en": "How did the Great Depression’s downturn spread to other countries?",
+        "hi": "महामंदी की आर्थिक गिरावट दूसरे देशों तक किस माध्यम से पहुँची?"
+      },
+      "solution": {
+        "en": "Falling demand in one country can affect sales in its trading partners.",
+        "hi": "एक देश की गिरती माँग उसके व्यापारिक साझेदारों की बिक्री को भी प्रभावित कर सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.global-transmission",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "1954",
+          "hi": "1954"
+        },
+        {
+          "en": "1914",
+          "hi": "1914"
+        },
+        {
+          "en": "1944",
+          "hi": "1944"
+        },
+        {
+          "en": "1929",
+          "hi": "1929"
+        }
+      ],
+      "q": {
+        "en": "In which year was the Bretton Woods Conference held?",
+        "hi": "ब्रेटन वुड्स सम्मेलन किस वर्ष हुआ?"
+      },
+      "solution": {
+        "en": "This conference on the postwar economic framework took place in 1944.",
+        "hi": "युद्धोत्तर आर्थिक व्यवस्था की रूपरेखा पर यह सम्मेलन 1944 में हुआ।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.bretton-woods-year",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bank of England",
+          "hi": "बैंक ऑफ इंग्लैंड"
+        },
+        {
+          "en": "International Bank for Reconstruction and Development",
+          "hi": "पुनर्निर्माण एवं विकास के लिए अंतरराष्ट्रीय बैंक"
+        },
+        {
+          "en": "European Central Bank",
+          "hi": "यूरोपीय केंद्रीय बैंक"
+        },
+        {
+          "en": "Reserve Bank of India",
+          "hi": "भारतीय रिज़र्व बैंक"
+        }
+      ],
+      "q": {
+        "en": "Which bank, alongside the monetary fund, had its foundations laid at Bretton Woods?",
+        "hi": "ब्रेटन वुड्स में मुद्रा कोष के साथ किस बैंक की नींव रखी गई?"
+      },
+      "solution": {
+        "en": "The conference laid the foundations for the International Bank for Reconstruction and Development.",
+        "hi": "सम्मेलन ने पुनर्निर्माण और विकास के लिए अंतरराष्ट्रीय बैंक की नींव रखी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.bretton-woods-ibrd",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Economic cooperation, monetary stability and reconstruction",
+          "hi": "आर्थिक सहयोग, मौद्रिक स्थिरता और पुनर्निर्माण"
+        },
+        {
+          "en": "Stopping private trade in every country",
+          "hi": "सभी देशों में निजी व्यापार रोकना"
+        },
+        {
+          "en": "Colonial expansion, military recruitment and border disputes",
+          "hi": "औपनिवेशिक विस्तार, सैन्य भर्ती और सीमा विवाद"
+        },
+        {
+          "en": "Ending international trade and destabilizing currencies",
+          "hi": "अंतरराष्ट्रीय व्यापार बंद करना और मुद्रा अस्थिर करना"
+        }
+      ],
+      "q": {
+        "en": "Which group correctly describes the aims of the Bretton Woods postwar framework?",
+        "hi": "ब्रेटन वुड्स की युद्धोत्तर व्यवस्था का उद्देश्य किस समूह में सही दिया है?"
+      },
+      "solution": {
+        "en": "The framework aimed at postwar cooperation, stability and reconstruction.",
+        "hi": "व्यवस्था का उद्देश्य युद्ध के बाद अर्थव्यवस्थाओं में सहयोग, स्थिरता और पुनर्निर्माण था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.postwar-cooperation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "They are distributed equally across every group.",
+          "hi": "वे हर समूह में बिल्कुल बराबर बँटते हैं।"
+        },
+        {
+          "en": "They may be distributed unevenly across groups.",
+          "hi": "वे अलग-अलग समूहों में असमान रूप से बँट सकते हैं।"
+        },
+        {
+          "en": "Gains depend entirely on local transactions.",
+          "hi": "लाभ केवल स्थानीय लेनदेन पर निर्भर होते हैं।"
+        },
+        {
+          "en": "All groups face no further risk.",
+          "hi": "सभी समूहों का जोखिम समाप्त हो जाता है।"
+        }
+      ],
+      "q": {
+        "en": "What does the chapter say about gains and risks for different groups as world trade expanded?",
+        "hi": "विश्व व्यापार बढ़ने पर अलग-अलग समूहों के लाभ और जोखिमों के बारे में पाठ क्या बताता है?"
+      },
+      "solution": {
+        "en": "Trade creates opportunities, while gains and risks vary among groups.",
+        "hi": "व्यापार से अवसर मिलते हैं, पर फायदे और जोखिम सभी को एक जैसे नहीं मिलते।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.unequal-effects",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only those involving one country’s domestic elections",
+          "hi": "केवल एक देश के घरेलू चुनावों के"
+        },
+        {
+          "en": "Only those involving village tax receipts",
+          "hi": "केवल गाँव की कर रसीदों के"
+        },
+        {
+          "en": "Only those involving local trips",
+          "hi": "केवल स्थानीय यात्राओं के"
+        },
+        {
+          "en": "Those involving goods, capital and labour",
+          "hi": "वस्तुओं, पूँजी और श्रम के"
+        }
+      ],
+      "q": {
+        "en": "Which cross-border links grow in economic globalization?",
+        "hi": "भूमंडलीकरण की आर्थिक प्रक्रिया में किनके सीमा-पार संबंध बढ़ते हैं?"
+      },
+      "solution": {
+        "en": "Globalization brings more cross-border links involving products, investment and workers.",
+        "hi": "भूमंडलीकरण वस्तुओं, निवेश और कामगारों को अधिक सीमा-पार संबंधों से जोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.globalization-flows",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "First World War → onset of the Great Depression → Bretton Woods Conference",
+          "hi": "प्रथम विश्वयुद्ध → महामंदी की शुरुआत → ब्रेटन वुड्स सम्मेलन"
+        },
+        {
+          "en": "Onset of the Great Depression → First World War → Bretton Woods Conference",
+          "hi": "महामंदी की शुरुआत → प्रथम विश्वयुद्ध → ब्रेटन वुड्स सम्मेलन"
+        },
+        {
+          "en": "Onset of the Great Depression → Bretton Woods Conference → First World War",
+          "hi": "महामंदी की शुरुआत → ब्रेटन वुड्स सम्मेलन → प्रथम विश्वयुद्ध"
+        },
+        {
+          "en": "Bretton Woods Conference → First World War → onset of the Great Depression",
+          "hi": "ब्रेटन वुड्स सम्मेलन → प्रथम विश्वयुद्ध → महामंदी की शुरुआत"
+        }
+      ],
+      "q": {
+        "en": "Which is the correct chronological order of economic events discussed in the chapter?",
+        "hi": "पाठ में आए आर्थिक घटनाक्रमों का सही कालक्रम कौन-सा है?"
+      },
+      "solution": {
+        "en": "The Great Depression began in 1929 after the First World War. The conference followed in 1944.",
+        "hi": "प्रथम विश्वयुद्ध के बाद महामंदी 1929 में शुरू हुई। सम्मेलन 1944 में हुआ।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.economic-chronology",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH07-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Demand for its exports will rise in all cases.",
+          "hi": "निर्यात की माँग हर स्थिति में बढ़ेगी।"
+        },
+        {
+          "en": "Demand for its exports may fall.",
+          "hi": "उस देश के निर्यात की माँग घट सकती है।"
+        },
+        {
+          "en": "Its foreign trade will automatically become domestic trade.",
+          "hi": "उसका विदेशी व्यापार अपने आप घरेलू व्यापार बन जाएगा।"
+        },
+        {
+          "en": "Customs duties will automatically block all effects.",
+          "hi": "सीमा शुल्क से सभी प्रभाव स्वतः रुक जाएँगे।"
+        }
+      ],
+      "q": {
+        "en": "If a country depends on foreign buyers, what might a crisis in their economies do?",
+        "hi": "यदि किसी देश की अर्थव्यवस्था विदेशी खरीदारों पर निर्भर है, तो उनके देश में संकट का एक संभावित असर क्या होगा?"
+      },
+      "solution": {
+        "en": "Close trading links can transmit the effects of an external crisis to domestic producers.",
+        "hi": "घनिष्ठ व्यापारिक संबंध बाहरी संकट के असर को घरेलू उत्पादकों तक पहुँचा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH07.cross-border-risk",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Trade and Globalization",
+    "hi": "व्यापार और भूमंडलीकरण"
+  },
+  "version": "1.0"
+}

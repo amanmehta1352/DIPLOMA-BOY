@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH15",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Consumer",
+          "hi": "उपभोक्ता"
+        },
+        {
+          "en": "Decomposer",
+          "hi": "अपघटक"
+        },
+        {
+          "en": "Abiotic",
+          "hi": "अजैविक"
+        },
+        {
+          "en": "Producer",
+          "hi": "उत्पादक"
+        }
+      ],
+      "q": {
+        "en": "Water temperature in a pond represents which component?",
+        "hi": "तालाब के जल का तापमान किस घटक का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Temperature is a nonliving environmental factor.",
+        "hi": "तापमान निर्जीव पर्यावरणीय कारक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.ecosystem",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "A single organism",
+          "hi": "एक अकेला जीव"
+        },
+        {
+          "en": "Only a tissue",
+          "hi": "केवल एक ऊतक"
+        },
+        {
+          "en": "Only a population",
+          "hi": "केवल एक जनसंख्या"
+        },
+        {
+          "en": "Ecosystem",
+          "hi": "पारितंत्र"
+        }
+      ],
+      "q": {
+        "en": "Interactions of trees, animals, soil and air in a forest form what?",
+        "hi": "एक वन में पेड़, पशु, मिट्टी और हवा की परस्पर क्रिया किसे बनाती है?"
+      },
+      "solution": {
+        "en": "Biotic and abiotic components interact in an ecosystem.",
+        "hi": "पारितंत्र में जैविक और अजैविक घटक परस्पर क्रिया करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.ecosystem",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Decomposer only",
+          "hi": "केवल अपघटक"
+        },
+        {
+          "en": "Abiotic factor",
+          "hi": "अजैविक कारक"
+        },
+        {
+          "en": "Producer",
+          "hi": "उत्पादक"
+        },
+        {
+          "en": "Tertiary consumer",
+          "hi": "तृतीयक उपभोक्ता"
+        }
+      ],
+      "q": {
+        "en": "What role do photosynthesising algae play in a pond?",
+        "hi": "तालाब में प्रकाश संश्लेषण करने वाले शैवाल की भूमिका क्या है?"
+      },
+      "solution": {
+        "en": "Algae use light energy to make organic food.",
+        "hi": "शैवाल प्रकाश ऊर्जा से कार्बनिक भोजन बनाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.producer",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "First",
+          "hi": "पहला"
+        },
+        {
+          "en": "Second",
+          "hi": "दूसरा"
+        },
+        {
+          "en": "Third",
+          "hi": "तीसरा"
+        },
+        {
+          "en": "Fourth",
+          "hi": "चौथा"
+        }
+      ],
+      "q": {
+        "en": "In wheat → mouse → owl, which trophic level contains the mouse?",
+        "hi": "गेहूँ → चूहा → उल्लू श्रृंखला में चूहा किस पोषी स्तर पर है?"
+      },
+      "solution": {
+        "en": "The mouse feeds directly on the producer.",
+        "hi": "चूहा उत्पादक से सीधे भोजन लेता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.consumer",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Primary producer",
+          "hi": "प्राथमिक उत्पादक"
+        },
+        {
+          "en": "Abiotic component",
+          "hi": "अजैविक घटक"
+        },
+        {
+          "en": "Secondary consumer",
+          "hi": "द्वितीयक उपभोक्ता"
+        },
+        {
+          "en": "Primary consumer",
+          "hi": "प्राथमिक उपभोक्ता"
+        }
+      ],
+      "q": {
+        "en": "In grass → rabbit → fox, what category is the fox?",
+        "hi": "घास → खरगोश → लोमड़ी में लोमड़ी किस श्रेणी में है?"
+      },
+      "solution": {
+        "en": "The fox eats the primary consumer, rabbit.",
+        "hi": "लोमड़ी प्राथमिक उपभोक्ता खरगोश को खाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.consumer",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "From large fish towards algae",
+          "hi": "बड़ी मछली से शैवाल की ओर"
+        },
+        {
+          "en": "From algae towards large fish",
+          "hi": "शैवाल से बड़ी मछली की ओर"
+        },
+        {
+          "en": "Equally both ways",
+          "hi": "दोनों ओर समान"
+        },
+        {
+          "en": "Neither way",
+          "hi": "किसी ओर नहीं"
+        }
+      ],
+      "q": {
+        "en": "In algae → small fish → large fish, in which direction is energy transferred?",
+        "hi": "जलीय श्रृंखला में शैवाल → छोटी मछली → बड़ी मछली हो तो ऊर्जा किस ओर बढ़ती है?"
+      },
+      "solution": {
+        "en": "Food transfers energy to the next consumer.",
+        "hi": "भोजन से ऊर्जा अगले उपभोक्ता को पहुँचती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.food_chain",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Food web",
+          "hi": "आहार जाल"
+        },
+        {
+          "en": "Ozone depletion",
+          "hi": "ओजोन क्षय"
+        },
+        {
+          "en": "Only one linear food chain",
+          "hi": "केवल एक सीधी आहार श्रृंखला"
+        },
+        {
+          "en": "Abiotic component",
+          "hi": "अजैविक घटक"
+        }
+      ],
+      "q": {
+        "en": "A bird eats two kinds of insects which feed on different plants. What does this illustrate?",
+        "hi": "एक पक्षी दो प्रकार के कीट खाता है और दोनों कीट अलग पौधे खाते हैं। यह क्या दर्शाता है?"
+      },
+      "solution": {
+        "en": "Interconnected food chains form a food web.",
+        "hi": "एक से अधिक जुड़ी आहार श्रृंखलाएँ आहार जाल हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.food_web",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sunlight ceases",
+          "hi": "सूर्य का प्रकाश समाप्त"
+        },
+        {
+          "en": "Dead matter will accumulate",
+          "hi": "मृत पदार्थ जमा होगा"
+        },
+        {
+          "en": "Nutrient recycling accelerates",
+          "hi": "पोषक पुनर्चक्रण तेज होगा"
+        },
+        {
+          "en": "All dead matter instantly vanishes",
+          "hi": "सारा मृत पदार्थ तुरंत गायब"
+        }
+      ],
+      "q": {
+        "en": "What may happen if decomposers of dead leaves become scarce?",
+        "hi": "यदि मृत पत्तियों के अपघटक बहुत कम हो जाएँ तो क्या होने की संभावना है?"
+      },
+      "solution": {
+        "en": "Reduced decomposition slows breakdown of dead material.",
+        "hi": "कम अपघटन से मृत जैव पदार्थ टूटने में देर लगेगी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.decomposer",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Stop photosynthesis",
+          "hi": "प्रकाश संश्लेषण रोकते हैं"
+        },
+        {
+          "en": "Destroy every mineral",
+          "hi": "हर खनिज को नष्ट करते हैं"
+        },
+        {
+          "en": "Dry all water sources",
+          "hi": "सभी जलस्रोत सुखाते हैं"
+        },
+        {
+          "en": "Return nutrients to availability",
+          "hi": "पोषक तत्त्व वापस उपलब्ध करते हैं"
+        }
+      ],
+      "q": {
+        "en": "Why are decomposers useful to soil?",
+        "hi": "अपघटकों का कार्य मिट्टी के लिए उपयोगी क्यों है?"
+      },
+      "solution": {
+        "en": "Decomposition returns nutrients to cycles.",
+        "hi": "अपघटन से पोषक तत्त्व चक्र में लौटते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.decomposer",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "24 J",
+          "hi": "24 J"
+        },
+        {
+          "en": "2400 J",
+          "hi": "2400 J"
+        },
+        {
+          "en": "1200 J",
+          "hi": "1200 J"
+        },
+        {
+          "en": "240 J",
+          "hi": "240 J"
+        }
+      ],
+      "q": {
+        "en": "Producers contain 2400 J available energy. Under the 10% rule, about how much reaches primary consumers?",
+        "hi": "उत्पादकों में 2400 J उपलब्ध ऊर्जा हो तो 10% नियम से प्राथमिक उपभोक्ता को लगभग कितनी मिलेगी?"
+      },
+      "solution": {
+        "en": "2400×0.1=240 J.",
+        "hi": "2400×0.1=240 J।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.energy",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "350 J",
+          "hi": "350 J"
+        },
+        {
+          "en": "7000 J",
+          "hi": "7000 J"
+        },
+        {
+          "en": "7 J",
+          "hi": "7 J"
+        },
+        {
+          "en": "70 J",
+          "hi": "70 J"
+        }
+      ],
+      "q": {
+        "en": "If primary consumers have 700 J, about how much reaches secondary consumers?",
+        "hi": "प्राथमिक उपभोक्ता में 700 J ऊर्जा हो तो द्वितीयक को लगभग कितनी मिलेगी?"
+      },
+      "solution": {
+        "en": "The 10% rule gives 700/10=70 J.",
+        "hi": "10% नियम से 700/10=70 J।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.energy",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "60 J",
+          "hi": "60 J"
+        },
+        {
+          "en": "3000 J",
+          "hi": "3000 J"
+        },
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "6 J",
+          "hi": "6 J"
+        }
+      ],
+      "q": {
+        "en": "If producers have 6000 J, about how much energy reaches two trophic levels later?",
+        "hi": "उत्पादक में 6000 J हो तो दो पोषी स्तर आगे कितनी ऊर्जा मिलेगी?"
+      },
+      "solution": {
+        "en": "6000×0.1×0.1=60 J.",
+        "hi": "6000×0.1×0.1=60 J।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.energy",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "800 J",
+          "hi": "800 J"
+        },
+        {
+          "en": "8000 J",
+          "hi": "8000 J"
+        },
+        {
+          "en": "0.008 J",
+          "hi": "0.008 J"
+        },
+        {
+          "en": "80 J",
+          "hi": "80 J"
+        }
+      ],
+      "q": {
+        "en": "Tertiary consumers receive about 8 J. Under the 10% rule, what energy was available in producers?",
+        "hi": "तृतीयक उपभोक्ता को लगभग 8 J मिलती है। 10% नियम से उत्पादकों में कितनी ऊर्जा अपेक्षित है?"
+      },
+      "solution": {
+        "en": "There are three transfers; 8×10³=8000 J.",
+        "hi": "तीन स्थानांतरण हैं; 8×10³=8000 J।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.energy",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Energy always stays the same",
+          "hi": "ऊर्जा हमेशा समान रहती है"
+        },
+        {
+          "en": "All energy reaches the next level",
+          "hi": "सभी ऊर्जा अगले स्तर को मिलती है"
+        },
+        {
+          "en": "Some energy becomes unavailable at each transfer",
+          "hi": "हर स्थानांतरण में ऊर्जा का कुछ भाग अनुपलब्ध हो जाता है"
+        },
+        {
+          "en": "Energy increases without a source",
+          "hi": "ऊर्जा बिना स्रोत बढ़ती है"
+        }
+      ],
+      "q": {
+        "en": "Why is less energy available at the last level of a longer food chain?",
+        "hi": "आहार श्रृंखला लंबी होने पर अंतिम पोषी स्तर में ऊर्जा कम क्यों होती है?"
+      },
+      "solution": {
+        "en": "Metabolism and heat loss reduce energy available to the next level.",
+        "hi": "चयापचय तथा ऊष्मा आदि से अगले स्तर को कम ऊर्जा मिलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.energy",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Both always cycle completely",
+          "hi": "दोनों हमेशा पूरी तरह चक्रित"
+        },
+        {
+          "en": "Energy cycles; nutrients flow only one way",
+          "hi": "ऊर्जा चक्रित, पोषक केवल एक दिशा में"
+        },
+        {
+          "en": "Energy flows one way; nutrients cycle",
+          "hi": "ऊर्जा एक दिशा में बहती है, पोषक तत्त्व चक्रित होते हैं"
+        },
+        {
+          "en": "Neither flows",
+          "hi": "दोनों का कोई प्रवाह नहीं"
+        }
+      ],
+      "q": {
+        "en": "What is the main difference between ecosystem energy flow and nutrient flow?",
+        "hi": "पारितंत्र में ऊर्जा प्रवाह और पोषक तत्त्वों के प्रवाह में मुख्य अंतर?"
+      },
+      "solution": {
+        "en": "Energy dissipates as heat; matter can be recycled.",
+        "hi": "ऊर्जा ऊष्मा में बिखरती है, पदार्थ पुनर्चक्रित हो सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.energy",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "It consumes many contaminated prey",
+          "hi": "वह अनेक दूषित शिकार खाता है"
+        },
+        {
+          "en": "It is a producer",
+          "hi": "वह उत्पादक होता है"
+        },
+        {
+          "en": "The pollutant necessarily breaks down instantly",
+          "hi": "प्रदूषक अनिवार्यतः तुरंत टूटता है"
+        },
+        {
+          "en": "Its body contains no matter",
+          "hi": "उसके शरीर में कोई पदार्थ नहीं"
+        }
+      ],
+      "q": {
+        "en": "Why can persistent pollutant concentrations increase in a top predator?",
+        "hi": "स्थायी प्रदूषक वाली आहार श्रृंखला में शीर्ष शिकारी के शरीर में सांद्रता क्यों बढ़ सकती है?"
+      },
+      "solution": {
+        "en": "Persistent pollutants can accumulate through feeding at higher levels.",
+        "hi": "स्थायी प्रदूषक आहार के माध्यम से ऊँचे स्तर पर संचित हो सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.biomagnification",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Normal oxygen only",
+          "hi": "केवल सामान्य ऑक्सीजन"
+        },
+        {
+          "en": "Clean water only",
+          "hi": "केवल स्वच्छ जल"
+        },
+        {
+          "en": "Immediately degradable",
+          "hi": "तुरंत टूटने वाला"
+        },
+        {
+          "en": "Persistent and bioaccumulative",
+          "hi": "स्थायी और जीवों में संचित होने वाला"
+        }
+      ],
+      "q": {
+        "en": "Which type of pollutant is especially concerning for biomagnification?",
+        "hi": "किस प्रकार का प्रदूषक जैव आवर्धन के लिए विशेष रूप से चिंताजनक है?"
+      },
+      "solution": {
+        "en": "Persistent bioaccumulative pollutants may magnify in food chains.",
+        "hi": "कठिन अपघटनीय संचित प्रदूषक खाद्य श्रृंखला में बढ़ सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.biomagnification",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Composting",
+          "hi": "खाद बनाना"
+        },
+        {
+          "en": "Dumping into water bodies",
+          "hi": "जलस्रोत में फेंकना"
+        },
+        {
+          "en": "Open burning",
+          "hi": "खुले में जलाना"
+        },
+        {
+          "en": "Permanently sealing in plastic",
+          "hi": "प्लास्टिक में स्थायी बंद करना"
+        }
+      ],
+      "q": {
+        "en": "What is a suitable use of kitchen vegetable peels?",
+        "hi": "रसोई के सब्जी छिलकों का उचित उपयोग क्या हो सकता है?"
+      },
+      "solution": {
+        "en": "Peels are biodegradable and can be composted.",
+        "hi": "छिलके जैव निम्नीकरणीय होते हैं और खाद बन सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.waste",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Microbes do not normally biodegrade glass",
+          "hi": "सूक्ष्मजीव काँच का सामान्य जैव अपघटन नहीं करते"
+        },
+        {
+          "en": "Glass is a leaf",
+          "hi": "काँच पौधे की पत्ती है"
+        },
+        {
+          "en": "Glass is alive",
+          "hi": "काँच जीवित है"
+        },
+        {
+          "en": "Glass is always food",
+          "hi": "काँच हमेशा भोजन है"
+        }
+      ],
+      "q": {
+        "en": "Why do glass fragments not break down easily in a compost pit?",
+        "hi": "काँच के टुकड़े सामान्य खाद गड्ढे में आसानी से क्यों नहीं टूटते?"
+      },
+      "solution": {
+        "en": "Glass is not readily degraded by normal biological processes.",
+        "hi": "काँच सामान्य जैविक प्रक्रियाओं से कठिन अपघटनीय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.waste",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Processing becomes easier",
+          "hi": "प्रसंस्करण आसान होता है"
+        },
+        {
+          "en": "Waste necessarily doubles",
+          "hi": "कचरा अनिवार्यतः दोगुना"
+        },
+        {
+          "en": "All materials become toxic",
+          "hi": "सभी पदार्थ जहरीले होते हैं"
+        },
+        {
+          "en": "All waste must be burned",
+          "hi": "सभी कचरे जलाने पड़ते हैं"
+        }
+      ],
+      "q": {
+        "en": "Why separate wet waste from dry recyclables?",
+        "hi": "सूखे पुनर्चक्रण योग्य कचरे से गीला कचरा अलग रखने का लाभ?"
+      },
+      "solution": {
+        "en": "Source segregation facilitates composting and recycling.",
+        "hi": "स्रोत पर पृथक्करण खाद और पुनर्चक्रण आसान करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.waste",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Odour and pollution",
+          "hi": "दुर्गंध और प्रदूषण"
+        },
+        {
+          "en": "Always clean air",
+          "hi": "सदैव शुद्ध वायु"
+        },
+        {
+          "en": "Waste never changes",
+          "hi": "कचरा कभी नहीं बदलता"
+        },
+        {
+          "en": "Ozone layer forms directly",
+          "hi": "ओजोन परत सीधे बनती है"
+        }
+      ],
+      "q": {
+        "en": "What can happen if large amounts of biodegradable waste accumulate on a road?",
+        "hi": "जैव निम्नीकरणीय कचरा सड़क पर बहुत अधिक जमा करने से क्या हो सकता है?"
+      },
+      "solution": {
+        "en": "Uncontrolled decomposition may also cause environmental problems.",
+        "hi": "अनियंत्रित अपघटन भी पर्यावरणीय समस्या बना सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.waste",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gravitational waves necessarily",
+          "hi": "गुरुत्व तरंग अनिवार्यतः"
+        },
+        {
+          "en": "Sound only",
+          "hi": "केवल ध्वनि"
+        },
+        {
+          "en": "Harmful ultraviolet",
+          "hi": "हानिकारक पराबैंगनी"
+        },
+        {
+          "en": "Radio only",
+          "hi": "केवल रेडियो"
+        }
+      ],
+      "q": {
+        "en": "If stratospheric ozone thins, which radiation may increase at ground level?",
+        "hi": "समतापमंडल की ओजोन परत कमजोर होने से धरातल तक किस विकिरण की मात्रा बढ़ सकती है?"
+      },
+      "solution": {
+        "en": "Ozone absorbs much of the Sun's harmful UV.",
+        "hi": "ओजोन सूर्य के हानिकारक UV का बड़ा भाग अवशोषित करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.ozone",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "q": {
+        "en": "How many oxygen atoms are in an ozone molecule?",
+        "hi": "एक ओजोन अणु में ऑक्सीजन के कितने परमाणु होते हैं?"
+      },
+      "solution": {
+        "en": "Ozone has molecular formula O₃.",
+        "hi": "ओजोन का अणुसूत्र O₃ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.ozone",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Chlorine-containing",
+          "hi": "क्लोरीन वाले"
+        },
+        {
+          "en": "Sodium-containing",
+          "hi": "सोडियम वाले"
+        },
+        {
+          "en": "Helium-containing",
+          "hi": "हीलियम वाले"
+        },
+        {
+          "en": "Calcium-containing",
+          "hi": "कैल्शियम वाले"
+        }
+      ],
+      "q": {
+        "en": "Which reactive species released from CFCs can contribute to ozone depletion?",
+        "hi": "CFC से निकलने वाले कौन-से सक्रिय यौगिक ओजोन क्षय में योगदान कर सकते हैं?"
+      },
+      "solution": {
+        "en": "Reactive chlorine can destroy ozone.",
+        "hi": "सक्रिय क्लोरीन ओजोन को विघटित कर सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.ozone",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Both always safe",
+          "hi": "दोनों हमेशा सुरक्षित"
+        },
+        {
+          "en": "Protective aloft, potentially pollutant near surface",
+          "hi": "ऊपर सुरक्षात्मक, सतह के पास प्रदूषक हो सकती है"
+        },
+        {
+          "en": "Both are water",
+          "hi": "दोनों जल हैं"
+        },
+        {
+          "en": "Both are only food",
+          "hi": "दोनों केवल भोजन हैं"
+        }
+      ],
+      "q": {
+        "en": "How do the effects of stratospheric and near-surface ozone differ?",
+        "hi": "समतापमंडलीय ओजोन और सतह के निकट ओजोन का प्रभाव कैसा है?"
+      },
+      "solution": {
+        "en": "Ozone's role depends on its location.",
+        "hi": "ओजोन की भूमिका उसके स्थान पर निर्भर करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.ozone",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Recycle",
+          "hi": "पुनर्चक्रण"
+        },
+        {
+          "en": "Bury",
+          "hi": "दफनाना"
+        },
+        {
+          "en": "Burn",
+          "hi": "जलाना"
+        },
+        {
+          "en": "Reduce",
+          "hi": "कम उपयोग"
+        }
+      ],
+      "q": {
+        "en": "A student avoids buying an unnecessary new plastic bottle. Which R?",
+        "hi": "एक विद्यार्थी बिना जरूरत नई प्लास्टिक बोतल खरीदने से बचता है। कौन-सा R?"
+      },
+      "solution": {
+        "en": "Avoiding unnecessary purchases reduces consumption.",
+        "hi": "अनावश्यक खरीद रोकना खपत घटाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.reduce",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Combustion",
+          "hi": "दहन"
+        },
+        {
+          "en": "Reuse",
+          "hi": "पुनः उपयोग"
+        },
+        {
+          "en": "Waste burning",
+          "hi": "अपशिष्ट जलाना"
+        },
+        {
+          "en": "Biomagnification",
+          "hi": "जैव आवर्धन"
+        }
+      ],
+      "q": {
+        "en": "Keeping pencils in an old clean container illustrates what?",
+        "hi": "पुरानी साफ डिब्बी में पेंसिल रखना किसका उदाहरण है?"
+      },
+      "solution": {
+        "en": "The container is used again without reprocessing.",
+        "hi": "डिब्बी बिना नए पदार्थ में बदले फिर उपयोग होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.reuse",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Reuse only",
+          "hi": "पुनः उपयोग मात्र"
+        },
+        {
+          "en": "Recycling",
+          "hi": "पुनर्चक्रण"
+        },
+        {
+          "en": "Overloading",
+          "hi": "अतिभारण"
+        },
+        {
+          "en": "Refraction",
+          "hi": "अपवर्तन"
+        }
+      ],
+      "q": {
+        "en": "Processing old paper into new paper is what?",
+        "hi": "पुराने कागज को प्रसंस्कृत कर नया कागज बनाना क्या है?"
+      },
+      "solution": {
+        "en": "Waste is processed as raw material.",
+        "hi": "कचरे को कच्चे पदार्थ के रूप में प्रसंस्कृत किया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.recycle",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Throw into a river",
+          "hi": "नदी में डालना"
+        },
+        {
+          "en": "Mix with food",
+          "hi": "भोजन के साथ मिलाना"
+        },
+        {
+          "en": "Send to authorised e-waste collection",
+          "hi": "अधिकृत ई-कचरा संग्रह में देना"
+        },
+        {
+          "en": "Burn openly at home",
+          "hi": "घर में खुले में जलाना"
+        }
+      ],
+      "q": {
+        "en": "How should broken electronic items be disposed of more safely?",
+        "hi": "टूटी हुई इलेक्ट्रॉनिक वस्तुओं का अधिक सुरक्षित निपटान कैसे किया जाए?"
+      },
+      "solution": {
+        "en": "Authorised management reduces risks from hazardous components.",
+        "hi": "अधिकृत प्रबंधन हानिकारक घटकों का जोखिम कम करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.waste",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH15-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Buy more disposables",
+          "hi": "और डिस्पोजेबल सामग्री खरीदना"
+        },
+        {
+          "en": "Throw waste in drains",
+          "hi": "कचरा नाली में फेंकना"
+        },
+        {
+          "en": "Mix all waste",
+          "hi": "सारा कचरा मिलाना"
+        },
+        {
+          "en": "Reduce unnecessary single-use packaging",
+          "hi": "अनावश्यक एकल-उपयोग पैकेजिंग घटाना"
+        }
+      ],
+      "q": {
+        "en": "Which approach should a school canteen first adopt to reduce waste?",
+        "hi": "विद्यालय के कैंटीन में सबसे पहले कचरा कम करने का कौन-सा तरीका अपनाएँ?"
+      },
+      "solution": {
+        "en": "Preventing waste at its source is effective.",
+        "hi": "स्रोत पर कचरे की उत्पत्ति घटाना प्रभावी उपाय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH15.environment",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Our Environment",
+    "hi": "हमारा पर्यावरण"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH26",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Repayment of a loan",
+          "hi": "ऋण का भुगतान"
+        },
+        {
+          "en": "Short weight",
+          "hi": "कम तौल"
+        },
+        {
+          "en": "Employment growth",
+          "hi": "रोजगार वृद्धि"
+        },
+        {
+          "en": "Value addition",
+          "hi": "उत्पाद का मूल्य संवर्धन"
+        }
+      ],
+      "q": {
+        "en": "A shopkeeper charges for one kilogram but supplies 850 grams. What is the problem?",
+        "hi": "दुकानदार 1 किलो का दाम लेकर 850 ग्राम देता है। समस्या क्या है?"
+      },
+      "solution": {
+        "en": "The buyer was charged for a quantity that was not delivered in full.",
+        "hi": "दाम उस मात्रा का लिया गया जो पूरी नहीं दी गई।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.short-weight",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only the right to choose",
+          "hi": "केवल चयन का अधिकार"
+        },
+        {
+          "en": "Right to information",
+          "hi": "सूचना का अधिकार"
+        },
+        {
+          "en": "Right to self-employment",
+          "hi": "स्वरोजगार का अधिकार"
+        },
+        {
+          "en": "Political representation",
+          "hi": "राजनीतिक प्रतिनिधित्व"
+        }
+      ],
+      "q": {
+        "en": "Which right lets buyers know a packet’s ingredients and correct price?",
+        "hi": "पैक की सामग्री और सही दाम जानने का अधिकार कौन-सा है?"
+      },
+      "solution": {
+        "en": "Accurate details help the consumer make a decision.",
+        "hi": "सही विवरण देखकर उपभोक्ता निर्णय लेता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.right-information",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Next month’s weather report",
+          "hi": "अगले महीने की मौसम रिपोर्ट"
+        },
+        {
+          "en": "A bill or payment receipt",
+          "hi": "बिल या भुगतान रसीद"
+        },
+        {
+          "en": "An unknown person’s opinion",
+          "hi": "अनजान व्यक्ति की राय"
+        },
+        {
+          "en": "The colour of the shop",
+          "hi": "दुकान के रंग का नाम"
+        }
+      ],
+      "q": {
+        "en": "What is most useful for proving a purchase?",
+        "hi": "खरीद साबित करने के लिए क्या सबसे उपयोगी है?"
+      },
+      "solution": {
+        "en": "A bill is evidence of the item, price and transaction.",
+        "hi": "बिल वस्तु, कीमत और लेन-देन का प्रमाण देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.proof-of-purchase",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Hallmark",
+          "hi": "हॉलमार्क"
+        },
+        {
+          "en": "Name of the state",
+          "hi": "राज्य का नाम"
+        },
+        {
+          "en": "Postal code",
+          "hi": "पिन कोड"
+        },
+        {
+          "en": "Barcode alone",
+          "hi": "केवल बारकोड"
+        }
+      ],
+      "q": {
+        "en": "Which mark relates to the purity of gold?",
+        "hi": "सोने की शुद्धता के लिए कौन-सा चिह्न प्रासंगिक है?"
+      },
+      "solution": {
+        "en": "Hallmarking indicates the purity of jewellery.",
+        "hi": "हॉलमार्क की व्यवस्था आभूषण की शुद्धता का संकेत देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.hallmark",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Consumer Protection Act, 2019",
+          "hi": "उपभोक्ता संरक्षण अधिनियम, 2019"
+        },
+        {
+          "en": "Disaster Management Act, 2005",
+          "hi": "आपदा प्रबंधन अधिनियम, 2005"
+        },
+        {
+          "en": "Banking Regulation Act, 1949",
+          "hi": "बैंकिंग विनियमन अधिनियम, 1949"
+        },
+        {
+          "en": "Right to Information Act, 2005",
+          "hi": "सूचना का अधिकार अधिनियम, 2005"
+        }
+      ],
+      "q": {
+        "en": "Which law replaced the 1986 law?",
+        "hi": "1986 के कानून के स्थान पर कौन-सा कानून आया?"
+      },
+      "solution": {
+        "en": "The 2019 Act provides for consumer protection and dispute redressal.",
+        "hi": "2019 का अधिनियम उपभोक्ता विवादों और संरक्षण की व्यवस्था देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.law-2019",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Property tax",
+          "hi": "संपत्ति का कर"
+        },
+        {
+          "en": "Right to seek redressal",
+          "hi": "प्रतितोष का अधिकार"
+        },
+        {
+          "en": "Hereditary right",
+          "hi": "वंशानुगत अधिकार"
+        },
+        {
+          "en": "Right to expression",
+          "hi": "अभिव्यक्ति का अधिकार"
+        }
+      ],
+      "q": {
+        "en": "Which right is exercised when a buyer requests a refund or replacement for a defective item?",
+        "hi": "खराब वस्तु पर भुगतान वापसी या बदलने की माँग किस अधिकार का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Consumers can seek an appropriate remedy for a defect or service deficiency.",
+        "hi": "दोष या सेवा की कमी पर उपयुक्त समाधान माँगा जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.redressal-right",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Adulteration",
+          "hi": "मिलावट"
+        },
+        {
+          "en": "Counterfeit product",
+          "hi": "नकली वस्तु"
+        },
+        {
+          "en": "Hidden fee",
+          "hi": "छिपा शुल्क"
+        },
+        {
+          "en": "Short weight",
+          "hi": "कम तौल"
+        }
+      ],
+      "q": {
+        "en": "Milk is diluted with water and sold as pure milk. What kind of exploitation is this?",
+        "hi": "दूध में पानी मिलाकर उसे शुद्ध दूध के रूप में बेचा गया। यह किस तरह का शोषण है?"
+      },
+      "solution": {
+        "en": "Adding water alters the purity of the product.",
+        "hi": "पानी मिलाने से बेची गई वस्तु की शुद्धता बदलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.adulteration",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Misleading advertisement",
+          "hi": "भ्रामक विज्ञापन"
+        },
+        {
+          "en": "Counterfeit product",
+          "hi": "नकली वस्तु"
+        },
+        {
+          "en": "Short weight",
+          "hi": "कम तौल"
+        },
+        {
+          "en": "Hidden fee",
+          "hi": "छिपा शुल्क"
+        }
+      ],
+      "q": {
+        "en": "A service charge was never disclosed before agreement but appears on the bill. What is it?",
+        "hi": "सेवा शुल्क अनुबंध से पहले कहीं नहीं बताया गया और भुगतान में जोड़ दिया गया। यह क्या है?"
+      },
+      "solution": {
+        "en": "An extra charge that was not disclosed is a hidden fee.",
+        "hi": "पहले से न बताया गया अतिरिक्त शुल्क छिपा शुल्क है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.hidden-cost",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Misleading advertisement",
+          "hi": "भ्रामक विज्ञापन"
+        },
+        {
+          "en": "Adulteration",
+          "hi": "मिलावट"
+        },
+        {
+          "en": "Counterfeit product",
+          "hi": "नकली वस्तु"
+        },
+        {
+          "en": "Short weight",
+          "hi": "कम तौल"
+        }
+      ],
+      "q": {
+        "en": "A different maker copies a well-known brand name and passes its goods off as genuine. What is it selling?",
+        "hi": "दूसरे निर्माता ने प्रसिद्ध ब्रांड की नकल वाला नाम लगाकर वस्तु असली बताई। वह क्या बेच रहा है?"
+      },
+      "solution": {
+        "en": "A product sold under an imitation of a genuine brand is counterfeit.",
+        "hi": "असली ब्रांड की नकल करके बेची वस्तु नकली है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.counterfeit",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Counterfeit product",
+          "hi": "नकली वस्तु"
+        },
+        {
+          "en": "Hidden fee",
+          "hi": "छिपा शुल्क"
+        },
+        {
+          "en": "Misleading advertisement",
+          "hi": "भ्रामक विज्ञापन"
+        },
+        {
+          "en": "Adulteration",
+          "hi": "मिलावट"
+        }
+      ],
+      "q": {
+        "en": "An advertisement claims, without support, that an item can never fail. What is the main problem?",
+        "hi": "विज्ञापन में किसी प्रमाण के बिना दावा किया गया कि वस्तु कभी खराब नहीं होगी। मुख्य समस्या क्या है?"
+      },
+      "solution": {
+        "en": "An unsupported claim can give buyers a false impression.",
+        "hi": "बिना आधार का दावा खरीदार को गलत धारणा दे सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.misleading-claim",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Right to information",
+          "hi": "सूचना का अधिकार"
+        },
+        {
+          "en": "Right to consumer awareness",
+          "hi": "उपभोक्ता जागरूकता का अधिकार"
+        },
+        {
+          "en": "Right to choose",
+          "hi": "चयन का अधिकार"
+        },
+        {
+          "en": "Right to safety",
+          "hi": "सुरक्षा का अधिकार"
+        }
+      ],
+      "q": {
+        "en": "Which right concerns protection from a faulty appliance that gives electric shocks?",
+        "hi": "विद्युत झटका देने वाले दोषपूर्ण उपकरण से संरक्षण किस अधिकार से जुड़ा है?"
+      },
+      "solution": {
+        "en": "The right to safety concerns protection from hazardous goods.",
+        "hi": "सुरक्षा का अधिकार हानिकारक वस्तुओं से संरक्षण देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.safety-right",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Right to choose",
+          "hi": "चयन का अधिकार"
+        },
+        {
+          "en": "Right to safety",
+          "hi": "सुरक्षा का अधिकार"
+        },
+        {
+          "en": "Right to be heard",
+          "hi": "सुनवाई का अधिकार"
+        },
+        {
+          "en": "Right to consumer awareness",
+          "hi": "उपभोक्ता जागरूकता का अधिकार"
+        }
+      ],
+      "q": {
+        "en": "A buyer wants to select one of the available brands based on their needs. Which right is illustrated?",
+        "hi": "खरीदार अपनी जरूरत के अनुसार उपलब्ध ब्रांडों में से एक लेना चाहता है। यह किस अधिकार का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The right to choose concerns selecting among alternatives.",
+        "hi": "चयन का अधिकार विकल्पों में से अपनी पसंद करने से जुड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.choice-right",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Right to information",
+          "hi": "सूचना का अधिकार"
+        },
+        {
+          "en": "Right to consumer awareness",
+          "hi": "उपभोक्ता जागरूकता का अधिकार"
+        },
+        {
+          "en": "Right to be heard",
+          "hi": "सुनवाई का अधिकार"
+        },
+        {
+          "en": "Right to safety",
+          "hi": "सुरक्षा का अधिकार"
+        }
+      ],
+      "q": {
+        "en": "A complainant wants the appropriate body to consider their account. Which right applies?",
+        "hi": "शिकायतकर्ता चाहता है कि सक्षम संस्था उसकी बात पर विचार करे। कौन-सा अधिकार लागू है?"
+      },
+      "solution": {
+        "en": "The right to be heard gives consumers a way to present their concerns.",
+        "hi": "सुनवाई का अधिकार उपभोक्ता की बात उचित मंच पर रखने से जुड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.hearing-right",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Right to safety",
+          "hi": "सुरक्षा का अधिकार"
+        },
+        {
+          "en": "Right to choose",
+          "hi": "चयन का अधिकार"
+        },
+        {
+          "en": "Right to information",
+          "hi": "सूचना का अधिकार"
+        },
+        {
+          "en": "Right to consumer awareness",
+          "hi": "उपभोक्ता जागरूकता का अधिकार"
+        }
+      ],
+      "q": {
+        "en": "Which right is supported by a program teaching students about consumer rights and complaint procedures?",
+        "hi": "छात्रों को उपभोक्ता अधिकार और शिकायत की प्रक्रिया सिखाने वाला कार्यक्रम किस अधिकार को मजबूत करता है?"
+      },
+      "solution": {
+        "en": "Understanding rights and procedures is part of consumer awareness.",
+        "hi": "अधिकारों और प्रक्रिया की जानकारी उपभोक्ता जागरूकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.awareness-right",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Customer support details",
+          "hi": "ग्राहक सहायता विवरण"
+        },
+        {
+          "en": "Net quantity",
+          "hi": "शुद्ध मात्रा"
+        },
+        {
+          "en": "Maximum retail price",
+          "hi": "अधिकतम खुदरा मूल्य"
+        },
+        {
+          "en": "Expiry date",
+          "hi": "समाप्ति की तारीख"
+        }
+      ],
+      "q": {
+        "en": "A label reads “MRP ₹80.” What does ₹80 represent?",
+        "hi": "लेबल पर ‘MRP ₹80’ लिखा है। ₹80 किसे दर्शाता है?"
+      },
+      "solution": {
+        "en": "MRP is the maximum retail price declared on the packet.",
+        "hi": "MRP पैक पर घोषित अधिकतम खुदरा मूल्य है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.mrp",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Expiry date",
+          "hi": "समाप्ति की तारीख"
+        },
+        {
+          "en": "Customer support details",
+          "hi": "ग्राहक सहायता विवरण"
+        },
+        {
+          "en": "Net quantity",
+          "hi": "शुद्ध मात्रा"
+        },
+        {
+          "en": "Maximum retail price",
+          "hi": "अधिकतम खुदरा मूल्य"
+        }
+      ],
+      "q": {
+        "en": "What label detail states the amount of food excluding the packaging?",
+        "hi": "पैकिंग का वजन छोड़कर भीतर के खाद्य पदार्थ की मात्रा किस विवरण से पता चलती है?"
+      },
+      "solution": {
+        "en": "Net quantity tells the amount of product inside the pack.",
+        "hi": "शुद्ध मात्रा पैक के अंदर की वस्तु की मात्रा बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.net-quantity",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Net quantity",
+          "hi": "शुद्ध मात्रा"
+        },
+        {
+          "en": "Maximum retail price",
+          "hi": "अधिकतम खुदरा मूल्य"
+        },
+        {
+          "en": "Expiry date",
+          "hi": "समाप्ति की तारीख"
+        },
+        {
+          "en": "Customer support details",
+          "hi": "ग्राहक सहायता विवरण"
+        }
+      ],
+      "q": {
+        "en": "Which detail indicates the last day of the product's usable period?",
+        "hi": "उत्पाद की उपयोग अवधि का अंतिम दिन जानने के लिए कौन-सा विवरण देखें?"
+      },
+      "solution": {
+        "en": "The expiry date indicates the end of the usable period.",
+        "hi": "समाप्ति की तारीख उपयोग अवधि की सीमा बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.expiry",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Expiry date",
+          "hi": "समाप्ति की तारीख"
+        },
+        {
+          "en": "Net quantity",
+          "hi": "शुद्ध मात्रा"
+        },
+        {
+          "en": "Maximum retail price",
+          "hi": "अधिकतम खुदरा मूल्य"
+        },
+        {
+          "en": "Customer support details",
+          "hi": "ग्राहक सहायता विवरण"
+        }
+      ],
+      "q": {
+        "en": "What label detail provides a phone number or email for lodging a complaint with the company?",
+        "hi": "पैक पर कंपनी को शिकायत भेजने का फोन या ईमेल कहाँ मिलेगा?"
+      },
+      "solution": {
+        "en": "Customer support details identify how to contact the company.",
+        "hi": "ग्राहक सहायता विवरण संपर्क का तरीका बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.customer-contact",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "ISI mark",
+          "hi": "ISI चिह्न"
+        },
+        {
+          "en": "AGMARK",
+          "hi": "AGMARK"
+        },
+        {
+          "en": "Barcode",
+          "hi": "बारकोड"
+        },
+        {
+          "en": "Gold hallmark",
+          "hi": "सोने का हॉलमार्क"
+        }
+      ],
+      "q": {
+        "en": "Which mark signals conformity with the relevant BIS product standard?",
+        "hi": "किस चिह्न से पता चलता है कि संबंधित उत्पाद का BIS मानक लागू किया गया है?"
+      },
+      "solution": {
+        "en": "The ISI mark indicates conformity with the relevant BIS standard.",
+        "hi": "ISI चिह्न संबंधित BIS उत्पाद मानक का संकेत देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.isi-mark",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "AGMARK",
+          "hi": "AGMARK"
+        },
+        {
+          "en": "Barcode",
+          "hi": "बारकोड"
+        },
+        {
+          "en": "ISI mark",
+          "hi": "ISI चिह्न"
+        },
+        {
+          "en": "Gold hallmark",
+          "hi": "सोने का हॉलमार्क"
+        }
+      ],
+      "q": {
+        "en": "Which mark is associated with quality grading of certain agricultural products?",
+        "hi": "कुछ कृषि उत्पादों की गुणवत्ता ग्रेडिंग से कौन-सा चिह्न जुड़ा है?"
+      },
+      "solution": {
+        "en": "AGMARK relates to the grading of agricultural products.",
+        "hi": "AGMARK कृषि उत्पादों की ग्रेडिंग से संबंधित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.agmark",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gold hallmark",
+          "hi": "सोने का हॉलमार्क"
+        },
+        {
+          "en": "Barcode",
+          "hi": "बारकोड"
+        },
+        {
+          "en": "ISI mark",
+          "hi": "ISI चिह्न"
+        },
+        {
+          "en": "AGMARK",
+          "hi": "AGMARK"
+        }
+      ],
+      "q": {
+        "en": "What common mark lets a checkout scanner read a product’s encoded identity?",
+        "hi": "दुकान के स्कैनर से वस्तु की कोडित पहचान पढ़ने वाला सामान्य चिह्न क्या है?"
+      },
+      "solution": {
+        "en": "A barcode allows the scanner to read an encoded product identifier.",
+        "hi": "बारकोड उत्पाद की कोडित पहचान पढ़ने में मदद करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.barcode",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "A photograph of the defect",
+          "hi": "दोष की तस्वीर"
+        },
+        {
+          "en": "Written correspondence",
+          "hi": "लिखित पत्राचार"
+        },
+        {
+          "en": "A description of the requested remedy",
+          "hi": "अपेक्षित समाधान का विवरण"
+        },
+        {
+          "en": "A photograph of the label",
+          "hi": "लेबल की तस्वीर"
+        }
+      ],
+      "q": {
+        "en": "A new item has a visibly broken part. What directly records the visible damage?",
+        "hi": "नई वस्तु पर टूटा हुआ हिस्सा दिखाई देता है। उस दिखाई देने वाली खराबी का सीधा रिकॉर्ड क्या है?"
+      },
+      "solution": {
+        "en": "A photograph documents the visible condition of the defect.",
+        "hi": "फोटो दोष की दिखाई देने वाली दशा दर्ज करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.defect-evidence",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "A photograph of the label",
+          "hi": "लेबल की तस्वीर"
+        },
+        {
+          "en": "A photograph of the defect",
+          "hi": "दोष की तस्वीर"
+        },
+        {
+          "en": "A description of the requested remedy",
+          "hi": "अपेक्षित समाधान का विवरण"
+        },
+        {
+          "en": "Written correspondence",
+          "hi": "लिखित पत्राचार"
+        }
+      ],
+      "q": {
+        "en": "What helps show how the seller replied earlier?",
+        "hi": "विक्रेता ने पहले क्या जवाब दिया, यह बाद में किससे साबित करने में मदद मिलती है?"
+      },
+      "solution": {
+        "en": "Written correspondence records the seller’s response.",
+        "hi": "लिखित बातचीत से विक्रेता के उत्तर का रिकॉर्ड मिलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.correspondence",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "A photograph of the defect",
+          "hi": "दोष की तस्वीर"
+        },
+        {
+          "en": "A photograph of the label",
+          "hi": "लेबल की तस्वीर"
+        },
+        {
+          "en": "A description of the requested remedy",
+          "hi": "अपेक्षित समाधान का विवरण"
+        },
+        {
+          "en": "Written correspondence",
+          "hi": "लिखित पत्राचार"
+        }
+      ],
+      "q": {
+        "en": "The store disputes the product details printed on the packet. What should the buyer keep to document them?",
+        "hi": "दुकान ने पैक पर छपे उत्पाद विवरण पर विवाद किया। उसे दर्ज करने के लिए क्या रखें?"
+      },
+      "solution": {
+        "en": "A photograph of the label records the text on the packet.",
+        "hi": "लेबल की फोटो पैक पर छपे विवरण दिखाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.label-record",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Written correspondence",
+          "hi": "लिखित पत्राचार"
+        },
+        {
+          "en": "A description of the requested remedy",
+          "hi": "अपेक्षित समाधान का विवरण"
+        },
+        {
+          "en": "A photograph of the label",
+          "hi": "लेबल की तस्वीर"
+        },
+        {
+          "en": "A photograph of the defect",
+          "hi": "दोष की तस्वीर"
+        }
+      ],
+      "q": {
+        "en": "A complaint needs to specify whether repair or a refund is wanted. Which part should be completed?",
+        "hi": "शिकायत में साफ लिखना है कि मरम्मत चाहिए या धनवापसी। कौन-सा हिस्सा भरना होगा?"
+      },
+      "solution": {
+        "en": "The requested remedy states what resolution the customer wants.",
+        "hi": "अपेक्षित समाधान से पता चलता है कि शिकायतकर्ता क्या चाहता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.remedy-request",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Written complaint to the seller",
+          "hi": "विक्रेता को लिखित शिकायत"
+        },
+        {
+          "en": "Central Consumer Protection Authority",
+          "hi": "केंद्रीय उपभोक्ता संरक्षण प्राधिकरण"
+        },
+        {
+          "en": "Consumer Protection Act, 1986",
+          "hi": "उपभोक्ता संरक्षण अधिनियम, 1986"
+        },
+        {
+          "en": "Consumer Disputes Redressal Commissions",
+          "hi": "उपभोक्ता विवाद प्रतितोष आयोग"
+        }
+      ],
+      "q": {
+        "en": "Which historical consumer protection law does the chapter identify as preceding the 2019 Act?",
+        "hi": "2019 से पहले उपभोक्ता संरक्षण के जिस ऐतिहासिक कानून को पाठ पहचानता है, वह कौन-सा है?"
+      },
+      "solution": {
+        "en": "The 1986 Act historically underpinned India's consumer protection framework.",
+        "hi": "1986 का अधिनियम भारत के उपभोक्ता संरक्षण ढाँचे का ऐतिहासिक आधार था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.law-history",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Consumer Protection Act, 1986",
+          "hi": "उपभोक्ता संरक्षण अधिनियम, 1986"
+        },
+        {
+          "en": "Written complaint to the seller",
+          "hi": "विक्रेता को लिखित शिकायत"
+        },
+        {
+          "en": "Central Consumer Protection Authority",
+          "hi": "केंद्रीय उपभोक्ता संरक्षण प्राधिकरण"
+        },
+        {
+          "en": "Consumer Disputes Redressal Commissions",
+          "hi": "उपभोक्ता विवाद प्रतितोष आयोग"
+        }
+      ],
+      "q": {
+        "en": "What is the name of the central consumer protection body under the 2019 framework?",
+        "hi": "2019 की व्यवस्था में केंद्रीय उपभोक्ता संरक्षण निकाय का पूरा नाम क्या है?"
+      },
+      "solution": {
+        "en": "The Act provides for a Central Consumer Protection Authority.",
+        "hi": "अधिनियम केंद्रीय उपभोक्ता संरक्षण प्राधिकरण की व्यवस्था करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.ccpa",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Consumer Protection Act, 1986",
+          "hi": "उपभोक्ता संरक्षण अधिनियम, 1986"
+        },
+        {
+          "en": "Consumer Disputes Redressal Commissions",
+          "hi": "उपभोक्ता विवाद प्रतितोष आयोग"
+        },
+        {
+          "en": "Central Consumer Protection Authority",
+          "hi": "केंद्रीय उपभोक्ता संरक्षण प्राधिकरण"
+        },
+        {
+          "en": "Written complaint to the seller",
+          "hi": "विक्रेता को लिखित शिकायत"
+        }
+      ],
+      "q": {
+        "en": "Which bodies handle consumer dispute redressal at district, state and national levels?",
+        "hi": "जिला, राज्य और राष्ट्रीय स्तर पर उपभोक्ता विवादों के प्रतितोष के लिए कौन-से निकाय हैं?"
+      },
+      "solution": {
+        "en": "Redressal commissions are established at those three levels.",
+        "hi": "प्रतितोष आयोग इन तीन स्तरों पर स्थापित हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.commission-tiers",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Consumer Disputes Redressal Commissions",
+          "hi": "उपभोक्ता विवाद प्रतितोष आयोग"
+        },
+        {
+          "en": "Consumer Protection Act, 1986",
+          "hi": "उपभोक्ता संरक्षण अधिनियम, 1986"
+        },
+        {
+          "en": "Central Consumer Protection Authority",
+          "hi": "केंद्रीय उपभोक्ता संरक्षण प्राधिकरण"
+        },
+        {
+          "en": "Written complaint to the seller",
+          "hi": "विक्रेता को लिखित शिकायत"
+        }
+      ],
+      "q": {
+        "en": "A buyer has the bill and evidence of a defect and first wants the shop to solve it. What should the buyer do?",
+        "hi": "बिल और दोष का रिकॉर्ड तैयार है और खरीदार पहले सीधे दुकान से हल चाहता है। अब क्या करे?"
+      },
+      "solution": {
+        "en": "A written complaint states the problem and the remedy requested.",
+        "hi": "लिखित शिकायत से समस्या और माँगा गया हल स्पष्ट हो जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.seller-first",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH26-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Written complaint to the seller",
+          "hi": "विक्रेता को लिखित शिकायत"
+        },
+        {
+          "en": "Central Consumer Protection Authority",
+          "hi": "केंद्रीय उपभोक्ता संरक्षण प्राधिकरण"
+        },
+        {
+          "en": "Consumer Protection Act, 1986",
+          "hi": "उपभोक्ता संरक्षण अधिनियम, 1986"
+        },
+        {
+          "en": "Consumer Disputes Redressal Commissions",
+          "hi": "उपभोक्ता विवाद प्रतितोष आयोग"
+        }
+      ],
+      "q": {
+        "en": "The shop provides no remedy and the complaint qualifies. What kind of body handles redressal of the dispute?",
+        "hi": "दुकान से समाधान नहीं मिला और शिकायत पात्र है। विवाद के प्रतितोष के लिए किस प्रकार का सक्षम मंच देखें?"
+      },
+      "solution": {
+        "en": "An eligible dispute can be taken to the appropriate consumer redressal commission.",
+        "hi": "पात्र विवाद उपयुक्त उपभोक्ता प्रतितोष आयोग के पास ले जाया जा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH26.commission-escalation",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Consumer Awareness and Protection",
+    "hi": "उपभोक्ता जागरण एवं संरक्षण"
+  },
+  "version": "1.0"
+}

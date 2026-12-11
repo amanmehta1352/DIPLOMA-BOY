@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH32",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ignoring hazards in a weak building",
+          "hi": "कमजोर भवन में खतरे की अनदेखी करना"
+        },
+        {
+          "en": "Stopping flood warnings",
+          "hi": "बाढ़ चेतावनी बंद करना"
+        },
+        {
+          "en": "Filling in all ponds during a drought",
+          "hi": "सूखे में सारे तालाब पाटना"
+        },
+        {
+          "en": "Building to safety standards in an earthquake zone",
+          "hi": "भूकंप क्षेत्र में मानकों के अनुरूप भवन बनाना"
+        }
+      ],
+      "q": {
+        "en": "Which is an example of coexistence?",
+        "hi": "सह-अस्तित्व का उदाहरण क्या है?"
+      },
+      "solution": {
+        "en": "The local hazard is recognized and steps are taken to reduce damage.",
+        "hi": "स्थानीय खतरे की पहचान के आधार पर नुकसान घटाया गया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.coexistence",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only the names of shops",
+          "hi": "केवल दुकान के नाम"
+        },
+        {
+          "en": "Low-lying areas, evacuation routes and elevated shelters",
+          "hi": "नीचे के क्षेत्र, निकासी मार्ग और ऊँचे आश्रय"
+        },
+        {
+          "en": "Exam dates",
+          "hi": "परीक्षा तिथियाँ"
+        },
+        {
+          "en": "Only old fee receipts",
+          "hi": "सिर्फ पुरानी फीस रसीद"
+        }
+      ],
+      "q": {
+        "en": "What information is especially useful on a flood-risk map?",
+        "hi": "बाढ़ जोखिम मानचित्र में क्या अवश्य उपयोगी है?"
+      },
+      "solution": {
+        "en": "People can see how hazardous places relate to safe locations.",
+        "hi": "लोगों को खतरे और सुरक्षित जगह का संबंध समझ आता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.flood-mapping",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Growing the same water-intensive crop continuously in every field",
+          "hi": "हर खेत में लगातार एक ही अधिक पानी वाली फसल"
+        },
+        {
+          "en": "Removing all small water stores",
+          "hi": "सभी छोटे जल भंडार खत्म करना"
+        },
+        {
+          "en": "Choosing a low-water crop suited to local conditions and conserving moisture",
+          "hi": "स्थानीय मौसम के अनुरूप कम पानी वाली फसल और नमी संरक्षण"
+        },
+        {
+          "en": "Concealing information about groundwater levels",
+          "hi": "भूजल स्तर की सूचना छिपाना"
+        }
+      ],
+      "q": {
+        "en": "Which adaptation is suitable during drought?",
+        "hi": "सूखे में कौन-सा अनुकूलन उचित है?"
+      },
+      "solution": {
+        "en": "Lowering demand can help make better use of available water.",
+        "hi": "माँग घटाकर उपलब्ध जल का बेहतर उपयोग हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.dryland-farming",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Where numbers are written on a map",
+          "hi": "नक्शे पर अंक लिखने से"
+        },
+        {
+          "en": "Always where a drain meets standards",
+          "hi": "मानक के अनुसार बनी नाली के कारण हमेशा"
+        },
+        {
+          "en": "On a safe field bund in flat land",
+          "hi": "समतल खेत में सुरक्षित मेड़ पर"
+        },
+        {
+          "en": "On an unstable slope with unplanned cutting and poor drainage",
+          "hi": "अस्थिर ढाल पर अनियोजित कटाई और खराब निकासी में"
+        }
+      ],
+      "q": {
+        "en": "Where can the risk of a landslide increase?",
+        "hi": "भूस्खलन की आशंका कहाँ बढ़ सकती है?"
+      },
+      "solution": {
+        "en": "A weakened slope and accumulated water make sliding more likely.",
+        "hi": "ढाल कमजोर होने और पानी भरने से खिसकने की आशंका बढ़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.slope-risk",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ordering evacuation on the basis of rumours",
+          "hi": "अफवाह के आधार पर निकासी आदेश देना"
+        },
+        {
+          "en": "Entering a dangerous building without equipment",
+          "hi": "बिना उपकरण खतरनाक भवन में घुसना"
+        },
+        {
+          "en": "Blocking official information",
+          "hi": "अधिकृत सूचना रोकना"
+        },
+        {
+          "en": "Helping with information, lists and relief as trained",
+          "hi": "प्रशिक्षण के अनुसार सूचना, सूची और राहत में मदद"
+        }
+      ],
+      "q": {
+        "en": "What is an appropriate role for local volunteers?",
+        "hi": "स्थानीय स्वयंसेवकों की उपयुक्त भूमिका क्या है?"
+      },
+      "solution": {
+        "en": "Trained coordination supports the specialist teams.",
+        "hi": "प्रशिक्षित समन्वय से विशेषज्ञ दल का काम आसान होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.volunteers",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rebuilding in a way that repeats the same risk",
+          "hi": "उसी खतरे को दोहराने वाला निर्माण"
+        },
+        {
+          "en": "Choosing a safe site and construction standards suited to local risks",
+          "hi": "स्थानीय जोखिम के अनुसार सुरक्षित स्थल और निर्माण मानक चुनना"
+        },
+        {
+          "en": "Discarding the need for maps",
+          "hi": "मानचित्र की जरूरत हटाना"
+        },
+        {
+          "en": "Cutting off access to the settlement",
+          "hi": "बस्ती की पहुँच बंद करना"
+        }
+      ],
+      "q": {
+        "en": "Which decision supports safe reconstruction?",
+        "hi": "सुरक्षित पुनर्निर्माण में कौन-सा निर्णय सही है?"
+      },
+      "solution": {
+        "en": "Learning from earlier damage helps reduce vulnerability.",
+        "hi": "पिछली क्षति से सीखकर संवेदनशीलता कम की जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.reconstruction",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only villages on high ground",
+          "hi": "ऊँची जमीन पर बसे गाँवों को ही"
+        },
+        {
+          "en": "Survey teams after the disaster",
+          "hi": "आपदा बीतने पर सर्वेक्षण दल को"
+        },
+        {
+          "en": "Households most likely to be flooded first",
+          "hi": "जिन घरों में पहले पानी घुसने का खतरा है"
+        },
+        {
+          "en": "Only suppliers of relief materials",
+          "hi": "सिर्फ राहत सामग्री के विक्रेताओं को"
+        }
+      ],
+      "q": {
+        "en": "Who should receive an official warning of a rising river level first?",
+        "hi": "नदी का जलस्तर बढ़ने की आधिकारिक चेतावनी किसे सबसे पहले पहुँचानी चाहिए?"
+      },
+      "solution": {
+        "en": "Households in immediate danger need time to evacuate.",
+        "hi": "पहले जोखिम में आने वाले परिवारों को निकलने के लिए समय चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.warning",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Identify and test a safe alternative route",
+          "hi": "एक सुरक्षित वैकल्पिक मार्ग पहचानें और उसे आजमाएँ"
+        },
+        {
+          "en": "Make that lane the only route",
+          "hi": "उसी गली को एकमात्र मार्ग घोषित करें"
+        },
+        {
+          "en": "Remove the shelter list",
+          "hi": "आश्रय की सूची हटाएँ"
+        },
+        {
+          "en": "Record only the drill time",
+          "hi": "सिर्फ अभ्यास का समय लिखें"
+        }
+      ],
+      "q": {
+        "en": "Everyone got held up in a narrow lane during the drill. How should the plan change?",
+        "hi": "निकासी अभ्यास में सभी लोग एक संकरी गली पर अटक गए। योजना में क्या सुधार करें?"
+      },
+      "solution": {
+        "en": "The blockage found in the drill provides a reason to revise the route.",
+        "hi": "अभ्यास में मिली रुकावट के आधार पर मार्ग बदलना चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.drill",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Total attendance at the last relief camp",
+          "hi": "पिछले राहत शिविर की कुल हाजिरी"
+        },
+        {
+          "en": "The named helper and an accessible vehicle",
+          "hi": "सहायता देने वाले व्यक्ति और सुलभ वाहन का विवरण"
+        },
+        {
+          "en": "Average household income in the village",
+          "hi": "गाँव की औसत पारिवारिक आय"
+        },
+        {
+          "en": "The cost of painting the shelter",
+          "hi": "आश्रय की रंगाई का खर्च"
+        }
+      ],
+      "q": {
+        "en": "What information does an evacuation plan need for a resident with limited mobility?",
+        "hi": "चलने में कठिनाई वाले निवासी के लिए निकासी योजना में कौन-सी जानकारी जरूरी है?"
+      },
+      "solution": {
+        "en": "Assigning help and a vehicle in advance reduces evacuation delays.",
+        "hi": "सहायक और वाहन पहले तय होने से निकलने में देर कम होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.accessibility",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "To a low road parallel to the sea",
+          "hi": "समुद्र के समानांतर निचली सड़क की ओर"
+        },
+        {
+          "en": "To the mouth of the river",
+          "hi": "नदी के मुहाने की ओर"
+        },
+        {
+          "en": "To the boat landing",
+          "hi": "नावों के घाट की ओर"
+        },
+        {
+          "en": "To designated safe high ground away from the shore",
+          "hi": "तट से दूर निर्धारित ऊँची सुरक्षित जगह की ओर"
+        }
+      ],
+      "q": {
+        "en": "Where should a marked route lead when a coastal settlement receives a tsunami warning?",
+        "hi": "तटीय बस्ती में सुनामी की चेतावनी मिले तो चिह्नित मार्ग किस ओर ले जाए?"
+      },
+      "solution": {
+        "en": "Evacuation to safe high ground increases distance from the wave hazard.",
+        "hi": "ऊँचे सुरक्षित स्थान तक निकासी से लहरों के खतरे से दूरी बढ़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.tsunami",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Clear the drain and check its outlet",
+          "hi": "नाली खोलें और उसके निकास की जाँच करें"
+        },
+        {
+          "en": "Fill in the open outlet",
+          "hi": "नाली का खुला निकास पाट दें"
+        },
+        {
+          "en": "Add another barrier in the path of the water",
+          "hi": "पानी की दिशा में दूसरी रुकावट बनाएँ"
+        },
+        {
+          "en": "Expand the list of relief camps",
+          "hi": "राहत शिविर की सूची बढ़ाएँ"
+        }
+      ],
+      "q": {
+        "en": "A blocked roadside drain sends rainwater into homes. What should be done before the monsoon?",
+        "hi": "बारिश में सड़क के पास की बंद नाली से पानी घरों तक भरता है। मानसून से पहले क्या करें?"
+      },
+      "solution": {
+        "en": "A clear drain and working outlet can reduce local waterlogging.",
+        "hi": "साफ नाली और खुला निकास स्थानीय जलभराव कम कर सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.drainage",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "During the evacuation",
+          "hi": "निकासी के बीच में"
+        },
+        {
+          "en": "After the first shelter fills up",
+          "hi": "पहला आश्रय भरने के बाद"
+        },
+        {
+          "en": "Only after rescue work ends",
+          "hi": "केवल बचाव खत्म होने पर"
+        },
+        {
+          "en": "Before the flood season",
+          "hi": "बाढ़ के मौसम से पहले"
+        }
+      ],
+      "q": {
+        "en": "When is it most useful to check a village's flood readiness?",
+        "hi": "बाढ़ के आने से पहले गाँव की तैयारी की जाँच कब करना सबसे उपयोगी है?"
+      },
+      "solution": {
+        "en": "Checking routes and duties ahead of the season leaves time for improvements.",
+        "hi": "मौसम से पहले मार्ग और जिम्मेदारियाँ जाँचने से सुधार का समय मिलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.seasonal-planning",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "The name of the person who opened the bridge",
+          "hi": "पुल का उद्घाटन करने वाले का नाम"
+        },
+        {
+          "en": "The bridge's seasonal restriction and a safe alternate route",
+          "hi": "पुल की मौसमी सीमा और दूसरा सुरक्षित रास्ता"
+        },
+        {
+          "en": "A photograph from the dry season alone",
+          "hi": "सूखे मौसम की तस्वीर मात्र"
+        },
+        {
+          "en": "Only the total cost of the bridge",
+          "hi": "सिर्फ पुल की कुल लागत"
+        }
+      ],
+      "q": {
+        "en": "Residents report that a new bridge closes during heavy rain. What should the disaster map add?",
+        "hi": "ग्रामीणों ने बताया कि नया पुल बारिश में बंद हो जाता है। आपदा मानचित्र में क्या जोड़ें?"
+      },
+      "solution": {
+        "en": "Local knowledge reveals which routes will work during a hazard.",
+        "hi": "स्थानीय जानकारी से पता चलता है कि कौन-सा रास्ता खतरे के समय काम करेगा।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.map-update",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only farmland prices",
+          "hi": "केवल कृषि भूमि की कीमतें"
+        },
+        {
+          "en": "Political party offices",
+          "hi": "राजनीतिक दलों के कार्यालय"
+        },
+        {
+          "en": "Decorations at the relief camp",
+          "hi": "राहत शिविर की सजावट"
+        },
+        {
+          "en": "Health centres and safe access to them",
+          "hi": "स्वास्थ्य केंद्र और वहाँ तक सुरक्षित पहुँच"
+        }
+      ],
+      "q": {
+        "en": "What should a village disaster map mark to show where injuries can be treated?",
+        "hi": "चोट लगने पर उपचार कहाँ मिलेगा, यह समझने के लिए गाँव के आपदा मानचित्र में क्या चिह्नित करें?"
+      },
+      "solution": {
+        "en": "Knowing treatment locations and routes helps get an injured person there promptly.",
+        "hi": "इलाज के स्थान और पहुँच के रास्ते जानने से घायल को जल्दी भेजा जा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.health-mapping",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Increasing total rainfall",
+          "hi": "वर्षा की मात्रा बढ़ाना"
+        },
+        {
+          "en": "Eliminating the crop's need for water",
+          "hi": "फसल की पानी की जरूरत पूरी तरह समाप्त करना"
+        },
+        {
+          "en": "Slowing runoff to retain soil moisture",
+          "hi": "पानी के बहाव को धीमा कर मिट्टी में नमी बचाना"
+        },
+        {
+          "en": "Removing soil moisture more quickly",
+          "hi": "मिट्टी से नमी तेजी से निकालना"
+        }
+      ],
+      "q": {
+        "en": "What does a field bund help achieve in a low-rainfall area?",
+        "hi": "कम वर्षा वाले खेत में मेड़ बनाने से कौन-सा लाभ मिलता है?"
+      },
+      "solution": {
+        "en": "A bund slows rainwater and gives it time to seep into the soil.",
+        "hi": "मेड़ बारिश के पानी का बहाव घटाती है और उसे जमीन में रिसने का समय देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.field-bunds",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "The district administration",
+          "hi": "जिला प्रशासन"
+        },
+        {
+          "en": "Each shopkeeper acting independently",
+          "hi": "प्रत्येक दुकानदार अपने स्तर पर"
+        },
+        {
+          "en": "The head of one household",
+          "hi": "किसी एक परिवार का मुखिया"
+        },
+        {
+          "en": "A single school class",
+          "hi": "किसी एक विद्यालय की कक्षा"
+        }
+      ],
+      "q": {
+        "en": "Several village councils need transport and relief at once. Who can coordinate across them?",
+        "hi": "कई पंचायतों को एक साथ परिवहन और राहत चाहिए। इनके बीच व्यवस्था कौन समन्वित कर सकता है?"
+      },
+      "solution": {
+        "en": "The district administration can coordinate needs and resources across village councils.",
+        "hi": "जिला प्रशासन कई पंचायतों की जरूरतों और संसाधनों का तालमेल कर सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.district-role",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Keep exits closed until a warning comes",
+          "hi": "चेतावनी मिलने तक निकास बंद रखे"
+        },
+        {
+          "en": "Practise evacuation and check the student headcount",
+          "hi": "निकासी का अभ्यास कराकर छात्रों की गिनती जाँचे"
+        },
+        {
+          "en": "Keep route information with the principal alone",
+          "hi": "सुरक्षित रास्तों को सिर्फ प्रधानाचार्य तक सीमित रखे"
+        },
+        {
+          "en": "Exclude new students from the drill",
+          "hi": "नए विद्यार्थियों को अभ्यास से अलग रखे"
+        }
+      ],
+      "q": {
+        "en": "How can a school include disaster preparedness in its routine?",
+        "hi": "विद्यालय अपनी नियमित गतिविधि में आपदा तैयारी कैसे शामिल कर सकता है?"
+      },
+      "solution": {
+        "en": "A drill tests the evacuation routine and helps account for everyone.",
+        "hi": "अभ्यास से निकलने का क्रम और सभी की उपस्थिति जाँची जा सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.school",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Untrained onlookers",
+          "hi": "बिना प्रशिक्षण वाले दर्शकों को"
+        },
+        {
+          "en": "The group distributing food at the shelter",
+          "hi": "आश्रय का भोजन बाँटने वाले समूह को"
+        },
+        {
+          "en": "The clerk recording damage figures",
+          "hi": "क्षति का आँकड़ा लिखने वाले लिपिक को"
+        },
+        {
+          "en": "A trained rescue team",
+          "hi": "प्रशिक्षित बचाव दल को"
+        }
+      ],
+      "q": {
+        "en": "Who should be assigned to free people trapped in rubble?",
+        "hi": "मलबे में फँसे लोगों को निकालने का काम किसे सौंपा जाना चाहिए?"
+      },
+      "solution": {
+        "en": "Rescue in rubble requires specialist training and equipment.",
+        "hi": "मलबे में बचाव के लिए विशेषज्ञ प्रशिक्षण और उपकरण की जरूरत होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.rescue-team",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Have all groups serve only households that arrived first",
+          "hi": "सभी दल केवल पहले पहुँचे परिवारों की मदद करें"
+        },
+        {
+          "en": "Stop distribution until next season",
+          "hi": "अगले मौसम तक वितरण रोक दें"
+        },
+        {
+          "en": "Share a needs list and assign responsibilities",
+          "hi": "जरूरतों की साझा सूची बनाकर जिम्मेदारियाँ बाँटें"
+        },
+        {
+          "en": "Have each organization keep a separate private list",
+          "hi": "हर संस्था अलग सूची गुप्त रखे"
+        }
+      ],
+      "q": {
+        "en": "A relief group and the council aid the same households while others are missed. What should change?",
+        "hi": "एक राहत संस्था और पंचायत एक ही परिवारों को सहायता दे रही हैं, जबकि कुछ परिवार छूट गए हैं। क्या सुधार करें?"
+      },
+      "solution": {
+        "en": "Shared information reduces both overlap and gaps.",
+        "hi": "साझा जानकारी से दोहराव और छूट दोनों घटते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.relief-coordination",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Guaranteeing the river's exact future level",
+          "hi": "नदी के अगले जलस्तर की सटीक गारंटी देने में"
+        },
+        {
+          "en": "Identifying vulnerable sites and priorities for the next hazard",
+          "hi": "अगले खतरे के लिए कमजोर स्थान और प्राथमिकताएँ पहचानने में"
+        },
+        {
+          "en": "Ending the need for every shelter",
+          "hi": "सभी आश्रयों की आवश्यकता समाप्त करने में"
+        },
+        {
+          "en": "Treating all households as equally affected",
+          "hi": "परिवारों को एक समान नुकसान मानने में"
+        }
+      ],
+      "q": {
+        "en": "How can records of damage help after floodwaters recede?",
+        "hi": "बाढ़ का पानी उतरने के बाद पुराने नुकसान का रिकॉर्ड किस काम आएगा?"
+      },
+      "solution": {
+        "en": "Damage records show where safety improvements are most needed.",
+        "hi": "क्षति का विवरण दिखाता है कि सुरक्षा सुधार कहाँ सबसे जरूरी हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.recovery-review",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Identify a safe alternate route that can be used in time",
+          "hi": "समय रहते पहुँचने योग्य सुरक्षित वैकल्पिक मार्ग तय करना"
+        },
+        {
+          "en": "Put a new sign on the shelter roof",
+          "hi": "आश्रय की छत पर नया संकेत लगाना"
+        },
+        {
+          "en": "Provide extra seating inside",
+          "hi": "अंदर अतिरिक्त बैठने की जगह बनाना"
+        },
+        {
+          "en": "Promise to reopen the same road later",
+          "hi": "उसी रास्ते को बाद में खोलने का वादा करना"
+        }
+      ],
+      "q": {
+        "en": "An elevated shelter is safe, but its only access road floods early. What is the priority improvement?",
+        "hi": "ऊँचा आश्रय सुरक्षित है, पर वहाँ जाने वाला एकमात्र रास्ता जल्दी डूब जाता है। प्राथमिक सुधार क्या है?"
+      },
+      "solution": {
+        "en": "An elevated shelter helps only if people can safely reach it.",
+        "hi": "आश्रय की ऊँचाई तभी काम आएगी जब लोग उस तक सुरक्षित पहुँच सकें।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.shelter-access",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Distribute only a newspaper clipping",
+          "hi": "केवल समाचारपत्र की कटिंग बाँटें"
+        },
+        {
+          "en": "Post only a long written notice",
+          "hi": "सिर्फ लंबी लिखित सूचना चिपकाएँ"
+        },
+        {
+          "en": "Give a spoken warning in the local language",
+          "hi": "स्थानीय भाषा में बोली गई चेतावनी सुनाएँ"
+        },
+        {
+          "en": "Send a list full of unfamiliar abbreviations",
+          "hi": "अपरिचित संक्षेपों वाली सूची भेजें"
+        }
+      ],
+      "q": {
+        "en": "How should a warning reach older residents who cannot read it?",
+        "hi": "यदि कई बुजुर्ग लिखित चेतावनी पढ़ नहीं पाते, तो संदेश कैसे पहुँचाएँ?"
+      },
+      "solution": {
+        "en": "A clear spoken message overcomes the reading barrier.",
+        "hi": "समझ आने वाली मौखिक सूचना पढ़ने की बाधा दूर करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.warning-language",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Assign high ground and an access route for livestock",
+          "hi": "पशुओं के लिए ऊँची जगह और वहाँ जाने का मार्ग तय करना"
+        },
+        {
+          "en": "Leave livestock inside a closed pen",
+          "hi": "पशुओं को बंद बाड़े में छोड़ना"
+        },
+        {
+          "en": "Start counting livestock only once flooding arrives",
+          "hi": "बाढ़ आने पर ही पशुओं की गिनती शुरू करना"
+        },
+        {
+          "en": "Store fodder in the lowest part of the settlement",
+          "hi": "चारा सबसे निचले हिस्से में रखना"
+        }
+      ],
+      "q": {
+        "en": "Which advance evacuation measure protects livelihoods in a flood-prone livestock community?",
+        "hi": "बाढ़-प्रवण पशुपालक बस्ती में निकासी योजना में कौन-सी अग्रिम व्यवस्था आजीविका बचाती है?"
+      },
+      "solution": {
+        "en": "Planning to move animals to safety reduces livestock losses.",
+        "hi": "पशुओं को सुरक्षित स्थान तक ले जाने की तैयारी उनकी हानि घटाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.livelihood",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Count actual damage after the event",
+          "hi": "घटना के बाद वास्तविक क्षति गिनना"
+        },
+        {
+          "en": "Regularly assess local hazards and settlement vulnerabilities",
+          "hi": "खतरे और बस्ती की कमजोरियों का नियमित आकलन"
+        },
+        {
+          "en": "Reconcile expenses after disaster relief",
+          "hi": "आपदा राहत के बाद खर्च का मिलान"
+        },
+        {
+          "en": "Distribute relief to affected households",
+          "hi": "प्रभावित परिवारों में राहत बाँटना"
+        }
+      ],
+      "q": {
+        "en": "Which risk-reduction step can begin without waiting for a disaster?",
+        "hi": "नुकसान घटाने का वह काम कौन-सा है जो किसी आपदा की प्रतीक्षा किए बिना किया जा सकता है?"
+      },
+      "solution": {
+        "en": "Assessment can take place in normal times and guides preparation.",
+        "hi": "आकलन सामान्य समय में ही किया जा सकता है और तैयारी की दिशा तय करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.risk-reduction",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ground elevation and likely paths of floodwater",
+          "hi": "जमीन की ऊँचाई और पानी पहुँचने के संभावित रास्ते"
+        },
+        {
+          "en": "Only when the houses were built",
+          "hi": "उनके निर्माण की तारीख मात्र"
+        },
+        {
+          "en": "The colours of the two houses",
+          "hi": "दोनों मकानों के रंग"
+        },
+        {
+          "en": "Straight-line distance from the river alone",
+          "hi": "सिर्फ नदी से सीधी दूरी"
+        }
+      ],
+      "q": {
+        "en": "Two homes are equally far from a river, but one is lower. What should improve the flood-priority assessment?",
+        "hi": "दो घर नदी से समान दूरी पर हैं। एक नीचे और दूसरा ऊँची जमीन पर है। बाढ़ का प्राथमिकता आकलन किस आधार पर सुधारें?"
+      },
+      "solution": {
+        "en": "Elevation and the path of water affect risk even at the same distance.",
+        "hi": "एक जैसी दूरी पर भी ऊँचाई और पानी का मार्ग जोखिम बदल देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.risk-comparison",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "The number of mats laid out in the shelter",
+          "hi": "आश्रय में बिछी चटाइयों की संख्या"
+        },
+        {
+          "en": "Time from issuing the warning to its receipt by households",
+          "hi": "संदेश जारी होने से परिवारों को मिलने तक का समय"
+        },
+        {
+          "en": "The number of colours on the map",
+          "hi": "मानचित्र के रंगों की संख्या"
+        },
+        {
+          "en": "The average age of volunteers",
+          "hi": "स्वयंसेवकों की औसत आयु"
+        }
+      ],
+      "q": {
+        "en": "Which drill measure helps show whether the warning reached people in time?",
+        "hi": "निकासी अभ्यास के बाद कौन-सा माप बताता है कि चेतावनी समय पर पहुँची?"
+      },
+      "solution": {
+        "en": "Delivery time reveals delays in warning communication.",
+        "hi": "संदेश पहुँचने में लगा समय संचार की देरी दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.practice-metrics",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Walk the route with residents as a practice drill",
+          "hi": "समुदाय के साथ उस मार्ग पर चलकर अभ्यास करना"
+        },
+        {
+          "en": "Keep copies of the map in the office alone",
+          "hi": "मानचित्र की प्रतियाँ केवल कार्यालय में रखना"
+        },
+        {
+          "en": "Make a new estimate of shelter capacity",
+          "hi": "आश्रय की क्षमता का नया अनुमान लगाना"
+        },
+        {
+          "en": "Make a separate list of water sources",
+          "hi": "जल स्रोतों की अलग सूची बनाना"
+        }
+      ],
+      "q": {
+        "en": "The map shows the shelter correctly, but residents forget the short safe route. What is the most direct step?",
+        "hi": "मानचित्र पर आश्रय सही दिख रहा है, फिर भी लोग उसका छोटा सुरक्षित रास्ता भूलते हैं। कौन-सा कदम सबसे सीधा है?"
+      },
+      "solution": {
+        "en": "Walking the route puts the map information into practice.",
+        "hi": "रास्ते पर चलने से नक्शे की जानकारी का वास्तविक अभ्यास होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.participation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Determining the time of a future earthquake",
+          "hi": "भूकंप के समय का पूर्वनिर्धारण करना"
+        },
+        {
+          "en": "Granting official approval for the district budget",
+          "hi": "जिला बजट को सरकारी मंजूरी देना"
+        },
+        {
+          "en": "Setting the river's water level by law",
+          "hi": "नदी का जलस्तर कानूनी रूप से तय करना"
+        },
+        {
+          "en": "Practising evacuation preparedness with families",
+          "hi": "परिवारों के साथ निकासी की तैयारी का अभ्यास"
+        }
+      ],
+      "q": {
+        "en": "Which activity can a nongovernmental organization that provides training directly support?",
+        "hi": "किस गतिविधि में प्रशिक्षण देने वाला गैर-सरकारी संगठन सीधे मदद कर सकता है?"
+      },
+      "solution": {
+        "en": "Helping provide local training is one role of such organizations.",
+        "hi": "स्थानीय प्रशिक्षण में सहयोग देना ऐसे संगठनों की एक भूमिका है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.ngo-role",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "All wells automatically become clean when roads reopen",
+          "hi": "सड़क खुलने से सभी कुएँ स्वतः साफ हो जाते हैं"
+        },
+        {
+          "en": "Water always boils on higher ground",
+          "hi": "ऊँची जमीन पर पानी हमेशा उबलता है"
+        },
+        {
+          "en": "Floodwater can reach drinking-water sources",
+          "hi": "बाढ़ का पानी पीने के स्रोतों तक पहुँच सकता है"
+        },
+        {
+          "en": "Every supply becomes safe when the river is far away",
+          "hi": "नदी दूर होने से हर आपूर्ति सुरक्षित हो जाती है"
+        }
+      ],
+      "q": {
+        "en": "What hazard should water-supply planning consider in a settlement with repeated floods?",
+        "hi": "बार-बार बाढ़ झेलने वाली बस्ती में जलापूर्ति की योजना किस खतरे को ध्यान में रखे?"
+      },
+      "solution": {
+        "en": "Protecting drinking-water sources from floodwater helps keep the supply safe.",
+        "hi": "जलापूर्ति सुरक्षित रखने के लिए स्रोतों को बाढ़ के पानी से बचाने की योजना जरूरी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.water-supply",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH32-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only a list of boat colours",
+          "hi": "केवल नावों की रंग-सूची"
+        },
+        {
+          "en": "The building cost of every home in the settlement",
+          "hi": "बस्ती के सभी घरों का निर्माण खर्च"
+        },
+        {
+          "en": "The necessary medicines and how to keep them available",
+          "hi": "जरूरी दवाओं और उनकी उपलब्धता की व्यवस्था"
+        },
+        {
+          "en": "An inventory of the shelter's sports equipment",
+          "hi": "आश्रय में खेल की सामग्री का हिसाब"
+        }
+      ],
+      "q": {
+        "en": "What specific need should a household that relies on regular medication record when preparing for floods?",
+        "hi": "नियमित दवा पर निर्भर परिवार बाढ़ की तैयारी में कौन-सी विशेष जरूरत दर्ज करे?"
+      },
+      "solution": {
+        "en": "Preparing medicines in advance helps treatment continue during evacuation.",
+        "hi": "दवाओं की अग्रिम व्यवस्था से निकासी के दौरान उपचार जारी रखने में मदद मिलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH32.family-prep",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Disasters and Coexistence",
+    "hi": "आपदा और सह-अस्तित्व"
+  },
+  "version": "1.0"
+}

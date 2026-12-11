@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH36",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Compound",
+          "hi": "संयुक्त"
+        },
+        {
+          "en": "Simple",
+          "hi": "सरल"
+        },
+        {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        },
+        {
+          "en": "Complex",
+          "hi": "मिश्र"
+        }
+      ],
+      "q": {
+        "en": "Classify the sentence “Ravi plays on the field.” by structure.",
+        "hi": "रचना के आधार पर ‘रवि मैदान में खेलता है।’ का वाक्य-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Ravi plays on the field.” is Simple.",
+        "hi": "‘रवि मैदान में खेलता है।’ का सही उत्तर सरल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.sentence",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Simple",
+          "hi": "सरल"
+        },
+        {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        },
+        {
+          "en": "Compound",
+          "hi": "संयुक्त"
+        },
+        {
+          "en": "Complex",
+          "hi": "मिश्र"
+        }
+      ],
+      "q": {
+        "en": "Classify the sentence “The children reached the library.” by structure.",
+        "hi": "रचना के आधार पर ‘बच्चे पुस्तकालय पहुँचे।’ का वाक्य-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “The children reached the library.” is Simple.",
+        "hi": "‘बच्चे पुस्तकालय पहुँचे।’ का सही उत्तर सरल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.sentence",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Complex",
+          "hi": "मिश्र"
+        },
+        {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        },
+        {
+          "en": "Simple",
+          "hi": "सरल"
+        },
+        {
+          "en": "Compound",
+          "hi": "संयुक्त"
+        }
+      ],
+      "q": {
+        "en": "Classify the sentence “The trees shine in the rain.” by structure.",
+        "hi": "रचना के आधार पर ‘बारिश में पेड़ चमक रहे हैं।’ का वाक्य-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “The trees shine in the rain.” is Simple.",
+        "hi": "‘बारिश में पेड़ चमक रहे हैं।’ का सही उत्तर सरल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.sentence",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Compound",
+          "hi": "संयुक्त"
+        },
+        {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        },
+        {
+          "en": "Complex",
+          "hi": "मिश्र"
+        },
+        {
+          "en": "Simple",
+          "hi": "सरल"
+        }
+      ],
+      "q": {
+        "en": "Classify the sentence “Reema read a story.” by structure.",
+        "hi": "रचना के आधार पर ‘रीमा ने कहानी पढ़ी।’ का वाक्य-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Reema read a story.” is Simple.",
+        "hi": "‘रीमा ने कहानी पढ़ी।’ का सही उत्तर सरल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.sentence",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Simple",
+          "hi": "सरल"
+        },
+        {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        },
+        {
+          "en": "Complex",
+          "hi": "मिश्र"
+        },
+        {
+          "en": "Compound",
+          "hi": "संयुक्त"
+        }
+      ],
+      "q": {
+        "en": "Classify the sentence “I read and he writes.” by structure.",
+        "hi": "रचना के आधार पर ‘मैं पढ़ता हूँ और वह लिखता है।’ का वाक्य-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “I read and he writes.” is Compound.",
+        "hi": "‘मैं पढ़ता हूँ और वह लिखता है।’ का सही उत्तर संयुक्त है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.sentence",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Complex",
+          "hi": "मिश्र"
+        },
+        {
+          "en": "Simple",
+          "hi": "सरल"
+        },
+        {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        },
+        {
+          "en": "Compound",
+          "hi": "संयुक्त"
+        }
+      ],
+      "q": {
+        "en": "Classify the sentence “It rained but we went.” by structure.",
+        "hi": "रचना के आधार पर ‘बारिश हुई लेकिन हम गए।’ का वाक्य-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “It rained but we went.” is Compound.",
+        "hi": "‘बारिश हुई लेकिन हम गए।’ का सही उत्तर संयुक्त है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.sentence",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Simple",
+          "hi": "सरल"
+        },
+        {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        },
+        {
+          "en": "Complex",
+          "hi": "मिश्र"
+        },
+        {
+          "en": "Compound",
+          "hi": "संयुक्त"
+        }
+      ],
+      "q": {
+        "en": "Classify the sentence “You sit or you go outside.” by structure.",
+        "hi": "रचना के आधार पर ‘तुम बैठो या तुम बाहर जाओ।’ का वाक्य-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “You sit or you go outside.” is Compound.",
+        "hi": "‘तुम बैठो या तुम बाहर जाओ।’ का सही उत्तर संयुक्त है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.sentence",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Compound",
+          "hi": "संयुक्त"
+        },
+        {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        },
+        {
+          "en": "Complex",
+          "hi": "मिश्र"
+        },
+        {
+          "en": "Simple",
+          "hi": "सरल"
+        }
+      ],
+      "q": {
+        "en": "Classify the sentence “He was tired yet he ran.” by structure.",
+        "hi": "रचना के आधार पर ‘वह थका था फिर भी वह दौड़ा।’ का वाक्य-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “He was tired yet he ran.” is Compound.",
+        "hi": "‘वह थका था फिर भी वह दौड़ा।’ का सही उत्तर संयुक्त है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.sentence",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        },
+        {
+          "en": "Simple",
+          "hi": "सरल"
+        },
+        {
+          "en": "Complex",
+          "hi": "मिश्र"
+        },
+        {
+          "en": "Compound",
+          "hi": "संयुक्त"
+        }
+      ],
+      "q": {
+        "en": "Classify the sentence “If you come, we shall study.” by structure.",
+        "hi": "रचना के आधार पर ‘यदि तुम आओगे, तो हम पढ़ेंगे।’ का वाक्य-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “If you come, we shall study.” is Complex.",
+        "hi": "‘यदि तुम आओगे, तो हम पढ़ेंगे।’ का सही उत्तर मिश्र है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.sentence",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Simple",
+          "hi": "सरल"
+        },
+        {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        },
+        {
+          "en": "Complex",
+          "hi": "मिश्र"
+        },
+        {
+          "en": "Compound",
+          "hi": "संयुक्त"
+        }
+      ],
+      "q": {
+        "en": "Classify the sentence “I know that he will come.” by structure.",
+        "hi": "रचना के आधार पर ‘मुझे पता है कि वह आएगा।’ का वाक्य-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “I know that he will come.” is Complex.",
+        "hi": "‘मुझे पता है कि वह आएगा।’ का सही उत्तर मिश्र है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.sentence",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Complex",
+          "hi": "मिश्र"
+        },
+        {
+          "en": "Compound",
+          "hi": "संयुक्त"
+        },
+        {
+          "en": "Simple",
+          "hi": "सरल"
+        },
+        {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      ],
+      "q": {
+        "en": "Classify the sentence “Whoever works hard learns.” by structure.",
+        "hi": "रचना के आधार पर ‘जो मेहनत करता है, वह सीखता है।’ का वाक्य-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Whoever works hard learns.” is Complex.",
+        "hi": "‘जो मेहनत करता है, वह सीखता है।’ का सही उत्तर मिश्र है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.sentence",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Simple",
+          "hi": "सरल"
+        },
+        {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        },
+        {
+          "en": "Compound",
+          "hi": "संयुक्त"
+        },
+        {
+          "en": "Complex",
+          "hi": "मिश्र"
+        }
+      ],
+      "q": {
+        "en": "Classify the sentence “When the sun rose, we left.” by structure.",
+        "hi": "रचना के आधार पर ‘जब सूरज निकला, तब हम चले।’ का वाक्य-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “When the sun rose, we left.” is Complex.",
+        "hi": "‘जब सूरज निकला, तब हम चले।’ का सही उत्तर मिश्र है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.sentence",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "आवशयक",
+          "hi": "आवशयक"
+        },
+        {
+          "en": "अवश्यक",
+          "hi": "अवश्यक"
+        },
+        {
+          "en": "आवश्यक",
+          "hi": "आवश्यक"
+        },
+        {
+          "en": "आवष्यक",
+          "hi": "आवष्यक"
+        }
+      ],
+      "q": {
+        "en": "Select the correct standard Hindi spelling of “aavashyak”.",
+        "hi": "‘aavashyak’ के लिए सही मानक हिंदी वर्तनी चुनिए।"
+      },
+      "solution": {
+        "en": "The standard spelling is आवश्यक.",
+        "hi": "मानक वर्तनी ‘आवश्यक’ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.spelling",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "कृपया",
+          "hi": "कृपया"
+        },
+        {
+          "en": "कृप्या",
+          "hi": "कृप्या"
+        },
+        {
+          "en": "क्रिपया",
+          "hi": "क्रिपया"
+        },
+        {
+          "en": "कृपिया",
+          "hi": "कृपिया"
+        }
+      ],
+      "q": {
+        "en": "Select the correct standard Hindi spelling of “kripaya”.",
+        "hi": "‘kripaya’ के लिए सही मानक हिंदी वर्तनी चुनिए।"
+      },
+      "solution": {
+        "en": "The standard spelling is कृपया.",
+        "hi": "मानक वर्तनी ‘कृपया’ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.spelling",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "उजज्वल",
+          "hi": "उजज्वल"
+        },
+        {
+          "en": "उज्ज्वल",
+          "hi": "उज्ज्वल"
+        },
+        {
+          "en": "उज्वल",
+          "hi": "उज्वल"
+        },
+        {
+          "en": "उज्जवल",
+          "hi": "उज्जवल"
+        }
+      ],
+      "q": {
+        "en": "Select the correct standard Hindi spelling of “ujjwal”.",
+        "hi": "‘ujjwal’ के लिए सही मानक हिंदी वर्तनी चुनिए।"
+      },
+      "solution": {
+        "en": "The standard spelling is उज्ज्वल.",
+        "hi": "मानक वर्तनी ‘उज्ज्वल’ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.spelling",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "स्वास्थिय",
+          "hi": "स्वास्थिय"
+        },
+        {
+          "en": "स्वास्थ",
+          "hi": "स्वास्थ"
+        },
+        {
+          "en": "स्वास्थय",
+          "hi": "स्वास्थय"
+        },
+        {
+          "en": "स्वास्थ्य",
+          "hi": "स्वास्थ्य"
+        }
+      ],
+      "q": {
+        "en": "Select the correct standard Hindi spelling of “swasthya”.",
+        "hi": "‘swasthya’ के लिए सही मानक हिंदी वर्तनी चुनिए।"
+      },
+      "solution": {
+        "en": "The standard spelling is स्वास्थ्य.",
+        "hi": "मानक वर्तनी ‘स्वास्थ्य’ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.spelling",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "उद्देशय",
+          "hi": "उद्देशय"
+        },
+        {
+          "en": "उद्देश्य",
+          "hi": "उद्देश्य"
+        },
+        {
+          "en": "उदेष्य",
+          "hi": "उदेष्य"
+        },
+        {
+          "en": "उदेश्य",
+          "hi": "उदेश्य"
+        }
+      ],
+      "q": {
+        "en": "Select the correct standard Hindi spelling of “uddeshya”.",
+        "hi": "‘uddeshya’ के लिए सही मानक हिंदी वर्तनी चुनिए।"
+      },
+      "solution": {
+        "en": "The standard spelling is उद्देश्य.",
+        "hi": "मानक वर्तनी ‘उद्देश्य’ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.spelling",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "परीक्षा",
+          "hi": "परीक्षा"
+        },
+        {
+          "en": "परीछा",
+          "hi": "परीछा"
+        },
+        {
+          "en": "परीक्शा",
+          "hi": "परीक्शा"
+        },
+        {
+          "en": "परिक्षा",
+          "hi": "परिक्षा"
+        }
+      ],
+      "q": {
+        "en": "Select the correct standard Hindi spelling of “pariksha”.",
+        "hi": "‘pariksha’ के लिए सही मानक हिंदी वर्तनी चुनिए।"
+      },
+      "solution": {
+        "en": "The standard spelling is परीक्षा.",
+        "hi": "मानक वर्तनी ‘परीक्षा’ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.spelling",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "अतियधिक",
+          "hi": "अतियधिक"
+        },
+        {
+          "en": "अत्याधिक",
+          "hi": "अत्याधिक"
+        },
+        {
+          "en": "अत्यधीक",
+          "hi": "अत्यधीक"
+        },
+        {
+          "en": "अत्यधिक",
+          "hi": "अत्यधिक"
+        }
+      ],
+      "q": {
+        "en": "Select the correct standard Hindi spelling of “atyadhik”.",
+        "hi": "‘atyadhik’ के लिए सही मानक हिंदी वर्तनी चुनिए।"
+      },
+      "solution": {
+        "en": "The standard spelling is अत्यधिक.",
+        "hi": "मानक वर्तनी ‘अत्यधिक’ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.spelling",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "स्वतन्त्रर",
+          "hi": "स्वतन्त्रर"
+        },
+        {
+          "en": "स्वतंत्र",
+          "hi": "स्वतंत्र"
+        },
+        {
+          "en": "स्वतंतर",
+          "hi": "स्वतंतर"
+        },
+        {
+          "en": "स्वातंत्र",
+          "hi": "स्वातंत्र"
+        }
+      ],
+      "q": {
+        "en": "Select the correct standard Hindi spelling of “swatantra”.",
+        "hi": "‘swatantra’ के लिए सही मानक हिंदी वर्तनी चुनिए।"
+      },
+      "solution": {
+        "en": "The standard spelling is स्वतंत्र.",
+        "hi": "मानक वर्तनी ‘स्वतंत्र’ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.spelling",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bacche khelte hain.",
+          "hi": "बच्चे खेलते हैं।"
+        },
+        {
+          "en": "Bacche khelta hain.",
+          "hi": "बच्चे खेलता हैं।"
+        },
+        {
+          "en": "Bacche khelti hai.",
+          "hi": "बच्चे खेलती है।"
+        },
+        {
+          "en": "Bacche khelte hai.",
+          "hi": "बच्चे खेलते है।"
+        }
+      ],
+      "q": {
+        "en": "Choose the corrected Hindi sentence for “The children play.”",
+        "hi": "‘बच्चे खेलता है।’ का शुद्ध रूप चुनिए।"
+      },
+      "solution": {
+        "en": "The plural subject takes khelte hain.",
+        "hi": "बहुवचन कर्ता के साथ ‘खेलते हैं’ आता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.agreement",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ladki aayegi.",
+          "hi": "लड़की आएगी।"
+        },
+        {
+          "en": "Ladki aayenge.",
+          "hi": "लड़की आएँगे।"
+        },
+        {
+          "en": "Ladki aayega.",
+          "hi": "लड़की आएगा।"
+        },
+        {
+          "en": "Ladki aayenga.",
+          "hi": "लड़की आएँगा।"
+        }
+      ],
+      "q": {
+        "en": "Correct the gender agreement in “The girl will come.”",
+        "hi": "‘लड़की आएगा।’ में कौन-सा सुधार उचित है?"
+      },
+      "solution": {
+        "en": "Aayegi agrees with the feminine singular subject.",
+        "hi": "स्त्रीलिंग एकवचन के लिए आएगी सही है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.agreement",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Seema ne chitthi likhe.",
+          "hi": "सीमा ने चिट्ठी लिखे।"
+        },
+        {
+          "en": "Seema ne chitthi likha.",
+          "hi": "सीमा ने चिट्ठी लिखा।"
+        },
+        {
+          "en": "Seema ne chitthi likhin.",
+          "hi": "सीमा ने चिट्ठी लिखीं।"
+        },
+        {
+          "en": "Seema ne chitthi likhi.",
+          "hi": "सीमा ने चिट्ठी लिखी।"
+        }
+      ],
+      "q": {
+        "en": "Correct “Seema ne chitthi likha.”",
+        "hi": "‘सीमा ने चिट्ठी लिखा।’ का शुद्ध रूप क्या है?"
+      },
+      "solution": {
+        "en": "The verb agrees with the feminine singular object chitthi.",
+        "hi": "क्रिया स्त्रीलिंग एकवचन कर्म चिट्ठी से मिलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.agreement",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mera ko pustak chahiye.",
+          "hi": "मेरा को पुस्तक चाहिए।"
+        },
+        {
+          "en": "Main pustak chahiye.",
+          "hi": "मैं पुस्तक चाहिए।"
+        },
+        {
+          "en": "Mujhe pustak chahiye.",
+          "hi": "मुझे पुस्तक चाहिए।"
+        },
+        {
+          "en": "Mere ko pustak chahiye hain.",
+          "hi": "मेरे को पुस्तक चाहिए हैं।"
+        }
+      ],
+      "q": {
+        "en": "Which is standard in formal Hindi?",
+        "hi": "औपचारिक भाषा में कौन-सा रूप उचित है?"
+      },
+      "solution": {
+        "en": "Mujhe is standard for expressing need.",
+        "hi": "इच्छा या आवश्यकता में ‘मुझे’ मानक रूप है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.usage",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vah tum mein lamba hai.",
+          "hi": "वह तुम में लंबा है।"
+        },
+        {
+          "en": "Vah tumse lamba hai.",
+          "hi": "वह तुमसे लंबा है।"
+        },
+        {
+          "en": "Vah tum ka lamba hai.",
+          "hi": "वह तुम का लंबा है।"
+        },
+        {
+          "en": "Vah tum ko lamba hai.",
+          "hi": "वह तुम को लंबा है।"
+        }
+      ],
+      "q": {
+        "en": "Choose the standard comparative sentence.",
+        "hi": "तुलना का शुद्ध वाक्य चुनिए।"
+      },
+      "solution": {
+        "en": "Se marks comparison.",
+        "hi": "तुलना के लिए ‘से’ उचित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.usage",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "aayega",
+          "hi": "आएगा"
+        },
+        {
+          "en": "aayegi",
+          "hi": "आएगी"
+        },
+        {
+          "en": "aayenge",
+          "hi": "आएँगे"
+        },
+        {
+          "en": "aayega hai",
+          "hi": "आएगा है"
+        }
+      ],
+      "q": {
+        "en": "Select the respectful verb: “Aap kab ___?”",
+        "hi": "आदरसूचक संबोधन के साथ सही क्रिया चुनिए: ‘आप कब ___?’"
+      },
+      "solution": {
+        "en": "Respectful aap takes a plural-agreeing verb.",
+        "hi": "आदरसूचक आप के साथ बहुवचन-सम्मत क्रिया आती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.agreement",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vowel sign",
+          "hi": "मात्रा"
+        },
+        {
+          "en": "Pad",
+          "hi": "पद"
+        },
+        {
+          "en": "Pause",
+          "hi": "विराम"
+        },
+        {
+          "en": "Sound unit",
+          "hi": "वर्ण"
+        }
+      ],
+      "q": {
+        "en": "What is a word functioning within a sentence called?",
+        "hi": "वाक्य में अर्थपूर्ण भूमिका निभाने वाले शब्द को क्या कहते हैं?"
+      },
+      "solution": {
+        "en": "A word used in a sentence is a pad.",
+        "hi": "वाक्य में प्रयुक्त शब्द पद कहलाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.word",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Independent clause",
+          "hi": "स्वतंत्र उपवाक्य"
+        },
+        {
+          "en": "Dependent clause",
+          "hi": "आश्रित उपवाक्य"
+        },
+        {
+          "en": "Vowel sign",
+          "hi": "मात्रा"
+        },
+        {
+          "en": "Suffix",
+          "hi": "प्रत्यय"
+        }
+      ],
+      "q": {
+        "en": "Which clause can stand alone as a complete statement?",
+        "hi": "कौन-सा अंश अकेले संपूर्ण कथन बनता है?"
+      },
+      "solution": {
+        "en": "An independent clause does not require another clause.",
+        "hi": "स्वतंत्र उपवाक्य को दूसरे उपवाक्य की आवश्यकता नहीं होती।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.clause",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Needless repetition",
+          "hi": "अनावश्यक दोहराव"
+        },
+        {
+          "en": "Original meaning",
+          "hi": "मूल आशय"
+        },
+        {
+          "en": "Incorrect spelling",
+          "hi": "अशुद्ध वर्तनी"
+        },
+        {
+          "en": "Every error",
+          "hi": "हर त्रुटि"
+        }
+      ],
+      "q": {
+        "en": "What should be preserved when correcting a sentence?",
+        "hi": "वाक्य सुधारते समय किसे सुरक्षित रखना चाहिए?"
+      },
+      "solution": {
+        "en": "Correction fixes form without altering intended meaning.",
+        "hi": "सुधार रूप को ठीक करता है, आशय को नहीं बदलता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.editing",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH36-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Prefix alone",
+          "hi": "केवल उपसर्ग"
+        },
+        {
+          "en": "Punctuation mark",
+          "hi": "विराम-चिह्न"
+        },
+        {
+          "en": "Dependent clause",
+          "hi": "आश्रित उपवाक्य"
+        },
+        {
+          "en": "Independent main clause",
+          "hi": "स्वतंत्र मुख्य उपवाक्य"
+        }
+      ],
+      "q": {
+        "en": "What type of clause is “ki vah lautega” in the sentence?",
+        "hi": "‘मुझे विश्वास है कि वह लौटेगा’ में ‘कि वह लौटेगा’ किस प्रकार का अंश है?"
+      },
+      "solution": {
+        "en": "The ki-clause depends on the main statement.",
+        "hi": "‘कि’ से शुरू अंश मुख्य कथन पर आश्रित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH36.clause",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Sentence Types, Padas and Word-Sentence Correction",
+    "hi": "वाक्य के भेद, पद और शब्द-वाक्य शुद्धि"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH10",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "53°",
+          "hi": "53°"
+        },
+        {
+          "en": "74°",
+          "hi": "74°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "37°",
+          "hi": "37°"
+        }
+      ],
+      "q": {
+        "en": "A ray strikes at 37° to the normal. At what angle is it reflected?",
+        "hi": "अभिलंब से 37° पर गिरने वाली किरण किस कोण पर लौटेगी?"
+      },
+      "solution": {
+        "en": "Reflection angle equals incidence angle.",
+        "hi": "परावर्तन कोण आपतन कोण के बराबर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.reflection",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "65°",
+          "hi": "65°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "25°",
+          "hi": "25°"
+        },
+        {
+          "en": "50°",
+          "hi": "50°"
+        }
+      ],
+      "q": {
+        "en": "A ray makes 25° with a plane mirror surface. What is its incidence angle?",
+        "hi": "समतल दर्पण की सतह से किरण 25° बनाती है। आपतन कोण कितना है?"
+      },
+      "solution": {
+        "en": "The normal is perpendicular to the surface; 90−25=65°.",
+        "hi": "अभिलंब सतह से 90° पर है; 90−25=65°।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.reflection",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "56°",
+          "hi": "56°"
+        },
+        {
+          "en": "28°",
+          "hi": "28°"
+        },
+        {
+          "en": "62°",
+          "hi": "62°"
+        }
+      ],
+      "q": {
+        "en": "For incidence at 28°, what is the angle between incident and reflected rays?",
+        "hi": "आपतन कोण 28° हो तो आपतित और परावर्तित किरण के बीच कोण कितना है?"
+      },
+      "solution": {
+        "en": "Both rays make 28° with the normal.",
+        "hi": "दोनों किरणें अभिलंब से 28° बनाती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.reflection",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "34 cm",
+          "hi": "34 cm"
+        },
+        {
+          "en": "17 cm",
+          "hi": "17 cm"
+        },
+        {
+          "en": "8.5 cm",
+          "hi": "8.5 cm"
+        },
+        {
+          "en": "68 cm",
+          "hi": "68 cm"
+        }
+      ],
+      "q": {
+        "en": "A mirror has radius of curvature of magnitude 34 cm. What is its focal length magnitude?",
+        "hi": "दर्पण की वक्रता त्रिज्या का परिमाण 34 cm है। फोकस दूरी का परिमाण क्या है?"
+      },
+      "solution": {
+        "en": "For a small aperture, f=R/2.",
+        "hi": "छोटे द्वारक के लिए f=R/2।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.mirror",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Always the centre of curvature",
+          "hi": "वक्रता केंद्र अनिवार्यतः"
+        },
+        {
+          "en": "Always the pole",
+          "hi": "ध्रुव अनिवार्यतः"
+        },
+        {
+          "en": "Centre behind the mirror",
+          "hi": "दर्पण के पीछे का केंद्र"
+        },
+        {
+          "en": "Principal focus",
+          "hi": "मुख्य फोकस"
+        }
+      ],
+      "q": {
+        "en": "Where does a ray parallel to the principal axis pass after reflecting from a concave mirror?",
+        "hi": "अवतल दर्पण पर मुख्य अक्ष के समानांतर किरण कहाँ से गुजरती है?"
+      },
+      "solution": {
+        "en": "Paraxial parallel rays converge at the focus.",
+        "hi": "अक्षीय समानांतर किरणें फोकस पर मिलती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.mirror",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "All equally",
+          "hi": "सभी समान"
+        },
+        {
+          "en": "Convex",
+          "hi": "उत्तल"
+        },
+        {
+          "en": "Plane",
+          "hi": "समतल"
+        },
+        {
+          "en": "Concave",
+          "hi": "अवतल"
+        }
+      ],
+      "q": {
+        "en": "Which mirror can form a diminished real image of a distant object?",
+        "hi": "दूर की वस्तु का छोटा वास्तविक प्रतिबिंब पाने के लिए कौन-सा दर्पण उपयुक्त है?"
+      },
+      "solution": {
+        "en": "A concave mirror forms a diminished real image of a distant object.",
+        "hi": "अवतल दर्पण दूर की वस्तु का वास्तविक छोटा प्रतिबिंब बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.mirror",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Diminished and upright",
+          "hi": "छोटा और सीधा"
+        },
+        {
+          "en": "Same size and upright",
+          "hi": "समान आकार और सीधा"
+        },
+        {
+          "en": "Upright and virtual",
+          "hi": "सीधा और आभासी"
+        },
+        {
+          "en": "Magnified and inverted",
+          "hi": "बड़ा और उलटा"
+        }
+      ],
+      "q": {
+        "en": "An object lies between C and F of a concave mirror. What image is obtained on a screen?",
+        "hi": "अवतल दर्पण में वस्तु C और F के बीच है। पर्दे पर प्रतिबिंब कैसा मिलेगा?"
+      },
+      "solution": {
+        "en": "The real enlarged image forms beyond C.",
+        "hi": "इस स्थिति में प्रतिबिंब C से बाहर वास्तविक और बड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.mirror",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Upright and twice as large",
+          "hi": "सीधा और दोगुना"
+        },
+        {
+          "en": "Inverted and half size",
+          "hi": "उलटा और आधा"
+        },
+        {
+          "en": "Inverted and twice as large",
+          "hi": "उलटा और दोगुना"
+        },
+        {
+          "en": "Upright and half size",
+          "hi": "सीधा और आधा"
+        }
+      ],
+      "q": {
+        "en": "If a concave mirror has magnification +2, what is its image like?",
+        "hi": "यदि अवतल दर्पण का आवर्धन +2 है, तो प्रतिबिंब कैसा है?"
+      },
+      "solution": {
+        "en": "Positive m indicates upright; magnitude 2 means twice the size.",
+        "hi": "धनात्मक m सीधा प्रतिबिंब और परिमाण 2 दोगुना आकार बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.mirror",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Object position",
+          "hi": "वस्तु का स्थान"
+        },
+        {
+          "en": "Principal focus",
+          "hi": "मुख्य फोकस"
+        },
+        {
+          "en": "Infinity",
+          "hi": "अनंत दूरी"
+        },
+        {
+          "en": "Centre of curvature",
+          "hi": "वक्रता केंद्र"
+        }
+      ],
+      "q": {
+        "en": "As a real object moves very far from a convex mirror, its image approaches which point?",
+        "hi": "उत्तल दर्पण में वास्तविक वस्तु को बहुत दूर ले जाने पर प्रतिबिंब किस बिंदु के निकट जाता है?"
+      },
+      "solution": {
+        "en": "Nearly parallel rays appear to originate at the virtual focus.",
+        "hi": "दूरस्थ वस्तु की लगभग समानांतर किरणें आभासी फोकस से आती प्रतीत होती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.mirror",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "−22.5 cm",
+          "hi": "−22.5 cm"
+        },
+        {
+          "en": "+45 cm",
+          "hi": "+45 cm"
+        },
+        {
+          "en": "+22.5 cm",
+          "hi": "+22.5 cm"
+        },
+        {
+          "en": "−30 cm",
+          "hi": "−30 cm"
+        }
+      ],
+      "q": {
+        "en": "For a concave mirror with f=−15 cm and u=−45 cm, find v.",
+        "hi": "अवतल दर्पण में f=−15 cm और u=−45 cm है। v क्या होगा?"
+      },
+      "solution": {
+        "en": "1/v=−1/15+1/45=−2/45.",
+        "hi": "1/v=−1/15+1/45=−2/45।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.mirror_formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "−0.5",
+          "hi": "−0.5"
+        },
+        {
+          "en": "+2",
+          "hi": "+2"
+        },
+        {
+          "en": "+0.5",
+          "hi": "+0.5"
+        },
+        {
+          "en": "−2",
+          "hi": "−2"
+        }
+      ],
+      "q": {
+        "en": "For a mirror with u=−24 cm and v=−12 cm, find m.",
+        "hi": "दर्पण में u=−24 cm और v=−12 cm है। m कितना है?"
+      },
+      "solution": {
+        "en": "m=−v/u=−0.5.",
+        "hi": "m=−v/u=−0.5।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.mirror_formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "+24 cm",
+          "hi": "+24 cm"
+        },
+        {
+          "en": "−8 cm",
+          "hi": "−8 cm"
+        },
+        {
+          "en": "+8 cm",
+          "hi": "+8 cm"
+        },
+        {
+          "en": "−24 cm",
+          "hi": "−24 cm"
+        }
+      ],
+      "q": {
+        "en": "A convex mirror has f=+12 cm and u=−24 cm. Find image distance.",
+        "hi": "उत्तल दर्पण का f=+12 cm और u=−24 cm है। प्रतिबिंब दूरी क्या है?"
+      },
+      "solution": {
+        "en": "1/v=1/12+1/24=1/8.",
+        "hi": "1/v=1/12+1/24=1/8।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.mirror_formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Never bends",
+          "hi": "कभी नहीं मुड़ती"
+        },
+        {
+          "en": "Away from the normal",
+          "hi": "अभिलंब से दूर"
+        },
+        {
+          "en": "Towards the normal",
+          "hi": "अभिलंब की ओर"
+        },
+        {
+          "en": "Always backwards",
+          "hi": "हमेशा पीछे"
+        }
+      ],
+      "q": {
+        "en": "An oblique ray enters an optically denser medium. Which way does it bend?",
+        "hi": "प्रकाशिक विरल से सघन माध्यम में तिरछी किरण किस ओर मुड़ती है?"
+      },
+      "solution": {
+        "en": "Speed decreases and the ray bends towards the normal.",
+        "hi": "सघन माध्यम में चाल घटती है और किरण अभिलंब की ओर मुड़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.refraction",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4.5",
+          "hi": "4.5"
+        },
+        {
+          "en": "0.5",
+          "hi": "0.5"
+        },
+        {
+          "en": "1.5",
+          "hi": "1.5"
+        }
+      ],
+      "q": {
+        "en": "Light speeds in vacuum and a medium are 3×10⁸ and 1.5×10⁸ m/s. Find refractive index.",
+        "hi": "निर्वात में प्रकाश की चाल 3×10⁸ m/s और माध्यम में 1.5×10⁸ m/s है। अपवर्तनांक क्या है?"
+      },
+      "solution": {
+        "en": "n=c/v=2.",
+        "hi": "n=c/v=2।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.refraction",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "3.75×10⁸ m/s",
+          "hi": "3.75×10⁸ m/s"
+        },
+        {
+          "en": "3×10⁸ m/s",
+          "hi": "3×10⁸ m/s"
+        },
+        {
+          "en": "2.4×10⁸ m/s",
+          "hi": "2.4×10⁸ m/s"
+        },
+        {
+          "en": "1.25×10⁸ m/s",
+          "hi": "1.25×10⁸ m/s"
+        }
+      ],
+      "q": {
+        "en": "A medium has refractive index 1.25. Find light speed (c=3×10⁸ m/s).",
+        "hi": "किसी माध्यम का अपवर्तनांक 1.25 है। प्रकाश की चाल क्या होगी (c=3×10⁸ m/s)?"
+      },
+      "solution": {
+        "en": "v=c/n=2.4×10⁸ m/s.",
+        "hi": "v=c/n=2.4×10⁸ m/s।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.refraction",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Always at 45°",
+          "hi": "अनिवार्यतः 45° पर"
+        },
+        {
+          "en": "Perpendicular",
+          "hi": "लंबवत"
+        },
+        {
+          "en": "Parallel",
+          "hi": "समानांतर"
+        },
+        {
+          "en": "Opposite direction",
+          "hi": "विपरीत दिशा में"
+        }
+      ],
+      "q": {
+        "en": "A ray emerges into air from a parallel-sided glass slab. How is it oriented relative to the incident ray?",
+        "hi": "काँच की समांतर फलकों वाली पट्टी से वायु में निकली किरण आपतित किरण के सापेक्ष कैसी है?"
+      },
+      "solution": {
+        "en": "Angular deviations at parallel faces cancel.",
+        "hi": "दो समानांतर सतहों का कोणीय विचलन निरस्त होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.refraction",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Entry direction",
+          "hi": "प्रवेश दिशा"
+        },
+        {
+          "en": "Incidence angle",
+          "hi": "प्रवेश कोण"
+        },
+        {
+          "en": "Plane of the ray",
+          "hi": "किरण का तल"
+        },
+        {
+          "en": "Speed",
+          "hi": "चाल"
+        }
+      ],
+      "q": {
+        "en": "At normal incidence, which quantity can change while direction does not?",
+        "hi": "अभिलंब के साथ प्रवेश करने पर प्रकाश की कौन-सी राशि बदल सकती है, दिशा नहीं?"
+      },
+      "solution": {
+        "en": "Speed may change across media, but a normally incident ray does not bend.",
+        "hi": "माध्यम बदलने से चाल बदल सकती है, पर अभिलंबीय किरण नहीं मुड़ती।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.refraction",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Diverges rays",
+          "hi": "किरणों का अपसरण"
+        },
+        {
+          "en": "Transmits no light",
+          "hi": "कोई प्रकाश नहीं गुजरता"
+        },
+        {
+          "en": "Absorbs all rays",
+          "hi": "सभी किरणें अवशोषित"
+        },
+        {
+          "en": "Converges rays",
+          "hi": "किरणों का अभिसरण"
+        }
+      ],
+      "q": {
+        "en": "What does a glass lens thicker at its centre generally do in air?",
+        "hi": "वायु में काँच का ऐसा लेंस जिसका मध्य भाग मोटा है, सामान्यतः क्या करता है?"
+      },
+      "solution": {
+        "en": "A convex lens is generally converging.",
+        "hi": "उत्तल लेंस सामान्यतः अभिसारी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.lens",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "At the optical centre",
+          "hi": "प्रकाशिक केंद्र पर"
+        },
+        {
+          "en": "Between F and 2F on the opposite side",
+          "hi": "दूसरी ओर F और 2F के बीच"
+        },
+        {
+          "en": "Beyond 2F on the opposite side",
+          "hi": "दूसरी ओर 2F से बाहर"
+        },
+        {
+          "en": "Inside F on the same side",
+          "hi": "उसी ओर F के भीतर"
+        }
+      ],
+      "q": {
+        "en": "Where is the real image of an object beyond 2F of a convex lens formed?",
+        "hi": "उत्तल लेंस के 2F से आगे रखी वस्तु का वास्तविक प्रतिबिंब कहाँ बनता है?"
+      },
+      "solution": {
+        "en": "A distant object's diminished real image forms between F and 2F.",
+        "hi": "दूरस्थ वस्तु का वास्तविक छोटा प्रतिबिंब F और 2F के बीच होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.lens",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Within the focal length",
+          "hi": "फोकस के भीतर"
+        },
+        {
+          "en": "Beyond 2F",
+          "hi": "2F से बाहर"
+        },
+        {
+          "en": "Exactly at 2F",
+          "hi": "ठीक 2F पर"
+        },
+        {
+          "en": "At infinity",
+          "hi": "अनंत पर"
+        }
+      ],
+      "q": {
+        "en": "Where should letters be placed to appear enlarged and upright through a magnifying glass?",
+        "hi": "आवर्धक काँच से अक्षर बड़ा और सीधा दिखाने के लिए अक्षर कहाँ रखें?"
+      },
+      "solution": {
+        "en": "A convex lens gives a virtual upright enlarged image within its focal length.",
+        "hi": "उत्तल लेंस फोकस के भीतर आभासी बड़ा सीधा प्रतिबिंब देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.lens",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "The lens becomes a mirror",
+          "hi": "लेंस दर्पण बन जाता है"
+        },
+        {
+          "en": "All rays stop",
+          "hi": "किरणें सभी रुक जाती हैं"
+        },
+        {
+          "en": "Rays do not actually meet",
+          "hi": "किरणें वास्तव में नहीं मिलतीं"
+        },
+        {
+          "en": "The lens has no focus",
+          "hi": "लेंस का फोकस नहीं होता"
+        }
+      ],
+      "q": {
+        "en": "Why cannot a concave lens image of a real object be caught on a screen?",
+        "hi": "अवतल लेंस के सामने वास्तविक वस्तु का प्रतिबिंब पर्दे पर क्यों नहीं मिलता?"
+      },
+      "solution": {
+        "en": "Divergent rays only appear to originate behind them, giving a virtual image.",
+        "hi": "अपसरित किरणें पीछे से आती प्रतीत होती हैं, इसलिए प्रतिबिंब आभासी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.lens",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Returns by 180°",
+          "hi": "180° लौटती है"
+        },
+        {
+          "en": "Splits into two",
+          "hi": "दो भागों में टूटती है"
+        },
+        {
+          "en": "Is always absorbed",
+          "hi": "हमेशा अवशोषित होती है"
+        },
+        {
+          "en": "Passes undeviated",
+          "hi": "बिना विचलन गुजरती है"
+        }
+      ],
+      "q": {
+        "en": "What does a ray through the optical centre of a thin lens approximately do?",
+        "hi": "पतले लेंस के प्रकाशिक केंद्र से गुजरने वाली किरण लगभग क्या करती है?"
+      },
+      "solution": {
+        "en": "A ray through the optical centre travels approximately straight.",
+        "hi": "प्रकाशिक केंद्र से गुजरने वाली किरण लगभग सीधी जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.lens",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "−18 cm",
+          "hi": "−18 cm"
+        },
+        {
+          "en": "+24 cm",
+          "hi": "+24 cm"
+        },
+        {
+          "en": "+18 cm",
+          "hi": "+18 cm"
+        },
+        {
+          "en": "−36 cm",
+          "hi": "−36 cm"
+        }
+      ],
+      "q": {
+        "en": "For convex lens f=+12 cm, u=−36 cm, find v.",
+        "hi": "उत्तल लेंस f=+12 cm, u=−36 cm के लिए v क्या है?"
+      },
+      "solution": {
+        "en": "1/v=1/12−1/36=1/18.",
+        "hi": "1/v=1/12−1/36=1/18।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.lens_formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "−1/3",
+          "hi": "−1/3"
+        },
+        {
+          "en": "−3",
+          "hi": "−3"
+        },
+        {
+          "en": "+1/3",
+          "hi": "+1/3"
+        },
+        {
+          "en": "+3",
+          "hi": "+3"
+        }
+      ],
+      "q": {
+        "en": "For a lens, u=−15 cm and v=+45 cm. Find magnification.",
+        "hi": "लेंस के लिए u=−15 cm और v=+45 cm है। आवर्धन क्या है?"
+      },
+      "solution": {
+        "en": "m=v/u=45/(−15)=−3.",
+        "hi": "m=v/u=45/(−15)=−3।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.lens_formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "+60 cm",
+          "hi": "+60 cm"
+        },
+        {
+          "en": "+20 cm",
+          "hi": "+20 cm"
+        },
+        {
+          "en": "−90 cm",
+          "hi": "−90 cm"
+        },
+        {
+          "en": "−20 cm",
+          "hi": "−20 cm"
+        }
+      ],
+      "q": {
+        "en": "For a concave lens with f=−30 cm and u=−60 cm, find v.",
+        "hi": "अवतल लेंस का f=−30 cm और u=−60 cm है। v क्या है?"
+      },
+      "solution": {
+        "en": "1/v=−1/30−1/60=−1/20.",
+        "hi": "1/v=−1/30−1/60=−1/20।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.lens_formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "−2.5 D",
+          "hi": "−2.5 D"
+        },
+        {
+          "en": "+2.5 D",
+          "hi": "+2.5 D"
+        },
+        {
+          "en": "+40 D",
+          "hi": "+40 D"
+        },
+        {
+          "en": "+0.4 D",
+          "hi": "+0.4 D"
+        }
+      ],
+      "q": {
+        "en": "Find power of a lens of focal length +40 cm.",
+        "hi": "+40 cm फोकस दूरी वाले लेंस की क्षमता कितनी है?"
+      },
+      "solution": {
+        "en": "f=0.4 m; P=1/f=+2.5 D.",
+        "hi": "f=0.4 m; P=1/f=+2.5 D।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.power",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "+50 cm",
+          "hi": "+50 cm"
+        },
+        {
+          "en": "+20 cm",
+          "hi": "+20 cm"
+        },
+        {
+          "en": "−20 cm",
+          "hi": "−20 cm"
+        },
+        {
+          "en": "−5 cm",
+          "hi": "−5 cm"
+        }
+      ],
+      "q": {
+        "en": "What is the focal length of a lens of power −5 D?",
+        "hi": "−5 D क्षमता वाले लेंस की फोकस दूरी क्या है?"
+      },
+      "solution": {
+        "en": "f=1/P=−0.2 m.",
+        "hi": "f=1/P=−0.2 m।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.power",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "f=+20 cm",
+          "hi": "f=+20 cm"
+        },
+        {
+          "en": "f=+10 cm",
+          "hi": "f=+10 cm"
+        },
+        {
+          "en": "f=+40 cm",
+          "hi": "f=+40 cm"
+        },
+        {
+          "en": "f=+80 cm",
+          "hi": "f=+80 cm"
+        }
+      ],
+      "q": {
+        "en": "Which convex lens has greater power?",
+        "hi": "कौन-सा उत्तल लेंस अधिक क्षमता रखता है?"
+      },
+      "solution": {
+        "en": "A shorter positive focal length gives greater power.",
+        "hi": "धनात्मक लेंस में कम फोकस दूरी से अधिक क्षमता होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.power",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "They actually converge",
+          "hi": "वास्तव में मिलती हैं"
+        },
+        {
+          "en": "All are absorbed",
+          "hi": "सभी अवशोषित होती हैं"
+        },
+        {
+          "en": "Only appear to originate behind",
+          "hi": "केवल पीछे से आती प्रतीत होती हैं"
+        },
+        {
+          "en": "Always remain parallel",
+          "hi": "हमेशा समानांतर रहती हैं"
+        }
+      ],
+      "q": {
+        "en": "What must happen to rays to form an image on a screen?",
+        "hi": "पर्दे पर बनने वाले प्रतिबिंब के लिए प्रकाश किरणों की क्या स्थिति होती है?"
+      },
+      "solution": {
+        "en": "Rays actually meet in a real image.",
+        "hi": "वास्तविक प्रतिबिंब में किरणें वास्तव में मिलती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.image",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH10-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "Always infinite",
+          "hi": "सदैव अनंत"
+        },
+        {
+          "en": "Negative",
+          "hi": "ऋणात्मक"
+        },
+        {
+          "en": "Positive",
+          "hi": "धनात्मक"
+        }
+      ],
+      "q": {
+        "en": "Under Cartesian convention with incident light from the left, what is f of a concave lens?",
+        "hi": "बाएँ से आपतित प्रकाश की कार्तीय परिपाटी में अवतल लेंस का f कैसा है?"
+      },
+      "solution": {
+        "en": "The virtual focus lies opposite to incident light direction.",
+        "hi": "अवतल लेंस का आभासी फोकस आपतित दिशा के विपरीत होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH10.sign",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Light — Reflection and Refraction",
+    "hi": "प्रकाश — परावर्तन तथा अपवर्तन"
+  },
+  "version": "1.0"
+}

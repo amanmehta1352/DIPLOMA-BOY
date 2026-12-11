@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH24",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Seeking work without finding any",
+          "hi": "काम की तलाश में रहना लेकिन काम न मिलना"
+        },
+        {
+          "en": "Working for wages in a shop to earn a living",
+          "hi": "आजीविका के लिए दुकान में वेतन पर काम करना"
+        },
+        {
+          "en": "Remaining idle despite wanting work",
+          "hi": "काम पाने की इच्छा के बावजूद खाली बैठना"
+        },
+        {
+          "en": "Sending a job application and awaiting a reply",
+          "hi": "काम के लिए आवेदन भेजकर उत्तर की प्रतीक्षा करना"
+        }
+      ],
+      "q": {
+        "en": "Which situation represents employment?",
+        "hi": "किस स्थिति को रोजगार माना जाएगा?"
+      },
+      "solution": {
+        "en": "Employment involves work in production or services for a livelihood.",
+        "hi": "आजीविका के लिए उत्पादन या सेवा में काम करना रोजगार है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.employment",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Seasonal unemployment",
+          "hi": "मौसमी बेरोजगारी"
+        },
+        {
+          "en": "Open unemployment",
+          "hi": "खुली बेरोजगारी"
+        },
+        {
+          "en": "Self-employment",
+          "hi": "स्वरोजगार"
+        },
+        {
+          "en": "Salaried employment",
+          "hi": "वेतनभोगी रोजगार"
+        }
+      ],
+      "q": {
+        "en": "What type of employment does a person working in a factory for a fixed monthly salary have?",
+        "hi": "किसी कारखाने में तय मासिक वेतन पर काम करने वाला व्यक्ति किस प्रकार का रोजगार करता है?"
+      },
+      "solution": {
+        "en": "Working for an employer for a fixed salary is salaried employment.",
+        "hi": "नियोक्ता के लिए निश्चित वेतन पर काम वेतनभोगी रोजगार है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.wage-employment",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Daily-wage employment",
+          "hi": "दिहाड़ी रोजगार"
+        },
+        {
+          "en": "Self-employment",
+          "hi": "स्वरोजगार"
+        },
+        {
+          "en": "Disguised unemployment",
+          "hi": "प्रच्छन्न बेरोजगारी"
+        },
+        {
+          "en": "Open unemployment",
+          "hi": "खुली बेरोजगारी"
+        }
+      ],
+      "q": {
+        "en": "A worker is paid for each day worked. What arrangement does this illustrate?",
+        "hi": "एक मजदूर प्रत्येक कार्यदिवस के हिसाब से भुगतान पाता है। यह किस व्यवस्था का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Daily-wage work is paid according to days worked.",
+        "hi": "दिहाड़ी में काम किए गए दिनों के आधार पर मजदूरी मिलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.daily-wage",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Open unemployment",
+          "hi": "खुली बेरोजगारी"
+        },
+        {
+          "en": "Salaried job",
+          "hi": "वेतनभोगी नौकरी"
+        },
+        {
+          "en": "Self-employment",
+          "hi": "स्वरोजगार"
+        },
+        {
+          "en": "Compulsory seasonal unemployment",
+          "hi": "अनिवार्य मौसमी बेरोजगारी"
+        }
+      ],
+      "q": {
+        "en": "A woman runs a tailoring business using her own resources. Which category fits?",
+        "hi": "अपने साधनों से सिलाई का व्यवसाय चलाने वाली महिला किस श्रेणी में है?"
+      },
+      "solution": {
+        "en": "Running one's own enterprise is self-employment.",
+        "hi": "अपना उद्यम संचालित करना स्वरोजगार है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.self-employment",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Full employment",
+          "hi": "पूर्ण रोजगार"
+        },
+        {
+          "en": "Self-employment",
+          "hi": "स्वरोजगार"
+        },
+        {
+          "en": "Daily-wage employment",
+          "hi": "दिहाड़ी रोजगार"
+        },
+        {
+          "en": "Open unemployment",
+          "hi": "खुली बेरोजगारी"
+        }
+      ],
+      "q": {
+        "en": "A trained young person is available for work but finds none. What is this?",
+        "hi": "एक प्रशिक्षित युवक काम करने के लिए उपलब्ध है, लेकिन उसे कोई काम नहीं मिलता। यह क्या है?"
+      },
+      "solution": {
+        "en": "Open unemployment occurs when someone wants and is available for work but finds none.",
+        "hi": "काम चाहने और उपलब्ध होने पर भी काम न मिलना खुली बेरोजगारी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.open-unemployment",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Open unemployment",
+          "hi": "खुली बेरोजगारी"
+        },
+        {
+          "en": "Full employment",
+          "hi": "पूर्ण रोजगार"
+        },
+        {
+          "en": "Necessarily self-employment",
+          "hi": "स्वरोजगार अनिवार्यतः"
+        },
+        {
+          "en": "Underemployment",
+          "hi": "अल्परोजगार"
+        }
+      ],
+      "q": {
+        "en": "A worker wants full-day work but receives only two hours each day. What is this?",
+        "hi": "एक श्रमिक पूरे दिन काम करना चाहता है, पर उसे रोज केवल दो घंटे काम मिलता है। क्या स्थिति है?"
+      },
+      "solution": {
+        "en": "Available working hours are less than desired.",
+        "hi": "उपलब्ध कार्य समय जरूरत से कम है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.underemployment",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Underemployment",
+          "hi": "अल्परोजगार"
+        },
+        {
+          "en": "Guaranteed self-employment",
+          "hi": "स्वरोजगार की गारंटी"
+        },
+        {
+          "en": "Guaranteed output growth",
+          "hi": "उत्पादन में निश्चित वृद्धि"
+        },
+        {
+          "en": "Full skill utilisation",
+          "hi": "पूर्ण कौशल उपयोग"
+        }
+      ],
+      "q": {
+        "en": "A technically trained person finds work that makes very little use of their skills. What can this indicate?",
+        "hi": "तकनीकी प्रशिक्षण प्राप्त व्यक्ति को ऐसा काम मिलता है जिसमें उसकी योग्यता का बहुत कम उपयोग होता है। यह किसका संकेत हो सकता है?"
+      },
+      "solution": {
+        "en": "Insufficient use of skills can be a form of underemployment.",
+        "hi": "योग्यता का अपर्याप्त उपयोग अल्परोजगार का एक रूप हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.underemployment",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Seasonal unemployment",
+          "hi": "मौसमी बेरोजगारी"
+        },
+        {
+          "en": "Full employment",
+          "hi": "पूर्ण रोजगार"
+        },
+        {
+          "en": "Disguised unemployment",
+          "hi": "प्रच्छन्न बेरोजगारी"
+        },
+        {
+          "en": "Permanent salaried employment",
+          "hi": "स्थायी वेतनभोगी रोजगार"
+        }
+      ],
+      "q": {
+        "en": "A brick-kiln worker finds work only in certain months and seeks work in the rest. Which unemployment is this?",
+        "hi": "ईंट भट्ठे का श्रमिक वर्ष के कुछ महीनों में ही काम पाता है और शेष महीनों में काम चाहता है। कौन-सी बेरोजगारी है?"
+      },
+      "solution": {
+        "en": "Work availability varies with the season or part of the year.",
+        "hi": "काम की उपलब्धता मौसम या वर्ष के हिस्से के साथ बदलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.seasonal-unemployment",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Necessary lack of skill among all workers",
+          "hi": "सभी श्रमिकों की अनिवार्य अयोग्यता"
+        },
+        {
+          "en": "Seasonal demand for labour",
+          "hi": "काम की मौसमी मांग"
+        },
+        {
+          "en": "Money's store of value",
+          "hi": "मुद्रा का मूल्य संचय"
+        },
+        {
+          "en": "Increase in bank deposits",
+          "hi": "बैंक जमा में वृद्धि"
+        }
+      ],
+      "q": {
+        "en": "The shortage of farm work between sowing and harvesting is mainly linked to what?",
+        "hi": "खेती में बुआई और कटाई के बीच काम की कमी का मुख्य संबंध किससे है?"
+      },
+      "solution": {
+        "en": "Demand for agricultural labour varies with the crop cycle.",
+        "hi": "कृषि कार्यों की मांग फसल चक्र के अनुसार बदलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.seasonal-unemployment",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Five",
+          "hi": "पाँच"
+        },
+        {
+          "en": "Eight",
+          "hi": "आठ"
+        },
+        {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        {
+          "en": "Eleven",
+          "hi": "ग्यारह"
+        }
+      ],
+      "q": {
+        "en": "On a farm with eight workers, output stays unchanged after three leave. How many workers were surplus in this example?",
+        "hi": "आठ श्रमिकों वाले खेत में तीन श्रमिक हटने के बाद भी उपज नहीं बदलती। कितने श्रमिक अतिरिक्त थे?"
+      },
+      "solution": {
+        "en": "Removing three workers did not reduce output.",
+        "hi": "तीन श्रमिकों के हटने से उत्पादन नहीं घटा।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.disguised-unemployment",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "All workers receiving equal wages",
+          "hi": "सभी कामगारों का वेतन समान होना"
+        },
+        {
+          "en": "Output doubling every year",
+          "hi": "उत्पादन का हर वर्ष दुगुना होना"
+        },
+        {
+          "en": "Every worker having a separate tool",
+          "hi": "हर श्रमिक का अलग औजार होना"
+        },
+        {
+          "en": "Total output unchanged when some workers leave",
+          "hi": "कुछ कामगार हटने पर भी कुल उत्पादन समान रहना"
+        }
+      ],
+      "q": {
+        "en": "Which condition is used to identify disguised unemployment?",
+        "hi": "प्रच्छन्न बेरोजगारी पहचानने के लिए कौन-सी स्थिति देखी जाती है?"
+      },
+      "solution": {
+        "en": "Surplus workers are not adding to total output.",
+        "hi": "अतिरिक्त कामगारों का योगदान कुल उत्पादन में नहीं जुड़ रहा होता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.disguised-unemployment",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "In open unemployment no work is found; in disguised unemployment apparent work adds no extra output",
+          "hi": "खुली में काम नहीं मिलता, प्रच्छन्न में काम दिखता है पर अतिरिक्त योगदान नहीं होता"
+        },
+        {
+          "en": "In disguised unemployment everyone is out of work",
+          "hi": "प्रच्छन्न में हर व्यक्ति काम से बाहर है"
+        },
+        {
+          "en": "Open unemployment occurs only in farming",
+          "hi": "खुली में केवल खेती होती है"
+        },
+        {
+          "en": "In both every worker produces the same output",
+          "hi": "दोनों में हर श्रमिक की उपज समान है"
+        }
+      ],
+      "q": {
+        "en": "What correctly distinguishes open from disguised unemployment?",
+        "hi": "खुली और प्रच्छन्न बेरोजगारी में सही अंतर क्या है?"
+      },
+      "solution": {
+        "en": "A disguised-unemployed person may appear to be working.",
+        "hi": "प्रच्छन्न स्थिति में व्यक्ति कार्यरत दिख सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.unemployment-types",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Wheat farming, coal mining and cement manufacturing",
+          "hi": "गेहूँ खेती, कोयला खनन और सीमेंट निर्माण"
+        },
+        {
+          "en": "Teaching, banking and transport",
+          "hi": "शिक्षण, बैंकिंग और परिवहन"
+        },
+        {
+          "en": "Mining, farming and fishing",
+          "hi": "खनन, खेती और मछली पालन"
+        },
+        {
+          "en": "Steelmaking, textile manufacturing and brick production",
+          "hi": "इस्पात निर्माण, कपड़ा निर्माण और ईंट उत्पादन"
+        }
+      ],
+      "q": {
+        "en": "Which list contains only service-sector activities?",
+        "hi": "किस सूची में केवल सेवा क्षेत्र की गतिविधियाँ हैं?"
+      },
+      "solution": {
+        "en": "Education, banking and transport provide services.",
+        "hi": "शिक्षा, बैंकिंग और परिवहन सेवाएँ उपलब्ध कराते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.services",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mining sector",
+          "hi": "खनन क्षेत्र"
+        },
+        {
+          "en": "Service sector",
+          "hi": "सेवा क्षेत्र"
+        },
+        {
+          "en": "Primary agricultural sector",
+          "hi": "प्राथमिक कृषि क्षेत्र"
+        },
+        {
+          "en": "Manufacturing sector",
+          "hi": "विनिर्माण क्षेत्र"
+        }
+      ],
+      "q": {
+        "en": "Patient care at a hospital is an example of which economic sector?",
+        "hi": "अस्पताल में मरीज की देखभाल किस आर्थिक क्षेत्र का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Healthcare is a service.",
+        "hi": "स्वास्थ्य देखभाल एक सेवा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.services",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mining sector",
+          "hi": "खनन क्षेत्र"
+        },
+        {
+          "en": "Service sector",
+          "hi": "सेवा क्षेत्र"
+        },
+        {
+          "en": "Agricultural sector",
+          "hi": "कृषि क्षेत्र"
+        },
+        {
+          "en": "Heavy manufacturing sector",
+          "hi": "भारी विनिर्माण क्षेत्र"
+        }
+      ],
+      "q": {
+        "en": "A guide shows tourists historical sites. Which sector does the work belong to?",
+        "hi": "एक गाइड पर्यटकों को ऐतिहासिक स्थल दिखाता है। उसका काम किस क्षेत्र में है?"
+      },
+      "solution": {
+        "en": "Tourist guiding is a service activity.",
+        "hi": "पर्यटन मार्गदर्शन सेवा गतिविधि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.services",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Raw steel production",
+          "hi": "कच्चे इस्पात का निर्माण"
+        },
+        {
+          "en": "Coal mining",
+          "hi": "कोयला खनन"
+        },
+        {
+          "en": "Crop production",
+          "hi": "फसल उत्पादन"
+        },
+        {
+          "en": "Repair service",
+          "hi": "मरम्मत सेवा"
+        }
+      ],
+      "q": {
+        "en": "A person repairs mobile phones. What is this primarily?",
+        "hi": "एक व्यक्ति मोबाइल फोन की मरम्मत करता है। यह मुख्यतः क्या है?"
+      },
+      "solution": {
+        "en": "Repair provides a service to a customer.",
+        "hi": "मरम्मत में ग्राहक को सेवा दी जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.services",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Judicial appointment",
+          "hi": "न्यायिक नियुक्ति"
+        },
+        {
+          "en": "Population census",
+          "hi": "जनगणना"
+        },
+        {
+          "en": "Currency printing",
+          "hi": "मुद्रा छपाई"
+        },
+        {
+          "en": "Freight transport",
+          "hi": "माल परिवहन"
+        }
+      ],
+      "q": {
+        "en": "A rural farmer wants to sell produce in an urban market. Which service directly helps?",
+        "hi": "ग्रामीण किसान को अपनी उपज शहर की मंडी में बेचनी है। कौन-सी सेवा सीधे मदद करती है?"
+      },
+      "solution": {
+        "en": "Transport carries produce to markets.",
+        "hi": "परिवहन उपज को बाजार तक पहुँचाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.transport",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "By stopping every crop sale",
+          "hi": "हर फसल की बिक्री रोककर"
+        },
+        {
+          "en": "By closing roads",
+          "hi": "सड़क बंद करके"
+        },
+        {
+          "en": "By growing all seeds itself",
+          "hi": "सभी बीज स्वयं उगाकर"
+        },
+        {
+          "en": "By lending to an eligible farmer",
+          "hi": "पात्र किसान को ऋण देकर"
+        }
+      ],
+      "q": {
+        "en": "How can a bank help a farmer purchase seeds?",
+        "hi": "कृषि के लिए बीज खरीदने में बैंक किस प्रकार सहायता कर सकता है?"
+      },
+      "solution": {
+        "en": "Bank credit can provide funds needed for production.",
+        "hi": "बैंक ऋण उत्पादन के लिए आवश्यक धन उपलब्ध करा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.banking",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Help in making better selling decisions",
+          "hi": "बिक्री का बेहतर निर्णय लेने में सहायता"
+        },
+        {
+          "en": "Guaranteed doubling of yield",
+          "hi": "उपज अनिवार्य रूप से दुगुनी होना"
+        },
+        {
+          "en": "Elimination of farm labour needs",
+          "hi": "खेती में श्रम की जरूरत समाप्त होना"
+        },
+        {
+          "en": "All markets becoming free",
+          "hi": "सभी बाजार मुफ्त हो जाना"
+        }
+      ],
+      "q": {
+        "en": "How can knowing crop prices in different markets benefit a farmer?",
+        "hi": "फसल के विभिन्न बाजारों में दाम जानने से किसान को कौन-सा लाभ हो सकता है?"
+      },
+      "solution": {
+        "en": "Market information allows farmers to compare selling options.",
+        "hi": "बाजार सूचना से किसान बिक्री विकल्पों की तुलना कर सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.market-information",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Land census",
+          "hi": "भूमि की जनगणना"
+        },
+        {
+          "en": "Voting",
+          "hi": "मतदान"
+        },
+        {
+          "en": "Storage",
+          "hi": "भंडारण"
+        },
+        {
+          "en": "Printing banknotes",
+          "hi": "नोट छपाई"
+        }
+      ],
+      "q": {
+        "en": "Which service helps keep produce safe before sale?",
+        "hi": "उपज को बेचने से पहले सुरक्षित रखने के लिए किस सेवा की आवश्यकता होती है?"
+      },
+      "solution": {
+        "en": "Storage helps preserve produce until sale.",
+        "hi": "भंडारण उपज को बिक्री तक सुरक्षित रखने में सहायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.storage",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Necessarily stabilising population",
+          "hi": "जनसंख्या को स्थिर करना अनिवार्यतः"
+        },
+        {
+          "en": "Increasing only exports",
+          "hi": "केवल निर्यात बढ़ाना"
+        },
+        {
+          "en": "Contributing to social development",
+          "hi": "सामाजिक विकास में योगदान"
+        },
+        {
+          "en": "Waiving all private debts",
+          "hi": "सभी निजी ऋण माफ करना"
+        }
+      ],
+      "q": {
+        "en": "What is a broad purpose of public education and healthcare services?",
+        "hi": "सरकारी शिक्षा और स्वास्थ्य सेवाओं का व्यापक उद्देश्य क्या है?"
+      },
+      "solution": {
+        "en": "Education and health support human development.",
+        "hi": "शिक्षा और स्वास्थ्य मानव विकास को सहारा देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.public-services",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Driver's job",
+          "hi": "चालक का काम"
+        },
+        {
+          "en": "Wheat grower's job",
+          "hi": "गेहूँ उत्पादक का काम"
+        },
+        {
+          "en": "Mining worker's job",
+          "hi": "खनन श्रमिक का काम"
+        },
+        {
+          "en": "Steel smelter's job",
+          "hi": "इस्पात गलाने वाले का काम"
+        }
+      ],
+      "q": {
+        "en": "What direct employment can arise from starting a private bus service?",
+        "hi": "निजी बस सेवा शुरू होने से किस प्रकार का प्रत्यक्ष रोजगार बन सकता है?"
+      },
+      "solution": {
+        "en": "Transport businesses need service workers such as drivers.",
+        "hi": "परिवहन व्यवसाय को चालक जैसे सेवा कर्मियों की जरूरत होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.private-services",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Automatic expansion of farmland",
+          "hi": "कृषि भूमि अपने आप बढ़ना"
+        },
+        {
+          "en": "More employment and self-employment options",
+          "hi": "रोजगार और स्वरोजगार के विकल्प बढ़ना"
+        },
+        {
+          "en": "Guarantee of every job",
+          "hi": "हर नौकरी की गारंटी"
+        },
+        {
+          "en": "Elimination of all bank loans",
+          "hi": "सभी बैंक ऋण खत्म होना"
+        }
+      ],
+      "q": {
+        "en": "What is a potential benefit of practical equipment-repair training for rural youth?",
+        "hi": "ग्रामीण युवक को उपकरण मरम्मत का व्यावहारिक प्रशिक्षण देने का संभावित लाभ क्या है?"
+      },
+      "solution": {
+        "en": "Skills training develops the ability to perform useful work.",
+        "hi": "कौशल प्रशिक्षण उपयोगी काम करने की क्षमता विकसित करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.skills",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Guaranteed elimination of all seasonal work",
+          "hi": "सभी मौसमी काम समाप्त होना निश्चित"
+        },
+        {
+          "en": "Elimination of the need for markets",
+          "hi": "बाजार की जरूरत समाप्त होना"
+        },
+        {
+          "en": "More local non-farm job opportunities",
+          "hi": "स्थानीय गैर-कृषि काम के अवसर बढ़ना"
+        },
+        {
+          "en": "Guaranteed equal wages for all workers",
+          "hi": "हर मजदूर को समान वेतन मिलना निश्चित"
+        }
+      ],
+      "q": {
+        "en": "What is a potential employment benefit of establishing a food-processing unit after harvest in Bihar?",
+        "hi": "बिहार में फसल की कटाई के बाद खाद्य प्रसंस्करण इकाई लगाने का संभावित रोजगार लाभ क्या है?"
+      },
+      "solution": {
+        "en": "Processing can create additional local jobs in the production chain.",
+        "hi": "प्रसंस्करण उत्पादन शृंखला में अतिरिक्त स्थानीय काम पैदा कर सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.food-processing",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Withholding wages, removing information and stopping output",
+          "hi": "मजदूरी रोकना, जानकारी हटाना और उत्पादन बंद करना"
+        },
+        {
+          "en": "Closing roads, cutting power and removing transport",
+          "hi": "सड़क बंद करना, बिजली रोकना और परिवहन हटाना"
+        },
+        {
+          "en": "Skills, credit and market access",
+          "hi": "कौशल, ऋण और बाजार संपर्क"
+        },
+        {
+          "en": "Hiding loan details, closing markets and stopping training",
+          "hi": "कर्ज की जानकारी छिपाना, बाजार बंद करना और प्रशिक्षण रोकना"
+        }
+      ],
+      "q": {
+        "en": "Which combination can support a small enterprise at its start?",
+        "hi": "छोटे उद्यम की शुरुआत में किस संयोजन से स्वरोजगार को सहायता मिल सकती है?"
+      },
+      "solution": {
+        "en": "Skills, finance and markets support enterprise operations.",
+        "hi": "कौशल, वित्त और बाजार उद्यम संचालन में मदद करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.self-employment",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Waiver of all loans",
+          "hi": "सभी ऋणों की माफी"
+        },
+        {
+          "en": "Access to work and sales opportunities",
+          "hi": "काम और बिक्री के अवसरों तक पहुँच"
+        },
+        {
+          "en": "Automatic elimination of unemployment",
+          "hi": "बेरोजगारी का स्वतः पूर्ण अंत"
+        },
+        {
+          "en": "Free production of every good",
+          "hi": "हर वस्तु का मुफ्त उत्पादन"
+        }
+      ],
+      "q": {
+        "en": "How can better roads and internet in rural areas help?",
+        "hi": "ग्रामीण क्षेत्र में सड़क और इंटरनेट बेहतर होने से किसमें सहायता मिल सकती है?"
+      },
+      "solution": {
+        "en": "Connectivity can improve access to markets and work.",
+        "hi": "संपर्क सुविधाएँ बाजार और काम तक पहुँच बढ़ा सकती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.infrastructure",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Workplace safety",
+          "hi": "कार्यस्थल की सुरक्षा"
+        },
+        {
+          "en": "Length of the office name",
+          "hi": "कार्यालय के नाम की लंबाई"
+        },
+        {
+          "en": "ID card colour",
+          "hi": "पहचान पत्र का रंग"
+        },
+        {
+          "en": "Building paint",
+          "hi": "भवन की पुताई"
+        }
+      ],
+      "q": {
+        "en": "Two jobs pay equally but one is safe and the other unsafe. What favours better job quality?",
+        "hi": "दो समान वेतन वाली नौकरियों में एक सुरक्षित है और दूसरी असुरक्षित। बेहतर रोजगार गुणवत्ता का आधार क्या है?"
+      },
+      "solution": {
+        "en": "Safe working conditions indicate job quality.",
+        "hi": "सुरक्षित कार्य दशाएँ रोजगार की गुणवत्ता का संकेत हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.job-quality",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "End of the crop season",
+          "hi": "फसल का मौसम समाप्त होना"
+        },
+        {
+          "en": "All prices necessarily becoming equal",
+          "hi": "हर वस्तु की कीमत अनिवार्यतः समान होना"
+        },
+        {
+          "en": "Closure of all industries",
+          "hi": "सभी उद्योग बंद होना"
+        },
+        {
+          "en": "Livelihood stability",
+          "hi": "आजीविका की स्थिरता"
+        }
+      ],
+      "q": {
+        "en": "What can improve when a worker receives regular pay and social protection?",
+        "hi": "मजदूर को नियमित भुगतान और सामाजिक संरक्षण मिलने से किसमें सुधार हो सकता है?"
+      },
+      "solution": {
+        "en": "Regular income and protection can reduce economic insecurity.",
+        "hi": "नियमित आय और संरक्षण आर्थिक असुरक्षा घटा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.job-quality",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ending skills training",
+          "hi": "कौशल प्रशिक्षण बंद करना"
+        },
+        {
+          "en": "Cutting market access",
+          "hi": "बाजार संपर्क काटना"
+        },
+        {
+          "en": "Developing local repair and processing opportunities",
+          "hi": "स्थानीय मरम्मत और प्रसंस्करण के अवसर विकसित करना"
+        },
+        {
+          "en": "Stopping all alternative businesses",
+          "hi": "सभी वैकल्पिक व्यवसाय रोकना"
+        }
+      ],
+      "q": {
+        "en": "Which measure can expand job options during months of low farm work?",
+        "hi": "खेती में काम कम होने के महीनों के लिए कौन-सा उपाय रोजगार विकल्प बढ़ा सकता है?"
+      },
+      "solution": {
+        "en": "Alternative work can reduce seasonal income gaps.",
+        "hi": "वैकल्पिक कार्य मौसमी आय की कमी कम कर सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.rural-employment",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH24-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "By stopping raw material supply",
+          "hi": "कच्चे माल की आपूर्ति रोककर"
+        },
+        {
+          "en": "By closing all factories",
+          "hi": "सभी कारखानों को बंद करके"
+        },
+        {
+          "en": "By providing credit, freight transport and information",
+          "hi": "ऋण, ढुलाई और सूचना उपलब्ध कराकर"
+        },
+        {
+          "en": "By blocking access to markets",
+          "hi": "बाजारों तक पहुँच रोककर"
+        }
+      ],
+      "q": {
+        "en": "How can the service sector support industrial productivity?",
+        "hi": "सेवा क्षेत्र उद्योगों की उत्पादकता में किस तरह सहायक हो सकता है?"
+      },
+      "solution": {
+        "en": "Finance, transport and information facilitate industrial operations.",
+        "hi": "वित्त, परिवहन और सूचना उद्योगों का संचालन आसान बनाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH24.services-development",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Employment and Services",
+    "hi": "रोजगार एवं सेवाएँ"
+  },
+  "version": "1.0"
+}

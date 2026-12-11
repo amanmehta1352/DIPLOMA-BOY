@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.ENG.CH04",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "A clear connection between events",
+          "hi": "घटनाओं के बीच साफ़ संबंध"
+        },
+        {
+          "en": "The longest running time possible",
+          "hi": "जितना संभव हो उतना लंबा प्रदर्शन समय"
+        },
+        {
+          "en": "More frantic movement in every scene",
+          "hi": "हर दृश्य में अधिक भागदौड़"
+        },
+        {
+          "en": "An imitation of the latest foreign hit",
+          "hi": "नवीनतम विदेशी हिट की नकल"
+        }
+      ],
+      "q": {
+        "en": "Which quality does Ray want in the dramatic pattern of a film?",
+        "hi": "राय फ़िल्म के घटनाक्रम में कौन-सा गुण चाहते हैं?"
+      },
+      "solution": {
+        "en": "Ray wants events to connect and the story to hold together.",
+        "hi": "वे घटनाओं में संगति और कहानी में जुड़ाव चाहते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "He believes audiences never enjoy imported films.",
+          "hi": "उनके अनुसार दर्शक विदेशी फ़िल्में कभी पसंद नहीं करते।"
+        },
+        {
+          "en": "He thinks cinema has no place for music.",
+          "hi": "उनके अनुसार सिनेमा में संगीत की जगह नहीं है।"
+        },
+        {
+          "en": "American films often depict a way of life different from India’s.",
+          "hi": "अमेरिकी फ़िल्में अक्सर भारत से अलग जीवनशैली दिखाती हैं।"
+        },
+        {
+          "en": "He wants all Indian films to avoid stories.",
+          "hi": "वह चाहते हैं कि भारतीय फ़िल्मों में कहानियाँ न हों।"
+        }
+      ],
+      "q": {
+        "en": "Why does Ray question the use of Hollywood as a model?",
+        "hi": "राय हॉलीवुड को आदर्श मानने पर सवाल क्यों उठाते हैं?"
+      },
+      "solution": {
+        "en": "A copied model may clash with an Indian setting because the societies differ.",
+        "hi": "दोनों समाजों का जीवन अलग है। नकल भारतीय परिवेश से बेमेल हो सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.imitation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Costumes matching the setting",
+          "hi": "परिवेश से मेल खाते कपड़े"
+        },
+        {
+          "en": "Speech fitting the characters’ everyday lives",
+          "hi": "पात्रों के रोज़मर्रा के जीवन के अनुरूप बोलचाल"
+        },
+        {
+          "en": "Props that suit a scene’s time and place",
+          "hi": "दृश्य के काल और जगह से मेल खाती सामग्री"
+        },
+        {
+          "en": "Costumes and surroundings that suggest incompatible settings",
+          "hi": "कपड़े और परिवेश जो आपस में बेमेल जगहों का संकेत दें"
+        }
+      ],
+      "q": {
+        "en": "Which example would Ray most likely call a visual dissonance?",
+        "hi": "राय किस उदाहरण को दृश्य असंगति कह सकते हैं?"
+      },
+      "solution": {
+        "en": "Dissonance arises when the visual elements do not fit together.",
+        "hi": "जब दृश्य के हिस्से एक-दूसरे से मेल नहीं खाते तो असंगति पैदा होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.visuals",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Judge a film by how many expensive shots it uses.",
+          "hi": "फ़िल्म का आकलन उसके महँगे दृश्यों की गिनती से करें।"
+        },
+        {
+          "en": "Use imagination and draw material from ordinary Indian life.",
+          "hi": "कल्पना का इस्तेमाल करें और साधारण भारतीय जीवन से विषय लें।"
+        },
+        {
+          "en": "Replace every Indian story with a foreign success.",
+          "hi": "हर भारतीय कहानी को किसी सफल विदेशी कहानी से बदल दें।"
+        },
+        {
+          "en": "Increase the number of films as the sole goal.",
+          "hi": "केवल फ़िल्मों की संख्या बढ़ाने का लक्ष्य रखें।"
+        }
+      ],
+      "q": {
+        "en": "Which change best fits Ray’s argument?",
+        "hi": "कौन-सा बदलाव राय के तर्क से मेल खाता है?"
+      },
+      "solution": {
+        "en": "Ray calls for an original form of expression rooted in Indian life.",
+        "hi": "राय अपनी अभिव्यक्ति की खोज के लिए भारतीय जीवन और कल्पना पर बल देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "R. C. Hutchinson",
+          "hi": "आर. सी. हचिन्सन"
+        },
+        {
+          "en": "Satyajit Ray",
+          "hi": "सत्यजित राय"
+        },
+        {
+          "en": "Humayun Kabir",
+          "hi": "हुमायूँ कबीर"
+        },
+        {
+          "en": "Leo Tolstoy",
+          "hi": "लियो टॉल्स्टॉय"
+        }
+      ],
+      "q": {
+        "en": "Who wrote this essay on Indian films?",
+        "hi": "भारतीय फ़िल्मों पर यह निबंध किसने लिखा?"
+      },
+      "solution": {
+        "en": "Satyajit Ray",
+        "hi": "सत्यजित राय"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.art",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pottery, weaving and embroidery",
+          "hi": "कुम्हारी, बुनाई और कढ़ाई"
+        },
+        {
+          "en": "Sculpture, engraving and calligraphy",
+          "hi": "मूर्तिकला, उत्कीर्णन और सुलेख"
+        },
+        {
+          "en": "Music, drama and painting",
+          "hi": "संगीत, नाटक और चित्रकला"
+        },
+        {
+          "en": "Origami, carving and basketry",
+          "hi": "कागज़ मोड़ने की कला, नक्काशी और टोकरी बुनना"
+        }
+      ],
+      "q": {
+        "en": "Which three arts are named as ingredients of cinema?",
+        "hi": "सिनेमा में कौन-सी तीन कलाओं का मेल बताया गया है?"
+      },
+      "solution": {
+        "en": "Music, drama and painting",
+        "hi": "संगीत, नाटक और चित्रकला"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.art",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ticket distribution and advertising",
+          "hi": "टिकट वितरण और विज्ञापन"
+        },
+        {
+          "en": "Unrelated audience surveys",
+          "hi": "असंबंधित दर्शक सर्वेक्षण"
+        },
+        {
+          "en": "Scientific and technical processes",
+          "hi": "वैज्ञानिक और तकनीकी प्रक्रियाएँ"
+        },
+        {
+          "en": "Box office accounting",
+          "hi": "टिकट बिक्री का हिसाब"
+        }
+      ],
+      "q": {
+        "en": "What does cinema combine with artistic expression?",
+        "hi": "सिनेमा कलात्मक अभिव्यक्ति के साथ किसे जोड़ता है?"
+      },
+      "solution": {
+        "en": "Scientific and technical processes",
+        "hi": "वैज्ञानिक और तकनीकी प्रक्रियाएँ"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.art",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "How brightly the scenes were lit",
+          "hi": "दृश्यों में कितनी तेज़ रोशनी थी"
+        },
+        {
+          "en": "How many films were made",
+          "hi": "कितनी फ़िल्में बनीं"
+        },
+        {
+          "en": "How well the events connect",
+          "hi": "घटनाएँ कितनी अच्छी तरह जुड़ती हैं"
+        },
+        {
+          "en": "How realistic the costumes are",
+          "hi": "कपड़े कितने वास्तविक हैं"
+        }
+      ],
+      "q": {
+        "en": "What does a high production figure directly measure?",
+        "hi": "ऊँची उत्पादन संख्या सीधे क्या मापती है?"
+      },
+      "solution": {
+        "en": "How many films were made",
+        "hi": "कितनी फ़िल्में बनीं"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.industry",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "How imaginatively does it treat its subject?",
+          "hi": "यह अपने विषय को कितनी कल्पनाशीलता से प्रस्तुत करती है?"
+        },
+        {
+          "en": "How many copies were distributed?",
+          "hi": "कितनी प्रतियाँ बाँटी गईं?"
+        },
+        {
+          "en": "How many other films opened that month?",
+          "hi": "उस महीने कितनी और फ़िल्में रिलीज़ हुईं?"
+        },
+        {
+          "en": "How many tickets were printed?",
+          "hi": "कितने टिकट छपे?"
+        }
+      ],
+      "q": {
+        "en": "Which question would help judge a film’s artistic quality independently of production figures?",
+        "hi": "उत्पादन के आँकड़ों से अलग, फ़िल्म की कलात्मक गुणवत्ता जाँचने में कौन-सा सवाल मदद करेगा?"
+      },
+      "solution": {
+        "en": "How imaginatively does it treat its subject?",
+        "hi": "यह अपने विषय को कितनी कल्पनाशीलता से प्रस्तुत करती है?"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.industry",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Confusing the lead and supporting actors",
+          "hi": "मुख्य और सहायक अभिनेताओं में उलझता है"
+        },
+        {
+          "en": "Confusing drama with painting",
+          "hi": "नाटक को चित्रकला समझता है"
+        },
+        {
+          "en": "Confusing costume design with sound recording",
+          "hi": "वेशभूषा की बनावट को ध्वनि रिकॉर्डिंग समझता है"
+        },
+        {
+          "en": "Confusing output with artistic achievement",
+          "hi": "उत्पादन की मात्रा को कलात्मक उपलब्धि समझता है"
+        }
+      ],
+      "q": {
+        "en": "What mistake is made by someone who praises films only because many were produced?",
+        "hi": "सिर्फ़ अधिक फ़िल्में बनने के कारण उनकी प्रशंसा करने वाला क्या गलती करता है?"
+      },
+      "solution": {
+        "en": "Confusing output with artistic achievement",
+        "hi": "उत्पादन की मात्रा को कलात्मक उपलब्धि समझता है"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.industry",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "The cost of the opening credits",
+          "hi": "शुरुआती नामावली का खर्च"
+        },
+        {
+          "en": "The price of a cinema ticket",
+          "hi": "सिनेमा टिकट की कीमत"
+        },
+        {
+          "en": "When what happens matters to the plot and its characters",
+          "hi": "जब उसकी घटनाएँ कथानक और पात्रों से जुड़ी हों"
+        },
+        {
+          "en": "The length of the closing credits",
+          "hi": "अंतिम नामावली की अवधि"
+        }
+      ],
+      "q": {
+        "en": "When is a busy sequence useful to a film’s story?",
+        "hi": "हलचल भरा दृश्य फ़िल्म की कहानी के लिए कब उपयोगी होता है?"
+      },
+      "solution": {
+        "en": "When what happens matters to the plot and its characters",
+        "hi": "जब उसकी घटनाएँ कथानक और पात्रों से जुड़ी हों"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "The cost of the opening credits",
+          "hi": "शुरुआती नामावली का खर्च"
+        },
+        {
+          "en": "The connection between what happens and why a character acts",
+          "hi": "घटना और पात्र के काम करने की वजह का संबंध"
+        },
+        {
+          "en": "The price of a cinema ticket",
+          "hi": "सिनेमा टिकट की कीमत"
+        },
+        {
+          "en": "The length of the closing credits",
+          "hi": "अंतिम नामावली की अवधि"
+        }
+      ],
+      "q": {
+        "en": "What can excessive melodrama make harder to understand?",
+        "hi": "अतिनाटकीयता किस बात को समझना मुश्किल बना सकती है?"
+      },
+      "solution": {
+        "en": "The connection between what happens and why a character acts",
+        "hi": "घटना और पात्र के काम करने की वजह का संबंध"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "A clear reason for the character to chase someone",
+          "hi": "पात्र के पीछा करने की साफ़ वजह"
+        },
+        {
+          "en": "More unrelated crowd shots",
+          "hi": "भीड़ के अधिक असंबंधित दृश्य"
+        },
+        {
+          "en": "A longer unrelated speech",
+          "hi": "एक और लंबा असंबंधित भाषण"
+        },
+        {
+          "en": "More jumps to another setting",
+          "hi": "दूसरे परिवेश में अधिक कट"
+        }
+      ],
+      "q": {
+        "en": "Which addition would give a chase more dramatic purpose?",
+        "hi": "पीछा करने वाले दृश्य को कहानी में अधिक सार्थक क्या बनाएगा?"
+      },
+      "solution": {
+        "en": "A clear reason for the character to chase someone",
+        "hi": "पात्र के पीछा करने की साफ़ वजह"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Opera",
+          "hi": "ओपेरा"
+        },
+        {
+          "en": "Ghazal",
+          "hi": "ग़ज़ल"
+        },
+        {
+          "en": "Qawwali",
+          "hi": "क़व्वाली"
+        },
+        {
+          "en": "Jazz",
+          "hi": "जैज़"
+        }
+      ],
+      "q": {
+        "en": "Which musical style is mentioned in the discussion of imported conventions?",
+        "hi": "आयातित तौर-तरीकों की चर्चा में किस संगीत शैली का ज़िक्र है?"
+      },
+      "solution": {
+        "en": "Jazz",
+        "hi": "जैज़"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.imitation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Studying how other filmmakers solve problems",
+          "hi": "दूसरे फ़िल्मकारों के समाधान का अध्ययन करना"
+        },
+        {
+          "en": "Observing the speech of nearby residents",
+          "hi": "आसपास के लोगों की बोलचाल देखना"
+        },
+        {
+          "en": "Borrowing formulas by habit without checking their fit",
+          "hi": "मेल जाँचे बिना आदतन पुराने फ़ॉर्मूले अपनाना"
+        },
+        {
+          "en": "Testing music with an audience",
+          "hi": "दर्शकों के साथ संगीत आज़माना"
+        }
+      ],
+      "q": {
+        "en": "What kind of imitation is Ray chiefly concerned about?",
+        "hi": "राय मुख्यतः किस तरह की नकल को लेकर चिंतित हैं?"
+      },
+      "solution": {
+        "en": "Borrowing formulas by habit without checking their fit",
+        "hi": "मेल जाँचे बिना आदतन पुराने फ़ॉर्मूले अपनाना"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.imitation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Borrowed phrases chosen at random",
+          "hi": "बिना सोचे चुने गए उधार के वाक्यांश"
+        },
+        {
+          "en": "Speech that fits the community shown",
+          "hi": "दिखाए गए समुदाय के अनुकूल बोलचाल"
+        },
+        {
+          "en": "Identical phrasing for everyone",
+          "hi": "सबके लिए एक जैसी वाक्य-शैली"
+        },
+        {
+          "en": "Dialogue from a mismatched setting",
+          "hi": "बेमेल परिवेश से उठाए संवाद"
+        }
+      ],
+      "q": {
+        "en": "Which aspect of a character’s dialogue helps develop a local film idiom?",
+        "hi": "पात्र के संवाद की कौन-सी बात स्थानीय फ़िल्म शैली बनाने में मदद करती है?"
+      },
+      "solution": {
+        "en": "Speech that fits the community shown",
+        "hi": "दिखाए गए समुदाय के अनुकूल बोलचाल"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.idiom",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "To develop a distinct cinematic style",
+          "hi": "सिनेमा की अपनी अभिव्यक्ति-शैली विकसित करना"
+        },
+        {
+          "en": "To hide the film’s social setting",
+          "hi": "फ़िल्म का सामाजिक परिवेश छिपाना"
+        },
+        {
+          "en": "To increase the cost of every scene",
+          "hi": "हर दृश्य का खर्च बढ़ाना"
+        },
+        {
+          "en": "To follow a fixed foreign formula",
+          "hi": "विदेशी फ़ॉर्मूले का पालन करना"
+        }
+      ],
+      "q": {
+        "en": "What is Ray’s aim in bringing local speech, dress and manners together?",
+        "hi": "स्थानीय बोलचाल, कपड़े और व्यवहार को जोड़ने में राय का उद्देश्य क्या है?"
+      },
+      "solution": {
+        "en": "To develop a distinct cinematic style",
+        "hi": "सिनेमा की अपनी अभिव्यक्ति-शैली विकसित करना"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.idiom",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Whenever it raises production cost",
+          "hi": "जब भी वह निर्माण का खर्च बढ़ाए"
+        },
+        {
+          "en": "Whenever it increases the number of shots",
+          "hi": "जब भी वह शॉट की संख्या बढ़ाए"
+        },
+        {
+          "en": "When it conceals a lack of planning",
+          "hi": "जब वह योजना की कमी छिपाए"
+        },
+        {
+          "en": "When it serves the film’s expressive purpose",
+          "hi": "जब वह फ़िल्म की अभिव्यक्ति में काम आए"
+        }
+      ],
+      "q": {
+        "en": "In Ray’s account, when can a complex camera technique be valuable?",
+        "hi": "राय के अनुसार जटिल कैमरा तकनीक कब उपयोगी हो सकती है?"
+      },
+      "solution": {
+        "en": "When it serves the film’s expressive purpose",
+        "hi": "जब वह फ़िल्म की अभिव्यक्ति में काम आए"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.technique",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Expensive equipment as a status symbol",
+          "hi": "दिखावे के लिए महँगे उपकरण"
+        },
+        {
+          "en": "Avoidance of a clear dramatic purpose",
+          "hi": "कहानी के साफ़ उद्देश्य से बचाव"
+        },
+        {
+          "en": "Imaginative use of available tools",
+          "hi": "उपलब्ध साधनों का कल्पनाशील इस्तेमाल"
+        },
+        {
+          "en": "A fixed quota of complex effects",
+          "hi": "जटिल प्रभावों की तय संख्या"
+        }
+      ],
+      "q": {
+        "en": "Which quality should guide a director working with modest resources?",
+        "hi": "सीमित साधनों के साथ काम कर रहे निर्देशक को किस गुण से मार्गदर्शन लेना चाहिए?"
+      },
+      "solution": {
+        "en": "Imaginative use of available tools",
+        "hi": "उपलब्ध साधनों का कल्पनाशील इस्तेमाल"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.technique",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Extravagance",
+          "hi": "फ़िज़ूलखर्ची"
+        },
+        {
+          "en": "Sincerity",
+          "hi": "ईमानदारी"
+        },
+        {
+          "en": "Showiness",
+          "hi": "दिखावा"
+        },
+        {
+          "en": "Speed at any cost",
+          "hi": "किसी भी कीमत पर तेज़ी"
+        }
+      ],
+      "q": {
+        "en": "What does Ray value alongside imagination and understanding of one’s tools?",
+        "hi": "कल्पना और साधनों की समझ के साथ राय किस गुण को महत्व देते हैं?"
+      },
+      "solution": {
+        "en": "Sincerity",
+        "hi": "ईमानदारी"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.technique",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "How buyers and vendors speak and behave there",
+          "hi": "वहाँ के खरीदारों और दुकानदारों की बोलचाल और व्यवहार"
+        },
+        {
+          "en": "Which foreign studio won an award",
+          "hi": "किस विदेशी स्टूडियो ने पुरस्कार जीता"
+        },
+        {
+          "en": "How many cameras another film used",
+          "hi": "दूसरी फ़िल्म में कितने कैमरे लगे"
+        },
+        {
+          "en": "Which song is the most costly to license",
+          "hi": "किस गीत की अनुमति सबसे महँगी है"
+        }
+      ],
+      "q": {
+        "en": "Which observation would most help a filmmaker preparing a realistic market scene?",
+        "hi": "बाज़ार का वास्तविक दृश्य तैयार करने में कौन-सा अवलोकन सबसे उपयोगी होगा?"
+      },
+      "solution": {
+        "en": "How buyers and vendors speak and behave there",
+        "hi": "वहाँ के खरीदारों और दुकानदारों की बोलचाल और व्यवहार"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Every film ever made in India",
+          "hi": "भारत में अब तक बनी हर फ़िल्म"
+        },
+        {
+          "en": "All art forms in every Indian region",
+          "hi": "भारत के हर क्षेत्र की सभी कलाएँ"
+        },
+        {
+          "en": "Every American film made after his essay",
+          "hi": "निबंध के बाद बनी हर अमेरिकी फ़िल्म"
+        },
+        {
+          "en": "The films of the period he is discussing",
+          "hi": "उस दौर की फ़िल्में जिसकी वे चर्चा कर रहे हैं"
+        }
+      ],
+      "q": {
+        "en": "What is the proper scope of Ray’s diagnosis?",
+        "hi": "राय की आलोचना मुख्य रूप से किस संदर्भ में है?"
+      },
+      "solution": {
+        "en": "The films of the period he is discussing",
+        "hi": "उस दौर की फ़िल्में जिसकी वे चर्चा कर रहे हैं"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.context",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "A short story about theatre",
+          "hi": "नाटक पर एक कहानी"
+        },
+        {
+          "en": "A review of one actor’s biography",
+          "hi": "एक अभिनेता की जीवनी की समीक्षा"
+        },
+        {
+          "en": "A critical essay on cinema",
+          "hi": "सिनेमा पर आलोचनात्मक निबंध"
+        },
+        {
+          "en": "A manual on camera repair",
+          "hi": "कैमरा ठीक करने की पुस्तिका"
+        }
+      ],
+      "q": {
+        "en": "What kind of writing is this lesson?",
+        "hi": "यह पाठ किस तरह का लेखन है?"
+      },
+      "solution": {
+        "en": "A critical essay on cinema",
+        "hi": "सिनेमा पर आलोचनात्मक निबंध"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.genre",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "with parts that connect clearly",
+          "hi": "जिसके अलग-अलग हिस्से साफ़ ढंग से जुड़े हों"
+        },
+        {
+          "en": "able to work or express things in many ways",
+          "hi": "कई प्रकार के काम या अभिव्यक्ति में सक्षम"
+        },
+        {
+          "en": "an exaggerated presentation of events and emotions",
+          "hi": "भावनाओं और घटनाओं की अतिनाटकीय प्रस्तुति"
+        },
+        {
+          "en": "an overused expression or technique",
+          "hi": "बहुत बार इस्तेमाल हुआ घिसा-पिटा ढंग"
+        }
+      ],
+      "q": {
+        "en": "What does “versatile” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘versatile’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "able to work or express things in many ways",
+        "hi": "कई प्रकार के काम या अभिव्यक्ति में सक्षम"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "with parts that connect clearly",
+          "hi": "जिसके अलग-अलग हिस्से साफ़ ढंग से जुड़े हों"
+        },
+        {
+          "en": "an exaggerated presentation of events and emotions",
+          "hi": "भावनाओं और घटनाओं की अतिनाटकीय प्रस्तुति"
+        },
+        {
+          "en": "an overused expression or technique",
+          "hi": "बहुत बार इस्तेमाल हुआ घिसा-पिटा ढंग"
+        },
+        {
+          "en": "a characteristic mode of expression",
+          "hi": "अभिव्यक्ति की विशिष्ट शैली"
+        }
+      ],
+      "q": {
+        "en": "What does “coherent” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘coherent’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "with parts that connect clearly",
+        "hi": "जिसके अलग-अलग हिस्से साफ़ ढंग से जुड़े हों"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "an overused expression or technique",
+          "hi": "बहुत बार इस्तेमाल हुआ घिसा-पिटा ढंग"
+        },
+        {
+          "en": "a characteristic mode of expression",
+          "hi": "अभिव्यक्ति की विशिष्ट शैली"
+        },
+        {
+          "en": "essential for something to work",
+          "hi": "अपरिहार्य, जिसके बिना काम न चल सके"
+        },
+        {
+          "en": "an exaggerated presentation of events and emotions",
+          "hi": "भावनाओं और घटनाओं की अतिनाटकीय प्रस्तुति"
+        }
+      ],
+      "q": {
+        "en": "What does “melodrama” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘melodrama’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "an exaggerated presentation of events and emotions",
+        "hi": "भावनाओं और घटनाओं की अतिनाटकीय प्रस्तुति"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "a characteristic mode of expression",
+          "hi": "अभिव्यक्ति की विशिष्ट शैली"
+        },
+        {
+          "en": "essential for something to work",
+          "hi": "अपरिहार्य, जिसके बिना काम न चल सके"
+        },
+        {
+          "en": "an overused expression or technique",
+          "hi": "बहुत बार इस्तेमाल हुआ घिसा-पिटा ढंग"
+        },
+        {
+          "en": "a lack of agreement between elements",
+          "hi": "असंगति या बेमेलपन"
+        }
+      ],
+      "q": {
+        "en": "What does “cliché” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘cliché’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "an overused expression or technique",
+        "hi": "बहुत बार इस्तेमाल हुआ घिसा-पिटा ढंग"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "essential for something to work",
+          "hi": "अपरिहार्य, जिसके बिना काम न चल सके"
+        },
+        {
+          "en": "a characteristic mode of expression",
+          "hi": "अभिव्यक्ति की विशिष्ट शैली"
+        },
+        {
+          "en": "a lack of agreement between elements",
+          "hi": "असंगति या बेमेलपन"
+        },
+        {
+          "en": "able to work or express things in many ways",
+          "hi": "कई प्रकार के काम या अभिव्यक्ति में सक्षम"
+        }
+      ],
+      "q": {
+        "en": "What does “idiom” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘idiom’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "a characteristic mode of expression",
+        "hi": "अभिव्यक्ति की विशिष्ट शैली"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "essential for something to work",
+          "hi": "अपरिहार्य, जिसके बिना काम न चल सके"
+        },
+        {
+          "en": "a lack of agreement between elements",
+          "hi": "असंगति या बेमेलपन"
+        },
+        {
+          "en": "able to work or express things in many ways",
+          "hi": "कई प्रकार के काम या अभिव्यक्ति में सक्षम"
+        },
+        {
+          "en": "with parts that connect clearly",
+          "hi": "जिसके अलग-अलग हिस्से साफ़ ढंग से जुड़े हों"
+        }
+      ],
+      "q": {
+        "en": "What does “indispensable” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘indispensable’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "essential for something to work",
+        "hi": "अपरिहार्य, जिसके बिना काम न चल सके"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH04-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "able to work or express things in many ways",
+          "hi": "कई प्रकार के काम या अभिव्यक्ति में सक्षम"
+        },
+        {
+          "en": "with parts that connect clearly",
+          "hi": "जिसके अलग-अलग हिस्से साफ़ ढंग से जुड़े हों"
+        },
+        {
+          "en": "an exaggerated presentation of events and emotions",
+          "hi": "भावनाओं और घटनाओं की अतिनाटकीय प्रस्तुति"
+        },
+        {
+          "en": "a lack of agreement between elements",
+          "hi": "असंगति या बेमेलपन"
+        }
+      ],
+      "q": {
+        "en": "What does “dissonance” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘dissonance’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "a lack of agreement between elements",
+        "hi": "असंगति या बेमेलपन"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH04.vocabulary",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "What is Wrong with Indian Films",
+    "hi": "भारतीय फ़िल्मों में क्या गड़बड़ी है"
+  },
+  "version": "1.0"
+}

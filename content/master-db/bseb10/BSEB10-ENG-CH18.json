@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.ENG.CH18",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Walter de la Mare",
+          "hi": "वाल्टर डी ला मेयर"
+        },
+        {
+          "en": "Dr. Rana S. P. Singh",
+          "hi": "डॉ. राणा एस. पी. सिंह"
+        },
+        {
+          "en": "John Galsworthy",
+          "hi": "जॉन गॉल्सवर्दी"
+        },
+        {
+          "en": "Anton Chekhov",
+          "hi": "अंतोन चेखव"
+        }
+      ],
+      "q": {
+        "en": "Who is credited with writing Allergy?",
+        "hi": "एलर्जी पाठ के लेखक कौन हैं?"
+      },
+      "solution": {
+        "en": "The source attributes the article to Dr. Rana S. P. Singh.",
+        "hi": "स्रोत लेख का श्रेय डॉ. राणा एस. पी. सिंह को देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.author",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Prem Shankar",
+          "hi": "प्रेम शंकर"
+        },
+        {
+          "en": "Premchand",
+          "hi": "प्रेमचंद"
+        },
+        {
+          "en": "John Galsworthy",
+          "hi": "जॉन गॉल्सवर्दी"
+        },
+        {
+          "en": "Anton Chekhov",
+          "hi": "अंतोन चेखव"
+        }
+      ],
+      "q": {
+        "en": "Whose experience introduces the article?",
+        "hi": "किसके अनुभव से लेख शुरू होता है?"
+      },
+      "solution": {
+        "en": "His visit to a clinic introduces the subject.",
+        "hi": "उसका क्लिनिक जाना विषय का परिचय देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.opening",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Itching",
+          "hi": "खुजली"
+        },
+        {
+          "en": "Loss of a fingernail after injury",
+          "hi": "चोट से नाखून निकलना"
+        },
+        {
+          "en": "Broken bone",
+          "hi": "हड्डी टूटना"
+        },
+        {
+          "en": "Tooth fracture",
+          "hi": "दाँत टूटना"
+        }
+      ],
+      "q": {
+        "en": "What complaint prompts the visit?",
+        "hi": "किस शिकायत के कारण वह चिकित्सक के पास जाता है?"
+      },
+      "solution": {
+        "en": "He experiences itching on waking.",
+        "hi": "उठने पर उसे खुजली होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.opening",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Reproductive system",
+          "hi": "प्रजनन तंत्र"
+        },
+        {
+          "en": "Immune system",
+          "hi": "प्रतिरक्षा तंत्र"
+        },
+        {
+          "en": "Urinary system alone",
+          "hi": "केवल मूत्र तंत्र"
+        },
+        {
+          "en": "Muscular system alone",
+          "hi": "केवल पेशी तंत्र"
+        }
+      ],
+      "q": {
+        "en": "Which body system is involved in an allergy?",
+        "hi": "एलर्जी में शरीर का कौन-सा तंत्र शामिल होता है?"
+      },
+      "solution": {
+        "en": "Allergy involves an immune response to a trigger.",
+        "hi": "एलर्जी किसी कारक पर प्रतिरक्षा प्रतिक्रिया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.concept",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "A medical instrument",
+          "hi": "चिकित्सा उपकरण"
+        },
+        {
+          "en": "Allergen",
+          "hi": "एलर्जेन"
+        },
+        {
+          "en": "A food recipe",
+          "hi": "खाने की विधि"
+        },
+        {
+          "en": "A bone",
+          "hi": "हड्डी"
+        }
+      ],
+      "q": {
+        "en": "What is a substance capable of triggering allergy called?",
+        "hi": "एलर्जी शुरू करने वाले पदार्थ को क्या कहते हैं?"
+      },
+      "solution": {
+        "en": "An allergen can provoke an allergic response in susceptible people.",
+        "hi": "एलर्जेन संवेदनशील लोगों में प्रतिक्रिया शुरू कर सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.concept",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "A calendar",
+          "hi": "कैलेंडर"
+        },
+        {
+          "en": "A medical instrument",
+          "hi": "चिकित्सा उपकरण"
+        },
+        {
+          "en": "A nutrient",
+          "hi": "पोषक तत्त्व"
+        },
+        {
+          "en": "Allergy",
+          "hi": "एलर्जी"
+        }
+      ],
+      "q": {
+        "en": "What term describes the body's allergic response rather than its trigger?",
+        "hi": "कारक के बजाय शरीर की एलर्जी प्रतिक्रिया का नाम क्या है?"
+      },
+      "solution": {
+        "en": "The trigger and the reaction are different concepts.",
+        "hi": "कारक और प्रतिक्रिया अलग अवधारणाएँ हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.concept",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Symptom",
+          "hi": "लक्षण"
+        },
+        {
+          "en": "A food recipe",
+          "hi": "खाने की विधि"
+        },
+        {
+          "en": "A nutrient",
+          "hi": "पोषक तत्त्व"
+        },
+        {
+          "en": "A bone",
+          "hi": "हड्डी"
+        }
+      ],
+      "q": {
+        "en": "What is a noticeable sign of a health problem called?",
+        "hi": "स्वास्थ्य समस्या का महसूस या दिखाई देने वाला संकेत क्या कहलाता है?"
+      },
+      "solution": {
+        "en": "The reading gives itching and sneezing as examples.",
+        "hi": "पाठ खुजली और छींक के उदाहरण देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.concept",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pollen",
+          "hi": "परागकण"
+        },
+        {
+          "en": "A glass window",
+          "hi": "काँच की खिड़की"
+        },
+        {
+          "en": "A metal spoon",
+          "hi": "धातु का चम्मच"
+        },
+        {
+          "en": "A wooden chair",
+          "hi": "लकड़ी की कुर्सी"
+        }
+      ],
+      "q": {
+        "en": "Which airborne material can increase during flowering seasons?",
+        "hi": "फूल आने के मौसम में कौन-सा वायुवाहित पदार्थ बढ़ सकता है?"
+      },
+      "solution": {
+        "en": "Plants release pollen during particular flowering periods.",
+        "hi": "पौधे विशेष फूलने के समय पराग छोड़ते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.triggers",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "A ceramic cup",
+          "hi": "चीनी मिट्टी का कप"
+        },
+        {
+          "en": "A metal spoon",
+          "hi": "धातु का चम्मच"
+        },
+        {
+          "en": "Dust mites",
+          "hi": "धूल के सूक्ष्म जीव"
+        },
+        {
+          "en": "A glass window",
+          "hi": "काँच की खिड़की"
+        }
+      ],
+      "q": {
+        "en": "Which household allergen source can be present year-round?",
+        "hi": "कौन-सा घरेलू एलर्जी कारक सालभर रह सकता है?"
+      },
+      "solution": {
+        "en": "Exposure to house dust mites can be perennial.",
+        "hi": "घर के धूल के सूक्ष्म जीवों से सालभर संपर्क हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.triggers",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "All allergies disappear without assessment.",
+          "hi": "सभी एलर्जी बिना जाँच मिट जाती हैं।"
+        },
+        {
+          "en": "Allergic reactions depend only on age.",
+          "hi": "एलर्जी केवल आयु पर निर्भर करती है।"
+        },
+        {
+          "en": "Sensitivity varies among individuals.",
+          "hi": "व्यक्तियों में संवेदनशीलता अलग होती है।"
+        },
+        {
+          "en": "No medical history is ever useful.",
+          "hi": "चिकित्सकीय इतिहास कभी उपयोगी नहीं होता।"
+        }
+      ],
+      "q": {
+        "en": "Why can one person react to a substance while another does not?",
+        "hi": "एक व्यक्ति पदार्थ पर प्रतिक्रिया करता है और दूसरा क्यों नहीं?"
+      },
+      "solution": {
+        "en": "The article explains that allergens do not affect everyone equally.",
+        "hi": "लेख बताता है कि एलर्जेन सब पर समान प्रभाव नहीं डालते।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.triggers",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Broken bone",
+          "hi": "हड्डी टूटना"
+        },
+        {
+          "en": "Muscle sprain",
+          "hi": "मांसपेशी में मोच"
+        },
+        {
+          "en": "Loss of a fingernail after injury",
+          "hi": "चोट से नाखून निकलना"
+        },
+        {
+          "en": "Breathing difficulty",
+          "hi": "साँस लेने में परेशानी"
+        }
+      ],
+      "q": {
+        "en": "Which respiratory symptom is mentioned?",
+        "hi": "कौन-सा श्वसन संबंधी लक्षण बताया गया है?"
+      },
+      "solution": {
+        "en": "The chapter includes breathing trouble among possible symptoms.",
+        "hi": "पाठ साँस की परेशानी को संभावित लक्षण बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.symptoms",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Muscle sprain",
+          "hi": "मांसपेशी में मोच"
+        },
+        {
+          "en": "Sneezing",
+          "hi": "छींक"
+        },
+        {
+          "en": "Loss of a fingernail after injury",
+          "hi": "चोट से नाखून निकलना"
+        },
+        {
+          "en": "Tooth fracture",
+          "hi": "दाँत टूटना"
+        }
+      ],
+      "q": {
+        "en": "Which nasal symptom is listed?",
+        "hi": "नाक से संबंधित कौन-सा लक्षण सूचीबद्ध है?"
+      },
+      "solution": {
+        "en": "Sneezing is one of the examples of allergy symptoms.",
+        "hi": "छींक एलर्जी के लक्षणों का उदाहरण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.symptoms",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "A food recipe",
+          "hi": "खाने की विधि"
+        },
+        {
+          "en": "A bone",
+          "hi": "हड्डी"
+        },
+        {
+          "en": "A calendar",
+          "hi": "कैलेंडर"
+        },
+        {
+          "en": "Inflammation",
+          "hi": "सूजन संबंधी प्रतिक्रिया"
+        }
+      ],
+      "q": {
+        "en": "Which term denotes a biological response associated with swelling?",
+        "hi": "सूजन से संबंधित जैविक प्रतिक्रिया को क्या कहते हैं?"
+      },
+      "solution": {
+        "en": "Inflammation may occur in the immune response.",
+        "hi": "प्रतिरक्षा प्रतिक्रिया में सूजन हो सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.concept",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "An antibody",
+          "hi": "एक एंटीबॉडी"
+        },
+        {
+          "en": "A bone",
+          "hi": "हड्डी"
+        },
+        {
+          "en": "A nutrient",
+          "hi": "पोषक तत्त्व"
+        },
+        {
+          "en": "A food recipe",
+          "hi": "खाने की विधि"
+        }
+      ],
+      "q": {
+        "en": "What is IgE classified as?",
+        "hi": "IgE किस श्रेणी में आता है?"
+      },
+      "solution": {
+        "en": "IgE is an immune-system protein involved in many allergic responses.",
+        "hi": "IgE कई एलर्जी प्रतिक्रियाओं में शामिल प्रतिरक्षा प्रोटीन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.concept",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "No, progression differs among people.",
+          "hi": "नहीं, क्रम व्यक्तियों में अलग हो सकता है।"
+        },
+        {
+          "en": "Every symptom proves a single cause.",
+          "hi": "हर लक्षण एक ही कारण सिद्ध करता है।"
+        },
+        {
+          "en": "Allergic reactions depend only on age.",
+          "hi": "एलर्जी केवल आयु पर निर्भर करती है।"
+        },
+        {
+          "en": "All people react identically.",
+          "hi": "सभी लोग एक जैसी प्रतिक्रिया करते हैं।"
+        }
+      ],
+      "q": {
+        "en": "Does every allergy follow the same progression?",
+        "hi": "क्या हर एलर्जी एक ही क्रम में बढ़ती है?"
+      },
+      "solution": {
+        "en": "The article says the allergy march is a possible pattern, not a certainty.",
+        "hi": "लेख एलर्जी मार्च को संभावित क्रम बताता है, निश्चित नहीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.concept",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Allergy march",
+          "hi": "एलर्जी मार्च"
+        },
+        {
+          "en": "A nutrient",
+          "hi": "पोषक तत्त्व"
+        },
+        {
+          "en": "A calendar",
+          "hi": "कैलेंडर"
+        },
+        {
+          "en": "A medical instrument",
+          "hi": "चिकित्सा उपकरण"
+        }
+      ],
+      "q": {
+        "en": "Which expression refers to a possible sequence of allergic conditions over time?",
+        "hi": "समय के साथ एलर्जी स्थितियों के संभावित क्रम को क्या कहते हैं?"
+      },
+      "solution": {
+        "en": "It describes a pattern in some people.",
+        "hi": "यह कुछ लोगों में दिखने वाला क्रम है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.concept",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "No medical history is ever useful.",
+          "hi": "चिकित्सकीय इतिहास कभी उपयोगी नहीं होता।"
+        },
+        {
+          "en": "Every symptom proves a single cause.",
+          "hi": "हर लक्षण एक ही कारण सिद्ध करता है।"
+        },
+        {
+          "en": "Early skin symptoms followed by respiratory problems",
+          "hi": "पहले त्वचा के लक्षण, फिर श्वसन समस्याएँ"
+        },
+        {
+          "en": "All allergies disappear without assessment.",
+          "hi": "सभी एलर्जी बिना जाँच मिट जाती हैं।"
+        }
+      ],
+      "q": {
+        "en": "What progression is illustrated by the allergy march?",
+        "hi": "एलर्जी मार्च में किस क्रम का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The source describes this as a possible progression.",
+        "hi": "स्रोत इसे संभावित क्रम बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.concept",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "A railway worker",
+          "hi": "रेलवे कर्मचारी"
+        },
+        {
+          "en": "Avoid or limit contact",
+          "hi": "संपर्क से बचना या कम करना"
+        },
+        {
+          "en": "A furniture seller",
+          "hi": "फर्नीचर विक्रेता"
+        },
+        {
+          "en": "Ignore severe symptoms",
+          "hi": "गंभीर लक्षण अनदेखे करना"
+        }
+      ],
+      "q": {
+        "en": "What approach reduces exposure to an identified trigger?",
+        "hi": "पहचाने गए कारक से संपर्क कम करने का तरीका क्या है?"
+      },
+      "solution": {
+        "en": "Limiting exposure may help manage allergy.",
+        "hi": "संपर्क घटाने से एलर्जी प्रबंधन में मदद मिल सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.care",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Use random medication",
+          "hi": "बिना सलाह दवा लेना"
+        },
+        {
+          "en": "A furniture seller",
+          "hi": "फर्नीचर विक्रेता"
+        },
+        {
+          "en": "Ignore severe symptoms",
+          "hi": "गंभीर लक्षण अनदेखे करना"
+        },
+        {
+          "en": "A medical specialist",
+          "hi": "चिकित्सा विशेषज्ञ"
+        }
+      ],
+      "q": {
+        "en": "Under whose supervision is allergy immunotherapy discussed?",
+        "hi": "एलर्जी इम्यूनोथेरेपी किसकी देखरेख में बताई गई है?"
+      },
+      "solution": {
+        "en": "The reading describes specialist-supervised immunotherapy.",
+        "hi": "पाठ विशेषज्ञ की देखरेख वाली इम्यूनोथेरेपी बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.care",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Allergic reactions depend only on age.",
+          "hi": "एलर्जी केवल आयु पर निर्भर करती है।"
+        },
+        {
+          "en": "It helps relate symptoms to possible exposure.",
+          "hi": "यह लक्षणों को संभावित संपर्क से जोड़ने में मदद करता है।"
+        },
+        {
+          "en": "All allergies disappear without assessment.",
+          "hi": "सभी एलर्जी बिना जाँच मिट जाती हैं।"
+        },
+        {
+          "en": "Every symptom proves a single cause.",
+          "hi": "हर लक्षण एक ही कारण सिद्ध करता है।"
+        }
+      ],
+      "q": {
+        "en": "Why is the timing of symptoms useful?",
+        "hi": "लक्षणों का समय उपयोगी क्यों है?"
+      },
+      "solution": {
+        "en": "Timing is one clue in investigating triggers.",
+        "hi": "समय कारक की जाँच में एक संकेत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.care",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Every symptom proves a single cause.",
+          "hi": "हर लक्षण एक ही कारण सिद्ध करता है।"
+        },
+        {
+          "en": "Allergic reactions depend only on age.",
+          "hi": "एलर्जी केवल आयु पर निर्भर करती है।"
+        },
+        {
+          "en": "It may help assess allergic risk.",
+          "hi": "इससे एलर्जी जोखिम समझने में मदद मिल सकती है।"
+        },
+        {
+          "en": "All allergies disappear without assessment.",
+          "hi": "सभी एलर्जी बिना जाँच मिट जाती हैं।"
+        }
+      ],
+      "q": {
+        "en": "Why might a clinician ask about family history?",
+        "hi": "चिकित्सक पारिवारिक इतिहास क्यों पूछ सकता है?"
+      },
+      "solution": {
+        "en": "Family history is among the information used to understand possible causes.",
+        "hi": "पारिवारिक इतिहास संभावित कारण समझने की जानकारी में शामिल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.care",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Continuing throughout the year",
+          "hi": "सालभर जारी रहने वाला"
+        },
+        {
+          "en": "A music instrument",
+          "hi": "संगीत वाद्य"
+        },
+        {
+          "en": "A metal container",
+          "hi": "धातु का पात्र"
+        },
+        {
+          "en": "A traffic rule",
+          "hi": "यातायात नियम"
+        }
+      ],
+      "q": {
+        "en": "What does perennial mean?",
+        "hi": "Perennial का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The term contrasts with seasonal exposure.",
+        "hi": "शब्द मौसमी संपर्क से अलग है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "A traffic rule",
+          "hi": "यातायात नियम"
+        },
+        {
+          "en": "A metal container",
+          "hi": "धातु का पात्र"
+        },
+        {
+          "en": "A written invitation",
+          "hi": "लिखित निमंत्रण"
+        },
+        {
+          "en": "Associated with a particular season",
+          "hi": "विशेष मौसम से संबंधित"
+        }
+      ],
+      "q": {
+        "en": "What does seasonal mean?",
+        "hi": "Seasonal का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Seasonal exposures change with the time of year.",
+        "hi": "मौसमी संपर्क वर्ष के समय के साथ बदलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "A metal container",
+          "hi": "धातु का पात्र"
+        },
+        {
+          "en": "A type of currency",
+          "hi": "मुद्रा का प्रकार"
+        },
+        {
+          "en": "A protein that recognises a target",
+          "hi": "लक्ष्य पहचानने वाला प्रोटीन"
+        },
+        {
+          "en": "A traffic rule",
+          "hi": "यातायात नियम"
+        }
+      ],
+      "q": {
+        "en": "What is an antibody?",
+        "hi": "एंटीबॉडी क्या है?"
+      },
+      "solution": {
+        "en": "Antibodies form part of immune defence.",
+        "hi": "एंटीबॉडी प्रतिरक्षा सुरक्षा का हिस्सा हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "A type of currency",
+          "hi": "मुद्रा का प्रकार"
+        },
+        {
+          "en": "A metal container",
+          "hi": "धातु का पात्र"
+        },
+        {
+          "en": "A written invitation",
+          "hi": "लिखित निमंत्रण"
+        },
+        {
+          "en": "Fine grains produced by plants",
+          "hi": "पौधों से बनने वाले सूक्ष्म कण"
+        }
+      ],
+      "q": {
+        "en": "What is pollen?",
+        "hi": "परागकण क्या है?"
+      },
+      "solution": {
+        "en": "The chapter mentions pollen as a possible trigger.",
+        "hi": "पाठ परागकण को संभावित कारक बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Allergic reactions depend only on age.",
+          "hi": "एलर्जी केवल आयु पर निर्भर करती है।"
+        },
+        {
+          "en": "All people react identically.",
+          "hi": "सभी लोग एक जैसी प्रतिक्रिया करते हैं।"
+        },
+        {
+          "en": "To make the medical topic relatable",
+          "hi": "चिकित्सकीय विषय को सहज बनाने के लिए"
+        },
+        {
+          "en": "No medical history is ever useful.",
+          "hi": "चिकित्सकीय इतिहास कभी उपयोगी नहीं होता।"
+        }
+      ],
+      "q": {
+        "en": "Why does the article begin with an individual experience?",
+        "hi": "लेख व्यक्तिगत अनुभव से क्यों शुरू होता है?"
+      },
+      "solution": {
+        "en": "Prem Shankar's complaint leads into the general explanation.",
+        "hi": "प्रेम शंकर की शिकायत सामान्य व्याख्या की भूमिका बनती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Allergic reactions depend only on age.",
+          "hi": "एलर्जी केवल आयु पर निर्भर करती है।"
+        },
+        {
+          "en": "Every symptom proves a single cause.",
+          "hi": "हर लक्षण एक ही कारण सिद्ध करता है।"
+        },
+        {
+          "en": "To explain basic allergy concepts",
+          "hi": "एलर्जी की बुनियादी अवधारणाएँ समझाना"
+        },
+        {
+          "en": "All people react identically.",
+          "hi": "सभी लोग एक जैसी प्रतिक्रिया करते हैं।"
+        }
+      ],
+      "q": {
+        "en": "What is the main purpose of the reading?",
+        "hi": "पाठ का मुख्य उद्देश्य क्या है?"
+      },
+      "solution": {
+        "en": "The article defines triggers, responses and care approaches.",
+        "hi": "लेख कारक, प्रतिक्रिया और देखभाल के तरीके समझाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "All allergies disappear without assessment.",
+          "hi": "सभी एलर्जी बिना जाँच मिट जाती हैं।"
+        },
+        {
+          "en": "Pollen released by the plant",
+          "hi": "पौधे से निकलने वाला पराग"
+        },
+        {
+          "en": "Allergic reactions depend only on age.",
+          "hi": "एलर्जी केवल आयु पर निर्भर करती है।"
+        },
+        {
+          "en": "All people react identically.",
+          "hi": "सभी लोग एक जैसी प्रतिक्रिया करते हैं।"
+        }
+      ],
+      "q": {
+        "en": "A person sneezes near a flowering plant. Which item is a possible trigger?",
+        "hi": "फूलदार पौधे के पास किसी को छींक आती है। संभावित कारक क्या है?"
+      },
+      "solution": {
+        "en": "Pollen can cause allergy in susceptible people, though this alone is not a diagnosis.",
+        "hi": "पराग संवेदनशील व्यक्ति में एलर्जी कर सकता है, पर इससे अकेले निदान नहीं होता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "All allergies disappear without assessment.",
+          "hi": "सभी एलर्जी बिना जाँच मिट जाती हैं।"
+        },
+        {
+          "en": "Allergic reactions depend only on age.",
+          "hi": "एलर्जी केवल आयु पर निर्भर करती है।"
+        },
+        {
+          "en": "No medical history is ever useful.",
+          "hi": "चिकित्सकीय इतिहास कभी उपयोगी नहीं होता।"
+        },
+        {
+          "en": "Itching is a symptom; an allergen is a trigger.",
+          "hi": "खुजली लक्षण है; एलर्जेन कारक है।"
+        }
+      ],
+      "q": {
+        "en": "Which statement correctly distinguishes symptom and trigger?",
+        "hi": "कौन-सा कथन लक्षण और कारक में सही अंतर करता है?"
+      },
+      "solution": {
+        "en": "The article treats the experienced sign and triggering substance separately.",
+        "hi": "लेख अनुभव किए गए संकेत और कारक पदार्थ को अलग मानता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH18-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "All people react identically.",
+          "hi": "सभी लोग एक जैसी प्रतिक्रिया करते हैं।"
+        },
+        {
+          "en": "Care depends on the individual and professional advice.",
+          "hi": "देखभाल व्यक्ति और विशेषज्ञ की सलाह पर निर्भर है।"
+        },
+        {
+          "en": "All allergies disappear without assessment.",
+          "hi": "सभी एलर्जी बिना जाँच मिट जाती हैं।"
+        },
+        {
+          "en": "No medical history is ever useful.",
+          "hi": "चिकित्सकीय इतिहास कभी उपयोगी नहीं होता।"
+        }
+      ],
+      "q": {
+        "en": "Which conclusion about treatment is supported?",
+        "hi": "उपचार के बारे में कौन-सा निष्कर्ष पाठ के अनुरूप है?"
+      },
+      "solution": {
+        "en": "The chapter describes general approaches rather than a universal cure.",
+        "hi": "पाठ सार्वभौमिक इलाज के बजाय सामान्य तरीके बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH18.application",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Allergy",
+    "hi": "एलर्जी"
+  },
+  "version": "1.0"
+}

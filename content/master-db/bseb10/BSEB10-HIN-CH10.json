@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH10",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ashok Vajpeyi",
+          "hi": "अशोक वाजपेयी"
+        },
+        {
+          "en": "Yatindra Mishra",
+          "hi": "यतींद्र मिश्र"
+        },
+        {
+          "en": "Mahatma Gandhi",
+          "hi": "महात्मा गाँधी"
+        },
+        {
+          "en": "Vinod Kumar Shukla",
+          "hi": "विनोद कुमार शुक्ल"
+        }
+      ],
+      "q": {
+        "en": "Who wrote the story Fish?",
+        "hi": "मछली कहानी के रचनाकार कौन हैं?"
+      },
+      "solution": {
+        "en": "The story is by Vinod Kumar Shukla.",
+        "hi": "कहानी विनोद कुमार शुक्ल की रचना है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.writer",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "The father",
+          "hi": "पिता"
+        },
+        {
+          "en": "A fish seller",
+          "hi": "मछली विक्रेता"
+        },
+        {
+          "en": "A child narrator",
+          "hi": "एक बाल कथावाचक"
+        },
+        {
+          "en": "An outside tourist",
+          "hi": "एक बाहरी पर्यटक"
+        }
+      ],
+      "q": {
+        "en": "Through whose perspective are events mainly presented?",
+        "hi": "कहानी में घटनाओं को मुख्यतः किसकी दृष्टि से जाना जाता है?"
+      },
+      "solution": {
+        "en": "Events are presented through the child narrator’s experience.",
+        "hi": "घटनाएँ बाल कथावाचक के अनुभव के माध्यम से आती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.viewpoint",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bhaggu",
+          "hi": "भग्गू"
+        },
+        {
+          "en": "Ali Bakhsh",
+          "hi": "अलीबख्श"
+        },
+        {
+          "en": "Bismillah Khan",
+          "hi": "बिस्मिल्ला खाँ"
+        },
+        {
+          "en": "Santu",
+          "hi": "संतू"
+        }
+      ],
+      "q": {
+        "en": "Who shares the narrator’s concern for saving the fish?",
+        "hi": "मछलियों को बचाने की चिंता में कथावाचक का साथी कौन है?"
+      },
+      "solution": {
+        "en": "Santu and the narrator make a plan together.",
+        "hi": "संतू और कथावाचक मिलकर योजना बनाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "It is snowing.",
+          "hi": "बर्फ गिर रही है।"
+        },
+        {
+          "en": "It is raining.",
+          "hi": "बारिश हो रही है।"
+        },
+        {
+          "en": "A sandstorm is blowing.",
+          "hi": "आँधी में रेत उड़ रही है।"
+        },
+        {
+          "en": "A hot wind is blowing in sunshine.",
+          "hi": "धूप में लू चल रही है।"
+        }
+      ],
+      "q": {
+        "en": "What is the weather like on the way home?",
+        "hi": "घर लौटते समय मौसम कैसा है?"
+      },
+      "solution": {
+        "en": "The children return home in the rain.",
+        "hi": "बच्चे बारिश में घर लौट रहे हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "In a wooden cupboard",
+          "hi": "लकड़ी की अलमारी में"
+        },
+        {
+          "en": "In a closed book",
+          "hi": "बंद किताब में"
+        },
+        {
+          "en": "In a shoe box",
+          "hi": "जूते के डिब्बे में"
+        },
+        {
+          "en": "In a cloth bag",
+          "hi": "झोले में"
+        }
+      ],
+      "q": {
+        "en": "In what were the fish brought home?",
+        "hi": "मछलियाँ घर तक किस वस्तु में लाई गईं?"
+      },
+      "solution": {
+        "en": "The fish were in a bag on the way home.",
+        "hi": "रास्ते में मछलियाँ झोले में थीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dry soil",
+          "hi": "सूखी मिट्टी"
+        },
+        {
+          "en": "Flour",
+          "hi": "आटा"
+        },
+        {
+          "en": "Water",
+          "hi": "पानी"
+        },
+        {
+          "en": "Sand",
+          "hi": "रेत"
+        }
+      ],
+      "q": {
+        "en": "What did the children try to put the fish into on reaching home?",
+        "hi": "घर पहुँचकर बच्चों ने मछलियों को किसमें डालने की कोशिश की?"
+      },
+      "solution": {
+        "en": "Water gave hope of keeping the fish alive.",
+        "hi": "पानी से मछलियों के जीवित रहने की आशा थी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "One fish to raise",
+          "hi": "पालने के लिए एक मछली"
+        },
+        {
+          "en": "A market shop",
+          "hi": "बाजार की दुकान"
+        },
+        {
+          "en": "A new cutting board",
+          "hi": "एक नया पाटा"
+        },
+        {
+          "en": "A raincoat",
+          "hi": "बारिश का कोट"
+        }
+      ],
+      "q": {
+        "en": "What do the children plan to ask their father for?",
+        "hi": "बच्चे पिता से क्या माँगने की योजना बनाते हैं?"
+      },
+      "solution": {
+        "en": "They want to ask for one fish and raise it.",
+        "hi": "वे एक मछली माँगकर बड़ी करना चाहते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Santu",
+          "hi": "संतू"
+        },
+        {
+          "en": "Child narrator",
+          "hi": "बाल कथावाचक"
+        },
+        {
+          "en": "Bhaggu",
+          "hi": "भग्गू"
+        },
+        {
+          "en": "Fish seller",
+          "hi": "मछली विक्रेता"
+        }
+      ],
+      "q": {
+        "en": "Who is associated with cutting the fish at home?",
+        "hi": "घर में मछली काटने का काम किससे जुड़ा है?"
+      },
+      "solution": {
+        "en": "Bhaggu is the household servant who cuts the fish.",
+        "hi": "भग्गू घर का नौकर है और मछली काटता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Both only sell fish.",
+          "hi": "दोनों केवल मछली बेचते हैं।"
+        },
+        {
+          "en": "Adults want to raise fish; children want to cut them.",
+          "hi": "बड़े पालना चाहते हैं, बच्चे काटना चाहते हैं।"
+        },
+        {
+          "en": "Both treat fish as toys.",
+          "hi": "दोनों मछली को खिलौना मानते हैं।"
+        },
+        {
+          "en": "Children want to save life; adults prepare food.",
+          "hi": "बच्चे जीव बचाना चाहते हैं, बड़े भोजन तैयार करते हैं।"
+        }
+      ],
+      "q": {
+        "en": "What is the main difference between the children’s and adults’ views of fish?",
+        "hi": "मछली के बारे में बच्चों और बड़ों की सोच का मुख्य अंतर क्या है?"
+      },
+      "solution": {
+        "en": "Two perspectives clash: living creature and food.",
+        "hi": "जीवित प्राणी और भोजन के दो दृष्टिकोण टकराते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.conflict",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Stopping rain",
+          "hi": "बारिश रोकने की"
+        },
+        {
+          "en": "Opening a market",
+          "hi": "बाजार खोलने की"
+        },
+        {
+          "en": "Keeping the fish alive",
+          "hi": "मछली को जीवित रखने की"
+        },
+        {
+          "en": "Cooking food",
+          "hi": "खाना पकाने की"
+        }
+      ],
+      "q": {
+        "en": "What hope does the bucket represent for the children?",
+        "hi": "बाल्टी बच्चों के लिए किस आशा का प्रतीक बनती है?"
+      },
+      "solution": {
+        "en": "Water in the bucket may help the fish survive.",
+        "hi": "बाल्टी में पानी मछली के बचने का साधन बन सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.objects",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pata",
+          "hi": "पाटा"
+        },
+        {
+          "en": "Nali",
+          "hi": "नाली"
+        },
+        {
+          "en": "Deodhi",
+          "hi": "ड्योढ़ी"
+        },
+        {
+          "en": "Jhola",
+          "hi": "झोला"
+        }
+      ],
+      "q": {
+        "en": "Which Hindi word means a cloth bag?",
+        "hi": "कपड़े के थैले का दूसरा नाम क्या है?"
+      },
+      "solution": {
+        "en": "Jhola means a cloth bag.",
+        "hi": "झोला कपड़े का थैला होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Studying",
+          "hi": "पढ़ाई"
+        },
+        {
+          "en": "Bathing",
+          "hi": "स्नान"
+        },
+        {
+          "en": "Trading",
+          "hi": "बाजार"
+        },
+        {
+          "en": "Farming",
+          "hi": "खेती"
+        }
+      ],
+      "q": {
+        "en": "What is a nahan ghar used for?",
+        "hi": "नहानघर किस काम के लिए बना स्थान है?"
+      },
+      "solution": {
+        "en": "Nahan ghar means a bathing place.",
+        "hi": "नहानघर का अर्थ स्नान करने की जगह है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Jhola",
+          "hi": "झोला"
+        },
+        {
+          "en": "Bucket",
+          "hi": "बाल्टी"
+        },
+        {
+          "en": "Drain",
+          "hi": "नाली"
+        },
+        {
+          "en": "Pata",
+          "hi": "पाटा"
+        }
+      ],
+      "q": {
+        "en": "What is the flat board used for cutting fish called?",
+        "hi": "मछली काटने के लिए प्रयुक्त सपाट तख्ते को क्या कहा गया है?"
+      },
+      "solution": {
+        "en": "A pata is a flat board.",
+        "hi": "पाटा एक सपाट तख्ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Envy",
+          "hi": "ईर्ष्या"
+        },
+        {
+          "en": "Compassion",
+          "hi": "करुणा"
+        },
+        {
+          "en": "Arrogance",
+          "hi": "अहंकार"
+        },
+        {
+          "en": "Indifference",
+          "hi": "उदासीनता"
+        }
+      ],
+      "q": {
+        "en": "Which emotion involves feeling the suffering of a creature in distress?",
+        "hi": "किसी संकटग्रस्त जीव की पीड़ा महसूस करना किस भाव से जुड़ता है?"
+      },
+      "solution": {
+        "en": "Compassion is sensitivity to another’s suffering.",
+        "hi": "करुणा दूसरे के दुःख के प्रति संवेदना है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Closing the eyes",
+          "hi": "आँखें बंद करना"
+        },
+        {
+          "en": "Running fast",
+          "hi": "तेज दौड़ना"
+        },
+        {
+          "en": "Speaking softly",
+          "hi": "धीरे बोलना"
+        },
+        {
+          "en": "Staring steadily",
+          "hi": "एकटक देखना"
+        }
+      ],
+      "q": {
+        "en": "What does the expression tukur-tukur dekhna mean?",
+        "hi": "टुकुर-टुकुर देखने का आशय क्या है?"
+      },
+      "solution": {
+        "en": "The expression describes looking steadily.",
+        "hi": "यह अभिव्यक्ति लगातार देखने का ढंग बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Through government statistics",
+          "hi": "सरकारी आँकड़ों से"
+        },
+        {
+          "en": "Through concern for small objects and a creature",
+          "hi": "छोटी वस्तुओं और जीव की चिंता से"
+        },
+        {
+          "en": "Through trade rules",
+          "hi": "व्यापार के नियमों से"
+        },
+        {
+          "en": "Through lengthy scientific formulas",
+          "hi": "लंबे वैज्ञानिक सूत्रों से"
+        }
+      ],
+      "q": {
+        "en": "How is the child’s perspective evident in the story?",
+        "hi": "बाल-दृष्टि की पहचान इस कहानी में किससे होती है?"
+      },
+      "solution": {
+        "en": "The bag, bucket and fish matter especially in the child’s eyes.",
+        "hi": "बच्चे की नजर में झोला, बाल्टी और मछली विशेष महत्व रखते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.viewpoint",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Through definitions alone",
+          "hi": "केवल परिभाषाओं से"
+        },
+        {
+          "en": "Through their actions and conversation",
+          "hi": "उनके व्यवहार और बातचीत से"
+        },
+        {
+          "en": "Through tables",
+          "hi": "तालिकाओं से"
+        },
+        {
+          "en": "Through historical dates",
+          "hi": "ऐतिहासिक तिथियों से"
+        }
+      ],
+      "q": {
+        "en": "How does the story bring out the children’s sensitivity?",
+        "hi": "कहानी बच्चों की संवेदना को कैसे उभारती है?"
+      },
+      "solution": {
+        "en": "Their actions and words reveal their concern.",
+        "hi": "बच्चों की क्रियाएँ और बातें उनके मन की चिंता दिखाती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.style",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Care for living beings",
+          "hi": "जीवन के प्रति लगाव"
+        },
+        {
+          "en": "Desire for profit",
+          "hi": "लाभ कमाने की इच्छा"
+        },
+        {
+          "en": "Revenge",
+          "hi": "प्रतिशोध"
+        },
+        {
+          "en": "Showiness",
+          "hi": "दिखावा"
+        }
+      ],
+      "q": {
+        "en": "What quality does the desire to raise a fish reveal?",
+        "hi": "मछली पालने की इच्छा बच्चों के किस गुण को दिखाती है?"
+      },
+      "solution": {
+        "en": "They want to keep the fish alive and raise it.",
+        "hi": "वे मछली को जीवित रखना और बड़ा करना चाहते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Different wishes about the fish’s fate",
+          "hi": "मछली के भविष्य को लेकर अलग इच्छाओं से"
+        },
+        {
+          "en": "House decorations",
+          "hi": "घर की सजावट से"
+        },
+        {
+          "en": "Study hours",
+          "hi": "पढ़ाई के समय से"
+        },
+        {
+          "en": "Clothing colours",
+          "hi": "कपड़ों के रंग से"
+        }
+      ],
+      "q": {
+        "en": "What creates tension amid ordinary household work?",
+        "hi": "कहानी में घरेलू काम के बीच तनाव किससे उत्पन्न होता है?"
+      },
+      "solution": {
+        "en": "The children’s wish to save the fish clashes with food preparation.",
+        "hi": "बच्चों की बचाने की इच्छा भोजन तैयार करने के काम से टकराती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "A map of the city",
+          "hi": "नगर के नक्शे से"
+        },
+        {
+          "en": "Tax assessment",
+          "hi": "कर निर्धारण से"
+        },
+        {
+          "en": "Concern for the fish’s survival",
+          "hi": "मछली के जीवित रहने की चिंता से"
+        },
+        {
+          "en": "A sporting contest",
+          "hi": "खेल प्रतियोगिता से"
+        }
+      ],
+      "q": {
+        "en": "Why does a small detail such as the drain matter in the story?",
+        "hi": "नाली जैसे छोटे विवरण का कथा में महत्व किससे जुड़ा है?"
+      },
+      "solution": {
+        "en": "The children relate surrounding objects to the fish’s situation.",
+        "hi": "बच्चे आसपास की वस्तुओं को मछली की स्थिति से जोड़कर देखते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "By focusing on the fish’s movement and small actions",
+          "hi": "मछली की गति और छोटे कामों पर ध्यान देकर"
+        },
+        {
+          "en": "By preaching constantly",
+          "hi": "निरंतर उपदेश देकर"
+        },
+        {
+          "en": "By converting the story into statistics",
+          "hi": "कथा को आँकड़ों में बदलकर"
+        },
+        {
+          "en": "By removing the children",
+          "hi": "बच्चों की उपस्थिति हटाकर"
+        }
+      ],
+      "q": {
+        "en": "How does the story bring readers close to the children’s concern?",
+        "hi": "यह कहानी पाठक को बच्चों की चिंता के निकट कैसे लाती है?"
+      },
+      "solution": {
+        "en": "Small action details connect readers with their experience.",
+        "hi": "छोटे क्रियात्मक विवरण पाठक को उनकी अनुभूति से जोड़ते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.style",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Laughing after frightening an animal",
+          "hi": "किसी जीव को डराकर हँसना"
+        },
+        {
+          "en": "Finding safe help for an injured bird",
+          "hi": "घायल पक्षी के लिए सुरक्षित सहायता जुटाना"
+        },
+        {
+          "en": "Ignoring a thirsty animal",
+          "hi": "प्यासे जीव की उपेक्षा करना"
+        },
+        {
+          "en": "Deliberately harming an animal",
+          "hi": "जानबूझकर जीव को हानि पहुँचाना"
+        }
+      ],
+      "q": {
+        "en": "Which action reflects the children’s sensitivity?",
+        "hi": "कौन-सा व्यवहार कहानी के बच्चों की संवेदना से मेल खाता है?"
+      },
+      "solution": {
+        "en": "Wanting to protect a creature exemplifies compassion.",
+        "hi": "दूसरे जीव की रक्षा की इच्छा करुणा का उदाहरण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Two people read identical rules.",
+          "hi": "दो लोग समान नियम पढ़ते हैं।"
+        },
+        {
+          "en": "Two students give the same answer.",
+          "hi": "दो विद्यार्थी एक ही उत्तर देते हैं।"
+        },
+        {
+          "en": "A child sees a plant as living while another person sees it as an object.",
+          "hi": "एक बच्चा पौधे को जीव मानता है, दूसरा व्यक्ति उसे वस्तु समझता है।"
+        },
+        {
+          "en": "Two friends like the same game.",
+          "hi": "दो मित्र एक जैसा खेल पसंद करते हैं।"
+        }
+      ],
+      "q": {
+        "en": "Which situation illustrates a difference in perspectives like that in the story?",
+        "hi": "किस स्थिति में कहानी जैसा दृष्टिकोण का अंतर दिखाई देता है?"
+      },
+      "solution": {
+        "en": "Assigning different meanings to the same thing resembles the story’s tension.",
+        "hi": "एक ही चीज को अलग अर्थ देना कहानी के तनाव जैसा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Business rivalry",
+          "hi": "व्यापारिक प्रतिस्पर्धा"
+        },
+        {
+          "en": "Legal dispute",
+          "hi": "न्यायिक विवाद"
+        },
+        {
+          "en": "Shared purpose",
+          "hi": "साझा उद्देश्य"
+        },
+        {
+          "en": "Being strangers",
+          "hi": "अपरिचय"
+        }
+      ],
+      "q": {
+        "en": "What relationship is evident from Santu and the narrator’s plan?",
+        "hi": "संतू और कथावाचक की योजना से उनके बीच कौन-सा संबंध स्पष्ट होता है?"
+      },
+      "solution": {
+        "en": "Both want to save and raise a fish.",
+        "hi": "दोनों एक मछली बचाकर पालना चाहते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Musical practice",
+          "hi": "संगीत का अभ्यास"
+        },
+        {
+          "en": "A school game",
+          "hi": "विद्यालय का खेल"
+        },
+        {
+          "en": "An everyday food-related task",
+          "hi": "रोजमर्रा का भोजन-संबंधी काम"
+        },
+        {
+          "en": "A travel account",
+          "hi": "यात्रा का विवरण"
+        }
+      ],
+      "q": {
+        "en": "How do the adults regard cutting fish?",
+        "hi": "बड़ों के लिए मछली काटना किस तरह का काम है?"
+      },
+      "solution": {
+        "en": "The adults associate fish with preparing a meal.",
+        "hi": "घर के बड़े मछली को भोजन की तैयारी से जोड़ते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Formulas and equations",
+          "hi": "सूत्र और समीकरण"
+        },
+        {
+          "en": "Business accounts",
+          "hi": "व्यापारिक लेखे"
+        },
+        {
+          "en": "Political declarations",
+          "hi": "राजनीतिक घोषणाएँ"
+        },
+        {
+          "en": "Ordinary events and childhood experience",
+          "hi": "साधारण घटनाएँ और बाल अनुभव"
+        }
+      ],
+      "q": {
+        "en": "What is emphasized instead of lengthy moral speeches?",
+        "hi": "कहानी में बड़े नैतिक भाषणों के बजाय किसे प्राथमिकता मिलती है?"
+      },
+      "solution": {
+        "en": "The story creates meaning through small actions.",
+        "hi": "कहानी छोटे कार्यों के माध्यम से अर्थ पैदा करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.style",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "The circumstances of bringing the fish home",
+          "hi": "मछली लेकर घर पहुँचने की परिस्थिति"
+        },
+        {
+          "en": "The annual school examination",
+          "hi": "विद्यालय की वार्षिक परीक्षा"
+        },
+        {
+          "en": "A scientific classification of fish",
+          "hi": "मछली की वैज्ञानिक वर्गीकरण सूची"
+        },
+        {
+          "en": "Preparation for a concert",
+          "hi": "संगीत समारोह की तैयारी"
+        }
+      ],
+      "q": {
+        "en": "What aspect of the children’s experience does the rain develop?",
+        "hi": "कहानी में बारिश का वर्णन बच्चों के किस अनुभव को विस्तार देता है?"
+      },
+      "solution": {
+        "en": "Rain is part of the experience of returning home.",
+        "hi": "बारिश घर लौटने के अनुभव का हिस्सा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "The children’s empathy for a living creature",
+          "hi": "जीव के प्रति बच्चों की संवेदना"
+        },
+        {
+          "en": "The father’s name",
+          "hi": "पिता का नाम"
+        },
+        {
+          "en": "The market price of fish",
+          "hi": "मछली की बाजार दर"
+        },
+        {
+          "en": "Scientific study of weather",
+          "hi": "मौसम का वैज्ञानिक अध्ययन"
+        }
+      ],
+      "q": {
+        "en": "What aspect is missed if the fish is regarded only as food?",
+        "hi": "मछली को केवल भोजन मानने से कहानी का कौन-सा पक्ष छूटता है?"
+      },
+      "solution": {
+        "en": "The story centres the children’s concern for a living creature.",
+        "hi": "कहानी बच्चों की जीवित प्राणी के प्रति चिंता को केंद्र में रखती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.central",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "How is cloth stitched?",
+          "hi": "कपड़े की सिलाई कैसे की जाती है?"
+        },
+        {
+          "en": "Why can the wish to save a creature conflict with household needs?",
+          "hi": "एक जीव को बचाने की इच्छा और घरेलू जरूरत में टकराव क्यों होता है?"
+        },
+        {
+          "en": "How many millimetres of rain fell?",
+          "hi": "बारिश कितने मिलीमीटर हुई?"
+        },
+        {
+          "en": "What is the bucket’s diameter?",
+          "hi": "बाल्टी का व्यास कितना है?"
+        }
+      ],
+      "q": {
+        "en": "Which question invites reflection on the story’s main ethical tension?",
+        "hi": "किस प्रश्न से पाठ के मुख्य नैतिक तनाव पर विचार किया जा सकता है?"
+      },
+      "solution": {
+        "en": "The tension is between compassion for life and meal preparation.",
+        "hi": "कथा में जीव के प्रति करुणा और भोजन की तैयारी के बीच तनाव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH10-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "A child’s compassion for a living creature",
+          "hi": "जीव के प्रति बाल करुणा"
+        },
+        {
+          "en": "Accumulation of wealth",
+          "hi": "धन का संग्रह"
+        },
+        {
+          "en": "Political conflict",
+          "hi": "राजनीतिक संघर्ष"
+        },
+        {
+          "en": "Scientific invention",
+          "hi": "वैज्ञानिक आविष्कार"
+        }
+      ],
+      "q": {
+        "en": "What is the central feeling of the story?",
+        "hi": "कहानी का केंद्रीय भाव क्या है?"
+      },
+      "solution": {
+        "en": "The children’s wish to save the fish gives the story its emotional force.",
+        "hi": "बच्चों की मछली को बचाने की चाह कथा को संवेदनशील बनाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH10.central",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Fish",
+    "hi": "मछली"
+  },
+  "version": "1.0"
+}

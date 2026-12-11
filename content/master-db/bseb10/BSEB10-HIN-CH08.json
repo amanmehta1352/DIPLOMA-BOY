@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH08",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "A play",
+          "hi": "नाटक"
+        },
+        {
+          "en": "An autobiographical poem",
+          "hi": "आत्मकथात्मक कविता"
+        },
+        {
+          "en": "A travel diary",
+          "hi": "यात्रा-दैनिकी"
+        },
+        {
+          "en": "An interview",
+          "hi": "साक्षात्कार"
+        }
+      ],
+      "q": {
+        "en": "In what form are the experiences presented?",
+        "hi": "पाठ में अनुभव किस विधा से सामने आते हैं?"
+      },
+      "solution": {
+        "en": "The artist recounts memories in answers to questions.",
+        "hi": "साक्षात्कार। प्रश्नों के जवाब में कलाकार अपनी स्मृतियाँ सुनाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.format",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Kathak",
+          "hi": "कथक"
+        },
+        {
+          "en": "Stage lighting",
+          "hi": "रंगमंच की प्रकाश-सज्जा"
+        },
+        {
+          "en": "Painting",
+          "hi": "चित्रकला"
+        },
+        {
+          "en": "Bharatanatyam",
+          "hi": "भरतनाट्यम"
+        }
+      ],
+      "q": {
+        "en": "Which art is Birju Maharaj associated with?",
+        "hi": "बिरजू महाराज की कला कौन-सी है?"
+      },
+      "solution": {
+        "en": "The conversation concerns training and performance in Kathak.",
+        "hi": "कथक। उनकी बातचीत कथक की शिक्षा और प्रस्तुति से जुड़ी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.dance-form",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Listing book titles",
+          "hi": "पुस्तकों के नाम गिनना"
+        },
+        {
+          "en": "Measuring the height of the stage",
+          "hi": "मंच की ऊँचाई मापना"
+        },
+        {
+          "en": "Choosing the colour of fabric",
+          "hi": "कपड़े का रंग तय करना"
+        },
+        {
+          "en": "Noticing movements and emotions closely",
+          "hi": "सूक्ष्मता से गतिविधि और भाव देखना"
+        }
+      ],
+      "q": {
+        "en": "What capacity does careful observation represent for the artist?",
+        "hi": "‘निरखना’ कलाकार की किस क्षमता से संबंधित है?"
+      },
+      "solution": {
+        "en": "Close observation of life can inform performance.",
+        "hi": "सूक्ष्मता से गतिविधि और भाव देखना। ध्यान से देखा हुआ जीवन अभिनय में रूपांतरित हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.observation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Control of rhythm and footwork",
+          "hi": "लय और पद-संचालन पर नियंत्रण"
+        },
+        {
+          "en": "Stage ticket sales",
+          "hi": "मंच की टिकट-बिक्री"
+        },
+        {
+          "en": "Distance travelled",
+          "hi": "यात्रा की दूरी"
+        },
+        {
+          "en": "Audience size",
+          "hi": "दर्शकों की संख्या"
+        }
+      ],
+      "q": {
+        "en": "What does regular practice develop in a dancer?",
+        "hi": "रियाज़ से नर्तक का कौन-सा पक्ष विकसित होता है?"
+      },
+      "solution": {
+        "en": "Practice refines technique and expression.",
+        "hi": "लय और पद-संचालन पर नियंत्रण। नियमित अभ्यास नृत्य की तकनीक और अभिव्यक्ति सँवारता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.practice",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ali Bakhsh",
+          "hi": "अलीबख्श"
+        },
+        {
+          "en": "Achhan Maharaj",
+          "hi": "अच्छन महाराज"
+        },
+        {
+          "en": "Bismillah Khan",
+          "hi": "बिस्मिल्ला खाँ"
+        },
+        {
+          "en": "Yatindra Mishra",
+          "hi": "यतींद्र मिश्र"
+        }
+      ],
+      "q": {
+        "en": "Who was Birju Maharaj’s father?",
+        "hi": "बिरजू महाराज के पिता कौन थे?"
+      },
+      "solution": {
+        "en": "He helped give Birju Maharaj his early Kathak training.",
+        "hi": "उन्होंने बिरजू महाराज को कथक की शुरुआती शिक्षा दी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.father",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Reading books on his own",
+          "hi": "अकेले किताबें पढ़ना"
+        },
+        {
+          "en": "The artistic environment of his family",
+          "hi": "परिवार का कलात्मक वातावरण"
+        },
+        {
+          "en": "The theatre’s ticket system",
+          "hi": "रंगमंच की टिकट व्यवस्था"
+        },
+        {
+          "en": "Selling instruments",
+          "hi": "वाद्य बेचने का काम"
+        }
+      ],
+      "q": {
+        "en": "What laid the early foundation for Birju Maharaj’s training?",
+        "hi": "बिरजू महाराज के प्रशिक्षण का शुरुआती आधार क्या था?"
+      },
+      "solution": {
+        "en": "The artistic environment of his family",
+        "hi": "परिवार का कलात्मक वातावरण"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.training",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rhythmic cycle, footwork and expression",
+          "hi": "ताल, पद-संचालन और भाव"
+        },
+        {
+          "en": "Numbers, addition and division",
+          "hi": "अंक, जोड़ और भाग"
+        },
+        {
+          "en": "Thread, needle and cloth",
+          "hi": "धागा, सुई और कपड़ा"
+        },
+        {
+          "en": "Line, colour and paper",
+          "hi": "रेखा, रंग और कागज़"
+        }
+      ],
+      "q": {
+        "en": "Which combination belongs to a Kathak performance?",
+        "hi": "कथक की प्रस्तुति के लिए कौन-सा मेल उपयुक्त है?"
+      },
+      "solution": {
+        "en": "Rhythmic cycle, footwork and expression",
+        "hi": "ताल, पद-संचालन और भाव"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.art-elements",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "They arranged the printing of the lesson.",
+          "hi": "उन्होंने पाठ की छपाई कराई।"
+        },
+        {
+          "en": "They were merely spectators.",
+          "hi": "वे नृत्य के दर्शक मात्र थे।"
+        },
+        {
+          "en": "They helped him learn the finer points of the art.",
+          "hi": "उन्होंने कला की बारीकियाँ सीखने में मदद की।"
+        },
+        {
+          "en": "They organised a painting exhibition.",
+          "hi": "उन्होंने चित्रकला की प्रदर्शनी लगाई।"
+        }
+      ],
+      "q": {
+        "en": "Why does the interview mention teachers within the family?",
+        "hi": "साक्षात्कार में परिवार के गुरुओं का उल्लेख क्यों है?"
+      },
+      "solution": {
+        "en": "They helped him learn the finer points of the art.",
+        "hi": "उन्होंने कला की बारीकियाँ सीखने में मदद की।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.teacher",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Set the costume price.",
+          "hi": "पोशाक की कीमत तय करना"
+        },
+        {
+          "en": "Find out the stage rent.",
+          "hi": "मंच का किराया पता करना"
+        },
+        {
+          "en": "Notice the order and rhythm of the steps.",
+          "hi": "कदमों के क्रम और उनकी लय नोट करना"
+        },
+        {
+          "en": "Count the spectators.",
+          "hi": "दर्शकों की संख्या नोट करना"
+        }
+      ],
+      "q": {
+        "en": "A dancer wants to adapt a passer-by’s gait for the stage. What is a good first exercise?",
+        "hi": "गली में किसी की चाल देखकर नर्तक उसका मंचीय रूप बनाना चाहता है। पहला अभ्यास क्या हो?"
+      },
+      "solution": {
+        "en": "Notice the order and rhythm of the steps.",
+        "hi": "कदमों के क्रम और उनकी लय नोट करना"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.observation-application",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Audience count",
+          "hi": "दर्शकों की गणना"
+        },
+        {
+          "en": "Costume stitching",
+          "hi": "पोशाक की सिलाई"
+        },
+        {
+          "en": "Expressive acting",
+          "hi": "भावाभिनय"
+        },
+        {
+          "en": "Stage dimensions",
+          "hi": "मंच का माप"
+        }
+      ],
+      "q": {
+        "en": "What becomes central when a dancer conveys sadness through face and body?",
+        "hi": "नृत्य में चेहरे और देह से दुःख दिखाने पर कौन-सा पक्ष प्रमुख होगा?"
+      },
+      "solution": {
+        "en": "Expressive acting",
+        "hi": "भावाभिनय"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.emotion",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "The weight of the ankle bells",
+          "hi": "घुँघरुओं का वजन"
+        },
+        {
+          "en": "The recurring rhythmic structure",
+          "hi": "लय का आवर्ती ढाँचा"
+        },
+        {
+          "en": "The ticket price",
+          "hi": "टिकट की कीमत"
+        },
+        {
+          "en": "The artist’s age",
+          "hi": "कलाकार की उम्र"
+        }
+      ],
+      "q": {
+        "en": "A dancer counts beats that recur. What is being identified?",
+        "hi": "नर्तक ताल की लगातार लौटने वाली मात्राएँ गिनता है। वह क्या पहचान रहा है?"
+      },
+      "solution": {
+        "en": "The recurring rhythmic structure",
+        "hi": "लय का आवर्ती ढाँचा"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.count",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only in a historian’s voice",
+          "hi": "केवल इतिहासकार की आवाज़ में"
+        },
+        {
+          "en": "In a stage manager’s voice",
+          "hi": "मंच प्रबंधक की आवाज़ में"
+        },
+        {
+          "en": "In the artist’s own voice",
+          "hi": "कलाकार की अपनी आवाज़ में"
+        },
+        {
+          "en": "In a neighbour’s voice",
+          "hi": "पड़ोसी की आवाज़ में"
+        }
+      ],
+      "q": {
+        "en": "In whose voice do the artist’s memories come across?",
+        "hi": "कलाकार की स्मृतियाँ किसकी आवाज़ में सामने आती हैं?"
+      },
+      "solution": {
+        "en": "In the artist’s own voice",
+        "hi": "कलाकार की अपनी आवाज़ में"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.interview-voice",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Financial and family difficulties",
+          "hi": "आर्थिक और पारिवारिक कठिनाइयाँ"
+        },
+        {
+          "en": "Only difficulty with sporting rules",
+          "hi": "केवल खेल के नियमों की कठिनाई"
+        },
+        {
+          "en": "Farm irrigation",
+          "hi": "खेती की सिंचाई"
+        },
+        {
+          "en": "Sea storms",
+          "hi": "समुद्री तूफान"
+        }
+      ],
+      "q": {
+        "en": "What kinds of difficulties arose in Birju Maharaj’s journey?",
+        "hi": "बिरजू महाराज की यात्रा में किस तरह की कठिनाइयाँ आयीं?"
+      },
+      "solution": {
+        "en": "Financial and family difficulties",
+        "hi": "आर्थिक और पारिवारिक कठिनाइयाँ"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.early-challenges",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "A complete dance timetable",
+          "hi": "एक पूरी नृत्य समय-सारणी"
+        },
+        {
+          "en": "The human experience of becoming an artist",
+          "hi": "कलाकार बनने की प्रक्रिया का मानवीय अनुभव"
+        },
+        {
+          "en": "Technical plans of every stage",
+          "hi": "हर मंच का तकनीकी नक्शा"
+        },
+        {
+          "en": "Biographies of all spectators",
+          "hi": "हर दर्शक की जीवनी"
+        }
+      ],
+      "q": {
+        "en": "What do the artist’s personal memories add to the text?",
+        "hi": "कलाकार की निजी स्मृतियाँ पाठ में क्या जोड़ती हैं?"
+      },
+      "solution": {
+        "en": "The human experience of becoming an artist",
+        "hi": "कलाकार बनने की प्रक्रिया का मानवीय अनुभव"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.memory",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Advertising for publicity",
+          "hi": "प्रचार के लिए विज्ञापन"
+        },
+        {
+          "en": "Stage decoration",
+          "hi": "मंच सजावट"
+        },
+        {
+          "en": "The intergenerational tradition of the gharana",
+          "hi": "घराने की पीढ़ीगत परंपरा"
+        },
+        {
+          "en": "Ticket distribution",
+          "hi": "टिकट वितरण"
+        }
+      ],
+      "q": {
+        "en": "A teacher passes style and training to a pupil. What tradition does this illustrate?",
+        "hi": "गुरु द्वारा शिष्य को शैली और प्रशिक्षण देना किस परंपरा का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The intergenerational tradition of the gharana",
+        "hi": "घराने की पीढ़ीगत परंपरा"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.transmission",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Repeat a demanding passage at a fixed time each day.",
+          "hi": "हर दिन तय समय पर कठिन अंश दोहराना"
+        },
+        {
+          "en": "Watch dance once a year.",
+          "hi": "साल में एक बार नृत्य देखना"
+        },
+        {
+          "en": "Choose only the costume.",
+          "hi": "केवल पोशाक का चुनाव करना"
+        },
+        {
+          "en": "Forget the performance date.",
+          "hi": "कार्यक्रम की तारीख भूलना"
+        }
+      ],
+      "q": {
+        "en": "Which activity best shows regularity in practice?",
+        "hi": "कौन-सा अभ्यास रियाज़ की नियमितता सबसे अच्छी तरह दिखाता है?"
+      },
+      "solution": {
+        "en": "Repeat a demanding passage at a fixed time each day.",
+        "hi": "हर दिन तय समय पर कठिन अंश दोहराना"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.practice-plan",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Make the feeling clear through facial and bodily expression.",
+          "hi": "चेहरे और देह से भाव स्पष्ट करना"
+        },
+        {
+          "en": "The colour of the event poster",
+          "hi": "कार्यक्रम के पोस्टर का रंग"
+        },
+        {
+          "en": "The light outside",
+          "hi": "बाहर की रोशनी"
+        },
+        {
+          "en": "The audience seating",
+          "hi": "दर्शकों की सीटें"
+        }
+      ],
+      "q": {
+        "en": "The footwork is accurate but the emotion is unclear. What should the dancer practise?",
+        "hi": "ठीक कदम हों लेकिन भाव न उभरे। नर्तक को किस पर काम करना चाहिए?"
+      },
+      "solution": {
+        "en": "Make the feeling clear through facial and bodily expression.",
+        "hi": "चेहरे और देह से भाव स्पष्ट करना"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.joint-work",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only house addresses",
+          "hi": "मकानों के पते भर"
+        },
+        {
+          "en": "Only shopping receipts",
+          "hi": "बाजार के बिल भर"
+        },
+        {
+          "en": "People’s gait, gestures and rhythm",
+          "hi": "लोगों की चाल, हावभाव और लय"
+        },
+        {
+          "en": "Only the size of the stage",
+          "hi": "मंच का आकार भर"
+        }
+      ],
+      "q": {
+        "en": "What does everyday life offer a dancer for performance?",
+        "hi": "रोज़मर्रा के जीवन से नृत्य के लिए किस तरह की सामग्री मिलती है?"
+      },
+      "solution": {
+        "en": "People’s gait, gestures and rhythm",
+        "hi": "लोगों की चाल, हावभाव और लय"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.environment",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "The population of the city",
+          "hi": "शहर की जनसंख्या"
+        },
+        {
+          "en": "Every spectator’s preferences",
+          "hi": "सारे दर्शकों की पसंद"
+        },
+        {
+          "en": "The cost of building a stage",
+          "hi": "मंच का निर्माण खर्च"
+        },
+        {
+          "en": "How the foundations of an artistic career are laid",
+          "hi": "कला की नींव बनने की प्रक्रिया"
+        }
+      ],
+      "q": {
+        "en": "What does the artist’s account of childhood help the reader understand?",
+        "hi": "बचपन की चर्चा से पाठक क्या समझ सकता है?"
+      },
+      "solution": {
+        "en": "How the foundations of an artistic career are laid",
+        "hi": "कला की नींव बनने की प्रक्रिया"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.childhood",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "By only renaming the stage",
+          "hi": "केवल मंच का नाम बदलकर"
+        },
+        {
+          "en": "By excluding all experience from performance",
+          "hi": "अपने अनुभव को मंच से पूरी तरह अलग रखकर"
+        },
+        {
+          "en": "By ending training",
+          "hi": "प्रशिक्षण बंद करके"
+        },
+        {
+          "en": "Through practice and drawing on personal experience",
+          "hi": "अभ्यास और अपने अनुभवों का उपयोग करके"
+        }
+      ],
+      "q": {
+        "en": "How does the artist develop after inheriting a tradition?",
+        "hi": "परंपरा मिलने के बाद कलाकार अपने पक्ष को कैसे बढ़ाता है?"
+      },
+      "solution": {
+        "en": "Through practice and drawing on personal experience",
+        "hi": "अभ्यास और अपने अनुभवों का उपयोग करके"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.tradition-and-individual",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "It adds a list of spectators.",
+          "hi": "दर्शकों की सूची जुड़ जाती है।"
+        },
+        {
+          "en": "It automatically records every beat.",
+          "hi": "ताल की सभी मात्राएँ अपने आप लिख जाती हैं।"
+        },
+        {
+          "en": "It reveals every speaker’s birthplace.",
+          "hi": "हर वक्ता का जन्मस्थान मिल जाता है।"
+        },
+        {
+          "en": "Each subject can be linked to the artist’s response.",
+          "hi": "विषय और कलाकार की प्रतिक्रिया का संबंध स्पष्ट होता है।"
+        }
+      ],
+      "q": {
+        "en": "What is a benefit of distinguishing questions and answers in the interview?",
+        "hi": "साक्षात्कार में सवाल और जवाब अलग से दिखाने का लाभ क्या है?"
+      },
+      "solution": {
+        "en": "Each subject can be linked to the artist’s response.",
+        "hi": "विषय और कलाकार की प्रतिक्रिया का संबंध स्पष्ट होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.interview-reading",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "The experience of a stage builder",
+          "hi": "मंच बनाने वाले मजदूर का अनुभव"
+        },
+        {
+          "en": "Every ticket buyer’s experience",
+          "hi": "टिकट लेने वाले हर दर्शक का अनुभव"
+        },
+        {
+          "en": "The experience of the observing artist",
+          "hi": "स्वयं देखने वाले कलाकार का अनुभव"
+        },
+        {
+          "en": "An unknown shopkeeper’s experience",
+          "hi": "किसी अज्ञात दुकानदार का अनुभव"
+        }
+      ],
+      "q": {
+        "en": "Whose experience does ‘I’ foreground in the title?",
+        "hi": "‘जित-जित मैं निरखत हूँ’ में ‘मैं’ किस अनुभव को केंद्र में रखता है?"
+      },
+      "solution": {
+        "en": "The experience of the observing artist",
+        "hi": "स्वयं देखने वाले कलाकार का अनुभव"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.title-emphasis",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Buy a costume → take a photo → return home",
+          "hi": "पोशाक खरीदना → फोटो लेना → घर लौटना"
+        },
+        {
+          "en": "Observe closely → practise → perform expressively",
+          "hi": "ध्यान से देखना → अभ्यास → अभिव्यक्तिपूर्ण प्रस्तुति"
+        },
+        {
+          "en": "Distribute tickets → measure the stage → choose colours",
+          "hi": "टिकट बाँटना → मंच मापना → रंग चुनना"
+        },
+        {
+          "en": "Set the stage → advertise → count seats",
+          "hi": "मंच सजाना → विज्ञापन करना → सीटें गिनना"
+        }
+      ],
+      "q": {
+        "en": "Which sequence best fits the lesson for learning a new movement?",
+        "hi": "एक नई गति सीखने के लिए कौन-सा क्रम पाठ की सीख से मेल खाता है?"
+      },
+      "solution": {
+        "en": "Observe closely → practise → perform expressively",
+        "hi": "ध्यान से देखना → अभ्यास → अभिव्यक्तिपूर्ण प्रस्तुति"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.learning-sequence",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Travel tickets",
+          "hi": "यात्रा के टिकट"
+        },
+        {
+          "en": "Training and sustained practice",
+          "hi": "प्रशिक्षण और लगातार अभ्यास"
+        },
+        {
+          "en": "Only the event’s name",
+          "hi": "केवल कार्यक्रम का नाम"
+        },
+        {
+          "en": "Only the stage height",
+          "hi": "सिर्फ मंच की ऊँचाई"
+        }
+      ],
+      "q": {
+        "en": "What helped the artist advance despite difficulties?",
+        "hi": "कठिनाइयों के बावजूद कला आगे बढ़ाने में किसका योगदान था?"
+      },
+      "solution": {
+        "en": "Training and sustained practice",
+        "hi": "प्रशिक्षण और लगातार अभ्यास"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.resilience",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "regular disciplined practice",
+          "hi": "नियमित और अनुशासित अभ्यास"
+        },
+        {
+          "en": "a classical dance form of northern India",
+          "hi": "उत्तर भारत की एक शास्त्रीय नृत्य शैली"
+        },
+        {
+          "en": "an artistic tradition of style and training passed down through generations",
+          "hi": "पीढ़ियों से चली आ रही कला की प्रशिक्षण और शैली की परंपरा"
+        },
+        {
+          "en": "to look with close attention",
+          "hi": "ध्यान से देखना"
+        }
+      ],
+      "q": {
+        "en": "What does ‘निरखना’ (Observe closely) mean in the lesson?",
+        "hi": "पाठ में ‘निरखना’ का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "‘Observe closely’ means ‘to look with close attention’.",
+        "hi": "निरखना का अर्थ है ‘ध्यान से देखना’।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.observation-word",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rhythmic cycle",
+          "hi": "ताल"
+        },
+        {
+          "en": "Disciplined practice",
+          "hi": "रियाज़"
+        },
+        {
+          "en": "Gharana",
+          "hi": "घराना"
+        },
+        {
+          "en": "Kathak",
+          "hi": "कथक"
+        }
+      ],
+      "q": {
+        "en": "Which term in the lesson means ‘a classical dance form of northern India’?",
+        "hi": "‘उत्तर भारत की एक शास्त्रीय नृत्य शैली’ के लिए पाठ का उपयुक्त शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "‘Kathak’ means ‘a classical dance form of northern India’.",
+        "hi": "कथक का अर्थ है ‘उत्तर भारत की एक शास्त्रीय नृत्य शैली’।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.kathak-word",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Expressive acting",
+          "hi": "भावाभिनय"
+        },
+        {
+          "en": "Rhythmic cycle",
+          "hi": "ताल"
+        },
+        {
+          "en": "Gharana",
+          "hi": "घराना"
+        },
+        {
+          "en": "Disciplined practice",
+          "hi": "रियाज़"
+        }
+      ],
+      "q": {
+        "en": "Which term in the lesson means ‘an artistic tradition of style and training passed down through generations’?",
+        "hi": "‘पीढ़ियों से चली आ रही कला की प्रशिक्षण और शैली की परंपरा’ के लिए पाठ का उपयुक्त शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "‘Gharana’ means ‘an artistic tradition of style and training passed down through generations’.",
+        "hi": "घराना का अर्थ है ‘पीढ़ियों से चली आ रही कला की प्रशिक्षण और शैली की परंपरा’।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.gharana",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "regular disciplined practice",
+          "hi": "नियमित और अनुशासित अभ्यास"
+        },
+        {
+          "en": "conveying emotions through the face and body",
+          "hi": "चेहरे और देह से भावना व्यक्त करना"
+        },
+        {
+          "en": "to look with close attention",
+          "hi": "ध्यान से देखना"
+        },
+        {
+          "en": "an organised cycle of time and beats",
+          "hi": "समय और मात्राओं का व्यवस्थित चक्र"
+        }
+      ],
+      "q": {
+        "en": "What does ‘रियाज़’ (Disciplined practice) mean in the lesson?",
+        "hi": "पाठ में ‘रियाज़’ का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "‘Disciplined practice’ means ‘regular disciplined practice’.",
+        "hi": "रियाज़ का अर्थ है ‘नियमित और अनुशासित अभ्यास’।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.riyaz",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Observe closely",
+          "hi": "निरखना"
+        },
+        {
+          "en": "Rhythmic cycle",
+          "hi": "ताल"
+        },
+        {
+          "en": "Expressive acting",
+          "hi": "भावाभिनय"
+        },
+        {
+          "en": "Kathak",
+          "hi": "कथक"
+        }
+      ],
+      "q": {
+        "en": "Which term in the lesson means ‘an organised cycle of time and beats’?",
+        "hi": "‘समय और मात्राओं का व्यवस्थित चक्र’ के लिए पाठ का उपयुक्त शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "‘Rhythmic cycle’ means ‘an organised cycle of time and beats’.",
+        "hi": "ताल का अर्थ है ‘समय और मात्राओं का व्यवस्थित चक्र’।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.tala",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH08-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gharana",
+          "hi": "घराना"
+        },
+        {
+          "en": "Expressive acting",
+          "hi": "भावाभिनय"
+        },
+        {
+          "en": "Observe closely",
+          "hi": "निरखना"
+        },
+        {
+          "en": "Kathak",
+          "hi": "कथक"
+        }
+      ],
+      "q": {
+        "en": "Which term in the lesson means ‘conveying emotions through the face and body’?",
+        "hi": "‘चेहरे और देह से भावना व्यक्त करना’ के लिए पाठ का उपयुक्त शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "‘Expressive acting’ means ‘conveying emotions through the face and body’.",
+        "hi": "भावाभिनय का अर्थ है ‘चेहरे और देह से भावना व्यक्त करना’।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH08.abhinaya",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Wherever I Look",
+    "hi": "जित-जित मैं निरखत हूँ"
+  },
+  "version": "1.0"
+}

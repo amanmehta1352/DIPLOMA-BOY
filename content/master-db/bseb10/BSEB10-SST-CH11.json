@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH11",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Making cloth from cotton",
+          "hi": "कपास से कपड़ा बनाना"
+        },
+        {
+          "en": "Merely transporting cotton",
+          "hi": "कपास की केवल ढुलाई"
+        },
+        {
+          "en": "Renting farmland",
+          "hi": "खेत की जमीन किराये पर देना"
+        },
+        {
+          "en": "Reading the price of cotton",
+          "hi": "कपास की कीमत पढ़ना"
+        }
+      ],
+      "q": {
+        "en": "Which is an example of manufacturing?",
+        "hi": "विनिर्माण का उदाहरण कौन-सा है?"
+      },
+      "solution": {
+        "en": "This changes the physical form of the raw material.",
+        "hi": "कच्चे माल का भौतिक रूप बदला गया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.manufacturing-example",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mineral-based",
+          "hi": "खनिज आधारित"
+        },
+        {
+          "en": "Agro-based",
+          "hi": "कृषि आधारित"
+        },
+        {
+          "en": "Information service",
+          "hi": "सूचना सेवा"
+        },
+        {
+          "en": "Maritime trade",
+          "hi": "समुद्री व्यापार"
+        }
+      ],
+      "q": {
+        "en": "Which category does the sugar industry belong to?",
+        "hi": "चीनी उद्योग किस श्रेणी में आता है?"
+      },
+      "solution": {
+        "en": "Its raw material is sugarcane.",
+        "hi": "इसका कच्चा माल गन्ना है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.sugar-classification",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Its products supply materials for many other industries.",
+          "hi": "इसका उत्पादन कई दूसरे उद्योगों में सामग्री बनता है"
+        },
+        {
+          "en": "It uses no minerals.",
+          "hi": "यह किसी खनिज का उपयोग नहीं करता"
+        },
+        {
+          "en": "Its products have no market.",
+          "hi": "इसके उत्पाद का कोई बाजार नहीं"
+        },
+        {
+          "en": "It only produces sweets.",
+          "hi": "यह सिर्फ तैयार मिठाई बनाता है"
+        }
+      ],
+      "q": {
+        "en": "Why is iron and steel called a basic industry?",
+        "hi": "लौह-इस्पात को आधारभूत उद्योग क्यों कहते हैं?"
+      },
+      "solution": {
+        "en": "Steel is used in machinery, vehicles, railways and buildings.",
+        "hi": "मशीन, वाहन, रेल और भवनों में इस्पात लगता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.basic-industry",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sugar can be sold only at seaports.",
+          "hi": "चीनी केवल समुद्री बंदरगाह पर बिकती है"
+        },
+        {
+          "en": "Rivers provide sea salt.",
+          "hi": "नदी से समुद्री नमक मिलता है"
+        },
+        {
+          "en": "Fresh cane reaches the mill quickly.",
+          "hi": "ताजा गन्ना शीघ्र मिल तक पहुँचता है"
+        },
+        {
+          "en": "Sugarcane must be extracted from mines.",
+          "hi": "गन्ने को खदान से निकालना पड़ता है"
+        }
+      ],
+      "q": {
+        "en": "Why is proximity to sugarcane farms useful for sugar mills?",
+        "hi": "चीनी मिल के लिए गन्ना उत्पादक क्षेत्र की निकटता क्यों उपयोगी है?"
+      },
+      "solution": {
+        "en": "Sugarcane can deteriorate if processing is delayed.",
+        "hi": "देरी से गन्ने की गुणवत्ता घट सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.sugar-location",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Names of crop seasons",
+          "hi": "फसल ऋतु के नाम पर"
+        },
+        {
+          "en": "Administrative boundaries",
+          "hi": "प्रशासनिक सीमा पर"
+        },
+        {
+          "en": "River water quality",
+          "hi": "नदी की जल गुणवत्ता पर"
+        },
+        {
+          "en": "The length of the year",
+          "hi": "वर्ष की अवधि पर"
+        }
+      ],
+      "q": {
+        "en": "What is most directly affected by untreated factory wastewater?",
+        "hi": "उद्योग के अनुपचारित गंदे पानी का सबसे सीधा असर किस पर होगा?"
+      },
+      "solution": {
+        "en": "Chemicals and residues can harm water quality and aquatic life.",
+        "hi": "रसायन और अवशेष पानी और जलीय जीवों को प्रभावित करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.untreated-water",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Removing safety guards from machines",
+          "hi": "मशीनों के सुरक्षा कवच हटाना"
+        },
+        {
+          "en": "Burning waste in the open",
+          "hi": "कचरा खुले में जलाना"
+        },
+        {
+          "en": "Diverting exhaust into a river",
+          "hi": "निकास को नदी में मोड़ना"
+        },
+        {
+          "en": "Installing suitable filters",
+          "hi": "उपयुक्त फिल्टर लगाना"
+        }
+      ],
+      "q": {
+        "en": "Which measure can reduce dust emitted by a factory?",
+        "hi": "कौन-सा उपाय कारखाने से निकलने वाले धूल कण घटा सकता है?"
+      },
+      "solution": {
+        "en": "Filters can capture particles before they enter the air.",
+        "hi": "कणों को हवा में जाने से पहले पकड़ा जा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.dust-control",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Its usefulness and economic value increase.",
+          "hi": "उसकी उपयोगिता और आर्थिक मूल्य बढ़ता है।"
+        },
+        {
+          "en": "Its economic value necessarily falls to zero.",
+          "hi": "उसका आर्थिक मूल्य अनिवार्य रूप से शून्य हो जाता है।"
+        },
+        {
+          "en": "Only the name of the place that sells it changes.",
+          "hi": "केवल उसे बेचने वाले शहर का नाम बदलता है।"
+        },
+        {
+          "en": "The product can no longer be sold.",
+          "hi": "उत्पाद बेचने योग्य नहीं रहता।"
+        }
+      ],
+      "q": {
+        "en": "What economic change occurs when sugarcane is processed into sugar?",
+        "hi": "गन्ना प्रसंस्कृत कर चीनी बनाने पर उत्पाद में कौन-सा आर्थिक बदलाव होता है?"
+      },
+      "solution": {
+        "en": "Sugar is a new marketable product, illustrating value addition.",
+        "hi": "चीनी एक नया बिक्री योग्य उत्पाद है। यह मूल्य संवर्धन का उदाहरण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.value-addition",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sugar",
+          "hi": "चीनी"
+        },
+        {
+          "en": "Aluminium",
+          "hi": "एल्यूमिनियम"
+        },
+        {
+          "en": "Steel",
+          "hi": "इस्पात"
+        },
+        {
+          "en": "Yarn",
+          "hi": "धागा"
+        }
+      ],
+      "q": {
+        "en": "What intermediate product is made between raw cotton and cloth in cotton textile manufacture?",
+        "hi": "सूती वस्त्र उत्पादन में कच्चे कपास और कपड़े के बीच कौन-सा उत्पाद बनता है?"
+      },
+      "solution": {
+        "en": "Cotton is spun into yarn, which can then be made into cloth.",
+        "hi": "कपास से पहले धागा बनाया जाता है, जिससे कपड़ा बनाया जा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.manufacturing-steps",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Transport, sales and repair",
+          "hi": "परिवहन, बिक्री और मरम्मत"
+        },
+        {
+          "en": "Counting wildlife alone",
+          "hi": "केवल वन्यजीव गणना"
+        },
+        {
+          "en": "Running elections alone",
+          "hi": "केवल चुनाव संचालन"
+        },
+        {
+          "en": "Setting tax boundaries alone",
+          "hi": "केवल राजस्व सीमा तय करना"
+        }
+      ],
+      "q": {
+        "en": "Besides production, which activities can gain jobs from manufacturing?",
+        "hi": "उत्पादन के अलावा विनिर्माण से किन कामों में रोजगार बन सकता है?"
+      },
+      "solution": {
+        "en": "Distribution, sales and maintenance of manufactured goods also provide jobs.",
+        "hi": "निर्मित माल के वितरण, बिक्री और रखरखाव से जुड़े काम भी रोजगार देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.industry-employment",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "The age of factory employees",
+          "hi": "कारखाने के कर्मचारियों की उम्र"
+        },
+        {
+          "en": "The name of the company that runs the factory",
+          "hi": "उद्योग चलाने वाली कंपनी का नाम"
+        },
+        {
+          "en": "The source of its raw materials",
+          "hi": "उसके कच्चे माल का स्रोत"
+        },
+        {
+          "en": "The height of the building",
+          "hi": "भवन की ऊँचाई"
+        }
+      ],
+      "q": {
+        "en": "What determines whether a manufacturing industry is agro-based or mineral-based?",
+        "hi": "उद्योग को कृषि-आधारित या खनिज-आधारित तय करने का आधार क्या है?"
+      },
+      "solution": {
+        "en": "The distinction is based on whether the main raw materials come from agriculture or minerals.",
+        "hi": "कृषि उपज या खनिज पर निर्भरता से यह वर्गीकरण तय होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.classification-basis",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cotton is grown on farms.",
+          "hi": "कपास खेतों में उगाई जाती है।"
+        },
+        {
+          "en": "Cotton is extracted from copper mines.",
+          "hi": "कपास तांबे की खानों से निकलती है।"
+        },
+        {
+          "en": "Its factories are located exclusively in villages.",
+          "hi": "उसके कारखाने केवल ग्रामीण क्षेत्र में होते हैं।"
+        },
+        {
+          "en": "It sells its products only to farmers.",
+          "hi": "वह अपनी वस्तुएँ सिर्फ किसानों को बेचता है।"
+        }
+      ],
+      "q": {
+        "en": "Why is the cotton textile industry agro-based?",
+        "hi": "सूती वस्त्र उद्योग के कृषि-आधारित होने का कारण क्या है?"
+      },
+      "solution": {
+        "en": "The principal raw material for cotton textiles comes from agriculture.",
+        "hi": "सूती वस्त्र का मूल कच्चा माल कृषि से आता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.cotton-classification",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sugar and aluminium",
+          "hi": "चीनी और एल्यूमिनियम"
+        },
+        {
+          "en": "Iron and steel, and aluminium",
+          "hi": "लौह-इस्पात और एल्यूमिनियम"
+        },
+        {
+          "en": "Cotton textiles and sugar",
+          "hi": "सूती वस्त्र और चीनी"
+        },
+        {
+          "en": "Steel and cotton textiles",
+          "hi": "इस्पात और सूती वस्त्र"
+        }
+      ],
+      "q": {
+        "en": "Which pair consists entirely of mineral-based industries?",
+        "hi": "किस जोड़ी के दोनों उद्योग खनिज-आधारित हैं?"
+      },
+      "solution": {
+        "en": "Steel and aluminium industries use major raw materials from mineral sources.",
+        "hi": "इस्पात और एल्यूमिनियम उद्योगों के प्रमुख कच्चे माल खनिज स्रोतों से आते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.mineral-based",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Growing cotton fibre",
+          "hi": "सूती रेशा उगाने में"
+        },
+        {
+          "en": "As a raw material for making drinking water",
+          "hi": "पीने का पानी बनाने के लिए कच्चे माल के रूप में"
+        },
+        {
+          "en": "Making railways and machinery",
+          "hi": "रेल और मशीनों के निर्माण में"
+        },
+        {
+          "en": "As the main raw material for extracting sugar from cane",
+          "hi": "गन्ने से चीनी निकालने के लिए मुख्य कच्चे माल के रूप में"
+        }
+      ],
+      "q": {
+        "en": "Which use of steel is mentioned in the chapter?",
+        "hi": "पाठ में इस्पात का कौन-सा उपयोग बताया गया है?"
+      },
+      "solution": {
+        "en": "Steel is used in machinery, railways and construction.",
+        "hi": "इस्पात मशीनों, रेल और निर्माण कार्यों में इस्तेमाल होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.steel-use",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only the size of the town flag",
+          "hi": "सिर्फ शहर के झंडे का आकार"
+        },
+        {
+          "en": "Availability of power, water and labour",
+          "hi": "बिजली, पानी और श्रम की उपलब्धता"
+        },
+        {
+          "en": "Only building colour",
+          "hi": "सिर्फ भवन का रंग"
+        },
+        {
+          "en": "Only the first letter of the company name",
+          "hi": "केवल कंपनी के नाम का पहला अक्षर"
+        }
+      ],
+      "q": {
+        "en": "Which basic inputs should be checked when choosing a factory site for regular production?",
+        "hi": "नियमित उत्पादन के लिए स्थल चुनते समय किन बुनियादी सुविधाओं को देखना चाहिए?"
+      },
+      "solution": {
+        "en": "Power, water and available labour help keep production running.",
+        "hi": "बिजली, पानी और उपलब्ध श्रम उत्पादन चलाने के लिए महत्वपूर्ण हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.location-inputs",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "When only the building needs repainting.",
+          "hi": "जब केवल भवन पर नया रंग लगाना हो।"
+        },
+        {
+          "en": "When the raw material needs no transport at all.",
+          "hi": "जब कच्चे माल की ढुलाई बिल्कुल न करनी पड़े।"
+        },
+        {
+          "en": "When the raw material is heavy or perishable.",
+          "hi": "जब कच्चा माल भारी या जल्दी खराब होने वाला हो।"
+        },
+        {
+          "en": "When the factory does not use a raw material.",
+          "hi": "जब कच्चा माल कारखाने में इस्तेमाल ही न हो।"
+        }
+      ],
+      "q": {
+        "en": "When is the case for locating a factory near its input source strongest?",
+        "hi": "किस स्थिति में कच्चे माल के स्रोत के पास कारखाना लगाने का तर्क अधिक मजबूत है?"
+      },
+      "solution": {
+        "en": "Being near the source can reduce transport of heavy loads and delays for perishable inputs.",
+        "hi": "स्रोत के करीब होने से भारी माल की ढुलाई और नाशवान माल की देरी घट सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.heavy-materials",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cotton textile retailers alone",
+          "hi": "केवल सूती कपड़े के खुदरा बाजार"
+        },
+        {
+          "en": "An abundance of tea plantations",
+          "hi": "चाय बागानों की अधिकता"
+        },
+        {
+          "en": "Being the sole source of sea salt",
+          "hi": "समुद्री नमक का एकमात्र स्रोत होना"
+        },
+        {
+          "en": "Availability of minerals and coal",
+          "hi": "खनिज और कोयले की उपलब्धता"
+        }
+      ],
+      "q": {
+        "en": "What advantage supported heavy industry in Chotanagpur?",
+        "hi": "छोटानागपुर में भारी उद्योग के लिए कौन-सा क्षेत्रीय लाभ था?"
+      },
+      "solution": {
+        "en": "Local minerals and coal supported heavy industry with materials and energy.",
+        "hi": "स्थानीय खनिज और कोयले ने भारी उद्योगों को सामग्री और ऊर्जा उपलब्ध कराई।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.chotanagpur",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Supply and distribution stop entirely.",
+          "hi": "आपूर्ति और वितरण पूरी तरह बंद हो जाते हैं।"
+        },
+        {
+          "en": "Shipping time and costs may decrease.",
+          "hi": "ढुलाई का समय और लागत कम हो सकते हैं।"
+        },
+        {
+          "en": "Shipping always becomes more costly.",
+          "hi": "ढुलाई हमेशा अधिक महँगी हो जाती है।"
+        },
+        {
+          "en": "The factory no longer needs raw materials.",
+          "hi": "कारखाने में कच्चे माल की जरूरत खत्म हो जाती है।"
+        }
+      ],
+      "q": {
+        "en": "How can good road, rail or port connections affect factory freight?",
+        "hi": "अच्छे सड़क, रेल या बंदरगाह संपर्क का कारखाने की ढुलाई पर क्या असर हो सकता है?"
+      },
+      "solution": {
+        "en": "Good transport can save time and cost on incoming materials and outgoing goods.",
+        "hi": "सुगम परिवहन से सामग्री लाने और उत्पाद भेजने में समय व खर्च बच सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.transport-costs",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Elimination of the need for buyers",
+          "hi": "खरीदारों की जरूरत समाप्त होना"
+        },
+        {
+          "en": "Easier access to more buyers",
+          "hi": "अधिक खरीदारों तक आसान पहुँच"
+        },
+        {
+          "en": "Restrictions on access to buyers",
+          "hi": "खरीदारों तक पहुँच पर रोक"
+        },
+        {
+          "en": "A mandatory zero price for all goods",
+          "hi": "सब वस्तुओं की कीमत अनिवार्य रूप से शून्य"
+        }
+      ],
+      "q": {
+        "en": "What sales advantage can production near a large market offer?",
+        "hi": "बड़े बाजार के पास उत्पादन करने से तैयार माल की बिक्री में क्या फायदा हो सकता है?"
+      },
+      "solution": {
+        "en": "A nearby market makes it easier to reach customers and sales networks.",
+        "hi": "बाजार के करीब होने से ग्राहकों और बिक्री नेटवर्क तक पहुँच आसान होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.market-location",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Severed transport routes and no suppliers",
+          "hi": "परिवहन मार्गों को काटना और आपूर्तिकर्ताओं का अभाव"
+        },
+        {
+          "en": "Available capital and supporting industries",
+          "hi": "पूँजी और सहायक उद्योगों की उपलब्धता"
+        },
+        {
+          "en": "Restrictions on skilled workers and closed markets",
+          "hi": "कुशल श्रमिकों पर रोक और बंद बाजार"
+        },
+        {
+          "en": "Removal of both reliable power and water",
+          "hi": "नियमित बिजली और पानी दोनों हटाना"
+        }
+      ],
+      "q": {
+        "en": "What factors identified in the chapter help facilitate industrial investment?",
+        "hi": "उद्योग में निवेश को सुविधाजनक बनाने वाले कौन-से कारक पाठ में दिए गए हैं?"
+      },
+      "solution": {
+        "en": "Capital funds production, and supporting industries can supply materials or services.",
+        "hi": "पूँजी से उत्पादन में निवेश होता है और सहायक उद्योग जरूरी सामग्री या सेवाएँ दे सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.investment",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Yes. Every industry uses identical inputs.",
+          "hi": "हाँ। सभी उद्योग एक जैसे कच्चे माल पर चलते हैं।"
+        },
+        {
+          "en": "Yes. Every factory needs sugarcane first.",
+          "hi": "हाँ। हर कारखाने को सबसे पहले गन्ने की जरूरत होती है।"
+        },
+        {
+          "en": "No. Priorities vary with the needs of the industry.",
+          "hi": "नहीं। प्राथमिकता उद्योग की जरूरत के हिसाब से बदलती है।"
+        },
+        {
+          "en": "No. Only the factory’s name determines whether a site works.",
+          "hi": "नहीं। केवल कारखाने का नाम तय करता है कि स्थान उपयुक्त है या नहीं।"
+        }
+      ],
+      "q": {
+        "en": "Do the same location factors always carry equal weight for a sugar mill and a different industry?",
+        "hi": "क्या चीनी मिल और किसी दूसरे उद्योग के स्थान-चयन के कारकों का महत्त्व हमेशा समान होता है?"
+      },
+      "solution": {
+        "en": "Different industries need different materials, services and markets.",
+        "hi": "अलग उद्योगों में अलग कच्चे माल, सेवाओं और बाजारों की जरूरत होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.location-priorities",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "By providing a buyer for their crop",
+          "hi": "उनकी उपज के लिए खरीदार उपलब्ध कराकर"
+        },
+        {
+          "en": "By blocking every option to sell sugarcane",
+          "hi": "गन्ना बेचने के सभी विकल्प बंद करके"
+        },
+        {
+          "en": "By eliminating the need for farming",
+          "hi": "खेती की जरूरत पूरी तरह हटाकर"
+        },
+        {
+          "en": "By merely renaming sugarcane",
+          "hi": "केवल गन्ने का नाम बदलकर"
+        }
+      ],
+      "q": {
+        "en": "How can a sugar mill bring an economic benefit to sugarcane growers?",
+        "hi": "चीनी मिल का संचालन गन्ना किसानों को किस तरह आर्थिक लाभ दे सकता है?"
+      },
+      "solution": {
+        "en": "Manufacturers can create a market for farmers by purchasing agricultural produce.",
+        "hi": "उद्योग कृषि उपज खरीदते हैं, जिससे किसानों को बाजार मिल सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.industrial-linkages",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Solid waste",
+          "hi": "ठोस कचरा"
+        },
+        {
+          "en": "Water recovery",
+          "hi": "जल की पुनर्प्राप्ति"
+        },
+        {
+          "en": "Water pollution",
+          "hi": "जल प्रदूषण"
+        },
+        {
+          "en": "Noise pollution",
+          "hi": "ध्वनि प्रदूषण"
+        }
+      ],
+      "q": {
+        "en": "What type of industrial problem is continuous loud machine sound?",
+        "hi": "लगातार तेज मशीन आवाज़ किस प्रकार की औद्योगिक समस्या है?"
+      },
+      "solution": {
+        "en": "Noise from machinery can be a source of noise pollution.",
+        "hi": "मशीनों का शोर ध्वनि प्रदूषण का स्रोत हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.industrial-noise",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Increasing water pollution",
+          "hi": "जल प्रदूषण बढ़ाना"
+        },
+        {
+          "en": "Counting factory noise as output",
+          "hi": "कारखाने के शोर को उत्पादन मानना"
+        },
+        {
+          "en": "Setting sales taxes",
+          "hi": "बिक्री पर कर तय करना"
+        },
+        {
+          "en": "Reducing air pollution at its source",
+          "hi": "स्रोत पर वायु प्रदूषण घटाना"
+        }
+      ],
+      "q": {
+        "en": "What is the direct aim of switching a factory from a smoky fuel to a cleaner one?",
+        "hi": "कारखाने में ज्यादा धुआँ देने वाले ईंधन की जगह स्वच्छ ईंधन अपनाने का सीधा उद्देश्य क्या है?"
+      },
+      "solution": {
+        "en": "A change of fuel can cut pollution from combustion.",
+        "hi": "ईंधन का बदलाव दहन से निकलने वाले प्रदूषण को कम कर सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.clean-fuel",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dumping more waste into the river",
+          "hi": "नदी में अधिक कचरा डालना"
+        },
+        {
+          "en": "Wastewater treatment",
+          "hi": "अपशिष्ट जल का उपचार"
+        },
+        {
+          "en": "Renaming the river",
+          "hi": "नदी का नाम बदलना"
+        },
+        {
+          "en": "Releasing water untreated",
+          "hi": "बिना उपचार पानी छोड़ना"
+        }
+      ],
+      "q": {
+        "en": "What reduces pollutants in factory water before it is discharged into a river?",
+        "hi": "कारखाने का पानी नदी में छोड़ने से पहले कौन-सा उपाय उसमें मौजूद प्रदूषक कम करता है?"
+      },
+      "solution": {
+        "en": "Treatment removes or reduces pollutants in wastewater.",
+        "hi": "उपचार गंदे पानी से प्रदूषकों को हटाता या कम करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.wastewater-treatment",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Fresh water supplies",
+          "hi": "नए या ताजे पानी की आपूर्ति"
+        },
+        {
+          "en": "Regular factory inspections",
+          "hi": "उद्योग में नियमित निरीक्षण"
+        },
+        {
+          "en": "The need for safe working conditions",
+          "hi": "सुरक्षित कार्यस्थितियों की जरूरत"
+        },
+        {
+          "en": "Sales of the factory’s products",
+          "hi": "कारखाने के तैयार माल की बिक्री"
+        }
+      ],
+      "q": {
+        "en": "Reusing treated water in a factory can reduce demand for what?",
+        "hi": "कारखाने में उपचारित पानी दोबारा उपयोग करने से किसकी माँग कम हो सकती है?"
+      },
+      "solution": {
+        "en": "Reused water can substitute for some fresh water supplies.",
+        "hi": "दोबारा इस्तेमाल किया गया पानी कुछ नई जल आपूर्ति की जगह ले सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.water-reuse",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Abolishing all monitoring",
+          "hi": "हर निगरानी व्यवस्था समाप्त करना"
+        },
+        {
+          "en": "Ignoring complaints about dust and noise",
+          "hi": "धूल और शोर की शिकायतों को अनदेखा करना"
+        },
+        {
+          "en": "Removing machine guards",
+          "hi": "मशीनों के सुरक्षा कवच हटा देना"
+        },
+        {
+          "en": "Safe working conditions and regular inspections",
+          "hi": "सुरक्षित कार्यस्थितियाँ और नियमित निरीक्षण"
+        }
+      ],
+      "q": {
+        "en": "What helps protect workers while production continues?",
+        "hi": "उत्पादन के साथ कामगारों की सुरक्षा सुनिश्चित करने का उपयुक्त तरीका क्या है?"
+      },
+      "solution": {
+        "en": "Safe conditions and monitoring help identify and reduce hazards.",
+        "hi": "सुरक्षित व्यवस्था और निगरानी से खतरे पहचानने और कम करने में मदद मिलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.worker-safety",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Burning them in the open",
+          "hi": "उन्हें खुले में जलाना"
+        },
+        {
+          "en": "Letting them accumulate at the production site",
+          "hi": "उन्हें उत्पादन स्थल पर जमा करते रहना"
+        },
+        {
+          "en": "Throwing them unsorted into a river",
+          "hi": "उन्हें बिना छाँटे नदी में डालना"
+        },
+        {
+          "en": "Recycling them",
+          "hi": "उनका पुनर्चक्रण करना"
+        }
+      ],
+      "q": {
+        "en": "If some solid factory residues are reusable, what is a suitable measure to reduce waste?",
+        "hi": "यदि कारखाने के कुछ ठोस अवशेष उपयोग में लाए जा सकते हैं, तो कचरा कम करने का उपयुक्त कदम क्या है?"
+      },
+      "solution": {
+        "en": "Recycling can return useful residues to use and reduce waste.",
+        "hi": "पुनर्चक्रण उपयोगी अवशेषों को दोबारा काम में लाकर कचरा घटा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.solid-waste",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "To assume problems can never occur.",
+          "hi": "यह मानने के लिए कि कोई समस्या कभी नहीं आ सकती।"
+        },
+        {
+          "en": "To check whether pollution controls remain effective.",
+          "hi": "यह जाँचने के लिए कि नियंत्रण उपाय लगातार प्रभावी हैं।"
+        },
+        {
+          "en": "To ensure every reading is recorded as identical.",
+          "hi": "यह तय करने के लिए कि हर माप एक जैसा दर्ज हो।"
+        },
+        {
+          "en": "To ensure treatment is discontinued.",
+          "hi": "यह सुनिश्चित करने के लिए कि उपचार बंद कर दिया जाए।"
+        }
+      ],
+      "q": {
+        "en": "Why continue taking measurements after installing filters and starting water treatment?",
+        "hi": "फिल्टर लगाने और पानी का उपचार शुरू करने के बाद नियमित माप क्यों करना चाहिए?"
+      },
+      "solution": {
+        "en": "Regular monitoring can detect failures in dust and waste controls early.",
+        "hi": "नियमित निरीक्षण से धूल और अपशिष्ट नियंत्रण की खराबी समय पर पकड़ी जा सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.pollution-monitoring",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "The site with unreliable power",
+          "hi": "अनियमित बिजली वाला स्थल"
+        },
+        {
+          "en": "Both, because power does not affect production",
+          "hi": "दोनों, क्योंकि बिजली से उत्पादन प्रभावित नहीं होता"
+        },
+        {
+          "en": "The site with reliable power",
+          "hi": "नियमित बिजली वाला स्थल"
+        },
+        {
+          "en": "Both, because no other factor matters when distances are equal",
+          "hi": "दोनों, क्योंकि दूरी बराबर होने पर बाकी कारक मायने नहीं रखते"
+        }
+      ],
+      "q": {
+        "en": "Two sites are equally far from inputs and markets. Only one has a reliable power supply. All else equal, which is better for production?",
+        "hi": "दो स्थलों पर कच्चा माल और बाजार समान दूरी पर हैं। नियमित बिजली केवल एक स्थल पर है। बाकी बातें समान हों, तो कौन-सा स्थल उत्पादन के लिए बेहतर है?"
+      },
+      "solution": {
+        "en": "A reliable supply keeps machinery running and helps reduce interruptions.",
+        "hi": "नियमित बिजली से मशीनों को चलाए रखने और काम की रुकावट घटाने में मदद मिलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.site-tradeoff",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH11-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "People living near the factory",
+          "hi": "कारखाने के आसपास रहने वाले लोग"
+        },
+        {
+          "en": "Only the company’s distant shareholders",
+          "hi": "केवल कंपनी के दूर के शेयरधारक"
+        },
+        {
+          "en": "Only the company’s accounting department",
+          "hi": "केवल कंपनी का लेखा विभाग"
+        },
+        {
+          "en": "Only people outside the country",
+          "hi": "केवल उस देश से बाहर के लोग"
+        }
+      ],
+      "q": {
+        "en": "Who may be affected if smoke and noise spread beyond a factory site?",
+        "hi": "कारखाने का धुआँ और शोर परिसर से बाहर जाएँ तो असर किन पर पड़ सकता है?"
+      },
+      "solution": {
+        "en": "Industrial pollution can affect health and daily life beyond the site itself.",
+        "hi": "उद्योग का प्रदूषण परिसर के बाहर आसपास के लोगों के स्वास्थ्य और जीवन पर भी असर डाल सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH11.industrial-health",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Manufacturing Industries",
+    "hi": "निर्माण उद्योग"
+  },
+  "version": "1.0"
+}

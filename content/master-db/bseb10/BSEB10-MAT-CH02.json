@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH02",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "-16",
+          "hi": "-16"
+        },
+        {
+          "en": "-22",
+          "hi": "-22"
+        },
+        {
+          "en": "-20",
+          "hi": "-20"
+        },
+        {
+          "en": "-18",
+          "hi": "-18"
+        }
+      ],
+      "q": {
+        "en": "For p(x)=2x²+6x-56, find p(3).",
+        "hi": "p(x)=2x²+6x-56 के लिए p(3) क्या है?"
+      },
+      "solution": {
+        "en": "Substitute the given value for x and simplify.\np(3) = 2×3²+(6)×3+(-56) = -20",
+        "hi": "चर x के स्थान पर दिया गया मान रखें और सरल करें।\np(3) = 2×3²+(6)×3+(-56) = -20"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.evaluation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "-120",
+          "hi": "-120"
+        },
+        {
+          "en": "-138",
+          "hi": "-138"
+        },
+        {
+          "en": "-132",
+          "hi": "-132"
+        },
+        {
+          "en": "-126",
+          "hi": "-126"
+        }
+      ],
+      "q": {
+        "en": "For p(x)=6x²+42x-720, find p(7).",
+        "hi": "p(x)=6x²+42x-720 के लिए p(7) क्या है?"
+      },
+      "solution": {
+        "en": "Substitute the given value for x and simplify.\np(7) = 6×7²+(42)×7+(-720) = -132",
+        "hi": "चर x के स्थान पर दिया गया मान रखें और सरल करें।\np(7) = 6×7²+(42)×7+(-720) = -132"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.evaluation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "q": {
+        "en": "What is the positive zero of 5x²+30x-455?",
+        "hi": "5x²+30x-455 का धनात्मक शून्यक क्या है?"
+      },
+      "solution": {
+        "en": "Factorise, set each factor to zero, and select the positive value.\n5x²+30x-455 = 5(x−7)(x+13)\nx = 7 or -13",
+        "hi": "गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\n5x²+30x-455 = 5(x−7)(x+13)\nx = 7 or -13"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "-44",
+          "hi": "-44"
+        },
+        {
+          "en": "-45",
+          "hi": "-45"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "-46",
+          "hi": "-46"
+        }
+      ],
+      "q": {
+        "en": "Find the product of the zeroes of 3x²+12x-135.",
+        "hi": "3x²+12x-135 के शून्यकों का गुणनफल कितना है?"
+      },
+      "solution": {
+        "en": "Apply the product formula c/a.\nc/a = -135/3 = -45",
+        "hi": "शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nc/a = -135/3 = -45"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.product-of-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "x²-25x+154",
+          "hi": "x²-25x+154"
+        },
+        {
+          "en": "x²+25x+154",
+          "hi": "x²+25x+154"
+        },
+        {
+          "en": "x²-25x-154",
+          "hi": "x²-25x-154"
+        },
+        {
+          "en": "x²-24x+154",
+          "hi": "x²-24x+154"
+        }
+      ],
+      "q": {
+        "en": "Choose the monic quadratic polynomial with zeroes 11 and 14.",
+        "hi": "11 और 14 शून्यक वाले एकक अग्र गुणांक के द्विघात बहुपद को चुनें।"
+      },
+      "solution": {
+        "en": "Substitute the sum and product in x²−(α+β)x+αβ.\nα+β = 25; αβ = 154\np(x) = x²-25x+154",
+        "hi": "योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nα+β = 25; αβ = 154\np(x) = x²-25x+154"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.polynomial-from-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "-67",
+          "hi": "-67"
+        },
+        {
+          "en": "-66",
+          "hi": "-66"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "-65",
+          "hi": "-65"
+        }
+      ],
+      "q": {
+        "en": "Find the product of the zeroes of 4x²+20x-264.",
+        "hi": "4x²+20x-264 के शून्यकों का गुणनफल कितना है?"
+      },
+      "solution": {
+        "en": "Apply the product formula c/a.\nc/a = -264/4 = -66",
+        "hi": "शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nc/a = -264/4 = -66"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.product-of-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "-5",
+          "hi": "-5"
+        }
+      ],
+      "q": {
+        "en": "Find the sum of the zeroes of 3x²+12x-135.",
+        "hi": "3x²+12x-135 के शून्यकों का योग ज्ञात करें।"
+      },
+      "solution": {
+        "en": "For a quadratic polynomial the sum of zeroes is −b/a.\n−b/a = −(12)/3 = -4",
+        "hi": "द्विघात बहुपद में शून्यकों का योग −b/a है।\n−b/a = −(12)/3 = -4"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.sum-of-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ],
+      "q": {
+        "en": "What is the positive zero of 3x²+12x-135?",
+        "hi": "3x²+12x-135 का धनात्मक शून्यक क्या है?"
+      },
+      "solution": {
+        "en": "Factorise, set each factor to zero, and select the positive value.\n3x²+12x-135 = 3(x−5)(x+9)\nx = 5 or -9",
+        "hi": "गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\n3x²+12x-135 = 3(x−5)(x+9)\nx = 5 or -9"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "x²-22x+130",
+          "hi": "x²-22x+130"
+        },
+        {
+          "en": "x²+23x+130",
+          "hi": "x²+23x+130"
+        },
+        {
+          "en": "x²-23x-130",
+          "hi": "x²-23x-130"
+        },
+        {
+          "en": "x²-23x+130",
+          "hi": "x²-23x+130"
+        }
+      ],
+      "q": {
+        "en": "Choose the monic quadratic polynomial with zeroes 10 and 13.",
+        "hi": "10 और 13 शून्यक वाले एकक अग्र गुणांक के द्विघात बहुपद को चुनें।"
+      },
+      "solution": {
+        "en": "Substitute the sum and product in x²−(α+β)x+αβ.\nα+β = 23; αβ = 130\np(x) = x²-23x+130",
+        "hi": "योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nα+β = 23; αβ = 130\np(x) = x²-23x+130"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.polynomial-from-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "-36",
+          "hi": "-36"
+        },
+        {
+          "en": "-39",
+          "hi": "-39"
+        },
+        {
+          "en": "-33",
+          "hi": "-33"
+        },
+        {
+          "en": "-42",
+          "hi": "-42"
+        }
+      ],
+      "q": {
+        "en": "For p(x)=3x²+12x-135, find p(4).",
+        "hi": "p(x)=3x²+12x-135 के लिए p(4) क्या है?"
+      },
+      "solution": {
+        "en": "Substitute the given value for x and simplify.\np(4) = 3×4²+(12)×4+(-135) = -39",
+        "hi": "चर x के स्थान पर दिया गया मान रखें और सरल करें।\np(4) = 3×4²+(12)×4+(-135) = -39"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.evaluation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "-27",
+          "hi": "-27"
+        },
+        {
+          "en": "-29",
+          "hi": "-29"
+        },
+        {
+          "en": "-28",
+          "hi": "-28"
+        }
+      ],
+      "q": {
+        "en": "Find the product of the zeroes of 2x²+6x-56.",
+        "hi": "2x²+6x-56 के शून्यकों का गुणनफल कितना है?"
+      },
+      "solution": {
+        "en": "Apply the product formula c/a.\nc/a = -56/2 = -28",
+        "hi": "शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nc/a = -56/2 = -28"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.product-of-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ],
+      "q": {
+        "en": "What is the degree of 2x^4 + 5x² − 9?",
+        "hi": "2x^4 + 5x² − 9 की घात क्या है?"
+      },
+      "solution": {
+        "en": "Choose the largest exponent with a nonzero coefficient.\ndegree = 4",
+        "hi": "अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\ndegree = 4"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.degree",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "x²-19x-88",
+          "hi": "x²-19x-88"
+        },
+        {
+          "en": "x²+19x+88",
+          "hi": "x²+19x+88"
+        },
+        {
+          "en": "x²-19x+88",
+          "hi": "x²-19x+88"
+        },
+        {
+          "en": "x²-18x+88",
+          "hi": "x²-18x+88"
+        }
+      ],
+      "q": {
+        "en": "Choose the monic quadratic polynomial with zeroes 8 and 11.",
+        "hi": "8 और 11 शून्यक वाले एकक अग्र गुणांक के द्विघात बहुपद को चुनें।"
+      },
+      "solution": {
+        "en": "Substitute the sum and product in x²−(α+β)x+αβ.\nα+β = 19; αβ = 88\np(x) = x²-19x+88",
+        "hi": "योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nα+β = 19; αβ = 88\np(x) = x²-19x+88"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.polynomial-from-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "q": {
+        "en": "What is the degree of 3x^5 + 6x² − 9?",
+        "hi": "3x^5 + 6x² − 9 की घात क्या है?"
+      },
+      "solution": {
+        "en": "Choose the largest exponent with a nonzero coefficient.\ndegree = 5",
+        "hi": "अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\ndegree = 5"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.degree",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "q": {
+        "en": "What is the degree of 6x^8 + 9x² − 9?",
+        "hi": "6x^8 + 9x² − 9 की घात क्या है?"
+      },
+      "solution": {
+        "en": "Choose the largest exponent with a nonzero coefficient.\ndegree = 8",
+        "hi": "अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\ndegree = 8"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.degree",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "-56",
+          "hi": "-56"
+        },
+        {
+          "en": "-60",
+          "hi": "-60"
+        },
+        {
+          "en": "-68",
+          "hi": "-68"
+        },
+        {
+          "en": "-64",
+          "hi": "-64"
+        }
+      ],
+      "q": {
+        "en": "For p(x)=4x²+20x-264, find p(5).",
+        "hi": "p(x)=4x²+20x-264 के लिए p(5) क्या है?"
+      },
+      "solution": {
+        "en": "Substitute the given value for x and simplify.\np(5) = 4×5²+(20)×5+(-264) = -64",
+        "hi": "चर x के स्थान पर दिया गया मान रखें और सरल करें।\np(5) = 4×5²+(20)×5+(-264) = -64"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.evaluation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "-6",
+          "hi": "-6"
+        }
+      ],
+      "q": {
+        "en": "Find the sum of the zeroes of 4x²+20x-264.",
+        "hi": "4x²+20x-264 के शून्यकों का योग ज्ञात करें।"
+      },
+      "solution": {
+        "en": "For a quadratic polynomial the sum of zeroes is −b/a.\n−b/a = −(20)/4 = -5",
+        "hi": "द्विघात बहुपद में शून्यकों का योग −b/a है।\n−b/a = −(20)/4 = -5"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.sum-of-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "-92",
+          "hi": "-92"
+        },
+        {
+          "en": "-90",
+          "hi": "-90"
+        },
+        {
+          "en": "-91",
+          "hi": "-91"
+        },
+        {
+          "en": "91",
+          "hi": "91"
+        }
+      ],
+      "q": {
+        "en": "Find the product of the zeroes of 5x²+30x-455.",
+        "hi": "5x²+30x-455 के शून्यकों का गुणनफल कितना है?"
+      },
+      "solution": {
+        "en": "Apply the product formula c/a.\nc/a = -455/5 = -91",
+        "hi": "शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nc/a = -455/5 = -91"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.product-of-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "-121",
+          "hi": "-121"
+        },
+        {
+          "en": "-119",
+          "hi": "-119"
+        },
+        {
+          "en": "-120",
+          "hi": "-120"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        }
+      ],
+      "q": {
+        "en": "Find the product of the zeroes of 6x²+42x-720.",
+        "hi": "6x²+42x-720 के शून्यकों का गुणनफल कितना है?"
+      },
+      "solution": {
+        "en": "Apply the product formula c/a.\nc/a = -720/6 = -120",
+        "hi": "शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nc/a = -720/6 = -120"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.product-of-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "-6",
+          "hi": "-6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "-8",
+          "hi": "-8"
+        }
+      ],
+      "q": {
+        "en": "Find the sum of the zeroes of 6x²+42x-720.",
+        "hi": "6x²+42x-720 के शून्यकों का योग ज्ञात करें।"
+      },
+      "solution": {
+        "en": "For a quadratic polynomial the sum of zeroes is −b/a.\n−b/a = −(42)/6 = -7",
+        "hi": "द्विघात बहुपद में शून्यकों का योग −b/a है।\n−b/a = −(42)/6 = -7"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.sum-of-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "q": {
+        "en": "What is the degree of 4x^6 + 7x² − 9?",
+        "hi": "4x^6 + 7x² − 9 की घात क्या है?"
+      },
+      "solution": {
+        "en": "Choose the largest exponent with a nonzero coefficient.\ndegree = 6",
+        "hi": "अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\ndegree = 6"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.degree",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ],
+      "q": {
+        "en": "Find the sum of the zeroes of 2x²+6x-56.",
+        "hi": "2x²+6x-56 के शून्यकों का योग ज्ञात करें।"
+      },
+      "solution": {
+        "en": "For a quadratic polynomial the sum of zeroes is −b/a.\n−b/a = −(6)/2 = -3",
+        "hi": "द्विघात बहुपद में शून्यकों का योग −b/a है।\n−b/a = −(6)/2 = -3"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.sum-of-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "-8",
+          "hi": "-8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ],
+      "q": {
+        "en": "What is the positive zero of 6x²+42x-720?",
+        "hi": "6x²+42x-720 का धनात्मक शून्यक क्या है?"
+      },
+      "solution": {
+        "en": "Factorise, set each factor to zero, and select the positive value.\n6x²+42x-720 = 6(x−8)(x+15)\nx = 8 or -15",
+        "hi": "गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\n6x²+42x-720 = 6(x−8)(x+15)\nx = 8 or -15"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ],
+      "q": {
+        "en": "What is the degree of 5x^7 + 8x² − 9?",
+        "hi": "5x^7 + 8x² − 9 की घात क्या है?"
+      },
+      "solution": {
+        "en": "Choose the largest exponent with a nonzero coefficient.\ndegree = 7",
+        "hi": "अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\ndegree = 7"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.degree",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "-6",
+          "hi": "-6"
+        }
+      ],
+      "q": {
+        "en": "What is the positive zero of 4x²+20x-264?",
+        "hi": "4x²+20x-264 का धनात्मक शून्यक क्या है?"
+      },
+      "solution": {
+        "en": "Factorise, set each factor to zero, and select the positive value.\n4x²+20x-264 = 4(x−6)(x+11)\nx = 6 or -11",
+        "hi": "गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\n4x²+20x-264 = 4(x−6)(x+11)\nx = 6 or -11"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ],
+      "q": {
+        "en": "What is the positive zero of 2x²+6x-56?",
+        "hi": "2x²+6x-56 का धनात्मक शून्यक क्या है?"
+      },
+      "solution": {
+        "en": "Factorise, set each factor to zero, and select the positive value.\n2x²+6x-56 = 2(x−4)(x+7)\nx = 4 or -7",
+        "hi": "गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\n2x²+6x-56 = 2(x−4)(x+7)\nx = 4 or -7"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "-100",
+          "hi": "-100"
+        },
+        {
+          "en": "-95",
+          "hi": "-95"
+        },
+        {
+          "en": "-90",
+          "hi": "-90"
+        },
+        {
+          "en": "-85",
+          "hi": "-85"
+        }
+      ],
+      "q": {
+        "en": "For p(x)=5x²+30x-455, find p(6).",
+        "hi": "p(x)=5x²+30x-455 के लिए p(6) क्या है?"
+      },
+      "solution": {
+        "en": "Substitute the given value for x and simplify.\np(6) = 5×6²+(30)×6+(-455) = -95",
+        "hi": "चर x के स्थान पर दिया गया मान रखें और सरल करें।\np(6) = 5×6²+(30)×6+(-455) = -95"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.evaluation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "x²-27x+180",
+          "hi": "x²-27x+180"
+        },
+        {
+          "en": "x²-27x-180",
+          "hi": "x²-27x-180"
+        },
+        {
+          "en": "x²+27x+180",
+          "hi": "x²+27x+180"
+        },
+        {
+          "en": "x²-26x+180",
+          "hi": "x²-26x+180"
+        }
+      ],
+      "q": {
+        "en": "Choose the monic quadratic polynomial with zeroes 12 and 15.",
+        "hi": "12 और 15 शून्यक वाले एकक अग्र गुणांक के द्विघात बहुपद को चुनें।"
+      },
+      "solution": {
+        "en": "Substitute the sum and product in x²−(α+β)x+αβ.\nα+β = 27; αβ = 180\np(x) = x²-27x+180",
+        "hi": "योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nα+β = 27; αβ = 180\np(x) = x²-27x+180"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.polynomial-from-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "-6",
+          "hi": "-6"
+        }
+      ],
+      "q": {
+        "en": "Find the sum of the zeroes of 5x²+30x-455.",
+        "hi": "5x²+30x-455 के शून्यकों का योग ज्ञात करें।"
+      },
+      "solution": {
+        "en": "For a quadratic polynomial the sum of zeroes is −b/a.\n−b/a = −(30)/5 = -6",
+        "hi": "द्विघात बहुपद में शून्यकों का योग −b/a है।\n−b/a = −(30)/5 = -6"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.sum-of-zeroes",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH02-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "x²+21x+108",
+          "hi": "x²+21x+108"
+        },
+        {
+          "en": "x²-21x-108",
+          "hi": "x²-21x-108"
+        },
+        {
+          "en": "x²-21x+108",
+          "hi": "x²-21x+108"
+        },
+        {
+          "en": "x²-20x+108",
+          "hi": "x²-20x+108"
+        }
+      ],
+      "q": {
+        "en": "Choose the monic quadratic polynomial with zeroes 9 and 12.",
+        "hi": "9 और 12 शून्यक वाले एकक अग्र गुणांक के द्विघात बहुपद को चुनें।"
+      },
+      "solution": {
+        "en": "Substitute the sum and product in x²−(α+β)x+αβ.\nα+β = 21; αβ = 108\np(x) = x²-21x+108",
+        "hi": "योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nα+β = 21; αβ = 108\np(x) = x²-21x+108"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH02.polynomial-from-zeroes",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Polynomials",
+    "hi": "बहुपद"
+  },
+  "version": "1.0"
+}

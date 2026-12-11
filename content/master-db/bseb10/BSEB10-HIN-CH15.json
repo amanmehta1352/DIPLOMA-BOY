@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH15",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ghananand",
+          "hi": "घनानंद"
+        },
+        {
+          "en": "Raskhan",
+          "hi": "रसखान"
+        },
+        {
+          "en": "Guru Nanak",
+          "hi": "गुरु नानक"
+        },
+        {
+          "en": "Premghan",
+          "hi": "प्रेमघन"
+        }
+      ],
+      "q": {
+        "en": "Who composed both Savaiyas?",
+        "hi": "दोनों सवैयों के रचनाकार कौन हैं?"
+      },
+      "solution": {
+        "en": "Both works are by Ghananand.",
+        "hi": "रचनाएँ घनानंद की हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.writer",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Savaiya",
+          "hi": "सवैया"
+        },
+        {
+          "en": "Doha",
+          "hi": "दोहा"
+        },
+        {
+          "en": "Soratha",
+          "hi": "सोरठा"
+        },
+        {
+          "en": "Chaupai",
+          "hi": "चौपाई"
+        }
+      ],
+      "q": {
+        "en": "Which metre is used in both works?",
+        "hi": "दोनों रचनाओं का छंद कौन-सा है?"
+      },
+      "solution": {
+        "en": "Both poems are Savaiyas.",
+        "hi": "पाठ की दोनों रचनाएँ सवैया हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.form",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Straight or simple",
+          "hi": "सीधा या सरल"
+        },
+        {
+          "en": "Affection or love",
+          "hi": "स्नेह या प्रेम"
+        },
+        {
+          "en": "Cleverness",
+          "hi": "चतुराई"
+        },
+        {
+          "en": "Selfhood or ego",
+          "hi": "अपनापन या अहंभाव"
+        }
+      ],
+      "q": {
+        "en": "Choose the meaning of soodho.",
+        "hi": "सूधो का अर्थ चुनिए।"
+      },
+      "solution": {
+        "en": "Soodho denotes simplicity or straightness.",
+        "hi": "सूधो सरल या सीधे का बोध कराता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Straight or simple",
+          "hi": "सीधा या सरल"
+        },
+        {
+          "en": "Affection or love",
+          "hi": "स्नेह या प्रेम"
+        },
+        {
+          "en": "Cleverness",
+          "hi": "चतुराई"
+        },
+        {
+          "en": "Selfhood or ego",
+          "hi": "अपनापन या अहंभाव"
+        }
+      ],
+      "q": {
+        "en": "Which feeling does saneh denote?",
+        "hi": "सनेह किस भाव का शब्द है?"
+      },
+      "solution": {
+        "en": "Saneh means love.",
+        "hi": "सनेह प्रेम का रूप है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Affection or love",
+          "hi": "स्नेह या प्रेम"
+        },
+        {
+          "en": "Cleverness",
+          "hi": "चतुराई"
+        },
+        {
+          "en": "Straight or simple",
+          "hi": "सीधा या सरल"
+        },
+        {
+          "en": "Pain of separation from the beloved",
+          "hi": "प्रिय से वियोग की पीड़ा"
+        }
+      ],
+      "q": {
+        "en": "What does sayanap mean?",
+        "hi": "सयानप का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Sayanap denotes cleverness.",
+        "hi": "सयानप चतुराई को व्यक्त करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Straight or simple",
+          "hi": "सीधा या सरल"
+        },
+        {
+          "en": "Cleverness",
+          "hi": "चतुराई"
+        },
+        {
+          "en": "Selfhood or ego",
+          "hi": "अपनापन या अहंभाव"
+        },
+        {
+          "en": "Cloud",
+          "hi": "बादल"
+        }
+      ],
+      "q": {
+        "en": "What does aapanpau mean?",
+        "hi": "आपनपौ का आशय क्या है?"
+      },
+      "solution": {
+        "en": "It denotes selfhood or ego.",
+        "hi": "यह अपनापन अथवा अहंभाव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Beloved Sujan",
+          "hi": "प्रिय सुजान"
+        },
+        {
+          "en": "Cloud",
+          "hi": "बादल"
+        },
+        {
+          "en": "Tears",
+          "hi": "आँसू"
+        },
+        {
+          "en": "Pain of separation from the beloved",
+          "hi": "प्रिय से वियोग की पीड़ा"
+        }
+      ],
+      "q": {
+        "en": "Which natural element does parjanya refer to?",
+        "hi": "परजन्य किस प्राकृतिक तत्व को कहते हैं?"
+      },
+      "solution": {
+        "en": "Parjanya means cloud.",
+        "hi": "परजन्य का अर्थ बादल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Beloved Sujan",
+          "hi": "प्रिय सुजान"
+        },
+        {
+          "en": "Ghananand",
+          "hi": "घनानंद"
+        },
+        {
+          "en": "Raskhan",
+          "hi": "रसखान"
+        },
+        {
+          "en": "Guru Nanak",
+          "hi": "गुरु नानक"
+        }
+      ],
+      "q": {
+        "en": "Whom does Sujan address?",
+        "hi": "सुजान किसके लिए संबोधन है?"
+      },
+      "solution": {
+        "en": "Sujan is the beloved addressed in the poem.",
+        "hi": "सुजान कविता का प्रिय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Tears",
+          "hi": "आँसू"
+        },
+        {
+          "en": "Cloud",
+          "hi": "बादल"
+        },
+        {
+          "en": "Beloved Sujan",
+          "hi": "प्रिय सुजान"
+        },
+        {
+          "en": "Pain of separation from the beloved",
+          "hi": "प्रिय से वियोग की पीड़ा"
+        }
+      ],
+      "q": {
+        "en": "What does ansuvanihin mean?",
+        "hi": "अँसुवानिहिं का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "It refers to tears.",
+        "hi": "इसका अर्थ आँसुओं को है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Affection or love",
+          "hi": "स्नेह या प्रेम"
+        },
+        {
+          "en": "Altruism",
+          "hi": "परोपकार"
+        },
+        {
+          "en": "Sincerity",
+          "hi": "निष्कपटता"
+        },
+        {
+          "en": "Pain of separation from the beloved",
+          "hi": "प्रिय से वियोग की पीड़ा"
+        }
+      ],
+      "q": {
+        "en": "Which is the correct meaning of viraha?",
+        "hi": "विरह का सही अर्थ कौन-सा है?"
+      },
+      "solution": {
+        "en": "Viraha is the pain of separation.",
+        "hi": "विरह प्रिय से बिछुड़ने की पीड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Deceit",
+          "hi": "छल-कपट"
+        },
+        {
+          "en": "Arrogance",
+          "hi": "अहंकार"
+        },
+        {
+          "en": "Greed",
+          "hi": "लोभ"
+        },
+        {
+          "en": "Sincerity",
+          "hi": "निष्कपटता"
+        }
+      ],
+      "q": {
+        "en": "What is the basic condition for love in the first Savaiya?",
+        "hi": "पहले सवैये में प्रेम की मूल शर्त क्या है?"
+      },
+      "solution": {
+        "en": "The poet values sincerity in true love.",
+        "hi": "कवि सच्चे प्रेम में निष्कपटता चाहते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.first",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sincerity",
+          "hi": "निष्कपटता"
+        },
+        {
+          "en": "Affection or love",
+          "hi": "स्नेह या प्रेम"
+        },
+        {
+          "en": "Altruism",
+          "hi": "परोपकार"
+        },
+        {
+          "en": "Arrogance",
+          "hi": "अहंकार"
+        }
+      ],
+      "q": {
+        "en": "Which attitude should one abandon according to the poet?",
+        "hi": "कवि किस मनोवृत्ति को छोड़ने की बात करते हैं?"
+      },
+      "solution": {
+        "en": "Ego obstructs genuine devotion.",
+        "hi": "अहंकार सच्चे समर्पण में बाधा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.first",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sincerity",
+          "hi": "निष्कपटता"
+        },
+        {
+          "en": "Altruism",
+          "hi": "परोपकार"
+        },
+        {
+          "en": "Affection or love",
+          "hi": "स्नेह या प्रेम"
+        },
+        {
+          "en": "Deceit",
+          "hi": "छल-कपट"
+        }
+      ],
+      "q": {
+        "en": "What is the closest form of misused cleverness in love?",
+        "hi": "प्रेम में चतुराई के दुरुपयोग का निकटतम रूप क्या है?"
+      },
+      "solution": {
+        "en": "Love calls for honesty rather than deception.",
+        "hi": "प्रेम में चालाकी के बजाय ईमानदारी अपेक्षित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.first",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "The path is a riverbank.",
+          "hi": "मार्ग नदी का किनारा है।"
+        },
+        {
+          "en": "The path symbolizes love.",
+          "hi": "मार्ग प्रेम का प्रतीक है।"
+        },
+        {
+          "en": "The path is a market.",
+          "hi": "मार्ग कोई बाजार है।"
+        },
+        {
+          "en": "The path is a state boundary.",
+          "hi": "मार्ग किसी राज्य की सीमा है।"
+        }
+      ],
+      "q": {
+        "en": "Which statement explains the straight path?",
+        "hi": "सीधे मार्ग का आशय किस कथन में सही है?"
+      },
+      "solution": {
+        "en": "It symbolizes sincere love, not a physical road.",
+        "hi": "यह भौतिक रास्ता नहीं बल्कि निष्कपट प्रेम का प्रतीक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.first",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Giving oneself in devotion",
+          "hi": "अपने को समर्पित करना"
+        },
+        {
+          "en": "Claiming control over the beloved",
+          "hi": "प्रिय पर अधिकार जमाना"
+        },
+        {
+          "en": "Deceit",
+          "hi": "छल-कपट"
+        },
+        {
+          "en": "Greed",
+          "hi": "लोभ"
+        }
+      ],
+      "q": {
+        "en": "Which conduct is prioritized in sincere love?",
+        "hi": "निष्कपट प्रेम में किस आचरण को प्राथमिकता है?"
+      },
+      "solution": {
+        "en": "A lover chooses devotion rather than ego.",
+        "hi": "प्रेमी अहंकार के बजाय समर्पण अपनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.first",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Giving oneself in devotion",
+          "hi": "अपने को समर्पित करना"
+        },
+        {
+          "en": "Altruism",
+          "hi": "परोपकार"
+        },
+        {
+          "en": "Claiming control over the beloved",
+          "hi": "प्रिय पर अधिकार जमाना"
+        },
+        {
+          "en": "Sincerity",
+          "hi": "निष्कपटता"
+        }
+      ],
+      "q": {
+        "en": "Which option describes seeking control of the heart?",
+        "hi": "मन पर अधिकार चाहने का भाव किस विकल्प में है?"
+      },
+      "solution": {
+        "en": "The contrast between control and devotion pains the poet.",
+        "hi": "अधिकार की चाह और समर्पण का अंतर कवि को पीड़ा देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.first",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cloud",
+          "hi": "बादल"
+        },
+        {
+          "en": "Beloved Sujan",
+          "hi": "प्रिय सुजान"
+        },
+        {
+          "en": "Ghananand",
+          "hi": "घनानंद"
+        },
+        {
+          "en": "Raskhan",
+          "hi": "रसखान"
+        }
+      ],
+      "q": {
+        "en": "Whom does the poet petition in the second Savaiya?",
+        "hi": "दूसरे सवैये में कवि किससे विनती करता है?"
+      },
+      "solution": {
+        "en": "The poet asks the cloud to carry his tears.",
+        "hi": "कवि बादल से आँसू पहुँचाने की विनती करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.second",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Deceit",
+          "hi": "छल-कपट"
+        },
+        {
+          "en": "Arrogance",
+          "hi": "अहंकार"
+        },
+        {
+          "en": "Altruism",
+          "hi": "परोपकार"
+        },
+        {
+          "en": "Greed",
+          "hi": "लोभ"
+        }
+      ],
+      "q": {
+        "en": "What quality does the poet see in the cloud?",
+        "hi": "बादल में कवि कौन-सा गुण देखते हैं?"
+      },
+      "solution": {
+        "en": "The cloud rains on all and seems altruistic.",
+        "hi": "बादल सब पर जल बरसाता है, इसलिए परोपकारी प्रतीत होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.second",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cleverness",
+          "hi": "चतुराई"
+        },
+        {
+          "en": "Tears",
+          "hi": "आँसू"
+        },
+        {
+          "en": "Greed",
+          "hi": "लोभ"
+        },
+        {
+          "en": "Arrogance",
+          "hi": "अहंकार"
+        }
+      ],
+      "q": {
+        "en": "What does the poet ask the cloud to carry?",
+        "hi": "कवि बादल से क्या ले जाने को कहते हैं?"
+      },
+      "solution": {
+        "en": "He wants to send his tears.",
+        "hi": "वह अपने आँसू भेजना चाहता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.second",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "In the king’s court",
+          "hi": "राजा के दरबार में"
+        },
+        {
+          "en": "In the market",
+          "hi": "बाजार में"
+        },
+        {
+          "en": "In the beloved’s courtyard",
+          "hi": "प्रिय के आँगन में"
+        },
+        {
+          "en": "At school",
+          "hi": "विद्यालय में"
+        }
+      ],
+      "q": {
+        "en": "Where are the tears to be rained down?",
+        "hi": "आँसू कहाँ बरसाने की विनती है?"
+      },
+      "solution": {
+        "en": "The poet asks for his tears to rain in Sujan’s courtyard.",
+        "hi": "कवि प्रिय सुजान के आँगन में आँसू बरसाने को कहता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.second",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Concealing tears",
+          "hi": "आँसुओं को छिपाना"
+        },
+        {
+          "en": "Conveying unspoken grief to the beloved",
+          "hi": "प्रिय तक अनकही व्यथा पहुँचाना"
+        },
+        {
+          "en": "Stopping the rain",
+          "hi": "वर्षा को रोकना"
+        },
+        {
+          "en": "Asking for wealth",
+          "hi": "धन माँगना"
+        }
+      ],
+      "q": {
+        "en": "What is the main purpose of sending tears?",
+        "hi": "आँसू भेजने का मूल उद्देश्य क्या है?"
+      },
+      "solution": {
+        "en": "The separated lover wants his unspoken sorrow to reach the beloved.",
+        "hi": "विरही कवि अपनी अनकही व्यथा प्रिय तक पहुँचाना चाहता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.second",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Yamaka (repetition with different meanings)",
+          "hi": "यमक"
+        },
+        {
+          "en": "Pun",
+          "hi": "श्लेष"
+        },
+        {
+          "en": "Alliteration",
+          "hi": "अनुप्रास"
+        },
+        {
+          "en": "Personification",
+          "hi": "मानवीकरण"
+        }
+      ],
+      "q": {
+        "en": "Which poetic device treats a cloud as a being that listens?",
+        "hi": "बादल को सुनने वाला प्राणी मानना कौन-सा अलंकार है?"
+      },
+      "solution": {
+        "en": "Giving human capacities to a natural element is personification.",
+        "hi": "निर्जीव या प्राकृतिक तत्व को मानवीय क्षमता देना मानवीकरण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.style",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Scientific analysis of weather",
+          "hi": "मौसम का वैज्ञानिक विश्लेषण"
+        },
+        {
+          "en": "Description of war",
+          "hi": "युद्ध का वर्णन"
+        },
+        {
+          "en": "Expressing personal sorrow through rain imagery",
+          "hi": "निजी दुःख को वर्षा के दृश्य में व्यक्त करना"
+        },
+        {
+          "en": "Commercial accounts",
+          "hi": "व्यापार का लेखा"
+        }
+      ],
+      "q": {
+        "en": "How does the rain image present personal grief?",
+        "hi": "वर्षा की कल्पना निजी दुःख को किस तरह प्रस्तुत करती है?"
+      },
+      "solution": {
+        "en": "Transforming tears into rain makes grief visible.",
+        "hi": "आँसुओं का वर्षा में रूपांतरण दुःख को दृश्य बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.style",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Scientific analysis of weather",
+          "hi": "मौसम का वैज्ञानिक विश्लेषण"
+        },
+        {
+          "en": "Making nature a messenger",
+          "hi": "प्रकृति को संदेशवाहक बनाना"
+        },
+        {
+          "en": "Description of war",
+          "hi": "युद्ध का वर्णन"
+        },
+        {
+          "en": "Commercial accounts",
+          "hi": "व्यापार का लेखा"
+        }
+      ],
+      "q": {
+        "en": "What is nature’s role in the second Savaiya?",
+        "hi": "दूसरे सवैये में प्रकृति की भूमिका क्या है?"
+      },
+      "solution": {
+        "en": "The cloud becomes the carrier of the lover’s message.",
+        "hi": "बादल प्रेमी का संदेश प्रिय तक ले जाने वाला बनता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.style",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Greed",
+          "hi": "लोभ"
+        },
+        {
+          "en": "Pain of separation from the beloved",
+          "hi": "प्रिय से वियोग की पीड़ा"
+        },
+        {
+          "en": "Arrogance",
+          "hi": "अहंकार"
+        },
+        {
+          "en": "Cleverness",
+          "hi": "चतुराई"
+        }
+      ],
+      "q": {
+        "en": "Which feeling expresses the pain of being far from the beloved?",
+        "hi": "किस भाव में प्रिय से दूर व्यक्ति की पीड़ा व्यक्त होती है?"
+      },
+      "solution": {
+        "en": "The pain of separation is viraha.",
+        "hi": "बिछुड़ने की पीड़ा विरह है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Deceit",
+          "hi": "छल-कपट"
+        },
+        {
+          "en": "Greed",
+          "hi": "लोभ"
+        },
+        {
+          "en": "Arrogance",
+          "hi": "अहंकार"
+        },
+        {
+          "en": "Altruism",
+          "hi": "परोपकार"
+        }
+      ],
+      "q": {
+        "en": "Helping others selflessly resembles which quality of the cloud?",
+        "hi": "बिना स्वार्थ दूसरे की सहायता करना बादल के किस गुण से मिलता है?"
+      },
+      "solution": {
+        "en": "Rain for all is an image of altruism.",
+        "hi": "बादल सबके लिए वर्षा करता है; यह परोपकार का बिंब है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Personification",
+          "hi": "मानवीकरण"
+        },
+        {
+          "en": "Yamaka (repetition with different meanings)",
+          "hi": "यमक"
+        },
+        {
+          "en": "Pun",
+          "hi": "श्लेष"
+        },
+        {
+          "en": "Alliteration",
+          "hi": "अनुप्रास"
+        }
+      ],
+      "q": {
+        "en": "Which device can describe the wind as a friend carrying a message?",
+        "hi": "किस काव्य-प्रयोग में हवा को संदेश पहुँचाने वाला मित्र कहा जा सकता है?"
+      },
+      "solution": {
+        "en": "Assigning human action to a natural object is personification.",
+        "hi": "प्राकृतिक वस्तु को मनुष्य का कार्य देना मानवीकरण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Altruism",
+          "hi": "परोपकार"
+        },
+        {
+          "en": "Greed",
+          "hi": "लोभ"
+        },
+        {
+          "en": "Pain of separation from the beloved",
+          "hi": "प्रिय से वियोग की पीड़ा"
+        },
+        {
+          "en": "Cleverness",
+          "hi": "चतुराई"
+        }
+      ],
+      "q": {
+        "en": "The first shows ideal love; what difficult experience appears in the second?",
+        "hi": "पहले पद में आदर्श प्रेम, दूसरे में उसकी कौन-सी कठिन अनुभूति है?"
+      },
+      "solution": {
+        "en": "The second Savaiya depicts pain of separation.",
+        "hi": "दूसरे सवैये में वियोग की पीड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.comparison",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Courage and victory",
+          "hi": "वीरता और विजय"
+        },
+        {
+          "en": "Royal power and splendour",
+          "hi": "राजसत्ता और वैभव"
+        },
+        {
+          "en": "Wealth and profit",
+          "hi": "धन और लाभ"
+        },
+        {
+          "en": "Pain of separation from the beloved",
+          "hi": "प्रिय से वियोग की पीड़ा"
+        }
+      ],
+      "q": {
+        "en": "What situation of love does the poet’s plea reveal?",
+        "hi": "कवि की विनती से प्रेम की किस स्थिति का पता चलता है?"
+      },
+      "solution": {
+        "en": "The poet suffers while separated from the beloved.",
+        "hi": "प्रिय से दूर होने पर कवि व्यथित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH15-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Courage and victory",
+          "hi": "वीरता और विजय"
+        },
+        {
+          "en": "Royal power and splendour",
+          "hi": "राजसत्ता और वैभव"
+        },
+        {
+          "en": "Sincere love and separation",
+          "hi": "निष्कपट प्रेम और विरह"
+        },
+        {
+          "en": "Wealth and profit",
+          "hi": "धन और लाभ"
+        }
+      ],
+      "q": {
+        "en": "Which subject unites both Savaiyas?",
+        "hi": "दोनों सवैयों की साझा विषयवस्तु कौन-सी है?"
+      },
+      "solution": {
+        "en": "The first depicts sincere love, the second its separation.",
+        "hi": "प्रथम में सच्चा प्रेम और द्वितीय में उसी प्रेम का विरह है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH15.central",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "The Straight Path of Love · Carry My Tears and Rain Them Down",
+    "hi": "अति सूधो सनेह को मारग है · मो अँसुवानिहिं लै बरसौ"
+  },
+  "version": "1.0"
+}

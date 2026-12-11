@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH39",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Formal letter",
+          "hi": "औपचारिक पत्र"
+        },
+        {
+          "en": "Poem",
+          "hi": "कविता"
+        },
+        {
+          "en": "Informal letter",
+          "hi": "अनौपचारिक पत्र"
+        },
+        {
+          "en": "Story",
+          "hi": "कहानी"
+        }
+      ],
+      "q": {
+        "en": "What kind of letter requests leave from a school principal?",
+        "hi": "विद्यालय के प्रधानाचार्य से अवकाश माँगने का पत्र किस प्रकार का है?"
+      },
+      "solution": {
+        "en": "An application to an institutional official is formal.",
+        "hi": "संस्था के अधिकारी को आवेदन औपचारिक पत्र है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.classification",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Story",
+          "hi": "कहानी"
+        },
+        {
+          "en": "Informal letter",
+          "hi": "अनौपचारिक पत्र"
+        },
+        {
+          "en": "Formal letter",
+          "hi": "औपचारिक पत्र"
+        },
+        {
+          "en": "Poem",
+          "hi": "कविता"
+        }
+      ],
+      "q": {
+        "en": "What type of letter shares holiday experiences with a friend?",
+        "hi": "मित्र को छुट्टियों के अनुभव बताने का पत्र किस प्रकार का है?"
+      },
+      "solution": {
+        "en": "A personal letter to a friend is informal.",
+        "hi": "मित्र को निजी पत्र अनौपचारिक होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.classification",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sender's address",
+          "hi": "प्रेषक का पता"
+        },
+        {
+          "en": "Main message",
+          "hi": "मुख्य संदेश"
+        },
+        {
+          "en": "Subject",
+          "hi": "विषय"
+        },
+        {
+          "en": "Salutation",
+          "hi": "संबोधन"
+        }
+      ],
+      "q": {
+        "en": "What is the short purpose line of a formal letter called?",
+        "hi": "औपचारिक पत्र में उद्देश्य की संक्षिप्त पंक्ति क्या कहलाती है?"
+      },
+      "solution": {
+        "en": "The subject states the purpose.",
+        "hi": "विषय पत्र का उद्देश्य बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Date",
+          "hi": "दिनांक"
+        },
+        {
+          "en": "Signature",
+          "hi": "हस्ताक्षर"
+        },
+        {
+          "en": "Salutation",
+          "hi": "संबोधन"
+        },
+        {
+          "en": "Recipient's designation and institution",
+          "hi": "प्राप्तकर्ता का पद और संस्था"
+        }
+      ],
+      "q": {
+        "en": "Which part respectfully addresses the recipient?",
+        "hi": "पत्र में व्यक्ति को आदरपूर्वक पुकारने वाला अंश कौन सा है?"
+      },
+      "solution": {
+        "en": "The salutation suits the recipient.",
+        "hi": "संबोधन प्राप्तकर्ता के अनुसार चुना जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Recipient's designation and institution",
+          "hi": "प्राप्तकर्ता का पद और संस्था"
+        },
+        {
+          "en": "Date",
+          "hi": "दिनांक"
+        },
+        {
+          "en": "Salutation",
+          "hi": "संबोधन"
+        },
+        {
+          "en": "Subject",
+          "hi": "विषय"
+        }
+      ],
+      "q": {
+        "en": "Which element indicates when a letter was written?",
+        "hi": "पत्र कब लिखा गया, यह किससे पता चलता है?"
+      },
+      "solution": {
+        "en": "The date indicates when it was written.",
+        "hi": "दिनांक लेखन की तारीख बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Main message",
+          "hi": "मुख्य संदेश"
+        },
+        {
+          "en": "Subject",
+          "hi": "विषय"
+        },
+        {
+          "en": "Recipient's designation and institution",
+          "hi": "प्राप्तकर्ता का पद और संस्था"
+        },
+        {
+          "en": "Signature",
+          "hi": "हस्ताक्षर"
+        }
+      ],
+      "q": {
+        "en": "What identifies the letter writer at the end?",
+        "hi": "पत्र के लेखक की पहचान अंत में किससे होती है?"
+      },
+      "solution": {
+        "en": "The signature identifies the writer.",
+        "hi": "हस्ताक्षर से लेखक की पहचान होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Date",
+          "hi": "दिनांक"
+        },
+        {
+          "en": "Subject",
+          "hi": "विषय"
+        },
+        {
+          "en": "Recipient's designation and institution",
+          "hi": "प्राप्तकर्ता का पद और संस्था"
+        },
+        {
+          "en": "Signature",
+          "hi": "हस्ताक्षर"
+        }
+      ],
+      "q": {
+        "en": "What detail directs a letter to the correct institutional official?",
+        "hi": "संस्था के अधिकारी को लिखते समय किस विवरण से पत्र सही व्यक्ति तक पहुँचता है?"
+      },
+      "solution": {
+        "en": "Designation and institution identify the recipient.",
+        "hi": "पद और संस्था प्राप्तकर्ता की पहचान बताते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Salutation",
+          "hi": "संबोधन"
+        },
+        {
+          "en": "Main message",
+          "hi": "मुख्य संदेश"
+        },
+        {
+          "en": "Signature",
+          "hi": "हस्ताक्षर"
+        },
+        {
+          "en": "Date",
+          "hi": "दिनांक"
+        }
+      ],
+      "q": {
+        "en": "Where is the request explained in detail?",
+        "hi": "अनुरोध का विस्तार किस हिस्से में लिखा जाता है?"
+      },
+      "solution": {
+        "en": "The main message contains necessary details.",
+        "hi": "मुख्य संदेश में आवश्यक विवरण होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Subject",
+          "hi": "विषय"
+        },
+        {
+          "en": "Sender's address",
+          "hi": "प्रेषक का पता"
+        },
+        {
+          "en": "Recipient's designation and institution",
+          "hi": "प्राप्तकर्ता का पद और संस्था"
+        },
+        {
+          "en": "Signature",
+          "hi": "हस्ताक्षर"
+        }
+      ],
+      "q": {
+        "en": "Which detail helps a recipient reply to an informal letter?",
+        "hi": "अनौपचारिक पत्र में उत्तर भेजने के लिए कौन सा विवरण सहायक है?"
+      },
+      "solution": {
+        "en": "The sender's address helps the recipient reply.",
+        "hi": "प्रेषक का पता उत्तर भेजने में सहायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Friend",
+          "hi": "मित्र"
+        },
+        {
+          "en": "Grandmother",
+          "hi": "दादी"
+        },
+        {
+          "en": "Brother",
+          "hi": "भाई"
+        },
+        {
+          "en": "Principal",
+          "hi": "प्रधानाचार्य"
+        }
+      ],
+      "q": {
+        "en": "Whom should a school leave application address?",
+        "hi": "विद्यालय में अवकाश का आवेदन किसे संबोधित करना उचित है?"
+      },
+      "solution": {
+        "en": "The principal is the relevant school official.",
+        "hi": "प्रधानाचार्य विद्यालय के संबंधित अधिकारी हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Needlessly lengthy",
+          "hi": "अनावश्यक रूप से लंबा"
+        },
+        {
+          "en": "Harsh and insulting",
+          "hi": "कटु और अपमानजनक"
+        },
+        {
+          "en": "Vague and misleading",
+          "hi": "अस्पष्ट और भ्रामक"
+        },
+        {
+          "en": "Polite and clear",
+          "hi": "विनम्र और स्पष्ट"
+        }
+      ],
+      "q": {
+        "en": "What tone should a complaint to an editor use?",
+        "hi": "संपादक को शिकायत लिखते समय भाषा कैसी होनी चाहिए?"
+      },
+      "solution": {
+        "en": "Politeness and clarity make a complaint effective.",
+        "hi": "विनम्रता और स्पष्टता शिकायत प्रभावी बनाती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.tone",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "My favourite sport",
+          "hi": "मेरा प्रिय खेल"
+        },
+        {
+          "en": "Application for two days' leave",
+          "hi": "दो दिन के अवकाश हेतु आवेदन"
+        },
+        {
+          "en": "Friend's birthday",
+          "hi": "मित्र का जन्मदिन"
+        },
+        {
+          "en": "Description of a journey",
+          "hi": "एक यात्रा का वर्णन"
+        }
+      ],
+      "q": {
+        "en": "Choose a suitable subject for a two-day leave request.",
+        "hi": "दो दिन की छुट्टी माँगने के पत्र का उपयुक्त विषय चुनिए।"
+      },
+      "solution": {
+        "en": "The subject clearly states the leave request.",
+        "hi": "अवकाश आवेदन का उद्देश्य विषय में स्पष्ट है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Location, issue and requested action",
+          "hi": "स्थान, समस्या और अपेक्षित कार्रवाई"
+        },
+        {
+          "en": "Only anger",
+          "hi": "केवल नाराजगी"
+        },
+        {
+          "en": "Only greetings",
+          "hi": "केवल शुभकामनाएँ"
+        },
+        {
+          "en": "Unrelated story",
+          "hi": "असंबंधित कहानी"
+        }
+      ],
+      "q": {
+        "en": "What should a letter to an official about a damaged road include?",
+        "hi": "सड़क की खराब दशा पर अधिकारी को पत्र में क्या बताना चाहिए?"
+      },
+      "solution": {
+        "en": "Location, issue and requested action are needed.",
+        "hi": "स्थान, समस्या और माँगी गई कार्रवाई आवश्यक हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Friend's favourite colour",
+          "hi": "मित्र का पसंदीदा रंग"
+        },
+        {
+          "en": "Unrelated sports news",
+          "hi": "असंबंधित खेल समाचार"
+        },
+        {
+          "en": "Long description without a reason",
+          "hi": "बिना कारण लंबा वर्णन"
+        },
+        {
+          "en": "Leave dates and brief reason",
+          "hi": "अवकाश की तारीखें और संक्षिप्त कारण"
+        }
+      ],
+      "q": {
+        "en": "What information is needed when requesting school leave due to illness?",
+        "hi": "बीमारी के कारण विद्यालय से छुट्टी माँगते समय कौन सी जानकारी जरूरी है?"
+      },
+      "solution": {
+        "en": "The reason and leave period should be clear.",
+        "hi": "कारण और अवकाश की अवधि स्पष्ट होनी चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "To the Principal",
+          "hi": "सेवा में, प्रधानाचार्य"
+        },
+        {
+          "en": "Respected editor",
+          "hi": "माननीय संपादक"
+        },
+        {
+          "en": "Respected officer",
+          "hi": "माननीय अधिकारी"
+        },
+        {
+          "en": "Dear friend",
+          "hi": "प्रिय मित्र"
+        }
+      ],
+      "q": {
+        "en": "Which salutation suits a personal letter to a classmate?",
+        "hi": "सहपाठी को निजी पत्र की शुरुआत के लिए कौन सा संबोधन उचित है?"
+      },
+      "solution": {
+        "en": "Dear friend suits a familiar relationship.",
+        "hi": "प्रिय मित्र परिचित संबंध के अनुरूप है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "To",
+          "hi": "सेवा में"
+        },
+        {
+          "en": "Subject",
+          "hi": "विषय"
+        },
+        {
+          "en": "Yours faithfully, applicant",
+          "hi": "भवदीय, आवेदक"
+        },
+        {
+          "en": "Your friend (female)",
+          "hi": "तुम्हारी सखी"
+        }
+      ],
+      "q": {
+        "en": "Choose a warm closing for a letter to a female friend.",
+        "hi": "सहेली को लिखे पत्र का उपयुक्त आत्मीय समापन चुनिए।"
+      },
+      "solution": {
+        "en": "Your friend expresses a personal relationship.",
+        "hi": "तुम्हारी सखी निजी संबंध दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Letter recipient",
+          "hi": "पत्र पाने वाला"
+        },
+        {
+          "en": "Way of addressing the recipient",
+          "hi": "प्राप्तकर्ता को पुकारने का तरीका"
+        },
+        {
+          "en": "Letter writer",
+          "hi": "पत्र लिखने वाला"
+        },
+        {
+          "en": "Line stating the purpose",
+          "hi": "पत्र का उद्देश्य बताने वाली पंक्ति"
+        }
+      ],
+      "q": {
+        "en": "What does preshak mean?",
+        "hi": "प्रेषक का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "The sender is the person who sends the letter.",
+        "hi": "प्रेषक पत्र भेजने वाला व्यक्ति है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Polite request",
+          "hi": "विनम्र अनुरोध"
+        },
+        {
+          "en": "Letter recipient",
+          "hi": "पत्र पाने वाला"
+        },
+        {
+          "en": "Way of addressing the recipient",
+          "hi": "प्राप्तकर्ता को पुकारने का तरीका"
+        },
+        {
+          "en": "Writer's name or signature",
+          "hi": "पत्र लिखने वाले का नाम या दस्तखत"
+        }
+      ],
+      "q": {
+        "en": "Who is called the recipient?",
+        "hi": "प्राप्तकर्ता किसे कहा जाता है?"
+      },
+      "solution": {
+        "en": "The recipient receives the letter.",
+        "hi": "प्राप्तकर्ता पत्र पाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Writer's name or signature",
+          "hi": "पत्र लिखने वाले का नाम या दस्तखत"
+        },
+        {
+          "en": "Letter writer",
+          "hi": "पत्र लिखने वाला"
+        },
+        {
+          "en": "Line stating the purpose",
+          "hi": "पत्र का उद्देश्य बताने वाली पंक्ति"
+        },
+        {
+          "en": "Letter recipient",
+          "hi": "पत्र पाने वाला"
+        }
+      ],
+      "q": {
+        "en": "What is a letter's subject?",
+        "hi": "पत्र का विषय किसे कहते हैं?"
+      },
+      "solution": {
+        "en": "The subject is a short purpose line.",
+        "hi": "विषय उद्देश्य की संक्षिप्त पंक्ति है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Polite request",
+          "hi": "विनम्र अनुरोध"
+        },
+        {
+          "en": "Letter recipient",
+          "hi": "पत्र पाने वाला"
+        },
+        {
+          "en": "Letter writer",
+          "hi": "पत्र लिखने वाला"
+        },
+        {
+          "en": "Writer's name or signature",
+          "hi": "पत्र लिखने वाले का नाम या दस्तखत"
+        }
+      ],
+      "q": {
+        "en": "Choose the meaning of nivedan.",
+        "hi": "निवेदन का अर्थ चुनिए।"
+      },
+      "solution": {
+        "en": "Nivedan is a polite request.",
+        "hi": "निवेदन विनम्र अनुरोध है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Letter writer",
+          "hi": "पत्र लिखने वाला"
+        },
+        {
+          "en": "Line stating the purpose",
+          "hi": "पत्र का उद्देश्य बताने वाली पंक्ति"
+        },
+        {
+          "en": "Writer's name or signature",
+          "hi": "पत्र लिखने वाले का नाम या दस्तखत"
+        },
+        {
+          "en": "Polite request",
+          "hi": "विनम्र अनुरोध"
+        }
+      ],
+      "q": {
+        "en": "What does hastakshar mean?",
+        "hi": "हस्ताक्षर का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Hastakshar means the writer's signature.",
+        "hi": "हस्ताक्षर लेखक के दस्तखत हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Letter writer",
+          "hi": "पत्र लिखने वाला"
+        },
+        {
+          "en": "Way of addressing the recipient",
+          "hi": "प्राप्तकर्ता को पुकारने का तरीका"
+        },
+        {
+          "en": "Polite request",
+          "hi": "विनम्र अनुरोध"
+        },
+        {
+          "en": "Writer's name or signature",
+          "hi": "पत्र लिखने वाले का नाम या दस्तखत"
+        }
+      ],
+      "q": {
+        "en": "What is the function of a salutation?",
+        "hi": "संबोधन का कार्य क्या है?"
+      },
+      "solution": {
+        "en": "A salutation addresses the recipient appropriately.",
+        "hi": "संबोधन प्राप्तकर्ता को उचित ढंग से पुकारता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Clear and purposeful message",
+          "hi": "स्पष्ट और उद्देश्यपूर्ण संदेश"
+        },
+        {
+          "en": "Unrelated information",
+          "hi": "असंबंधित जानकारी"
+        },
+        {
+          "en": "Long off-topic discussion",
+          "hi": "बिना विषय की लंबी चर्चा"
+        },
+        {
+          "en": "Incomplete request",
+          "hi": "अधूरा अनुरोध"
+        }
+      ],
+      "q": {
+        "en": "What is the most important quality of an office application?",
+        "hi": "कार्यालय को आवेदन लिखते समय सबसे जरूरी गुण क्या है?"
+      },
+      "solution": {
+        "en": "A clear purpose enables action.",
+        "hi": "उद्देश्य स्पष्ट होने से कार्रवाई संभव होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.quality",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Informal letter",
+          "hi": "अनौपचारिक पत्र"
+        },
+        {
+          "en": "Story",
+          "hi": "कहानी"
+        },
+        {
+          "en": "Poem",
+          "hi": "कविता"
+        },
+        {
+          "en": "Formal letter",
+          "hi": "औपचारिक पत्र"
+        }
+      ],
+      "q": {
+        "en": "How is a letter to a newspaper editor about a public issue classified?",
+        "hi": "समाचारपत्र के संपादक को जनसमस्या पर लिखा गया पत्र किस श्रेणी में आएगा?"
+      },
+      "solution": {
+        "en": "A letter to an editor about a public issue is formal.",
+        "hi": "संपादक को सार्वजनिक मुद्दे पर पत्र औपचारिक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.classification",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Informal letter",
+          "hi": "अनौपचारिक पत्र"
+        },
+        {
+          "en": "Formal letter",
+          "hi": "औपचारिक पत्र"
+        },
+        {
+          "en": "Story",
+          "hi": "कहानी"
+        },
+        {
+          "en": "Poem",
+          "hi": "कविता"
+        }
+      ],
+      "q": {
+        "en": "What kind of letter sends festival wishes to one's grandmother?",
+        "hi": "दादी को त्योहार की शुभकामनाएँ भेजने वाला पत्र कैसा होगा?"
+      },
+      "solution": {
+        "en": "A personal letter to family is informal.",
+        "hi": "परिवार को निजी पत्र अनौपचारिक होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.classification",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Location, issue and requested action",
+          "hi": "स्थान, समस्या और अपेक्षित कार्रवाई"
+        },
+        {
+          "en": "Only anger",
+          "hi": "केवल नाराजगी"
+        },
+        {
+          "en": "Unrelated story",
+          "hi": "असंबंधित कहानी"
+        },
+        {
+          "en": "Only greetings",
+          "hi": "केवल शुभकामनाएँ"
+        }
+      ],
+      "q": {
+        "en": "What makes a request to clean a neighbourhood drain effective?",
+        "hi": "मोहल्ले की नाली साफ कराने का पत्र प्रभावी बनाने के लिए क्या लिखें?"
+      },
+      "solution": {
+        "en": "Specify the location and requested solution.",
+        "hi": "समस्या का स्थान और समाधान की माँग स्पष्ट करें।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Signature",
+          "hi": "हस्ताक्षर"
+        },
+        {
+          "en": "Subject",
+          "hi": "विषय"
+        },
+        {
+          "en": "Date",
+          "hi": "दिनांक"
+        },
+        {
+          "en": "Sender's address",
+          "hi": "प्रेषक का पता"
+        }
+      ],
+      "q": {
+        "en": "A leave application draft omits the writing date. What should be added?",
+        "hi": "अवकाश आवेदन के मसौदे में लिखने की तारीख छूट गई है। क्या जोड़ें?"
+      },
+      "solution": {
+        "en": "The date establishes when the letter was written.",
+        "hi": "दिनांक से पत्र का समय स्पष्ट होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Harsh and insulting",
+          "hi": "कटु और अपमानजनक"
+        },
+        {
+          "en": "Polite and clear",
+          "hi": "विनम्र और स्पष्ट"
+        },
+        {
+          "en": "Needlessly lengthy",
+          "hi": "अनावश्यक रूप से लंबा"
+        },
+        {
+          "en": "Vague and misleading",
+          "hi": "अस्पष्ट और भ्रामक"
+        }
+      ],
+      "q": {
+        "en": "What style should replace anger in a complaint?",
+        "hi": "शिकायत में क्रोध के बजाय कौन सी शैली अपनानी चाहिए?"
+      },
+      "solution": {
+        "en": "Polite, clear language makes communication effective.",
+        "hi": "विनम्र और स्पष्ट भाषा संवाद को प्रभावी बनाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.tone",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Yours faithfully, applicant",
+          "hi": "भवदीय, आवेदक"
+        },
+        {
+          "en": "Your friend (female)",
+          "hi": "तुम्हारी सखी"
+        },
+        {
+          "en": "To",
+          "hi": "सेवा में"
+        },
+        {
+          "en": "Subject",
+          "hi": "विषय"
+        }
+      ],
+      "q": {
+        "en": "Which closing suits a formal application?",
+        "hi": "औपचारिक आवेदन का उपयुक्त समापन कौन सा है?"
+      },
+      "solution": {
+        "en": "Yours faithfully with the applicant's identity is appropriate.",
+        "hi": "भवदीय के साथ आवेदक की पहचान उचित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH39-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Clear and purposeful message",
+          "hi": "स्पष्ट और उद्देश्यपूर्ण संदेश"
+        },
+        {
+          "en": "Long off-topic discussion",
+          "hi": "बिना विषय की लंबी चर्चा"
+        },
+        {
+          "en": "Incomplete request",
+          "hi": "अधूरा अनुरोध"
+        },
+        {
+          "en": "Unrelated information",
+          "hi": "असंबंधित जानकारी"
+        }
+      ],
+      "q": {
+        "en": "What helps a recipient understand a request without further clarification?",
+        "hi": "प्राप्तकर्ता को बिना अतिरिक्त स्पष्टीकरण के अनुरोध समझ आए, इसके लिए क्या चाहिए?"
+      },
+      "solution": {
+        "en": "A clear, purposeful message is essential.",
+        "hi": "स्पष्ट और उद्देश्यपूर्ण संदेश जरूरी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH39.quality",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Letter Writing",
+    "hi": "पत्र-लेखन"
+  },
+  "version": "1.0"
+}

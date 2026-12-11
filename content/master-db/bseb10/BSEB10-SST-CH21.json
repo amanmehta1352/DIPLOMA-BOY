@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH21",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Citizen's birthplace",
+          "hi": "नागरिक की जन्मभूमि"
+        },
+        {
+          "en": "Location of a foreign bank",
+          "hi": "विदेशी बैंक का स्थान"
+        },
+        {
+          "en": "Exporter's residence alone",
+          "hi": "निर्यातक का निवास मात्र"
+        },
+        {
+          "en": "Domestic economic territory",
+          "hi": "देश की आर्थिक सीमा"
+        }
+      ],
+      "q": {
+        "en": "Which location determines whether output enters GDP?",
+        "hi": "GDP में किस स्थान पर हुए उत्पादन को प्राथमिकता मिलती है?"
+      },
+      "solution": {
+        "en": "GDP is based on the economic territory of production.",
+        "hi": "GDP उत्पादन की आर्थिक सीमा पर आधारित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.gdp",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Literacy rate",
+          "hi": "साक्षरता दर"
+        },
+        {
+          "en": "Savings rate alone",
+          "hi": "बचत दर मात्र"
+        },
+        {
+          "en": "Population density",
+          "hi": "जनसंख्या घनत्व"
+        },
+        {
+          "en": "GDP",
+          "hi": "GDP"
+        }
+      ],
+      "q": {
+        "en": "Which domestic measure includes the value of a final machine produced in India?",
+        "hi": "भारत में बनी अंतिम मशीन का मूल्य किस घरेलू माप में शामिल होगा?"
+      },
+      "solution": {
+        "en": "Domestic final output contributes to GDP.",
+        "hi": "देश में अंतिम उत्पादन GDP का हिस्सा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.gdp",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Birth rate",
+          "hi": "जन्म दर"
+        },
+        {
+          "en": "GSDP",
+          "hi": "GSDP"
+        },
+        {
+          "en": "Currency colour",
+          "hi": "मुद्रा का रंग"
+        },
+        {
+          "en": "Average rainfall",
+          "hi": "औसत वर्षा"
+        }
+      ],
+      "q": {
+        "en": "Which measure helps compare the size of state economies?",
+        "hi": "राज्यों की आर्थिक गतिविधि के आकार की तुलना के लिए कौन-सा माप उपयोगी है?"
+      },
+      "solution": {
+        "en": "GSDP measures the value of state output.",
+        "hi": "GSDP राज्य के उत्पादन का मूल्य मापता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.gsdp",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Double counting",
+          "hi": "दोहरी गणना"
+        },
+        {
+          "en": "Depreciation",
+          "hi": "मूल्यह्रास"
+        },
+        {
+          "en": "Net exports",
+          "hi": "शुद्ध निर्यात"
+        },
+        {
+          "en": "Population growth",
+          "hi": "जनसंख्या वृद्धि"
+        }
+      ],
+      "q": {
+        "en": "What happens if flour is counted in full again along with final bread made from it?",
+        "hi": "राष्ट्रीय उत्पादन में आटे से बनी बिक्री हेतु रोटी के साथ उसी आटे को पूरा फिर जोड़ने से क्या होगा?"
+      },
+      "solution": {
+        "en": "The flour value is already included in the final bread.",
+        "hi": "आटे का मूल्य अंतिम रोटी में पहले से शामिल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.final-goods",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "₹300",
+          "hi": "₹300"
+        },
+        {
+          "en": "₹1100",
+          "hi": "₹1100"
+        },
+        {
+          "en": "₹800",
+          "hi": "₹800"
+        },
+        {
+          "en": "₹500",
+          "hi": "₹500"
+        }
+      ],
+      "q": {
+        "en": "A carpenter makes a table worth ₹800 using wood worth ₹300. What is the value added?",
+        "hi": "एक बढ़ई ₹300 की लकड़ी से ₹800 की मेज बनाता है। उसका मूल्य संवर्धन कितना है?"
+      },
+      "solution": {
+        "en": "800 − 300 = ₹500.",
+        "hi": "800 − 300 = 500 रुपये।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.value-added",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "₹350",
+          "hi": "₹350"
+        },
+        {
+          "en": "₹150",
+          "hi": "₹150"
+        },
+        {
+          "en": "₹250",
+          "hi": "₹250"
+        },
+        {
+          "en": "₹100",
+          "hi": "₹100"
+        }
+      ],
+      "q": {
+        "en": "A farmer sells raw material worth ₹100 and a factory makes a final good worth ₹250. What is total value added across both stages, assuming no other intermediate inputs?",
+        "hi": "किसान ₹100 का कच्चा माल बेचता है और कारखाना उससे ₹250 की अंतिम वस्तु बनाता है। अन्य मध्यवर्ती खर्च शून्य हो तो कुल मूल्य संवर्धन कितना है?"
+      },
+      "solution": {
+        "en": "With no other intermediate inputs, 100 + 150 = 250.",
+        "hi": "अन्य मध्यवर्ती खर्च न होने पर 100 + 150 = 250।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.value-added",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Distance between factories",
+          "hi": "कारखानों की दूरी"
+        },
+        {
+          "en": "Value added",
+          "hi": "मूल्य संवर्धन"
+        },
+        {
+          "en": "Full value of all intermediate sales",
+          "hi": "सभी मध्यवर्ती बिक्री का पूरा मूल्य"
+        },
+        {
+          "en": "Employees' ages",
+          "hi": "कर्मचारियों की उम्र"
+        }
+      ],
+      "q": {
+        "en": "Which figure from different industries should be added under the production method?",
+        "hi": "उत्पादन विधि में अलग-अलग उद्योगों के किस आंकड़े को जोड़ना चाहिए?"
+      },
+      "solution": {
+        "en": "Adding value added avoids double counting.",
+        "hi": "मूल्य संवर्धन जोड़ने से दोहरी गणना घटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.production-method",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Income method",
+          "hi": "आय विधि"
+        },
+        {
+          "en": "Area method",
+          "hi": "क्षेत्रफल विधि"
+        },
+        {
+          "en": "Price index method",
+          "hi": "मूल्य सूचकांक विधि"
+        },
+        {
+          "en": "Census method",
+          "hi": "जनगणना विधि"
+        }
+      ],
+      "q": {
+        "en": "Workers' wages from production are a component of which method?",
+        "hi": "उत्पादन में लगे श्रमिकों की मजदूरी किस गणना विधि का आय घटक है?"
+      },
+      "solution": {
+        "en": "Wages are income generated through production.",
+        "hi": "मजदूरी उत्पादन से उत्पन्न आय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.income-method",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Imports and exports",
+          "hi": "आयात और निर्यात"
+        },
+        {
+          "en": "Rainfall and temperature",
+          "hi": "वर्षा और तापमान"
+        },
+        {
+          "en": "Population and area",
+          "hi": "जनसंख्या और क्षेत्रफल"
+        },
+        {
+          "en": "Rent and profit",
+          "hi": "किराया और लाभ"
+        }
+      ],
+      "q": {
+        "en": "Which pair contains two examples of production-related income?",
+        "hi": "किस जोड़ी में दोनों उत्पादन से जुड़ी आय के उदाहरण हैं?"
+      },
+      "solution": {
+        "en": "Rent and profit can be components of the income method.",
+        "hi": "किराया और लाभ आय विधि के घटक हो सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.income-method",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Depreciation",
+          "hi": "मूल्यह्रास"
+        },
+        {
+          "en": "Intermediate expenditure",
+          "hi": "मध्यवर्ती खर्च"
+        },
+        {
+          "en": "Final consumption",
+          "hi": "अंतिम उपभोग"
+        },
+        {
+          "en": "Exports",
+          "hi": "निर्यात"
+        }
+      ],
+      "q": {
+        "en": "Under the expenditure method, food bought for final household use falls into which category?",
+        "hi": "परिवार द्वारा अंतिम उपयोग के लिए खरीदा गया भोजन व्यय विधि में किस श्रेणी में आता है?"
+      },
+      "solution": {
+        "en": "Spending for final household use is consumption.",
+        "hi": "घर के अंतिम उपयोग का खर्च उपभोग है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.expenditure-method",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Population expenditure",
+          "hi": "जनसंख्या व्यय"
+        },
+        {
+          "en": "Household final consumption",
+          "hi": "घरेलू अंतिम उपभोग"
+        },
+        {
+          "en": "Investment",
+          "hi": "निवेश"
+        },
+        {
+          "en": "Net exports",
+          "hi": "शुद्ध निर्यात"
+        }
+      ],
+      "q": {
+        "en": "Buying a new production machine is generally classified as what under the expenditure method?",
+        "hi": "नई उत्पादन मशीन की खरीद व्यय विधि में सामान्यतः क्या है?"
+      },
+      "solution": {
+        "en": "Spending on new productive capital is investment.",
+        "hi": "नई उत्पादन पूंजी पर खर्च निवेश है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.expenditure-method",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "₹65 crore",
+          "hi": "₹65 करोड़"
+        },
+        {
+          "en": "₹25 crore",
+          "hi": "₹25 करोड़"
+        },
+        {
+          "en": "₹155 crore",
+          "hi": "₹155 करोड़"
+        },
+        {
+          "en": "−₹25 crore",
+          "hi": "−₹25 करोड़"
+        }
+      ],
+      "q": {
+        "en": "Exports are ₹90 crore and imports ₹65 crore. What are net exports?",
+        "hi": "निर्यात ₹90 करोड़ और आयात ₹65 करोड़ हैं। शुद्ध निर्यात क्या है?"
+      },
+      "solution": {
+        "en": "Net exports equal 90 − 65.",
+        "hi": "शुद्ध निर्यात = 90 − 65।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.net-exports",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Positive",
+          "hi": "धनात्मक"
+        },
+        {
+          "en": "Negative",
+          "hi": "ऋणात्मक"
+        },
+        {
+          "en": "Always undefined",
+          "hi": "हमेशा अपरिभाषित"
+        },
+        {
+          "en": "Necessarily zero",
+          "hi": "अनिवार्यतः शून्य"
+        }
+      ],
+      "q": {
+        "en": "What is the sign of net exports when imports exceed exports?",
+        "hi": "जब आयात निर्यात से अधिक हों तो शुद्ध निर्यात का चिह्न क्या होगा?"
+      },
+      "solution": {
+        "en": "Subtracting larger imports from exports gives a negative value.",
+        "hi": "निर्यात में से अधिक आयात घटाने पर ऋणात्मक मान मिलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.net-exports",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Net primary income from abroad",
+          "hi": "विदेश से शुद्ध प्राथमिक आय"
+        },
+        {
+          "en": "Land area",
+          "hi": "देश का क्षेत्रफल"
+        },
+        {
+          "en": "Total population",
+          "hi": "कुल जनसंख्या"
+        },
+        {
+          "en": "Total rainfall",
+          "hi": "कुल वर्षा"
+        }
+      ],
+      "q": {
+        "en": "What adjustment converts GDP to GNI?",
+        "hi": "GDP से GNI निकालने के लिए किस राशि का समायोजन होता है?"
+      },
+      "solution": {
+        "en": "GNI includes net primary income from abroad.",
+        "hi": "GNI में विदेश से शुद्ध प्राथमिक आय शामिल होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.gni",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "₹20 crore",
+          "hi": "₹20 करोड़"
+        },
+        {
+          "en": "₹480 crore",
+          "hi": "₹480 करोड़"
+        },
+        {
+          "en": "₹520 crore",
+          "hi": "₹520 करोड़"
+        },
+        {
+          "en": "₹500 crore",
+          "hi": "₹500 करोड़"
+        }
+      ],
+      "q": {
+        "en": "If GDP is ₹500 crore and net primary income from abroad is ₹20 crore, what is GNI?",
+        "hi": "GDP ₹500 करोड़ और विदेश से शुद्ध प्राथमिक आय ₹20 करोड़ हो तो GNI क्या होगी?"
+      },
+      "solution": {
+        "en": "500 + 20 = ₹520 crore.",
+        "hi": "500 + 20 = 520 करोड़।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.gni",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "When population rises",
+          "hi": "जनसंख्या बढ़ने पर"
+        },
+        {
+          "en": "When net primary income from abroad is zero",
+          "hi": "विदेश से शुद्ध प्राथमिक आय शून्य होने पर"
+        },
+        {
+          "en": "Only when imports are zero",
+          "hi": "आयात शून्य होने पर ही"
+        },
+        {
+          "en": "When depreciation rises",
+          "hi": "मूल्यह्रास बढ़ने पर"
+        }
+      ],
+      "q": {
+        "en": "When will GDP and GNI be equal?",
+        "hi": "GDP और GNI का मान कब बराबर होगा?"
+      },
+      "solution": {
+        "en": "Their difference is net primary income from abroad.",
+        "hi": "दोनों का अंतर विदेश से शुद्ध प्राथमिक आय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.gni",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Depreciation",
+          "hi": "मूल्यह्रास"
+        },
+        {
+          "en": "Net exports",
+          "hi": "शुद्ध निर्यात"
+        },
+        {
+          "en": "Value added",
+          "hi": "मूल्य संवर्धन"
+        },
+        {
+          "en": "Consumption",
+          "hi": "उपभोग"
+        }
+      ],
+      "q": {
+        "en": "What is the loss in capital value from wear of a production machine called?",
+        "hi": "उत्पादन में प्रयुक्त मशीन के घिसने से पूंजी मूल्य में कमी क्या कहलाती है?"
+      },
+      "solution": {
+        "en": "Wear reduces the value of fixed capital.",
+        "hi": "घिसावट स्थिर पूंजी के मूल्य को घटाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.depreciation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "₹900 crore",
+          "hi": "₹900 करोड़"
+        },
+        {
+          "en": "₹830 crore",
+          "hi": "₹830 करोड़"
+        },
+        {
+          "en": "₹70 crore",
+          "hi": "₹70 करोड़"
+        },
+        {
+          "en": "₹970 crore",
+          "hi": "₹970 करोड़"
+        }
+      ],
+      "q": {
+        "en": "GDP is ₹900 crore and depreciation ₹70 crore. What is net domestic product?",
+        "hi": "सकल घरेलू उत्पाद ₹900 करोड़ और मूल्यह्रास ₹70 करोड़ है। शुद्ध घरेलू उत्पाद कितना है?"
+      },
+      "solution": {
+        "en": "Net domestic product equals 900 − 70.",
+        "hi": "शुद्ध घरेलू उत्पाद = 900 − 70।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.net-product",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "₹2,000",
+          "hi": "₹2,000"
+        },
+        {
+          "en": "₹12,000",
+          "hi": "₹12,000"
+        },
+        {
+          "en": "₹20,000",
+          "hi": "₹20,000"
+        },
+        {
+          "en": "₹72 lakh",
+          "hi": "₹72 लाख"
+        }
+      ],
+      "q": {
+        "en": "Total income is ₹12 lakh and population is 60. What is per capita income?",
+        "hi": "कुल आय ₹12 लाख और जनसंख्या 60 है। प्रति व्यक्ति आय कितनी होगी?"
+      },
+      "solution": {
+        "en": "1,200,000 ÷ 60 = ₹20,000.",
+        "hi": "12,00,000 ÷ 60 = 20,000 रुपये।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.per-capita",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "It stays unchanged",
+          "hi": "समान रहेगी"
+        },
+        {
+          "en": "It doubles",
+          "hi": "दुगुनी होगी"
+        },
+        {
+          "en": "It halves",
+          "hi": "आधी हो जाएगी"
+        },
+        {
+          "en": "It quadruples",
+          "hi": "चार गुनी होगी"
+        }
+      ],
+      "q": {
+        "en": "If total income stays constant but population doubles, what happens to per capita income?",
+        "hi": "कुल आय समान रहे लेकिन आबादी दुगुनी हो जाए तो प्रति व्यक्ति आय क्या होगी?"
+      },
+      "solution": {
+        "en": "Dividing the same numerator by twice the denominator halves the average.",
+        "hi": "समान अंश को दुगुने हर से भाग देने पर औसत आधा होगा।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.per-capita",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "That the per capita measures match",
+          "hi": "प्रति व्यक्ति माप बराबर है"
+        },
+        {
+          "en": "That average income is equal",
+          "hi": "औसत आय समान है"
+        },
+        {
+          "en": "Whether income distribution is equal",
+          "hi": "आय वितरण समान है या नहीं"
+        },
+        {
+          "en": "That averages can be compared",
+          "hi": "औसत की तुलना संभव है"
+        }
+      ],
+      "q": {
+        "en": "Two states have equal per capita income. What cannot be determined from this alone?",
+        "hi": "दो राज्यों की प्रति व्यक्ति आय समान है। इससे क्या निश्चित रूप से पता नहीं चलता?"
+      },
+      "solution": {
+        "en": "An average does not reveal each household's income.",
+        "hi": "औसत से हर परिवार की आय पता नहीं चलती।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.per-capita",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Higher prices",
+          "hi": "कीमतों में वृद्धि"
+        },
+        {
+          "en": "A necessary fall in population",
+          "hi": "जनसंख्या का अनिवार्य रूप से घटना"
+        },
+        {
+          "en": "Zero exports",
+          "hi": "निर्यात का शून्य होना"
+        },
+        {
+          "en": "Disappearance of machines",
+          "hi": "मशीनों का गायब होना"
+        }
+      ],
+      "q": {
+        "en": "Output value at current prices rises while quantities remain unchanged. What can explain this?",
+        "hi": "चालू कीमतों पर उत्पादन मूल्य बढ़े, लेकिन वस्तुओं की मात्रा समान रहे। संभावित कारण क्या है?"
+      },
+      "solution": {
+        "en": "Current-price measures include price changes.",
+        "hi": "चालू कीमतों में मूल्य परिवर्तन का प्रभाव शामिल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.current-prices",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Birthplace",
+          "hi": "जन्मस्थान"
+        },
+        {
+          "en": "Real output",
+          "hi": "वास्तविक उत्पादन"
+        },
+        {
+          "en": "Bank branch addresses",
+          "hi": "बैंक शाखाओं का पता"
+        },
+        {
+          "en": "Colour of notes",
+          "hi": "नोटों का रंग"
+        }
+      ],
+      "q": {
+        "en": "Comparing output at constant prices mainly reveals changes in what?",
+        "hi": "स्थिर कीमतों पर उत्पादन की तुलना से मुख्यतः किस बदलाव को समझते हैं?"
+      },
+      "solution": {
+        "en": "Constant prices reduce the effect of price changes.",
+        "hi": "स्थिर कीमतें कीमतों के बदलाव का प्रभाव कम करती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.constant-prices",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Look only at population",
+          "hi": "केवल जनसंख्या देखना"
+        },
+        {
+          "en": "Choose different currency colours",
+          "hi": "अलग मुद्रा रंग चुनना"
+        },
+        {
+          "en": "Exclude all services",
+          "hi": "सभी सेवाएँ हटाना"
+        },
+        {
+          "en": "Use a consistent price basis",
+          "hi": "समान मूल्य आधार अपनाना"
+        }
+      ],
+      "q": {
+        "en": "What is appropriate when comparing real output growth across two years?",
+        "hi": "दो वर्षों की वास्तविक उत्पादन वृद्धि की तुलना में कौन-सी सावधानी उचित है?"
+      },
+      "solution": {
+        "en": "A consistent price basis makes volume comparisons meaningful.",
+        "hi": "समान मूल्य आधार से मात्रा संबंधी तुलना सार्थक होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.constant-prices",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "James Watt",
+          "hi": "जेम्स वाट"
+        },
+        {
+          "en": "Carl Lewis",
+          "hi": "कार्ल लुईस"
+        },
+        {
+          "en": "Robert Owen",
+          "hi": "रॉबर्ट ओवेन"
+        },
+        {
+          "en": "Dadabhai Naoroji",
+          "hi": "दादाभाई नौरोजी"
+        }
+      ],
+      "q": {
+        "en": "Which economic thinker is associated with the debate on colonial India's drain of wealth?",
+        "hi": "औपनिवेशिक भारत से धन की निकासी की बहस किस आर्थिक विचारक से जुड़ी है?"
+      },
+      "solution": {
+        "en": "Naoroji studied colonial income and the drain of wealth.",
+        "hi": "नौरोजी ने औपनिवेशिक आय और धन निकासी का अध्ययन किया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.history",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sectoral structure of the economy",
+          "hi": "अर्थव्यवस्था की क्षेत्रीय संरचना"
+        },
+        {
+          "en": "Banknote serial number",
+          "hi": "नोट का क्रमांक"
+        },
+        {
+          "en": "National boundary",
+          "hi": "देश की सीमा रेखा"
+        },
+        {
+          "en": "Weather forecast",
+          "hi": "मौसम का पूर्वानुमान"
+        }
+      ],
+      "q": {
+        "en": "Studying agriculture, industry and services separately clarifies what?",
+        "hi": "कृषि, उद्योग और सेवाओं के योगदान का अलग अध्ययन किसे स्पष्ट करता है?"
+      },
+      "solution": {
+        "en": "Sectoral contributions reveal the composition of output.",
+        "hi": "क्षेत्रवार योगदान उत्पादन की संरचना बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.sectors",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Train colour",
+          "hi": "रेल का रंग"
+        },
+        {
+          "en": "Banknote size",
+          "hi": "नोट का आकार"
+        },
+        {
+          "en": "State name alone",
+          "hi": "केवल राज्य का नाम"
+        },
+        {
+          "en": "Employment conditions",
+          "hi": "रोजगार की स्थिति"
+        }
+      ],
+      "q": {
+        "en": "Which indicator alongside Bihar's average income improves understanding of livelihoods?",
+        "hi": "बिहार की औसत आय के साथ कौन-सा संकेतक देखने से आजीविका की बेहतर समझ मिलेगी?"
+      },
+      "solution": {
+        "en": "Employment reflects opportunities to earn income.",
+        "hi": "रोजगार आय अर्जित करने के अवसरों को दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.bihar",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Different weather phases",
+          "hi": "मौसम के अलग चरण"
+        },
+        {
+          "en": "Different aspects of the same economic process",
+          "hi": "एक ही आर्थिक प्रक्रिया के अलग पहलू"
+        },
+        {
+          "en": "Populations of three countries",
+          "hi": "तीन अलग देशों की आबादी"
+        },
+        {
+          "en": "Bank interest alone",
+          "hi": "केवल बैंक ब्याज"
+        }
+      ],
+      "q": {
+        "en": "What do the production, income and expenditure methods fundamentally measure?",
+        "hi": "उत्पादन, आय और व्यय विधियाँ मूलतः किसे मापती हैं?"
+      },
+      "solution": {
+        "en": "With appropriate adjustments, all three measure production from different perspectives.",
+        "hi": "उचित समायोजन से तीनों उत्पादन को अलग दृष्टि से मापती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.methods",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Government final consumption",
+          "hi": "सरकारी अंतिम उपभोग"
+        },
+        {
+          "en": "Depreciation alone",
+          "hi": "मूल्यह्रास मात्र"
+        },
+        {
+          "en": "Primary income from abroad",
+          "hi": "विदेश से प्राथमिक आय"
+        },
+        {
+          "en": "Private exports",
+          "hi": "निजी निर्यात"
+        }
+      ],
+      "q": {
+        "en": "Government spending on current teaching services in a school relates to which expenditure component?",
+        "hi": "सरकार द्वारा स्कूल में वर्तमान शिक्षण सेवाओं पर खर्च व्यय विधि में किससे संबंधित है?"
+      },
+      "solution": {
+        "en": "Final spending on current public services is government consumption.",
+        "hi": "वर्तमान सार्वजनिक सेवा का अंतिम खर्च सरकारी उपभोग है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.expenditure-method",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH21-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Domestic or national and gross or net",
+          "hi": "घरेलू या राष्ट्रीय तथा सकल या शुद्ध"
+        },
+        {
+          "en": "Only banknote printing",
+          "hi": "केवल नोट की छपाई"
+        },
+        {
+          "en": "Only the state's weather",
+          "hi": "सिर्फ राज्य का मौसम"
+        },
+        {
+          "en": "Only the currency symbol",
+          "hi": "सिर्फ मुद्रा का प्रतीक"
+        }
+      ],
+      "q": {
+        "en": "What should be clear when interpreting an income measure?",
+        "hi": "आय का आंकड़ा पढ़ते समय कौन-सी जानकारी स्पष्ट होनी चाहिए?"
+      },
+      "solution": {
+        "en": "Measures with different definitions are not directly identical.",
+        "hi": "अलग परिभाषाओं के माप सीधे समान नहीं होते।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH21.measurement",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "State and National Income",
+    "hi": "राज्य एवं राष्ट्र की आय"
+  },
+  "version": "1.0"
+}

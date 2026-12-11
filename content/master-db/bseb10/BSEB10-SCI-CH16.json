@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH16",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Unlimited exploitation",
+          "hi": "असीमित दोहन"
+        },
+        {
+          "en": "Wastefulness",
+          "hi": "अपव्यय"
+        },
+        {
+          "en": "Forest destruction",
+          "hi": "वन विनाश"
+        },
+        {
+          "en": "Sustainable use",
+          "hi": "संपोषित उपयोग"
+        }
+      ],
+      "q": {
+        "en": "A village limits groundwater extraction to its replenishment rate. Which idea does this support?",
+        "hi": "गाँव भूजल उतना ही निकालता है जितना पुनर्भरण से लौटता है। यह किस विचार के अनुकूल है?"
+      },
+      "solution": {
+        "en": "Use matched to recharge preserves future availability.",
+        "hi": "पुनर्भरण के अनुरूप उपयोग भविष्य की उपलब्धता बचाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.sustainable",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "To preserve future resource availability",
+          "hi": "भविष्य की संसाधन उपलब्धता सुरक्षित रखने के लिए"
+        },
+        {
+          "en": "To increase waste",
+          "hi": "कचरा बढ़ाने के लिए"
+        },
+        {
+          "en": "To make present consumption unlimited",
+          "hi": "वर्तमान खपत असीमित करने के लिए"
+        },
+        {
+          "en": "To exhaust all resources immediately",
+          "hi": "सभी संसाधन तुरंत खत्म करने के लिए"
+        }
+      ],
+      "q": {
+        "en": "Why include future generations' needs in resource planning?",
+        "hi": "संसाधन योजना में भविष्य की पीढ़ी की जरूरतों को शामिल करना क्यों जरूरी है?"
+      },
+      "solution": {
+        "en": "Sustainable development includes long-term needs.",
+        "hi": "संपोषित विकास में दीर्घकालीन आवश्यकताएँ शामिल हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.sustainable",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Guaranteed soil protection",
+          "hi": "मिट्टी का अनिवार्य संरक्षण"
+        },
+        {
+          "en": "Always increased recharge",
+          "hi": "पुनर्भरण हमेशा बढ़ना"
+        },
+        {
+          "en": "Soil erosion",
+          "hi": "मिट्टी का कटाव"
+        },
+        {
+          "en": "Soil turning into metal",
+          "hi": "मिट्टी का धातु बनना"
+        }
+      ],
+      "q": {
+        "en": "What soil-related risk increases when trees are removed from a hillside?",
+        "hi": "पहाड़ी ढलान पर पेड़ काटने से मिट्टी के संबंध में कौन-सा जोखिम बढ़ता है?"
+      },
+      "solution": {
+        "en": "Roots bind soil; removal can increase erosion.",
+        "hi": "जड़ें मिट्टी बाँधती हैं; कटाई से कटाव बढ़ सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.forest",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sun's temperature",
+          "hi": "सूर्य का तापमान"
+        },
+        {
+          "en": "Earth's orbit",
+          "hi": "पृथ्वी की कक्षा"
+        },
+        {
+          "en": "Local biodiversity",
+          "hi": "स्थानीय जैव विविधता"
+        },
+        {
+          "en": "Day length",
+          "hi": "दिन की अवधि"
+        }
+      ],
+      "q": {
+        "en": "Replacing diverse native forest species with one exotic tree species may threaten what?",
+        "hi": "स्थानीय वन की विविध प्रजातियों की जगह केवल एक विदेशी वृक्ष प्रजाति लगाने से किस पर जोखिम हो सकता है?"
+      },
+      "solution": {
+        "en": "A monoculture may not maintain the original ecosystem's diversity.",
+        "hi": "एकल प्रजाति मूल पारितंत्र की विविधता बनाए नहीं रख सकती।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.forest",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "All trees dry up",
+          "hi": "सभी पेड़ सूखते हैं"
+        },
+        {
+          "en": "Rainfall stops entirely",
+          "hi": "वर्षा पूरी तरह बंद"
+        },
+        {
+          "en": "All animals lose food",
+          "hi": "सभी जीवों का भोजन समाप्त"
+        },
+        {
+          "en": "Animals can move between habitats",
+          "hi": "जीवों की आवाजाही संभव होती है"
+        }
+      ],
+      "q": {
+        "en": "What is a benefit of maintaining connections between wildlife habitats?",
+        "hi": "वन्यजीव आवासों के बीच संपर्क बनाए रखने से क्या लाभ है?"
+      },
+      "solution": {
+        "en": "Habitat connectivity can reduce fragmentation impacts.",
+        "hi": "आवास संपर्क विखंडन के प्रभाव को घटा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.forest",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only number of buildings",
+          "hi": "केवल भवनों की संख्या"
+        },
+        {
+          "en": "Only timber market value",
+          "hi": "केवल लकड़ी का बाजार मूल्य"
+        },
+        {
+          "en": "Only road length",
+          "hi": "केवल सड़क की लंबाई"
+        },
+        {
+          "en": "Native species and habitats",
+          "hi": "स्थानीय प्रजातियाँ और आवास"
+        }
+      ],
+      "q": {
+        "en": "Besides counting trees, what should forest conservation assess?",
+        "hi": "वन संरक्षण में केवल पेड़ों की गिनती के साथ किस बात को देखना चाहिए?"
+      },
+      "solution": {
+        "en": "Healthy forests require native ecosystems and biodiversity.",
+        "hi": "स्वस्थ वन में मूल पारितंत्र और जैव विविधता जरूरी हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.forest",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ocean tides",
+          "hi": "समुद्री ज्वार"
+        },
+        {
+          "en": "Wildlife populations",
+          "hi": "वन्यजीव जनसंख्या"
+        },
+        {
+          "en": "Coal mines",
+          "hi": "कोयले की खदान"
+        },
+        {
+          "en": "Plastic industry",
+          "hi": "प्लास्टिक उद्योग"
+        }
+      ],
+      "q": {
+        "en": "Who benefits directly from reducing illegal hunting?",
+        "hi": "अवैध शिकार कम करने का सीधा लाभ किसे है?"
+      },
+      "solution": {
+        "en": "Reduced hunting pressure helps protect wildlife.",
+        "hi": "शिकार का दबाव घटने से जीवों की सुरक्षा बढ़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.wildlife",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Local communities",
+          "hi": "स्थानीय समुदाय"
+        },
+        {
+          "en": "Only tourists",
+          "hi": "केवल पर्यटक"
+        },
+        {
+          "en": "Only external buyers",
+          "hi": "केवल बाहरी खरीदार"
+        },
+        {
+          "en": "Only distant industries",
+          "hi": "केवल दूरस्थ उद्योग"
+        }
+      ],
+      "q": {
+        "en": "Families near a forest depend on fuelwood and fodder. Whose participation is important in planning?",
+        "hi": "वन के पास रहने वाले परिवार ईंधन और चारे पर निर्भर हैं। योजना में किसकी भागीदारी जरूरी है?"
+      },
+      "solution": {
+        "en": "Decisions affect local livelihoods.",
+        "hi": "स्थानीय समुदाय के जीवन और आजीविका पर निर्णय का प्रभाव पड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.stakeholders",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Participatory and equitable management",
+          "hi": "सहभागी और न्यायपूर्ण प्रबंधन"
+        },
+        {
+          "en": "Remove all local people",
+          "hi": "सभी स्थानीय लोगों को हटाना"
+        },
+        {
+          "en": "Unlimited logging",
+          "hi": "असीमित कटाई"
+        },
+        {
+          "en": "Decide without consultation",
+          "hi": "बिना विचार निर्णय"
+        }
+      ],
+      "q": {
+        "en": "If timber industries and local people have different interests, what is an appropriate approach?",
+        "hi": "वन से लकड़ी लेने वाले उद्योग और स्थानीय लोगों के हित अलग हों तो उचित उपाय क्या है?"
+      },
+      "solution": {
+        "en": "Stakeholder needs and conservation must be balanced.",
+        "hi": "हितधारकों की आवश्यकताओं तथा संरक्षण का संतुलन आवश्यक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.stakeholders",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Green Revolution",
+          "hi": "हरित क्रांति"
+        },
+        {
+          "en": "White Revolution",
+          "hi": "श्वेत क्रांति"
+        },
+        {
+          "en": "Industrial Revolution",
+          "hi": "औद्योगिक क्रांति"
+        },
+        {
+          "en": "Chipko movement",
+          "hi": "चिपको आंदोलन"
+        }
+      ],
+      "q": {
+        "en": "Which movement is associated with nonviolent protection of trees by embracing them?",
+        "hi": "पेड़ों से चिपककर उन्हें कटने से बचाने की अहिंसक पहल किस आंदोलन से जुड़ी है?"
+      },
+      "solution": {
+        "en": "Chipko involved local people resisting tree felling.",
+        "hi": "चिपको में स्थानीय लोगों ने वृक्ष कटाई का विरोध किया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.chipko",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Prevent recharge",
+          "hi": "पुनर्भरण रोकना"
+        },
+        {
+          "en": "Rainwater storage and controlled use",
+          "hi": "वर्षा जल संग्रह और नियंत्रित उपयोग"
+        },
+        {
+          "en": "Waste water daily",
+          "hi": "हर दिन जल बहाना"
+        },
+        {
+          "en": "Fill all ponds with soil",
+          "hi": "सभी तालाब भर देना मिट्टी से"
+        }
+      ],
+      "q": {
+        "en": "Rain falls in only a few months. Which plan helps during dry months?",
+        "hi": "क्षेत्र में वर्षा केवल कुछ महीनों में होती है। सूखे महीनों के लिए उपयोगी योजना?"
+      },
+      "solution": {
+        "en": "Storage helps balance seasonal availability.",
+        "hi": "संग्रह से मौसमी जल उपलब्धता संतुलित की जा सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.water",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Keep fields unnecessarily flooded",
+          "hi": "खेत लगातार अनावश्यक जलमग्न रखना"
+        },
+        {
+          "en": "Supply water according to crop needs",
+          "hi": "फसल की जरूरत के अनुसार पानी देना"
+        },
+        {
+          "en": "Run water into empty fields",
+          "hi": "खाली खेत में पानी बहाना"
+        },
+        {
+          "en": "Allow every canal to leak",
+          "hi": "सभी नहरें रिसने देना"
+        }
+      ],
+      "q": {
+        "en": "What is a suitable principle for saving irrigation water?",
+        "hi": "सिंचाई में पानी बचाने का एक उपयुक्त सिद्धांत क्या है?"
+      },
+      "solution": {
+        "en": "Need-based irrigation reduces waste.",
+        "hi": "आवश्यकता के अनुसार सिंचाई अपव्यय कम करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.water",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Guaranteed greater erosion",
+          "hi": "मृदा कटाव अनिवार्यतः बढ़ना"
+        },
+        {
+          "en": "Crops need no water",
+          "hi": "फसल की जरूरत समाप्त"
+        },
+        {
+          "en": "Irrigation availability",
+          "hi": "सिंचाई की उपलब्धता"
+        },
+        {
+          "en": "Rain always stops",
+          "hi": "वर्षा हमेशा रुकना"
+        }
+      ],
+      "q": {
+        "en": "What agricultural benefit comes from releasing stored dam water during dry months?",
+        "hi": "बाँध में संग्रहित जल को सूखे मौसम में छोड़ने का कृषि लाभ क्या है?"
+      },
+      "solution": {
+        "en": "Stored water can help when rainfall is scarce.",
+        "hi": "संग्रहित पानी वर्षा की कमी के समय उपयोगी हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.dam",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Automatic elimination of all river pollution",
+          "hi": "सभी नदियों का प्रदूषण स्वतः समाप्त"
+        },
+        {
+          "en": "Instant coal formation",
+          "hi": "कोयला तुरंत बनना"
+        },
+        {
+          "en": "Expansion of every habitat",
+          "hi": "सभी आवासों का विस्तार"
+        },
+        {
+          "en": "Submergence of forests and habitats",
+          "hi": "वन और आवास जलमग्न होना"
+        }
+      ],
+      "q": {
+        "en": "Which environmental issue may result from constructing a large dam?",
+        "hi": "बड़े बाँध के निर्माण से कौन-सी पर्यावरणीय समस्या हो सकती है?"
+      },
+      "solution": {
+        "en": "Reservoir formation can inundate land and habitats.",
+        "hi": "जलाशय बनने पर भूमि और आवास डूब सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.dam",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Water has no use",
+          "hi": "जल का कोई उपयोग नहीं"
+        },
+        {
+          "en": "Social and environmental costs also matter",
+          "hi": "सामाजिक और पर्यावरणीय लागत भी हैं"
+        },
+        {
+          "en": "Energy generation has no importance",
+          "hi": "ऊर्जा उत्पादन का कोई महत्व नहीं"
+        },
+        {
+          "en": "All projects are identical",
+          "hi": "सभी परियोजनाएँ समान होती हैं"
+        }
+      ],
+      "q": {
+        "en": "Why is assessing a dam solely by electricity generation insufficient?",
+        "hi": "किसी बाँध परियोजना का मूल्यांकन केवल विद्युत उत्पादन से क्यों पर्याप्त नहीं है?"
+      },
+      "solution": {
+        "en": "Displacement and ecosystem impacts are part of assessment.",
+        "hi": "विस्थापन और पारितंत्र प्रभाव भी मूल्यांकन का हिस्सा हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.dam",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Equitable rehabilitation",
+          "hi": "न्यायपूर्ण पुनर्वास"
+        },
+        {
+          "en": "Ignoring them",
+          "hi": "उन्हें अनदेखा करना"
+        },
+        {
+          "en": "Stopping all drinking water",
+          "hi": "सभी पेयजल बंद करना"
+        },
+        {
+          "en": "More forest felling",
+          "hi": "वन की और कटाई"
+        }
+      ],
+      "q": {
+        "en": "If reservoir construction requires families to leave homes, what should the plan provide for?",
+        "hi": "यदि जलाशय बनाने से परिवारों को घर छोड़ना पड़े तो योजना में किसका प्रावधान होना चाहिए?"
+      },
+      "solution": {
+        "en": "Displaced people's rights and livelihoods need attention.",
+        "hi": "विस्थापित लोगों के अधिकार और आजीविका पर ध्यान जरूरी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.dam",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Biomagnification",
+          "hi": "जैव आवर्धन"
+        },
+        {
+          "en": "Electromagnetic induction",
+          "hi": "विद्युत प्रेरण"
+        },
+        {
+          "en": "Nuclear fission",
+          "hi": "नाभिकीय विखंडन"
+        },
+        {
+          "en": "Rainwater harvesting",
+          "hi": "वर्षा जल संचयन"
+        }
+      ],
+      "q": {
+        "en": "Collecting roof runoff through pipes into a tank illustrates what?",
+        "hi": "घर की छत का पानी पाइप से संग्रह टंकी में पहुँचाना किसका उदाहरण है?"
+      },
+      "solution": {
+        "en": "Roof runoff is collected for use.",
+        "hi": "छत का बहता वर्षा जल उपयोग हेतु संग्रहित किया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.rainwater",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Increase evaporation of all water",
+          "hi": "सभी जल का वाष्पीकरण बढ़ाना"
+        },
+        {
+          "en": "Block drains",
+          "hi": "नालियों को बंद करना"
+        },
+        {
+          "en": "Allow water to infiltrate into the ground",
+          "hi": "जल को जमीन में रिसने देना"
+        },
+        {
+          "en": "Only extract groundwater",
+          "hi": "भूजल निकालना ही"
+        }
+      ],
+      "q": {
+        "en": "What is the purpose of a suitable recharge pit?",
+        "hi": "उपयुक्त पुनर्भरण गड्ढे का उद्देश्य क्या है?"
+      },
+      "solution": {
+        "en": "Infiltration may replenish groundwater reserves.",
+        "hi": "रिसाव से भूजल भंडार को पुनर्भरण मिल सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.rainwater",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mix waste into it",
+          "hi": "कचरा मिलाना"
+        },
+        {
+          "en": "Always drink without testing",
+          "hi": "बिना जाँच हमेशा पीना"
+        },
+        {
+          "en": "Add oil",
+          "hi": "तेल मिलाना"
+        },
+        {
+          "en": "Quality testing and necessary treatment",
+          "hi": "गुणवत्ता जाँच और आवश्यक शोधन"
+        }
+      ],
+      "q": {
+        "en": "What step is appropriate before drinking harvested rainwater?",
+        "hi": "वर्षा जल को पीने से पहले कौन-सा कदम उचित है?"
+      },
+      "solution": {
+        "en": "Stored rainwater may contain contaminants.",
+        "hi": "संग्रहित जल में प्रदूषण हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.rainwater",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rain formation becomes impossible",
+          "hi": "वर्षा बनना असंभव"
+        },
+        {
+          "en": "All water sources instantly dry up",
+          "hi": "सभी जलस्रोत तुरंत सूखेंगे"
+        },
+        {
+          "en": "Runoff always becomes infinite",
+          "hi": "बहाव हमेशा अनंत होगा"
+        },
+        {
+          "en": "Runoff may decrease and infiltration increase",
+          "hi": "बहाव कम और रिसाव अधिक हो सकता है"
+        }
+      ],
+      "q": {
+        "en": "How can conserving vegetation in a watershed affect surface runoff?",
+        "hi": "जल ग्रहण क्षेत्र की वनस्पति संरक्षित करने से सतही बहाव पर क्या प्रभाव पड़ सकता है?"
+      },
+      "solution": {
+        "en": "Vegetation can slow runoff and aid infiltration.",
+        "hi": "वनस्पति पानी की गति घटाकर रिसाव में सहायता कर सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.watershed",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Necessarily increase soil loss",
+          "hi": "मिट्टी बहाव अनिवार्यतः बढ़ाना"
+        },
+        {
+          "en": "Stop rainfall",
+          "hi": "बारिश रोकना"
+        },
+        {
+          "en": "Slow runoff and support recharge",
+          "hi": "बहाव की गति घटाकर पुनर्भरण में सहायता"
+        },
+        {
+          "en": "Extract all groundwater",
+          "hi": "सभी भूजल निकालना"
+        }
+      ],
+      "q": {
+        "en": "What is a local water-conservation benefit of small check barriers?",
+        "hi": "छोटे जल अवरोध बनाने का स्थानीय जल संरक्षण में क्या लाभ है?"
+      },
+      "solution": {
+        "en": "Slower flow gives water more opportunity to infiltrate.",
+        "hi": "बहाव धीमा होने से पानी को जमीन में जाने का अवसर मिलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.watershed",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "They take extremely long to form",
+          "hi": "इनके बनने में बहुत लंबा समय लगता है"
+        },
+        {
+          "en": "They are never consumed",
+          "hi": "इनकी खपत नहीं होती"
+        },
+        {
+          "en": "They regenerate in one day",
+          "hi": "ये एक दिन में फिर बनते हैं"
+        },
+        {
+          "en": "They increase when used",
+          "hi": "ये उपयोग से बढ़ते हैं"
+        }
+      ],
+      "q": {
+        "en": "Why are coal and petroleum reserves finite on human timescales?",
+        "hi": "कोयला और पेट्रोलियम का भंडार मानव समयमान पर सीमित क्यों है?"
+      },
+      "solution": {
+        "en": "Human consumption is far faster than natural formation.",
+        "hi": "मानव खपत की दर प्राकृतिक निर्माण से बहुत तेज है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.fossil",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Resources become unlimited",
+          "hi": "संसाधन असीमित होंगे"
+        },
+        {
+          "en": "Coal will regenerate",
+          "hi": "कोयला नए सिरे से बनेगा"
+        },
+        {
+          "en": "Fuel use per person can decrease",
+          "hi": "प्रति व्यक्ति ईंधन खपत कम हो सकती है"
+        },
+        {
+          "en": "Everyone's fuel use must increase",
+          "hi": "हर व्यक्ति की ईंधन खपत अनिवार्यतः बढ़ेगी"
+        }
+      ],
+      "q": {
+        "en": "How may sharing a vehicle among people travelling in the same direction help?",
+        "hi": "एक ही दिशा जाने वाले लोगों द्वारा साझा वाहन उपयोग करने से क्या लाभ हो सकता है?"
+      },
+      "solution": {
+        "en": "Shared travel can reduce the number of vehicle trips.",
+        "hi": "साझा यात्रा वाहन यात्राओं की संख्या घटा सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.fossil",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Electricity demand rises",
+          "hi": "बिजली की मांग बढ़ती है"
+        },
+        {
+          "en": "All energy sources instantly stop",
+          "hi": "सभी ऊर्जा स्रोत तुरंत बंद"
+        },
+        {
+          "en": "Demand for fossil-fuel generation may fall",
+          "hi": "जीवाश्म आधारित उत्पादन की मांग घट सकती है"
+        },
+        {
+          "en": "Fuel formation grows without limit",
+          "hi": "ईंधन उत्पादन बिना सीमा बढ़ता है"
+        }
+      ],
+      "q": {
+        "en": "How can reducing unnecessary electricity use help conserve fossil fuels?",
+        "hi": "बिजली का अनावश्यक उपयोग घटाने से जीवाश्म ईंधन संरक्षण में कैसे मदद मिल सकती है?"
+      },
+      "solution": {
+        "en": "Lower consumption can reduce the need for fuel-based generation.",
+        "hi": "कम खपत से ईंधन आधारित बिजली उत्पादन की जरूरत घट सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.fossil",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "All forests grow instantly",
+          "hi": "सभी वन तुरंत बढ़ते हैं"
+        },
+        {
+          "en": "Water demand always doubles",
+          "hi": "जल की मांग हमेशा दोगुनी"
+        },
+        {
+          "en": "Less new paper is consumed",
+          "hi": "नए कागज की खपत घटती है"
+        },
+        {
+          "en": "Paper waste increases",
+          "hi": "कागज का अपव्यय बढ़ता है"
+        }
+      ],
+      "q": {
+        "en": "What is the main benefit of writing on both sides of a notebook sheet?",
+        "hi": "कॉपी के दोनों पृष्ठों पर लिखने से मुख्यतः क्या लाभ होता है?"
+      },
+      "solution": {
+        "en": "Using the sheet fully reduces demand for extra paper.",
+        "hi": "अधिक पूर्ण उपयोग से अतिरिक्त कागज की आवश्यकता कम होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.reduce",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Open burning",
+          "hi": "खुले में जलाना"
+        },
+        {
+          "en": "Reuse",
+          "hi": "पुनः उपयोग"
+        },
+        {
+          "en": "Biomagnification",
+          "hi": "जैव आवर्धन"
+        },
+        {
+          "en": "Waste",
+          "hi": "अपव्यय"
+        }
+      ],
+      "q": {
+        "en": "Repairing and using a broken chair again demonstrates which principle?",
+        "hi": "टूटी कुर्सी की मरम्मत करके फिर उपयोग करना किस सिद्धांत का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Repair extends the useful life of an object.",
+        "hi": "मरम्मत वस्तु का उपयोगी जीवन बढ़ाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.reuse",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Recycling",
+          "hi": "पुनर्चक्रण"
+        },
+        {
+          "en": "Groundwater extraction",
+          "hi": "भूजल दोहन"
+        },
+        {
+          "en": "Reuse only",
+          "hi": "केवल पुनः उपयोग"
+        },
+        {
+          "en": "Deforestation",
+          "hi": "वन कटाई"
+        }
+      ],
+      "q": {
+        "en": "Processing scrap metal into material for new products is what?",
+        "hi": "पुरानी धातु को उपयुक्त ढंग से प्रसंस्कृत कर नए उत्पाद की सामग्री बनाना क्या है?"
+      },
+      "solution": {
+        "en": "Recycling recovers usable raw material from waste.",
+        "hi": "पुनर्चक्रण अपशिष्ट से उपयोगी कच्चा पदार्थ देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.recycle",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Give all resources to one group",
+          "hi": "केवल एक समूह को पूरा संसाधन देना"
+        },
+        {
+          "en": "Provide fair access to groups in need",
+          "hi": "सभी जरूरतमंद समूहों को उचित पहुँच देना"
+        },
+        {
+          "en": "Encourage waste",
+          "hi": "अपव्यय को प्रोत्साहित करना"
+        },
+        {
+          "en": "Ignore poor families",
+          "hi": "गरीब परिवारों को अनदेखा करना"
+        }
+      ],
+      "q": {
+        "en": "Which resource-management decision promotes equitable distribution?",
+        "hi": "संसाधन प्रबंधन का कौन-सा निर्णय न्यायपूर्ण वितरण को बढ़ावा देता है?"
+      },
+      "solution": {
+        "en": "Equitable distribution considers different groups' needs.",
+        "hi": "न्यायपूर्ण वितरण में विभिन्न समूहों की जरूरतों का ध्यान रखा जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.management",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Prevent dumping and plan water use with the community",
+          "hi": "कचरा रोकना और समुदाय के साथ जल उपयोग तय करना"
+        },
+        {
+          "en": "Fill and pave the pond",
+          "hi": "तालाब भरकर पक्का करना"
+        },
+        {
+          "en": "Extract water without limit",
+          "hi": "बिना सीमा पानी निकालना"
+        },
+        {
+          "en": "Dump all waste in the pond",
+          "hi": "सारा कचरा तालाब में डालना"
+        }
+      ],
+      "q": {
+        "en": "Which combined action is suitable for conserving a village pond?",
+        "hi": "गाँव के तालाब का संरक्षण करने के लिए कौन-सी संयुक्त कार्रवाई उचित है?"
+      },
+      "solution": {
+        "en": "Community management and pollution prevention protect water sources.",
+        "hi": "सामुदायिक प्रबंधन और प्रदूषण रोकना जलस्रोत बचाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.management",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH16-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Publicity alone",
+          "hi": "केवल प्रचार"
+        },
+        {
+          "en": "Regular measurement of availability and environmental effects",
+          "hi": "संसाधन उपलब्धता और पर्यावरणीय प्रभाव का नियमित मापन"
+        },
+        {
+          "en": "Guesswork without data",
+          "hi": "केवल अनुमान बिना आँकड़ों के"
+        },
+        {
+          "en": "Only an attractive plan name",
+          "hi": "केवल योजना का आकर्षक नाम"
+        }
+      ],
+      "q": {
+        "en": "What should be used to assess whether a resource-management plan works?",
+        "hi": "संसाधन प्रबंधन की योजना सफल है या नहीं, यह जाँचने के लिए किसका उपयोग करें?"
+      },
+      "solution": {
+        "en": "Scientific evaluation reveals actual impacts.",
+        "hi": "वैज्ञानिक मूल्यांकन से वास्तविक प्रभावों का पता चलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH16.management",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Sustainable Management of Natural Resources",
+    "hi": "प्राकृतिक संसाधनों का प्रबंधन"
+  },
+  "version": "1.0"
+}

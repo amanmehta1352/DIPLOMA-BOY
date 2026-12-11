@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.ENG.CH21",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Binapani Mohanty",
+          "hi": "बीनापानी मोहंती"
+        },
+        {
+          "en": "O. Henry",
+          "hi": "ओ हेनरी"
+        },
+        {
+          "en": "Premchand",
+          "hi": "प्रेमचंद"
+        },
+        {
+          "en": "Katherine Mansfield",
+          "hi": "कैथरीन मैन्सफील्ड"
+        }
+      ],
+      "q": {
+        "en": "Who wrote Sun and Moon?",
+        "hi": "सन एंड मून की लेखिका कौन हैं?"
+      },
+      "solution": {
+        "en": "The chapter identifies Mansfield as the author.",
+        "hi": "पाठ मैन्सफील्ड को लेखिका बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.author",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Martha",
+          "hi": "मार्था"
+        },
+        {
+          "en": "Munni",
+          "hi": "मुन्नी"
+        },
+        {
+          "en": "Sun",
+          "hi": "सन"
+        },
+        {
+          "en": "Radha",
+          "hi": "राधा"
+        }
+      ],
+      "q": {
+        "en": "Who is the brother?",
+        "hi": "भाई कौन है?"
+      },
+      "solution": {
+        "en": "Sun is Moon's brother.",
+        "hi": "सन मून का भाई है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Moon",
+          "hi": "मून"
+        },
+        {
+          "en": "Martha",
+          "hi": "मार्था"
+        },
+        {
+          "en": "Johnsy",
+          "hi": "जॉन्सी"
+        },
+        {
+          "en": "Munni",
+          "hi": "मुन्नी"
+        }
+      ],
+      "q": {
+        "en": "Who is the sister?",
+        "hi": "बहन कौन है?"
+      },
+      "solution": {
+        "en": "Moon is Sun's sister.",
+        "hi": "मून सन की बहन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "A dinner party",
+          "hi": "दावत"
+        },
+        {
+          "en": "A school examination",
+          "hi": "विद्यालय परीक्षा"
+        },
+        {
+          "en": "A business auction",
+          "hi": "व्यापारिक नीलामी"
+        },
+        {
+          "en": "A sports meet",
+          "hi": "खेल प्रतियोगिता"
+        }
+      ],
+      "q": {
+        "en": "What event is the household preparing for?",
+        "hi": "घर में किस आयोजन की तैयारी है?"
+      },
+      "solution": {
+        "en": "The adults prepare an elaborate feast.",
+        "hi": "बड़े एक शानदार भोज की तैयारी करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Radha",
+          "hi": "राधा"
+        },
+        {
+          "en": "Sun",
+          "hi": "सन"
+        },
+        {
+          "en": "Munni",
+          "hi": "मुन्नी"
+        },
+        {
+          "en": "Johnsy",
+          "hi": "जॉन्सी"
+        }
+      ],
+      "q": {
+        "en": "Whose perspective dominates the narration?",
+        "hi": "कथन में मुख्यतः किसका दृष्टिकोण है?"
+      },
+      "solution": {
+        "en": "The details reflect what he notices and feels.",
+        "hi": "विवरण उसकी नजर और भावनाओं से जुड़े हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.viewpoint",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Flute",
+          "hi": "बाँसुरी"
+        },
+        {
+          "en": "Trumpet",
+          "hi": "तुरही"
+        },
+        {
+          "en": "Piano",
+          "hi": "पियानो"
+        },
+        {
+          "en": "Violin",
+          "hi": "वायलिन"
+        }
+      ],
+      "q": {
+        "en": "Which instrument is mentioned in the vocabulary of preparations?",
+        "hi": "तैयारी के शब्दार्थ में किस वाद्य का उल्लेख है?"
+      },
+      "solution": {
+        "en": "The expression tune a piano refers to the instrument.",
+        "hi": "Tune a piano पद पियानो से संबंधित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Black",
+          "hi": "काला"
+        },
+        {
+          "en": "Brown",
+          "hi": "भूरा"
+        },
+        {
+          "en": "Pink",
+          "hi": "गुलाबी"
+        },
+        {
+          "en": "Blue",
+          "hi": "नीला"
+        }
+      ],
+      "q": {
+        "en": "What colour is the little ice house?",
+        "hi": "छोटे बर्फ के घर का रंग क्या है?"
+      },
+      "solution": {
+        "en": "Sun is fascinated by the pink ice dessert.",
+        "hi": "सन गुलाबी बर्फ की मिठाई से मोहित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.object",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "A nut",
+          "hi": "मेवा"
+        },
+        {
+          "en": "A glass bead",
+          "hi": "काँच का मनका"
+        },
+        {
+          "en": "A metal key",
+          "hi": "धातु की चाबी"
+        },
+        {
+          "en": "A coin",
+          "hi": "सिक्का"
+        }
+      ],
+      "q": {
+        "en": "What forms the handle on its door?",
+        "hi": "उसके दरवाजे का हैंडल किससे बना है?"
+      },
+      "solution": {
+        "en": "The small edible detail attracts Sun's attention.",
+        "hi": "खाने योग्य छोटा विवरण सन का ध्यान खींचता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.object",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ask for a different dessert",
+          "hi": "दूसरी मिठाई माँगना"
+        },
+        {
+          "en": "Leave the room immediately",
+          "hi": "तुरंत कमरा छोड़ना"
+        },
+        {
+          "en": "Count the guests",
+          "hi": "अतिथियों को गिनना"
+        },
+        {
+          "en": "Admire it without touching",
+          "hi": "बिना छुए उसकी सुंदरता देखना"
+        }
+      ],
+      "q": {
+        "en": "What does Sun prefer to do with the ice house?",
+        "hi": "सन बर्फ के घर के साथ क्या करना पसंद करता है?"
+      },
+      "solution": {
+        "en": "He values the intact design.",
+        "hi": "वह पूरी बनावट की सुंदरता को महत्व देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Leave the room immediately",
+          "hi": "तुरंत कमरा छोड़ना"
+        },
+        {
+          "en": "Count the guests",
+          "hi": "अतिथियों को गिनना"
+        },
+        {
+          "en": "Touch it",
+          "hi": "उसे छूना"
+        },
+        {
+          "en": "Ask for a different dessert",
+          "hi": "दूसरी मिठाई माँगना"
+        }
+      ],
+      "q": {
+        "en": "What does Moon want to do on first seeing the roof?",
+        "hi": "छत देखकर मून क्या करना चाहती है?"
+      },
+      "solution": {
+        "en": "Her enjoyment involves physical contact.",
+        "hi": "उसका आनंद छूने से जुड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "A stranger from the street",
+          "hi": "सड़क का अजनबी"
+        },
+        {
+          "en": "Their father",
+          "hi": "उनके पिता"
+        },
+        {
+          "en": "A schoolteacher",
+          "hi": "विद्यालय शिक्षक"
+        },
+        {
+          "en": "A doctor",
+          "hi": "चिकित्सक"
+        }
+      ],
+      "q": {
+        "en": "Who brings the children down later?",
+        "hi": "बाद में बच्चों को नीचे कौन लाता है?"
+      },
+      "solution": {
+        "en": "The father takes them to see the party table again.",
+        "hi": "पिता उन्हें दावत की मेज फिर दिखाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Covered in fresh flowers",
+          "hi": "ताजे फूलों से ढका"
+        },
+        {
+          "en": "Completely new",
+          "hi": "पूरी तरह नया"
+        },
+        {
+          "en": "Locked away",
+          "hi": "बंद करके रखा"
+        },
+        {
+          "en": "Disordered and messy",
+          "hi": "बिखरी और गंदी"
+        }
+      ],
+      "q": {
+        "en": "How does the table appear after the feast?",
+        "hi": "भोज के बाद मेज कैसी दिखती है?"
+      },
+      "solution": {
+        "en": "Dirty dishes and scraps replace the earlier decoration.",
+        "hi": "गंदे बर्तन और टुकड़े पहले की सजावट की जगह लेते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "It is broken and melting.",
+          "hi": "वह टूट और पिघल रहा है।"
+        },
+        {
+          "en": "Completely new",
+          "hi": "पूरी तरह नया"
+        },
+        {
+          "en": "Covered in fresh flowers",
+          "hi": "ताजे फूलों से ढका"
+        },
+        {
+          "en": "Locked away",
+          "hi": "बंद करके रखा"
+        }
+      ],
+      "q": {
+        "en": "What has happened to the little house?",
+        "hi": "छोटे घर का क्या हो गया है?"
+      },
+      "solution": {
+        "en": "The feast has destroyed its original shape.",
+        "hi": "दावत ने उसका मूल आकार नष्ट कर दिया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Hide behind a curtain",
+          "hi": "पर्दे के पीछे छिपना"
+        },
+        {
+          "en": "Ask for a different dessert",
+          "hi": "दूसरी मिठाई माँगना"
+        },
+        {
+          "en": "Count the guests",
+          "hi": "अतिथियों को गिनना"
+        },
+        {
+          "en": "Eats it",
+          "hi": "उसे खा लेती है"
+        }
+      ],
+      "q": {
+        "en": "What does Moon do with the remaining nut?",
+        "hi": "मून बचे मेवे का क्या करती है?"
+      },
+      "solution": {
+        "en": "She still enjoys the edible detail.",
+        "hi": "वह खाने योग्य चीज का आनंद लेती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Hide behind a curtain",
+          "hi": "पर्दे के पीछे छिपना"
+        },
+        {
+          "en": "Cries",
+          "hi": "रोता है"
+        },
+        {
+          "en": "Ask for a different dessert",
+          "hi": "दूसरी मिठाई माँगना"
+        },
+        {
+          "en": "Leave the room immediately",
+          "hi": "तुरंत कमरा छोड़ना"
+        }
+      ],
+      "q": {
+        "en": "How does Sun respond to the ruined scene?",
+        "hi": "उजड़े दृश्य पर सन क्या करता है?"
+      },
+      "solution": {
+        "en": "His sadness arises from the loss of beauty.",
+        "hi": "उसका दुख सुंदरता खोने से है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "A grey-whiskered man",
+          "hi": "धूसर गलमुच्छों वाला आदमी"
+        },
+        {
+          "en": "A schoolteacher",
+          "hi": "विद्यालय शिक्षक"
+        },
+        {
+          "en": "A stranger from the street",
+          "hi": "सड़क का अजनबी"
+        },
+        {
+          "en": "A doctor",
+          "hi": "चिकित्सक"
+        }
+      ],
+      "q": {
+        "en": "Which guest wins Sun's liking?",
+        "hi": "कौन-सा अतिथि सन को अच्छा लगता है?"
+      },
+      "solution": {
+        "en": "The man treats Sun warmly and notices his interests.",
+        "hi": "आदमी सन से प्यार से पेश आता और उसकी रुचि देखता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Horses",
+          "hi": "घोड़े"
+        },
+        {
+          "en": "Elephants",
+          "hi": "हाथी"
+        },
+        {
+          "en": "Parrots",
+          "hi": "तोते"
+        },
+        {
+          "en": "Dogs",
+          "hi": "कुत्ते"
+        }
+      ],
+      "q": {
+        "en": "Which animals does this guest ask about?",
+        "hi": "यह अतिथि किन जानवरों के बारे में पूछता है?"
+      },
+      "solution": {
+        "en": "His question helps establish a friendly connection with Sun.",
+        "hi": "उसका प्रश्न सन से मित्रतापूर्ण संबंध बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Black",
+          "hi": "काला"
+        },
+        {
+          "en": "Brown",
+          "hi": "भूरा"
+        },
+        {
+          "en": "Red",
+          "hi": "लाल"
+        },
+        {
+          "en": "Green",
+          "hi": "हरा"
+        }
+      ],
+      "q": {
+        "en": "Which colour is associated with the rose-like party lighting?",
+        "hi": "गुलाब जैसी दावत की रोशनी किस रंग से जुड़ी है?"
+      },
+      "solution": {
+        "en": "The lighting contributes to the child's beautiful vision.",
+        "hi": "रोशनी बच्चे के सुंदर दृश्य में योगदान देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.imagery",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "A weather report",
+          "hi": "मौसम रिपोर्ट"
+        },
+        {
+          "en": "A children's room",
+          "hi": "बच्चों का कमरा"
+        },
+        {
+          "en": "A written contract",
+          "hi": "लिखित अनुबंध"
+        },
+        {
+          "en": "A travel ticket",
+          "hi": "यात्रा टिकट"
+        }
+      ],
+      "q": {
+        "en": "What is a nursery in this story?",
+        "hi": "कहानी में nursery क्या है?"
+      },
+      "solution": {
+        "en": "The word refers to a room for children.",
+        "hi": "शब्द बच्चों के कमरे को दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Adjust its notes",
+          "hi": "उसके स्वर सही करना"
+        },
+        {
+          "en": "A mountain peak",
+          "hi": "पर्वत शिखर"
+        },
+        {
+          "en": "A metal tool",
+          "hi": "धातु का औजार"
+        },
+        {
+          "en": "A weather report",
+          "hi": "मौसम रिपोर्ट"
+        }
+      ],
+      "q": {
+        "en": "What does tune a piano mean?",
+        "hi": "Tune a piano का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Tuning brings the instrument to the correct pitch.",
+        "hi": "ट्यूनिंग वाद्य को सही सुर में लाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Decorate or finish an edge",
+          "hi": "सजाना या किनारा सँवारना"
+        },
+        {
+          "en": "A metal tool",
+          "hi": "धातु का औजार"
+        },
+        {
+          "en": "A weather report",
+          "hi": "मौसम रिपोर्ट"
+        },
+        {
+          "en": "A written contract",
+          "hi": "लिखित अनुबंध"
+        }
+      ],
+      "q": {
+        "en": "What does trim mean in a decorative context?",
+        "hi": "सजावट के संदर्भ में trim का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "The word concerns decorative finishing.",
+        "hi": "शब्द सजावटी फिनिशिंग से संबंधित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "A written contract",
+          "hi": "लिखित अनुबंध"
+        },
+        {
+          "en": "A mountain peak",
+          "hi": "पर्वत शिखर"
+        },
+        {
+          "en": "A weather report",
+          "hi": "मौसम रिपोर्ट"
+        },
+        {
+          "en": "Window coverings",
+          "hi": "खिड़की ढकने वाले पर्दे"
+        }
+      ],
+      "q": {
+        "en": "What are blinds?",
+        "hi": "Blinds क्या होते हैं?"
+      },
+      "solution": {
+        "en": "Blinds cover windows and control light.",
+        "hi": "पर्दे खिड़की ढकते और रोशनी नियंत्रित करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "A mountain peak",
+          "hi": "पर्वत शिखर"
+        },
+        {
+          "en": "A travel ticket",
+          "hi": "यात्रा टिकट"
+        },
+        {
+          "en": "Hair along the cheeks",
+          "hi": "गालों के किनारे के बाल"
+        },
+        {
+          "en": "A weather report",
+          "hi": "मौसम रिपोर्ट"
+        }
+      ],
+      "q": {
+        "en": "What are whiskers on a man's face?",
+        "hi": "आदमी के चेहरे पर whiskers क्या हैं?"
+      },
+      "solution": {
+        "en": "The term refers to side facial hair here.",
+        "hi": "यहाँ शब्द चेहरे के किनारों के बाल बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "A mountain peak",
+          "hi": "पर्वत शिखर"
+        },
+        {
+          "en": "A written contract",
+          "hi": "लिखित अनुबंध"
+        },
+        {
+          "en": "A metal tool",
+          "hi": "धातु का औजार"
+        },
+        {
+          "en": "Cry loudly",
+          "hi": "जोर से रोना"
+        }
+      ],
+      "q": {
+        "en": "What does wail mean?",
+        "hi": "Wail का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "A wail expresses distress audibly.",
+        "hi": "विलाप दुख को आवाज में व्यक्त करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "A weather report",
+          "hi": "मौसम रिपोर्ट"
+        },
+        {
+          "en": "Crush by chewing",
+          "hi": "चबाकर तोड़ना"
+        },
+        {
+          "en": "A mountain peak",
+          "hi": "पर्वत शिखर"
+        },
+        {
+          "en": "A travel ticket",
+          "hi": "यात्रा टिकट"
+        }
+      ],
+      "q": {
+        "en": "What does scrunch mean in the eating context?",
+        "hi": "खाने के संदर्भ में scrunch का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "It describes the breaking action while chewing.",
+        "hi": "यह चबाने में तोड़ने की क्रिया बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Its detail makes the dessert a work of beauty.",
+          "hi": "उसका विवरण मिठाई को सुंदर रचना बनाता है।"
+        },
+        {
+          "en": "A search for buried money",
+          "hi": "दबे धन की खोज"
+        },
+        {
+          "en": "A debate about taxation",
+          "hi": "कर पर बहस"
+        },
+        {
+          "en": "A lesson about transport",
+          "hi": "परिवहन पर पाठ"
+        }
+      ],
+      "q": {
+        "en": "Why is the tiny door important to Sun?",
+        "hi": "छोटा दरवाजा सन के लिए क्यों महत्वपूर्ण है?"
+      },
+      "solution": {
+        "en": "He admires the design rather than treating it simply as food.",
+        "hi": "वह उसे केवल खाना न मानकर बनावट की प्रशंसा करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "A plan for a school examination",
+          "hi": "विद्यालय परीक्षा की योजना"
+        },
+        {
+          "en": "A lesson about transport",
+          "hi": "परिवहन पर पाठ"
+        },
+        {
+          "en": "A discussion of politics",
+          "hi": "राजनीति पर चर्चा"
+        },
+        {
+          "en": "Different ways of enjoying the same object",
+          "hi": "एक ही वस्तु का आनंद लेने के अलग तरीके"
+        }
+      ],
+      "q": {
+        "en": "What does the contrast between the children reveal?",
+        "hi": "बच्चों का विरोध क्या बताता है?"
+      },
+      "solution": {
+        "en": "One admires its appearance while the other enjoys touching and tasting.",
+        "hi": "एक रूप देखता है, दूसरी छूने और चखने का आनंद लेती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "A search for buried money",
+          "hi": "दबे धन की खोज"
+        },
+        {
+          "en": "A lesson about transport",
+          "hi": "परिवहन पर पाठ"
+        },
+        {
+          "en": "To sharpen the contrast between beauty and destruction",
+          "hi": "सुंदरता और विनाश का विरोध स्पष्ट करने के लिए"
+        },
+        {
+          "en": "A debate about taxation",
+          "hi": "कर पर बहस"
+        }
+      ],
+      "q": {
+        "en": "Why is the table described both before and after the feast?",
+        "hi": "मेज का भोज से पहले और बाद में वर्णन क्यों है?"
+      },
+      "solution": {
+        "en": "The second scene reverses the first impression.",
+        "hi": "दूसरा दृश्य पहली छाप उलट देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "A lesson about transport",
+          "hi": "परिवहन पर पाठ"
+        },
+        {
+          "en": "His attachment to the intact scene",
+          "hi": "पूरे सुंदर दृश्य से उसका लगाव"
+        },
+        {
+          "en": "A debate about taxation",
+          "hi": "कर पर बहस"
+        },
+        {
+          "en": "A search for buried money",
+          "hi": "दबे धन की खोज"
+        }
+      ],
+      "q": {
+        "en": "What do the adults overlook in Sun's reaction?",
+        "hi": "बड़े सन की प्रतिक्रिया में क्या नहीं समझ पाते?"
+      },
+      "solution": {
+        "en": "The adults see food where Sun sees a precious arrangement.",
+        "hi": "बड़े भोजन देखते हैं जहाँ सन प्रिय सजावट देखता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH21-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "A plan for a school examination",
+          "hi": "विद्यालय परीक्षा की योजना"
+        },
+        {
+          "en": "A child's sensitivity to beauty and its loss",
+          "hi": "सुंदरता और उसकी हानि के प्रति बच्चे की संवेदनशीलता"
+        },
+        {
+          "en": "A lesson about transport",
+          "hi": "परिवहन पर पाठ"
+        },
+        {
+          "en": "A debate about taxation",
+          "hi": "कर पर बहस"
+        }
+      ],
+      "q": {
+        "en": "Which theme is best supported by the story?",
+        "hi": "कहानी किस विषय को सबसे अधिक दर्शाती है?"
+      },
+      "solution": {
+        "en": "Sun's changing emotions are tied to the visual scene.",
+        "hi": "सन की बदलती भावनाएँ दृश्य से जुड़ी हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH21.theme",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Sun and Moon",
+    "hi": "सन और मून"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH13",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "9 cm",
+          "hi": "9 cm"
+        },
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "21 cm",
+          "hi": "21 cm"
+        }
+      ],
+      "q": {
+        "en": "A right circular cone has radius 9 cm and height 12 cm. Find the slant height.",
+        "hi": "लंब वृत्तीय शंकु की त्रिज्या 9 और ऊँचाई 12 सेमी है। तिर्यक ऊँचाई?"
+      },
+      "solution": {
+        "en": "l=√(r²+h²)=√(9²+12²)=√225=15 cm.",
+        "hi": "l=√(r²+h²)=√(9²+12²)=√225=15 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cone",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "128π cm²",
+          "hi": "128π cm²"
+        },
+        {
+          "en": "192π cm²",
+          "hi": "192π cm²"
+        },
+        {
+          "en": "64π cm²",
+          "hi": "64π cm²"
+        },
+        {
+          "en": "256π cm²",
+          "hi": "256π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the surface area of a sphere with radius 8 cm in terms of π.",
+        "hi": "8 सेमी त्रिज्या के गोले का पृष्ठीय क्षेत्रफल π के रूप में?"
+      },
+      "solution": {
+        "en": "A=4πr²=4π×8²=256π cm².",
+        "hi": "A=4πr²=4π×8²=256π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.sphere",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "8 cm",
+          "hi": "8 cm"
+        },
+        {
+          "en": "6 cm",
+          "hi": "6 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "10 cm",
+          "hi": "10 cm"
+        }
+      ],
+      "q": {
+        "en": "A right circular cone has radius 6 cm and height 8 cm. Find the slant height.",
+        "hi": "लंब वृत्तीय शंकु की त्रिज्या 6 और ऊँचाई 8 सेमी है। तिर्यक ऊँचाई?"
+      },
+      "solution": {
+        "en": "l=√(r²+h²)=√(6²+8²)=√100=10 cm.",
+        "hi": "l=√(r²+h²)=√(6²+8²)=√100=10 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cone",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "2471/3π cm³",
+          "hi": "2471/3π cm³"
+        },
+        {
+          "en": "2450/3π cm³",
+          "hi": "2450/3π cm³"
+        },
+        {
+          "en": "686/3π cm³",
+          "hi": "686/3π cm³"
+        },
+        {
+          "en": "588π cm³",
+          "hi": "588π cm³"
+        }
+      ],
+      "q": {
+        "en": "A solid cylinder (radius 7 cm, height 12 cm) has a solid hemisphere of the same radius attached above it, without overlap. Find total volume in terms of π.",
+        "hi": "एक ठोस बेलन (त्रिज्या 7 सेमी, ऊँचाई 12 सेमी) के ऊपर समान त्रिज्या का ठोस अर्धगोला जुड़ा है, कोई अतिव्यापन नहीं है। कुल आयतन π के रूप में?"
+      },
+      "solution": {
+        "en": "Cylinder V₁=588π; hemisphere V₂=2πr³/3=686/3π. Sum=2450/3π cm³.",
+        "hi": "बेलन V₁=588π; अर्धगोला V₂=2πr³/3=686/3π। योग=2450/3π सेमी³।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.combined_volume",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "468π cm³",
+          "hi": "468π cm³"
+        },
+        {
+          "en": "474π cm³",
+          "hi": "474π cm³"
+        },
+        {
+          "en": "144π cm³",
+          "hi": "144π cm³"
+        },
+        {
+          "en": "324π cm³",
+          "hi": "324π cm³"
+        }
+      ],
+      "q": {
+        "en": "A solid cylinder (radius 6 cm, height 9 cm) has a solid hemisphere of the same radius attached above it, without overlap. Find total volume in terms of π.",
+        "hi": "एक ठोस बेलन (त्रिज्या 6 सेमी, ऊँचाई 9 सेमी) के ऊपर समान त्रिज्या का ठोस अर्धगोला जुड़ा है, कोई अतिव्यापन नहीं है। कुल आयतन π के रूप में?"
+      },
+      "solution": {
+        "en": "Cylinder V₁=324π; hemisphere V₂=2πr³/3=144π. Sum=468π cm³.",
+        "hi": "बेलन V₁=324π; अर्धगोला V₂=2πr³/3=144π। योग=468π सेमी³।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.combined_volume",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "196π cm²",
+          "hi": "196π cm²"
+        },
+        {
+          "en": "147π cm²",
+          "hi": "147π cm²"
+        },
+        {
+          "en": "98π cm²",
+          "hi": "98π cm²"
+        },
+        {
+          "en": "49π cm²",
+          "hi": "49π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the total surface area including the base of a solid hemisphere of radius 7 cm in terms of π.",
+        "hi": "7 सेमी त्रिज्या के ठोस अर्धगोले का आधार सहित कुल क्षेत्रफल π के रूप में?"
+      },
+      "solution": {
+        "en": "Curved area=2πr², base=πr². Sum=3π×7²=147π cm².",
+        "hi": "वक्र क्षेत्र=2πr², आधार=πr²। योग=3π×7²=147π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.hemisphere",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "18π cm²",
+          "hi": "18π cm²"
+        },
+        {
+          "en": "27π cm²",
+          "hi": "27π cm²"
+        },
+        {
+          "en": "9π cm²",
+          "hi": "9π cm²"
+        },
+        {
+          "en": "36π cm²",
+          "hi": "36π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the surface area of a sphere with radius 3 cm in terms of π.",
+        "hi": "3 सेमी त्रिज्या के गोले का पृष्ठीय क्षेत्रफल π के रूप में?"
+      },
+      "solution": {
+        "en": "A=4πr²=4π×3²=36π cm².",
+        "hi": "A=4πr²=4π×3²=36π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.sphere",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "190π cm²",
+          "hi": "190π cm²"
+        },
+        {
+          "en": "165π cm²",
+          "hi": "165π cm²"
+        },
+        {
+          "en": "115π cm²",
+          "hi": "115π cm²"
+        },
+        {
+          "en": "140π cm²",
+          "hi": "140π cm²"
+        }
+      ],
+      "q": {
+        "en": "A solid hemisphere sits on a cylinder of radius 5 cm and height 9 cm. The lower circular base is exposed. Find the exterior surface area in terms of π.",
+        "hi": "त्रिज्या 5 सेमी और ऊँचाई 9 सेमी वाले बेलन पर समान त्रिज्या का ठोस अर्धगोला लगा है। नीचे का आधार खुला दिखाई देता है। बाहरी पृष्ठीय क्षेत्रफल π के रूप में?"
+      },
+      "solution": {
+        "en": "Cylinder curved area=2π×5×9=90π; hemisphere curved area=2π×25=50π; lower base=25π. Sum=165π cm².",
+        "hi": "बेलन का वक्र क्षेत्र=2π×5×9=90π; अर्धगोले का वक्र क्षेत्र=2π×25=50π; निचला आधार=25π। योग=165π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.combined_surface",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "637π cm³",
+          "hi": "637π cm³"
+        },
+        {
+          "en": "1274π cm³",
+          "hi": "1274π cm³"
+        },
+        {
+          "en": "644π cm³",
+          "hi": "644π cm³"
+        },
+        {
+          "en": "91π cm³",
+          "hi": "91π cm³"
+        }
+      ],
+      "q": {
+        "en": "Find the volume of a cylinder with radius 7 cm and height 13 cm in terms of π.",
+        "hi": "7 सेमी त्रिज्या और 13 सेमी ऊँचाई वाले बेलन का आयतन π के रूप में?"
+      },
+      "solution": {
+        "en": "V=πr²h=π×7²×13=637π cm³.",
+        "hi": "V=πr²h=π×7²×13=637π सेमी³।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cylinder",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "81 cm²",
+          "hi": "81 cm²"
+        },
+        {
+          "en": "162 cm²",
+          "hi": "162 cm²"
+        },
+        {
+          "en": "486 cm²",
+          "hi": "486 cm²"
+        },
+        {
+          "en": "324 cm²",
+          "hi": "324 cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the total surface area of a closed cube of side 9 cm.",
+        "hi": "9 सेमी भुजा के बंद घन का कुल पृष्ठीय क्षेत्रफल?"
+      },
+      "solution": {
+        "en": "Six equal squares. TSA=6a²=6×9²=486 cm².",
+        "hi": "छह समान वर्ग हैं। TSA=6a²=6×9²=486 सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cube",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "700/3π cm³",
+          "hi": "700/3π cm³"
+        },
+        {
+          "en": "150π cm³",
+          "hi": "150π cm³"
+        },
+        {
+          "en": "715/3π cm³",
+          "hi": "715/3π cm³"
+        },
+        {
+          "en": "250/3π cm³",
+          "hi": "250/3π cm³"
+        }
+      ],
+      "q": {
+        "en": "A solid cylinder (radius 5 cm, height 6 cm) has a solid hemisphere of the same radius attached above it, without overlap. Find total volume in terms of π.",
+        "hi": "एक ठोस बेलन (त्रिज्या 5 सेमी, ऊँचाई 6 सेमी) के ऊपर समान त्रिज्या का ठोस अर्धगोला जुड़ा है, कोई अतिव्यापन नहीं है। कुल आयतन π के रूप में?"
+      },
+      "solution": {
+        "en": "Cylinder V₁=150π; hemisphere V₂=2πr³/3=250/3π. Sum=700/3π cm³.",
+        "hi": "बेलन V₁=150π; अर्धगोला V₂=2πr³/3=250/3π। योग=700/3π सेमी³।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.combined_volume",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "216 cm³",
+          "hi": "216 cm³"
+        },
+        {
+          "en": "225 cm³",
+          "hi": "225 cm³"
+        },
+        {
+          "en": "220 cm³",
+          "hi": "220 cm³"
+        },
+        {
+          "en": "222 cm³",
+          "hi": "222 cm³"
+        }
+      ],
+      "q": {
+        "en": "A cuboid measures 9 by 6 by 4 cm. Find its volume.",
+        "hi": "घनाभ की लंबाई 9, चौड़ाई 6 और ऊँचाई 4 सेमी है। आयतन?"
+      },
+      "solution": {
+        "en": "V=lbh=9×6×4=216 cm³.",
+        "hi": "V=lbh=9×6×4=216 सेमी³।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cuboid",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "324",
+          "hi": "324"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "216",
+          "hi": "216"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ],
+      "q": {
+        "en": "A right circular cone has radius 6 cm and height 9 cm. What is the coefficient of π in its volume?",
+        "hi": "लंब वृत्तीय शंकु की त्रिज्या 6 सेमी, ऊँचाई 9 सेमी है। π के गुणांक के रूप में आयतन कितना है?"
+      },
+      "solution": {
+        "en": "V=πr²h/3=π×36×9/3=108π cm³. The coefficient is 108.",
+        "hi": "V=πr²h/3=π×36×9/3=108π सेमी³। गुणांक 108 है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cone_volume",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "72π cm²",
+          "hi": "72π cm²"
+        },
+        {
+          "en": "144π cm²",
+          "hi": "144π cm²"
+        },
+        {
+          "en": "108π cm²",
+          "hi": "108π cm²"
+        },
+        {
+          "en": "36π cm²",
+          "hi": "36π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the total surface area including the base of a solid hemisphere of radius 6 cm in terms of π.",
+        "hi": "6 सेमी त्रिज्या के ठोस अर्धगोले का आधार सहित कुल क्षेत्रफल π के रूप में?"
+      },
+      "solution": {
+        "en": "Curved area=2πr², base=πr². Sum=3π×6²=108π cm².",
+        "hi": "वक्र क्षेत्र=2πr², आधार=πr²। योग=3π×6²=108π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.hemisphere",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "81π cm³",
+          "hi": "81π cm³"
+        },
+        {
+          "en": "27π cm³",
+          "hi": "27π cm³"
+        },
+        {
+          "en": "84π cm³",
+          "hi": "84π cm³"
+        },
+        {
+          "en": "162π cm³",
+          "hi": "162π cm³"
+        }
+      ],
+      "q": {
+        "en": "Find the volume of a cylinder with radius 3 cm and height 9 cm in terms of π.",
+        "hi": "3 सेमी त्रिज्या और 9 सेमी ऊँचाई वाले बेलन का आयतन π के रूप में?"
+      },
+      "solution": {
+        "en": "V=πr²h=π×3²×9=81π cm³.",
+        "hi": "V=πr²h=π×3²×9=81π सेमी³।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cylinder",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "160π cm³",
+          "hi": "160π cm³"
+        },
+        {
+          "en": "320π cm³",
+          "hi": "320π cm³"
+        },
+        {
+          "en": "40π cm³",
+          "hi": "40π cm³"
+        },
+        {
+          "en": "164π cm³",
+          "hi": "164π cm³"
+        }
+      ],
+      "q": {
+        "en": "Find the volume of a cylinder with radius 4 cm and height 10 cm in terms of π.",
+        "hi": "4 सेमी त्रिज्या और 10 सेमी ऊँचाई वाले बेलन का आयतन π के रूप में?"
+      },
+      "solution": {
+        "en": "V=πr²h=π×4²×10=160π cm³.",
+        "hi": "V=πr²h=π×4²×10=160π सेमी³।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cylinder",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "72π cm³",
+          "hi": "72π cm³"
+        },
+        {
+          "en": "864π cm³",
+          "hi": "864π cm³"
+        },
+        {
+          "en": "432π cm³",
+          "hi": "432π cm³"
+        },
+        {
+          "en": "438π cm³",
+          "hi": "438π cm³"
+        }
+      ],
+      "q": {
+        "en": "Find the volume of a cylinder with radius 6 cm and height 12 cm in terms of π.",
+        "hi": "6 सेमी त्रिज्या और 12 सेमी ऊँचाई वाले बेलन का आयतन π के रूप में?"
+      },
+      "solution": {
+        "en": "V=πr²h=π×6²×12=432π cm³.",
+        "hi": "V=πr²h=π×6²×12=432π सेमी³।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cylinder",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "539 cm³",
+          "hi": "539 cm³"
+        },
+        {
+          "en": "536 cm³",
+          "hi": "536 cm³"
+        },
+        {
+          "en": "528 cm³",
+          "hi": "528 cm³"
+        },
+        {
+          "en": "534 cm³",
+          "hi": "534 cm³"
+        }
+      ],
+      "q": {
+        "en": "A cuboid measures 11 by 8 by 6 cm. Find its volume.",
+        "hi": "घनाभ की लंबाई 11, चौड़ाई 8 और ऊँचाई 6 सेमी है। आयतन?"
+      },
+      "solution": {
+        "en": "V=lbh=11×8×6=528 cm³.",
+        "hi": "V=lbh=11×8×6=528 सेमी³।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cuboid",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "72 cm²",
+          "hi": "72 cm²"
+        },
+        {
+          "en": "36 cm²",
+          "hi": "36 cm²"
+        },
+        {
+          "en": "144 cm²",
+          "hi": "144 cm²"
+        },
+        {
+          "en": "216 cm²",
+          "hi": "216 cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the total surface area of a closed cube of side 6 cm.",
+        "hi": "6 सेमी भुजा के बंद घन का कुल पृष्ठीय क्षेत्रफल?"
+      },
+      "solution": {
+        "en": "Six equal squares. TSA=6a²=6×6²=216 cm².",
+        "hi": "छह समान वर्ग हैं। TSA=6a²=6×6²=216 सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cube",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "18 cm",
+          "hi": "18 cm"
+        },
+        {
+          "en": "42 cm",
+          "hi": "42 cm"
+        },
+        {
+          "en": "24 cm",
+          "hi": "24 cm"
+        },
+        {
+          "en": "30 cm",
+          "hi": "30 cm"
+        }
+      ],
+      "q": {
+        "en": "A right circular cone has radius 18 cm and height 24 cm. Find the slant height.",
+        "hi": "लंब वृत्तीय शंकु की त्रिज्या 18 और ऊँचाई 24 सेमी है। तिर्यक ऊँचाई?"
+      },
+      "solution": {
+        "en": "l=√(r²+h²)=√(18²+24²)=√900=30 cm.",
+        "hi": "l=√(r²+h²)=√(18²+24²)=√900=30 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cone",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "294 cm²",
+          "hi": "294 cm²"
+        },
+        {
+          "en": "98 cm²",
+          "hi": "98 cm²"
+        },
+        {
+          "en": "49 cm²",
+          "hi": "49 cm²"
+        },
+        {
+          "en": "196 cm²",
+          "hi": "196 cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the total surface area of a closed cube of side 7 cm.",
+        "hi": "7 सेमी भुजा के बंद घन का कुल पृष्ठीय क्षेत्रफल?"
+      },
+      "solution": {
+        "en": "Six equal squares. TSA=6a²=6×7²=294 cm².",
+        "hi": "छह समान वर्ग हैं। TSA=6a²=6×7²=294 सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cube",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "58 cm³",
+          "hi": "58 cm³"
+        },
+        {
+          "en": "60 cm³",
+          "hi": "60 cm³"
+        },
+        {
+          "en": "63 cm³",
+          "hi": "63 cm³"
+        },
+        {
+          "en": "56 cm³",
+          "hi": "56 cm³"
+        }
+      ],
+      "q": {
+        "en": "A cuboid measures 7 by 4 by 2 cm. Find its volume.",
+        "hi": "घनाभ की लंबाई 7, चौड़ाई 4 और ऊँचाई 2 सेमी है। आयतन?"
+      },
+      "solution": {
+        "en": "V=lbh=7×4×2=56 cm³.",
+        "hi": "V=lbh=7×4×2=56 सेमी³।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cuboid",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "100π cm²",
+          "hi": "100π cm²"
+        },
+        {
+          "en": "50π cm²",
+          "hi": "50π cm²"
+        },
+        {
+          "en": "75π cm²",
+          "hi": "75π cm²"
+        },
+        {
+          "en": "25π cm²",
+          "hi": "25π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the total surface area including the base of a solid hemisphere of radius 5 cm in terms of π.",
+        "hi": "5 सेमी त्रिज्या के ठोस अर्धगोले का आधार सहित कुल क्षेत्रफल π के रूप में?"
+      },
+      "solution": {
+        "en": "Curved area=2πr², base=πr². Sum=3π×5²=75π cm².",
+        "hi": "वक्र क्षेत्र=2πr², आधार=πr²। योग=3π×5²=75π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.hemisphere",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "357 cm³",
+          "hi": "357 cm³"
+        },
+        {
+          "en": "355 cm³",
+          "hi": "355 cm³"
+        },
+        {
+          "en": "350 cm³",
+          "hi": "350 cm³"
+        },
+        {
+          "en": "360 cm³",
+          "hi": "360 cm³"
+        }
+      ],
+      "q": {
+        "en": "A cuboid measures 10 by 7 by 5 cm. Find its volume.",
+        "hi": "घनाभ की लंबाई 10, चौड़ाई 7 और ऊँचाई 5 सेमी है। आयतन?"
+      },
+      "solution": {
+        "en": "V=lbh=10×7×5=350 cm³.",
+        "hi": "V=lbh=10×7×5=350 सेमी³।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cuboid",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "960π cm³",
+          "hi": "960π cm³"
+        },
+        {
+          "en": "3904/3π cm³",
+          "hi": "3904/3π cm³"
+        },
+        {
+          "en": "1024/3π cm³",
+          "hi": "1024/3π cm³"
+        },
+        {
+          "en": "3928/3π cm³",
+          "hi": "3928/3π cm³"
+        }
+      ],
+      "q": {
+        "en": "A solid cylinder (radius 8 cm, height 15 cm) has a solid hemisphere of the same radius attached above it, without overlap. Find total volume in terms of π.",
+        "hi": "एक ठोस बेलन (त्रिज्या 8 सेमी, ऊँचाई 15 सेमी) के ऊपर समान त्रिज्या का ठोस अर्धगोला जुड़ा है, कोई अतिव्यापन नहीं है। कुल आयतन π के रूप में?"
+      },
+      "solution": {
+        "en": "Cylinder V₁=960π; hemisphere V₂=2πr³/3=1024/3π. Sum=3904/3π cm³.",
+        "hi": "बेलन V₁=960π; अर्धगोला V₂=2πr³/3=1024/3π। योग=3904/3π सेमी³।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.combined_volume",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "256 cm²",
+          "hi": "256 cm²"
+        },
+        {
+          "en": "128 cm²",
+          "hi": "128 cm²"
+        },
+        {
+          "en": "64 cm²",
+          "hi": "64 cm²"
+        },
+        {
+          "en": "384 cm²",
+          "hi": "384 cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the total surface area of a closed cube of side 8 cm.",
+        "hi": "8 सेमी भुजा के बंद घन का कुल पृष्ठीय क्षेत्रफल?"
+      },
+      "solution": {
+        "en": "Six equal squares. TSA=6a²=6×8²=384 cm².",
+        "hi": "छह समान वर्ग हैं। TSA=6a²=6×8²=384 सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cube",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "1953π cm³",
+          "hi": "1953π cm³"
+        },
+        {
+          "en": "486π cm³",
+          "hi": "486π cm³"
+        },
+        {
+          "en": "1944π cm³",
+          "hi": "1944π cm³"
+        },
+        {
+          "en": "1458π cm³",
+          "hi": "1458π cm³"
+        }
+      ],
+      "q": {
+        "en": "A solid cylinder (radius 9 cm, height 18 cm) has a solid hemisphere of the same radius attached above it, without overlap. Find total volume in terms of π.",
+        "hi": "एक ठोस बेलन (त्रिज्या 9 सेमी, ऊँचाई 18 सेमी) के ऊपर समान त्रिज्या का ठोस अर्धगोला जुड़ा है, कोई अतिव्यापन नहीं है। कुल आयतन π के रूप में?"
+      },
+      "solution": {
+        "en": "Cylinder V₁=1458π; hemisphere V₂=2πr³/3=486π. Sum=1944π cm³.",
+        "hi": "बेलन V₁=1458π; अर्धगोला V₂=2πr³/3=486π। योग=1944π सेमी³।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.combined_volume",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "15/4 L",
+          "hi": "15/4 L"
+        },
+        {
+          "en": "15/2 L",
+          "hi": "15/2 L"
+        },
+        {
+          "en": "3/4 L",
+          "hi": "3/4 L"
+        },
+        {
+          "en": "375 L",
+          "hi": "375 L"
+        }
+      ],
+      "q": {
+        "en": "A container has capacity 3750 cm³. How many litres is that?",
+        "hi": "एक पात्र की क्षमता 3750 सेमी³ है। यह कितने लीटर है?"
+      },
+      "solution": {
+        "en": "1000 cm³=1 litre. 3750/1000=3.75 litres.",
+        "hi": "1000 सेमी³=1 लीटर। 3750/1000=3.75 लीटर।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.unit_conversion",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "28 cm",
+          "hi": "28 cm"
+        },
+        {
+          "en": "20 cm",
+          "hi": "20 cm"
+        },
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        }
+      ],
+      "q": {
+        "en": "A right circular cone has radius 12 cm and height 16 cm. Find the slant height.",
+        "hi": "लंब वृत्तीय शंकु की त्रिज्या 12 और ऊँचाई 16 सेमी है। तिर्यक ऊँचाई?"
+      },
+      "solution": {
+        "en": "l=√(r²+h²)=√(12²+16²)=√400=20 cm.",
+        "hi": "l=√(r²+h²)=√(12²+16²)=√400=20 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.cone",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH13-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "32π cm²",
+          "hi": "32π cm²"
+        },
+        {
+          "en": "48π cm²",
+          "hi": "48π cm²"
+        },
+        {
+          "en": "16π cm²",
+          "hi": "16π cm²"
+        },
+        {
+          "en": "64π cm²",
+          "hi": "64π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the total surface area including the base of a solid hemisphere of radius 4 cm in terms of π.",
+        "hi": "4 सेमी त्रिज्या के ठोस अर्धगोले का आधार सहित कुल क्षेत्रफल π के रूप में?"
+      },
+      "solution": {
+        "en": "Curved area=2πr², base=πr². Sum=3π×4²=48π cm².",
+        "hi": "वक्र क्षेत्र=2πr², आधार=πr²। योग=3π×4²=48π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH13.hemisphere",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Surface Areas and Volumes",
+    "hi": "पृष्ठीय क्षेत्रफल और आयतन"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH11",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ashok Vajpeyi",
+          "hi": "अशोक वाजपेयी"
+        },
+        {
+          "en": "Vinod Kumar Shukla",
+          "hi": "विनोद कुमार शुक्ल"
+        },
+        {
+          "en": "Yatindra Mishra",
+          "hi": "यतींद्र मिश्र"
+        },
+        {
+          "en": "Mahatma Gandhi",
+          "hi": "महात्मा गाँधी"
+        }
+      ],
+      "q": {
+        "en": "Who wrote this text?",
+        "hi": "इस पाठ के लेखक कौन हैं?"
+      },
+      "solution": {
+        "en": "Yatindra Mishra authored the text.",
+        "hi": "पाठ के रचनाकार यतींद्र मिश्र हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.writer",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Kabir",
+          "hi": "कबीर"
+        },
+        {
+          "en": "Tulsidas",
+          "hi": "तुलसीदास"
+        },
+        {
+          "en": "Ustad Bismillah Khan",
+          "hi": "उस्ताद बिस्मिल्ला खाँ"
+        },
+        {
+          "en": "Rabindranath Tagore",
+          "hi": "रवींद्रनाथ ठाकुर"
+        }
+      ],
+      "q": {
+        "en": "Whose artistic devotion is central to the text?",
+        "hi": "पाठ किस कलाकार की साधना पर केंद्रित है?"
+      },
+      "solution": {
+        "en": "The text describes Khan’s devotion to the shehnai.",
+        "hi": "पाठ खाँ साहब की शहनाई-साधना का वर्णन करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.artist",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sitar",
+          "hi": "सितार"
+        },
+        {
+          "en": "Tabla",
+          "hi": "तबला"
+        },
+        {
+          "en": "Sarangi",
+          "hi": "सारंगी"
+        },
+        {
+          "en": "Shehnai",
+          "hi": "शहनाई"
+        }
+      ],
+      "q": {
+        "en": "Which instrument made Khan famous?",
+        "hi": "खाँ साहब ने किस वाद्य से प्रसिद्धि पाई?"
+      },
+      "solution": {
+        "en": "His musical identity is associated with the shehnai.",
+        "hi": "उनकी संगीत पहचान शहनाई से जुड़ी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.instrument",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Avignon",
+          "hi": "आविन्यों"
+        },
+        {
+          "en": "Mathura",
+          "hi": "मथुरा"
+        },
+        {
+          "en": "Frankfurt",
+          "hi": "फ्रैंकफुर्ट"
+        },
+        {
+          "en": "Dumraon",
+          "hi": "डुमराँव"
+        }
+      ],
+      "q": {
+        "en": "Which place is associated with the musician’s childhood?",
+        "hi": "कलाकार के बाल्यकाल से कौन-सा स्थान जुड़ा है?"
+      },
+      "solution": {
+        "en": "The text mentions his childhood connection with Dumraon.",
+        "hi": "पाठ डुमराँव से जुड़े बाल्यकाल का उल्लेख करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Jaipur",
+          "hi": "जयपुर"
+        },
+        {
+          "en": "Mumbai",
+          "hi": "मुंबई"
+        },
+        {
+          "en": "Shimla",
+          "hi": "शिमला"
+        },
+        {
+          "en": "Kashi",
+          "hi": "काशी"
+        }
+      ],
+      "q": {
+        "en": "The shehnai practice is presented alongside the culture of which city?",
+        "hi": "शहनाई की साधना को किस नगर की संस्कृति के साथ प्रस्तुत किया गया है?"
+      },
+      "solution": {
+        "en": "Kashi’s ghats and temples form part of his musical world.",
+        "hi": "काशी के घाट और मंदिर उनके संगीत संसार में आते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pupil and friend",
+          "hi": "शिष्य और मित्र"
+        },
+        {
+          "en": "Maternal uncle and teacher",
+          "hi": "मामू और गुरु"
+        },
+        {
+          "en": "Writer and editor",
+          "hi": "लेखक और संपादक"
+        },
+        {
+          "en": "King and minister",
+          "hi": "राजा और मंत्री"
+        }
+      ],
+      "q": {
+        "en": "What was Ali Bakhsh’s role in Khan’s musical education?",
+        "hi": "शहनाई की शिक्षा में अलीबख्श का क्या संबंध था?"
+      },
+      "solution": {
+        "en": "Ali Bakhsh taught his nephew music.",
+        "hi": "अलीबख्श ने अपने भांजे को संगीत सिखाया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.teacher",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Panchganga Ghat",
+          "hi": "पंचगंगा घाट"
+        },
+        {
+          "en": "Har Ki Pauri",
+          "hi": "हर की पौड़ी"
+        },
+        {
+          "en": "Sangam Ghat",
+          "hi": "संगम घाट"
+        },
+        {
+          "en": "Ram Ghat",
+          "hi": "रामघाट"
+        }
+      ],
+      "q": {
+        "en": "With which ghat is the entrance of the Balaji temple associated?",
+        "hi": "बालाजी मंदिर की ड्योढ़ी किस घाट के संदर्भ में आती है?"
+      },
+      "solution": {
+        "en": "The text mentions the Balaji temple at Panchganga Ghat.",
+        "hi": "पाठ में पंचगंगा घाट स्थित बालाजी मंदिर का उल्लेख है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rhône",
+          "hi": "रोन"
+        },
+        {
+          "en": "Nile",
+          "hi": "नील"
+        },
+        {
+          "en": "Ganges",
+          "hi": "गंगा"
+        },
+        {
+          "en": "Kaveri",
+          "hi": "कावेरी"
+        }
+      ],
+      "q": {
+        "en": "Which river holds a special place in Khan’s affections?",
+        "hi": "खाँ साहब के लगाव में किस नदी का विशेष स्थान है?"
+      },
+      "solution": {
+        "en": "The Ganges at Kashi is part of his cultural experience.",
+        "hi": "काशी की गंगा उनके सांस्कृतिक अनुभव का हिस्सा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Library",
+          "hi": "पुस्तकालय"
+        },
+        {
+          "en": "Gymnasium",
+          "hi": "व्यायामशाला"
+        },
+        {
+          "en": "Laboratory",
+          "hi": "प्रयोगशाला"
+        },
+        {
+          "en": "Naubatkhana",
+          "hi": "नौबतखाना"
+        }
+      ],
+      "q": {
+        "en": "What is a place for playing instruments on appointed occasions called?",
+        "hi": "निर्धारित अवसरों पर वाद्य बजाने की जगह को क्या कहते हैं?"
+      },
+      "solution": {
+        "en": "A naubatkhana is a designated place for playing instruments.",
+        "hi": "नौबतखाना वाद्य बजाने का निर्धारित स्थान है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Opposition",
+          "hi": "विरोध"
+        },
+        {
+          "en": "Worship",
+          "hi": "उपासना"
+        },
+        {
+          "en": "Trade",
+          "hi": "व्यापार"
+        },
+        {
+          "en": "Competition",
+          "hi": "प्रतियोगिता"
+        }
+      ],
+      "q": {
+        "en": "What is the closest meaning of ibadat?",
+        "hi": "इबादत शब्द का निकटतम अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Ibadat means devotion or worship.",
+        "hi": "इबादत ईश्वर की बंदगी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Riyaz",
+          "hi": "रियाज़"
+        },
+        {
+          "en": "Reward",
+          "hi": "इनाम"
+        },
+        {
+          "en": "Entrance",
+          "hi": "ड्योढ़ी"
+        },
+        {
+          "en": "Pause",
+          "hi": "विराम"
+        }
+      ],
+      "q": {
+        "en": "Which word denotes regular musical practice?",
+        "hi": "किस शब्द से नियमित संगीत अभ्यास व्यक्त होता है?"
+      },
+      "solution": {
+        "en": "Riyaz means regular musical practice.",
+        "hi": "रियाज़ का अर्थ नियमित संगीत अभ्यास है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Entrance",
+          "hi": "प्रवेश-द्वार"
+        },
+        {
+          "en": "Sound of an instrument",
+          "hi": "वाद्य की ध्वनि"
+        },
+        {
+          "en": "River water",
+          "hi": "नदी का पानी"
+        },
+        {
+          "en": "Award",
+          "hi": "पुरस्कार"
+        }
+      ],
+      "q": {
+        "en": "What does deodhi mean?",
+        "hi": "ड्योढ़ी किसे कहते हैं?"
+      },
+      "solution": {
+        "en": "A deodhi is a building’s entrance.",
+        "hi": "ड्योढ़ी किसी इमारत का प्रवेश-द्वार है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Noise",
+          "hi": "शोर"
+        },
+        {
+          "en": "Silence",
+          "hi": "मौन"
+        },
+        {
+          "en": "Call to prayer",
+          "hi": "अजान"
+        },
+        {
+          "en": "Musical note",
+          "hi": "सुर"
+        }
+      ],
+      "q": {
+        "en": "What is a defined musical sound called?",
+        "hi": "संगीत की निश्चित ध्वनि का नाम क्या है?"
+      },
+      "solution": {
+        "en": "A sur is a musical note.",
+        "hi": "सुर संगीत में निश्चित ध्वनि को कहते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "By plucking strings",
+          "hi": "तार खींचकर"
+        },
+        {
+          "en": "By striking a membrane",
+          "hi": "चमड़े पर थाप देकर"
+        },
+        {
+          "en": "By bowing strings",
+          "hi": "धनुष से तार रगड़कर"
+        },
+        {
+          "en": "By blowing",
+          "hi": "फूँककर"
+        }
+      ],
+      "q": {
+        "en": "How is the shehnai played?",
+        "hi": "बजाने की विधि के आधार पर शहनाई किस प्रकार का वाद्य है?"
+      },
+      "solution": {
+        "en": "The shehnai produces sound through blowing.",
+        "hi": "शहनाई में फूँक से ध्वनि उत्पन्न होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.instrument",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bharat Ratna",
+          "hi": "भारत रत्न"
+        },
+        {
+          "en": "Khel Ratna",
+          "hi": "खेल रत्न"
+        },
+        {
+          "en": "Jnanpith",
+          "hi": "ज्ञानपीठ"
+        },
+        {
+          "en": "Nobel Peace Prize",
+          "hi": "नोबेल शांति पुरस्कार"
+        }
+      ],
+      "q": {
+        "en": "The episode about torn clothing follows which honour?",
+        "hi": "फटे वस्त्र का प्रसंग किस सम्मान के बाद आता है?"
+      },
+      "solution": {
+        "en": "A pupil commented on his clothing after the Bharat Ratna award.",
+        "hi": "भारत रत्न मिलने के बाद शिष्या ने वस्त्र पर टिप्पणी की।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.award",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Love of ostentation",
+          "hi": "आडंबरप्रियता"
+        },
+        {
+          "en": "Arrogance about wealth",
+          "hi": "धन का अहंकार"
+        },
+        {
+          "en": "Simplicity",
+          "hi": "सादगी"
+        },
+        {
+          "en": "Vindictiveness",
+          "hi": "प्रतिशोध"
+        }
+      ],
+      "q": {
+        "en": "What trait emerges from the clothing episode?",
+        "hi": "वस्त्र के प्रसंग से कलाकार की कौन-सी विशेषता उभरती है?"
+      },
+      "solution": {
+        "en": "He values musical devotion over outward display.",
+        "hi": "वे बाहरी दिखावे से अधिक साधना को महत्व देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Buying expensive clothing",
+          "hi": "महंगे वस्त्र खरीदना"
+        },
+        {
+          "en": "Seeking political office",
+          "hi": "राजनीतिक पद पाना"
+        },
+        {
+          "en": "Accurate notes and practice",
+          "hi": "सुर की शुद्धता और अभ्यास"
+        },
+        {
+          "en": "Giving up music",
+          "hi": "संगीत छोड़ना"
+        }
+      ],
+      "q": {
+        "en": "What remained the musician’s priority after recognition?",
+        "hi": "पुरस्कार प्राप्ति के बाद भी कलाकार की प्राथमिकता क्या रही?"
+      },
+      "solution": {
+        "en": "Honours did not change his dedication to practice.",
+        "hi": "सम्मान से उनकी साधना की प्राथमिकता नहीं बदली।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Instrumental practice is a devotional discipline.",
+          "hi": "वाद्य-साधना श्रद्धापूर्ण अनुशासन है।"
+        },
+        {
+          "en": "The shehnai is merely a business.",
+          "hi": "शहनाई केवल व्यापार है।"
+        },
+        {
+          "en": "Musicians build temples.",
+          "hi": "कलाकार मंदिरों का निर्माण करते हैं।"
+        },
+        {
+          "en": "Worship prevents music.",
+          "hi": "उपासना संगीत को रोकती है।"
+        }
+      ],
+      "q": {
+        "en": "Why does the title connect music with worship?",
+        "hi": "शीर्षक में संगीत और उपासना को साथ रखने का कारण क्या है?"
+      },
+      "solution": {
+        "en": "For Khan, practising the shehnai is an act of devotion.",
+        "hi": "खाँ साहब के लिए शहनाई का रियाज़ श्रद्धा का कर्म है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.title",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cultural isolation",
+          "hi": "सांस्कृतिक अलगाव"
+        },
+        {
+          "en": "Sporting competition",
+          "hi": "खेल की प्रतिस्पर्धा"
+        },
+        {
+          "en": "Shared cultural experience",
+          "hi": "साझा सांस्कृतिक अनुभव"
+        },
+        {
+          "en": "Commercial profit",
+          "hi": "व्यापारिक लाभ"
+        }
+      ],
+      "q": {
+        "en": "What idea is reinforced by the presence of the call to prayer and the Ganges?",
+        "hi": "अजान और गंगा की उपस्थिति किस विचार को बल देती है?"
+      },
+      "solution": {
+        "en": "Both belong to his composite cultural setting.",
+        "hi": "दोनों उनके जीवन के मिले-जुले सांस्कृतिक परिवेश का हिस्सा हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.culture",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only a calculation of distance",
+          "hi": "केवल दूरी का हिसाब"
+        },
+        {
+          "en": "A cultural setting for musical devotion",
+          "hi": "संगीत-साधना का सांस्कृतिक परिवेश"
+        },
+        {
+          "en": "Industrial production centres",
+          "hi": "औद्योगिक उत्पादन केंद्र"
+        },
+        {
+          "en": "Examination centres",
+          "hi": "परीक्षा केंद्र"
+        }
+      ],
+      "q": {
+        "en": "Why are Kashi’s temples and ghats important in the text?",
+        "hi": "काशी के मंदिरों और घाटों का पाठ में महत्व किस रूप में है?"
+      },
+      "solution": {
+        "en": "These places are linked to his experience and music.",
+        "hi": "ये स्थान कलाकार के अनुभव और संगीत से जुड़े हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.culture",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "One who improves skills by practising regularly",
+          "hi": "नियमित अभ्यास कर कौशल सुधारने वाला"
+        },
+        {
+          "en": "One who only displays awards",
+          "hi": "केवल पुरस्कार दिखाने वाला"
+        },
+        {
+          "en": "One who avoids practice",
+          "hi": "अभ्यास से बचने वाला"
+        },
+        {
+          "en": "One who insults others’ art",
+          "hi": "दूसरों की कला का अपमान करने वाला"
+        }
+      ],
+      "q": {
+        "en": "Which student’s behaviour best matches Khan’s devotion?",
+        "hi": "किस विद्यार्थी का व्यवहार खाँ साहब की साधना से सबसे अधिक मेल खाता है?"
+      },
+      "solution": {
+        "en": "Consistent practice and dedication to skill characterize him.",
+        "hi": "निरंतर अभ्यास और कौशल के प्रति निष्ठा उनकी विशेषता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "The river level",
+          "hi": "नदी का जलस्तर"
+        },
+        {
+          "en": "The musician’s outward attire",
+          "hi": "कलाकार की बाहरी वेशभूषा"
+        },
+        {
+          "en": "The temple’s history",
+          "hi": "मंदिर का इतिहास"
+        },
+        {
+          "en": "Manufacture of the shehnai",
+          "hi": "शहनाई का निर्माण"
+        }
+      ],
+      "q": {
+        "en": "What is the pupil concerned about in the torn clothing episode?",
+        "hi": "फटे वस्त्र के प्रसंग में शिष्या की चिंता किस विषय पर है?"
+      },
+      "solution": {
+        "en": "The pupil comments on the condition of his clothing.",
+        "hi": "शिष्या की टिप्पणी वस्त्र की दशा से जुड़ी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Practice ends as soon as recognition arrives.",
+          "hi": "प्रतिष्ठा मिलते ही अभ्यास समाप्त हो जाता है।"
+        },
+        {
+          "en": "Devotion continues after recognition.",
+          "hi": "प्रतिष्ठा के बाद भी साधना जारी रहती है।"
+        },
+        {
+          "en": "Devotion is mere show.",
+          "hi": "साधना केवल दिखावा है।"
+        },
+        {
+          "en": "Honours have no connection to music.",
+          "hi": "सम्मान का संगीत से कोई संबंध नहीं है।"
+        }
+      ],
+      "q": {
+        "en": "How does the text relate musical recognition and devotion?",
+        "hi": "संगीत में प्रतिष्ठा और साधना का संबंध पाठ में कैसे दिखता है?"
+      },
+      "solution": {
+        "en": "Khan remains focused on notes and practice even after honours.",
+        "hi": "खाँ साहब पुरस्कार के बाद भी सुर और अभ्यास पर ध्यान देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Attire alone is art.",
+          "hi": "वेशभूषा ही कला है।"
+        },
+        {
+          "en": "Practice brings no benefit.",
+          "hi": "अभ्यास से कोई लाभ नहीं है।"
+        },
+        {
+          "en": "An artist’s sole task is promotion.",
+          "hi": "कलाकार का काम केवल प्रचार करना है।"
+        },
+        {
+          "en": "Art’s value lies in devotion and skill.",
+          "hi": "कला का मूल्य साधना और कौशल में है।"
+        }
+      ],
+      "q": {
+        "en": "Judging musical achievement by expensive clothing contradicts which idea?",
+        "hi": "शहनाई की सफलता को केवल महंगे पहनावे से आँकना पाठ के किस विचार के विपरीत है?"
+      },
+      "solution": {
+        "en": "The torn clothing episode reveals the true musical priority.",
+        "hi": "फटे वस्त्र का प्रसंग संगीत की वास्तविक प्राथमिकता दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "War, weapons and victory",
+          "hi": "युद्ध, हथियार और विजय"
+        },
+        {
+          "en": "An artist’s life, music and culture",
+          "hi": "कलाकार का जीवन, संगीत और संस्कृति"
+        },
+        {
+          "en": "Farming, markets and taxes",
+          "hi": "खेती, बाजार और कर"
+        },
+        {
+          "en": "Sport, scores and rules",
+          "hi": "खेल, अंक और नियम"
+        }
+      ],
+      "q": {
+        "en": "What combination forms the text’s main subject?",
+        "hi": "पाठ का मुख्य विषय किस संयोजन से बनता है?"
+      },
+      "solution": {
+        "en": "Life episodes reveal music and cultural surroundings.",
+        "hi": "जीवन के प्रसंगों से संगीत और सांस्कृतिक वातावरण सामने आते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Commercial agreement",
+          "hi": "व्यापारिक करार"
+        },
+        {
+          "en": "Foundation of musical practice",
+          "hi": "संगीत-साधना की नींव"
+        },
+        {
+          "en": "Ticket for foreign travel",
+          "hi": "विदेशी यात्रा का टिकट"
+        },
+        {
+          "en": "Reason to stop practice",
+          "hi": "अभ्यास रोकने का कारण"
+        }
+      ],
+      "q": {
+        "en": "What is the significance of the teacher’s instruction in the artist’s life?",
+        "hi": "गुरु की शिक्षा का कलाकार के जीवन में क्या महत्व है?"
+      },
+      "solution": {
+        "en": "Ali Bakhsh’s instruction is linked to Khan’s musical development.",
+        "hi": "अलीबख्श की शिक्षा खाँ साहब के संगीत विकास से जुड़ी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Waste of resources",
+          "hi": "संसाधनों की बर्बादी"
+        },
+        {
+          "en": "Outward spectacle",
+          "hi": "बाहरी प्रदर्शन"
+        },
+        {
+          "en": "Commitment to art",
+          "hi": "कला के प्रति निष्ठा"
+        },
+        {
+          "en": "Distance from others",
+          "hi": "दूसरों से दूरी"
+        }
+      ],
+      "q": {
+        "en": "What value is demonstrated by attention to musical notes?",
+        "hi": "सुर पर ध्यान देना कलाकार के किस मूल्य को दर्शाता है?"
+      },
+      "solution": {
+        "en": "Concern for accurate notes shows artistic discipline.",
+        "hi": "सही सुर की चिंता उनके कलात्मक अनुशासन को दर्शाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Different traditions can enrich an artist’s experience.",
+          "hi": "भिन्न परंपराएँ एक कलाकार के अनुभव को समृद्ध कर सकती हैं।"
+        },
+        {
+          "en": "Music is possible in only one place.",
+          "hi": "संगीत केवल एक ही स्थान पर संभव है।"
+        },
+        {
+          "en": "An artist should avoid other traditions.",
+          "hi": "कलाकार को अन्य परंपराओं से बचना चाहिए।"
+        },
+        {
+          "en": "Culture and art are unrelated.",
+          "hi": "संस्कृति और कला का संबंध नहीं है।"
+        }
+      ],
+      "q": {
+        "en": "Which statement illustrates the idea of shared culture?",
+        "hi": "कौन-सा कथन साझा संस्कृति के विचार का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Kashi’s diverse traditions coexist in the setting of Khan’s practice.",
+        "hi": "काशी की विविध परंपराएँ खाँ साहब की साधना के परिवेश में साथ हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Continual practice with reverence and discipline",
+          "hi": "श्रद्धा और अनुशासन के साथ लगातार अभ्यास"
+        },
+        {
+          "en": "Seeking fame alone",
+          "hi": "सिर्फ प्रसिद्धि की तलाश"
+        },
+        {
+          "en": "Displaying awards",
+          "hi": "पुरस्कारों का प्रदर्शन"
+        },
+        {
+          "en": "Avoiding difficult practice",
+          "hi": "कठिन अभ्यास से बचना"
+        }
+      ],
+      "q": {
+        "en": "What does treating art as worship mean in practice?",
+        "hi": "कला को इबादत मानने का व्यावहारिक अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Devotion is expressed in regular and reverent practice.",
+        "hi": "साधना श्रद्धा से किए गए नियमित अभ्यास में प्रकट होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.central",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH11-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Expensive attire is artistic success.",
+          "hi": "महंगा पहनावा ही कलात्मक सफलता है।"
+        },
+        {
+          "en": "Simplicity, devotion and cultural harmony give art meaning.",
+          "hi": "सादगी, साधना और सांस्कृतिक समन्वय कला को अर्थ देते हैं।"
+        },
+        {
+          "en": "Music is merely entertainment.",
+          "hi": "संगीत केवल मनोरंजन का साधन है।"
+        },
+        {
+          "en": "Practice is unnecessary after recognition.",
+          "hi": "सम्मान मिलने पर अभ्यास अनावश्यक है।"
+        }
+      ],
+      "q": {
+        "en": "Which statement captures the central message?",
+        "hi": "पाठ का मुख्य संदेश कौन-सा है?"
+      },
+      "solution": {
+        "en": "Khan’s life reflects devotion to music and shared culture.",
+        "hi": "खाँ साहब का जीवन सुर की निष्ठा और साझा संस्कृति को दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH11.central",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Worship in the Naubatkhana",
+    "hi": "नौबतखाने में इबादत"
+  },
+  "version": "1.0"
+}

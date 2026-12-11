@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH04",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ],
+      "q": {
+        "en": "How many valence electrons are available in a neutral carbon atom?",
+        "hi": "उदासीन कार्बन परमाणु में कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "solution": {
+        "en": "Its shell configuration is 2,4.",
+        "hi": "इसका कोश विन्यास 2,4 है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.bond",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "q": {
+        "en": "How many shared electron pairs occur in a C=C bond?",
+        "hi": "C=C बंध में कितने साझा इलेक्ट्रॉन युग्म हैं?"
+      },
+      "solution": {
+        "en": "A double bond contains two shared pairs.",
+        "hi": "द्विबंध में दो साझा युग्म होते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.bond",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "They are always metallic",
+          "hi": "वे सदैव धात्विक हैं"
+        },
+        {
+          "en": "They lack mobile charge carriers",
+          "hi": "उनमें गतिशील आवेश वाहक नहीं होते"
+        },
+        {
+          "en": "They contain free sodium ions",
+          "hi": "उनमें मुक्त सोडियम आयन हैं"
+        },
+        {
+          "en": "They have no electrons",
+          "hi": "उनमें इलेक्ट्रॉन नहीं हैं"
+        }
+      ],
+      "q": {
+        "en": "Why do most simple covalent carbon compounds conduct electricity poorly?",
+        "hi": "अधिकांश सरल सहसंयोजक कार्बन यौगिक विद्युत के कुचालक क्यों हैं?"
+      },
+      "solution": {
+        "en": "Neutral molecules generally lack freely moving ions or electrons.",
+        "hi": "उदासीन अणुओं में सामान्यतः स्वतंत्र गतिशील आयन या इलेक्ट्रॉन नहीं होते।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.bond",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Graphite",
+          "hi": "ग्रेफाइट"
+        },
+        {
+          "en": "Diamond",
+          "hi": "हीरा"
+        },
+        {
+          "en": "Methane",
+          "hi": "मीथेन"
+        },
+        {
+          "en": "Ethanol",
+          "hi": "एथेनॉल"
+        }
+      ],
+      "q": {
+        "en": "Which carbon allotrope has each carbon bonded to four neighbours in a rigid network?",
+        "hi": "किस कार्बन अपररूप में प्रत्येक कार्बन कठोर जाल में चार पड़ोसी कार्बनों से जुड़ा है?"
+      },
+      "solution": {
+        "en": "Diamond has a three-dimensional tetrahedral network.",
+        "hi": "हीरे में त्रिविम चतुष्फलकीय जाल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.bond",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Carbon has no valence",
+          "hi": "कार्बन की संयोजकता नहीं है"
+        },
+        {
+          "en": "Stable carbon-carbon bonds",
+          "hi": "स्थायी कार्बन-कार्बन बंध"
+        },
+        {
+          "en": "Carbon cannot bond with itself",
+          "hi": "कार्बन स्वयं से नहीं जुड़ता"
+        },
+        {
+          "en": "Carbon always forms ions",
+          "hi": "कार्बन सदैव आयन बनाता है"
+        }
+      ],
+      "q": {
+        "en": "Which structural feature explains the existence of straight and branched carbon chains?",
+        "hi": "सीधी और शाखित कार्बन श्रृंखलाओं का अस्तित्व किस गुण से समझ आता है?"
+      },
+      "solution": {
+        "en": "Strong C–C bonds permit catenation.",
+        "hi": "मजबूत C–C बंध श्रृंखलन संभव करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.catenation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "C₃H₈",
+          "hi": "C₃H₈"
+        },
+        {
+          "en": "C₃H₆",
+          "hi": "C₃H₆"
+        },
+        {
+          "en": "C₃H₄",
+          "hi": "C₃H₄"
+        },
+        {
+          "en": "C₃H₁₀",
+          "hi": "C₃H₁₀"
+        }
+      ],
+      "q": {
+        "en": "What is the molecular formula of the open-chain alkane with three carbon atoms?",
+        "hi": "तीन कार्बन वाले खुली श्रृंखला ऐल्केन का आणविक सूत्र क्या है?"
+      },
+      "solution": {
+        "en": "For alkanes H = 2n+2, so n=3 gives 8 H.",
+        "hi": "ऐल्केन में H = 2n+2; n=3 पर 8 H हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.hydrocarbon",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "C₄H₄",
+          "hi": "C₄H₄"
+        },
+        {
+          "en": "C₄H₁₀",
+          "hi": "C₄H₁₀"
+        },
+        {
+          "en": "C₄H₈",
+          "hi": "C₄H₈"
+        },
+        {
+          "en": "C₄H₆",
+          "hi": "C₄H₆"
+        }
+      ],
+      "q": {
+        "en": "What is the formula of a four-carbon open-chain alkene with one double bond?",
+        "hi": "एक द्विबंध वाले चार-कार्बन खुली श्रृंखला ऐल्कीन का सूत्र क्या है?"
+      },
+      "solution": {
+        "en": "A monoalkene follows CₙH₂ₙ.",
+        "hi": "एक द्विबंध वाला ऐल्कीन CₙH₂ₙ का पालन करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.hydrocarbon",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "C₃H₂",
+          "hi": "C₃H₂"
+        },
+        {
+          "en": "C₃H₈",
+          "hi": "C₃H₈"
+        },
+        {
+          "en": "C₃H₄",
+          "hi": "C₃H₄"
+        },
+        {
+          "en": "C₃H₆",
+          "hi": "C₃H₆"
+        }
+      ],
+      "q": {
+        "en": "Which formula fits a three-carbon open-chain alkyne with one triple bond?",
+        "hi": "एक त्रिबंध वाले तीन-कार्बन खुली श्रृंखला ऐल्काइन का सूत्र क्या है?"
+      },
+      "solution": {
+        "en": "A monoalkyne follows CₙH₂ₙ₋₂.",
+        "hi": "एक त्रिबंध वाला ऐल्काइन CₙH₂ₙ₋₂ का पालन करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.hydrocarbon",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "q": {
+        "en": "How many C–C single bonds are present in straight-chain propane?",
+        "hi": "सीधी श्रृंखला प्रोपेन में कितने C–C एकल बंध हैं?"
+      },
+      "solution": {
+        "en": "CH₃–CH₂–CH₃ has two C–C links.",
+        "hi": "CH₃–CH₂–CH₃ में दो C–C बंध हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.hydrocarbon",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ethene and ethyne",
+          "hi": "एथीन और एथाइन"
+        },
+        {
+          "en": "Butane and 2-methylpropane",
+          "hi": "ब्यूटेन और 2-मेथिलप्रोपेन"
+        },
+        {
+          "en": "Methane and ethane",
+          "hi": "मीथेन और एथेन"
+        },
+        {
+          "en": "Propane and propene",
+          "hi": "प्रोपेन और प्रोपीन"
+        }
+      ],
+      "q": {
+        "en": "Which pair can have the same molecular formula but different carbon skeletons?",
+        "hi": "कौन-सा युग्म समान आणविक सूत्र लेकिन अलग कार्बन संरचना रख सकता है?"
+      },
+      "solution": {
+        "en": "Both isomers have formula C₄H₁₀.",
+        "hi": "दोनों समावयवों का सूत्र C₄H₁₀ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.hydrocarbon",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Two carbon atoms",
+          "hi": "दो कार्बन परमाणु"
+        },
+        {
+          "en": "Four carbon atoms",
+          "hi": "चार कार्बन परमाणु"
+        },
+        {
+          "en": "Three carbon atoms",
+          "hi": "तीन कार्बन परमाणु"
+        },
+        {
+          "en": "One carbon atom",
+          "hi": "एक कार्बन परमाणु"
+        }
+      ],
+      "q": {
+        "en": "What does the prefix prop- indicate in a simple organic name?",
+        "hi": "सरल कार्बनिक नाम में prop- क्या दर्शाता है?"
+      },
+      "solution": {
+        "en": "Prop- denotes a three-carbon parent chain.",
+        "hi": "prop- तीन कार्बन की मूल श्रृंखला दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.naming",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Methane",
+          "hi": "मीथेन"
+        },
+        {
+          "en": "Butene",
+          "hi": "ब्यूटीन"
+        },
+        {
+          "en": "Propane",
+          "hi": "प्रोपेन"
+        },
+        {
+          "en": "Butane",
+          "hi": "ब्यूटेन"
+        }
+      ],
+      "q": {
+        "en": "What is the name of CH₃CH₂CH₂CH₃?",
+        "hi": "CH₃CH₂CH₂CH₃ का नाम क्या है?"
+      },
+      "solution": {
+        "en": "It contains four carbons and only single bonds.",
+        "hi": "इसमें चार कार्बन और केवल एकल बंध हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.naming",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "CH₃CHO",
+          "hi": "CH₃CHO"
+        },
+        {
+          "en": "CH₃COCH₃",
+          "hi": "CH₃COCH₃"
+        },
+        {
+          "en": "CH₃COOH",
+          "hi": "CH₃COOH"
+        },
+        {
+          "en": "CH₃CH₂OH",
+          "hi": "CH₃CH₂OH"
+        }
+      ],
+      "q": {
+        "en": "Which compound belongs to the aldehyde class?",
+        "hi": "कौन-सा यौगिक ऐल्डिहाइड वर्ग का है?"
+      },
+      "solution": {
+        "en": "CH₃CHO contains terminal –CHO.",
+        "hi": "CH₃CHO में अंतिम –CHO समूह है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.naming",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "C₂H₆",
+          "hi": "C₂H₆"
+        },
+        {
+          "en": "CH₃OH",
+          "hi": "CH₃OH"
+        },
+        {
+          "en": "HCOOH",
+          "hi": "HCOOH"
+        },
+        {
+          "en": "CH₃COOH",
+          "hi": "CH₃COOH"
+        }
+      ],
+      "q": {
+        "en": "Which formula represents a two-carbon carboxylic acid?",
+        "hi": "कौन-सा सूत्र दो-कार्बन कार्बोक्सिलिक अम्ल दर्शाता है?"
+      },
+      "solution": {
+        "en": "Ethanoic acid contains two carbons and –COOH.",
+        "hi": "एथेनोइक अम्ल में दो कार्बन और –COOH है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.naming",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "14 u",
+          "hi": "14 u"
+        },
+        {
+          "en": "16 u",
+          "hi": "16 u"
+        },
+        {
+          "en": "12 u",
+          "hi": "12 u"
+        },
+        {
+          "en": "2 u",
+          "hi": "2 u"
+        }
+      ],
+      "q": {
+        "en": "What is the molecular mass difference between successive members differing by CH₂ (C=12, H=1)?",
+        "hi": "CH₂ से भिन्न क्रमिक समजात सदस्यों का आणविक द्रव्यमान अंतर कितना है (C=12, H=1)?"
+      },
+      "solution": {
+        "en": "CH₂ has mass 12+2=14 u.",
+        "hi": "CH₂ का द्रव्यमान 12+2=14 u है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.homologous",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ethyne and propane",
+          "hi": "एथाइन और प्रोपेन"
+        },
+        {
+          "en": "Methanol and ethanol",
+          "hi": "मेथेनॉल और एथेनॉल"
+        },
+        {
+          "en": "Ethene and ethanoic acid",
+          "hi": "एथीन और एथेनोइक अम्ल"
+        },
+        {
+          "en": "Methane and ethanol",
+          "hi": "मीथेन और एथेनॉल"
+        }
+      ],
+      "q": {
+        "en": "Which pair belongs to the same homologous series?",
+        "hi": "कौन-सा युग्म एक ही समजातीय श्रेणी का है?"
+      },
+      "solution": {
+        "en": "Both are alcohols differing by CH₂.",
+        "hi": "दोनों ऐल्कोहॉल हैं और CH₂ से भिन्न हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.homologous",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "q": {
+        "en": "What coefficient of O₂ balances CH₄ + O₂ → CO₂ + 2H₂O?",
+        "hi": "CH₄ + O₂ → CO₂ + 2H₂O के संतुलन में O₂ का गुणांक क्या है?"
+      },
+      "solution": {
+        "en": "The products contain four oxygen atoms.",
+        "hi": "उत्पादों में चार ऑक्सीजन परमाणु हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.combustion",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Crystallisation",
+          "hi": "क्रिस्टलन"
+        },
+        {
+          "en": "Neutralisation",
+          "hi": "उदासीनीकरण"
+        },
+        {
+          "en": "Incomplete combustion",
+          "hi": "अपूर्ण दहन"
+        },
+        {
+          "en": "Electrolysis",
+          "hi": "विद्युत अपघटन"
+        }
+      ],
+      "q": {
+        "en": "A fuel burns with a sooty flame because oxygen supply is limited. Which process dominates?",
+        "hi": "ऑक्सीजन की कमी से ईंधन काजलयुक्त ज्वाला देता है। कौन-सी प्रक्रिया प्रमुख है?"
+      },
+      "solution": {
+        "en": "Limited oxygen can produce soot and carbon monoxide.",
+        "hi": "सीमित ऑक्सीजन में काजल और कार्बन मोनोऑक्साइड बन सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.combustion",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "q": {
+        "en": "How many CO₂ molecules form per propane molecule in complete combustion?",
+        "hi": "पूर्ण दहन में प्रोपेन के प्रति अणु कितने CO₂ अणु बनते हैं?"
+      },
+      "solution": {
+        "en": "All three carbons form CO₂.",
+        "hi": "तीनों कार्बन CO₂ बनाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.combustion",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Alkaline KMnO₄",
+          "hi": "क्षारीय KMnO₄"
+        },
+        {
+          "en": "N₂",
+          "hi": "N₂"
+        },
+        {
+          "en": "NaCl",
+          "hi": "NaCl"
+        },
+        {
+          "en": "Distilled water",
+          "hi": "आसुत जल"
+        }
+      ],
+      "q": {
+        "en": "Which reagent can oxidise ethanol to ethanoic acid under suitable conditions?",
+        "hi": "उपयुक्त दशा में एथेनॉल को एथेनोइक अम्ल में कौन-सा अभिकर्मक उपचयित कर सकता है?"
+      },
+      "solution": {
+        "en": "Permanganate is an oxidising agent.",
+        "hi": "परमैंगनेट उपचायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.oxidation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Water",
+          "hi": "जल"
+        },
+        {
+          "en": "Sodium chloride",
+          "hi": "सोडियम क्लोराइड"
+        },
+        {
+          "en": "Calcium carbonate",
+          "hi": "कैल्शियम कार्बोनेट"
+        },
+        {
+          "en": "Nickel",
+          "hi": "निकेल"
+        }
+      ],
+      "q": {
+        "en": "Which catalyst is commonly used to hydrogenate vegetable oils?",
+        "hi": "वनस्पति तेलों के हाइड्रोजनीकरण में सामान्यतः कौन-सा उत्प्रेरक प्रयुक्त होता है?"
+      },
+      "solution": {
+        "en": "Nickel facilitates addition of hydrogen to unsaturated bonds.",
+        "hi": "निकेल असंतृप्त बंधों में हाइड्रोजन के योग को सुगम करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.addition",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ethane",
+          "hi": "एथेन"
+        },
+        {
+          "en": "Propene",
+          "hi": "प्रोपीन"
+        },
+        {
+          "en": "Methane",
+          "hi": "मीथेन"
+        },
+        {
+          "en": "Propane",
+          "hi": "प्रोपेन"
+        }
+      ],
+      "q": {
+        "en": "Which molecule can undergo addition of H₂ across its carbon-carbon double bond?",
+        "hi": "कौन-सा अणु अपने कार्बन-कार्बन द्विबंध पर H₂ का योग कर सकता है?"
+      },
+      "solution": {
+        "en": "Propene contains a C=C bond.",
+        "hi": "प्रोपीन में C=C बंध है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.addition",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "CH₂Cl₂",
+          "hi": "CH₂Cl₂"
+        },
+        {
+          "en": "CCl₄",
+          "hi": "CCl₄"
+        },
+        {
+          "en": "CH₃Cl",
+          "hi": "CH₃Cl"
+        },
+        {
+          "en": "CH₄",
+          "hi": "CH₄"
+        }
+      ],
+      "q": {
+        "en": "Which product forms when one H in methane is replaced by Cl?",
+        "hi": "मीथेन का एक H, Cl से प्रतिस्थापित हो तो कौन-सा उत्पाद बनता है?"
+      },
+      "solution": {
+        "en": "Replacing one H gives chloromethane.",
+        "hi": "एक H बदलने से क्लोरोमीथेन बनता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.substitution",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "H₂",
+          "hi": "H₂"
+        },
+        {
+          "en": "N₂",
+          "hi": "N₂"
+        },
+        {
+          "en": "CO₂",
+          "hi": "CO₂"
+        },
+        {
+          "en": "O₂",
+          "hi": "O₂"
+        }
+      ],
+      "q": {
+        "en": "Which gas forms when ethanol reacts with sodium metal?",
+        "hi": "एथेनॉल सोडियम धातु से अभिक्रिया करे तो कौन-सी गैस बनती है?"
+      },
+      "solution": {
+        "en": "Sodium replaces the hydrogen of the –OH group.",
+        "hi": "सोडियम –OH समूह की हाइड्रोजन विस्थापित करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.ethanol",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ethane",
+          "hi": "एथेन"
+        },
+        {
+          "en": "Ethene",
+          "hi": "एथीन"
+        },
+        {
+          "en": "Ethanoic acid",
+          "hi": "एथेनोइक अम्ल"
+        },
+        {
+          "en": "Methane",
+          "hi": "मीथेन"
+        }
+      ],
+      "q": {
+        "en": "What product forms by dehydration of ethanol under suitable hot acid conditions?",
+        "hi": "उपयुक्त गरम अम्लीय दशा में एथेनॉल के निर्जलीकरण से क्या बनता है?"
+      },
+      "solution": {
+        "en": "Removing H₂O from C₂H₅OH gives C₂H₄.",
+        "hi": "C₂H₅OH से H₂O हटाने पर C₂H₄ बनता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.ethanol",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "CH₃COONa",
+          "hi": "CH₃COONa"
+        },
+        {
+          "en": "NaNO₃",
+          "hi": "NaNO₃"
+        },
+        {
+          "en": "NaCl",
+          "hi": "NaCl"
+        },
+        {
+          "en": "Na₂SO₄",
+          "hi": "Na₂SO₄"
+        }
+      ],
+      "q": {
+        "en": "Which salt forms from ethanoic acid and sodium hydroxide?",
+        "hi": "एथेनोइक अम्ल और सोडियम हाइड्रॉक्साइड से कौन-सा लवण बनता है?"
+      },
+      "solution": {
+        "en": "Neutralisation yields sodium ethanoate and water.",
+        "hi": "उदासीनीकरण से सोडियम एथेनोएट और जल बनते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.acid",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ethyl ethanoate",
+          "hi": "एथिल एथेनोएट"
+        },
+        {
+          "en": "Propane",
+          "hi": "प्रोपेन"
+        },
+        {
+          "en": "Methanol",
+          "hi": "मेथेनॉल"
+        },
+        {
+          "en": "Ethene",
+          "hi": "एथीन"
+        }
+      ],
+      "q": {
+        "en": "Which organic product forms from ethanol and ethanoic acid during esterification?",
+        "hi": "एस्टरीकरण में एथेनॉल और एथेनोइक अम्ल से कौन-सा कार्बनिक उत्पाद बनता है?"
+      },
+      "solution": {
+        "en": "The acid and alcohol combine to form an ester.",
+        "hi": "अम्ल और ऐल्कोहॉल मिलकर एस्टर बनाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.ester",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Hydrogenation",
+          "hi": "हाइड्रोजनीकरण"
+        },
+        {
+          "en": "Sublimation",
+          "hi": "ऊर्ध्वपातन"
+        },
+        {
+          "en": "Roasting",
+          "hi": "भर्जन"
+        },
+        {
+          "en": "Saponification",
+          "hi": "साबुनीकरण"
+        }
+      ],
+      "q": {
+        "en": "Which process produces soap from oils or fats with alkali?",
+        "hi": "तेल या वसा की क्षार से कौन-सी प्रक्रिया साबुन बनाती है?"
+      },
+      "solution": {
+        "en": "Alkaline hydrolysis of fats yields soap and glycerol.",
+        "hi": "वसा के क्षारीय जलअपघटन से साबुन और ग्लिसरॉल बनते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.soap",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only in air bubbles",
+          "hi": "केवल वायु बुलबुलों में"
+        },
+        {
+          "en": "Inside metal crystals",
+          "hi": "धातु क्रिस्टलों में"
+        },
+        {
+          "en": "Only outside the water-loving heads",
+          "hi": "केवल जलरागी सिरों के बाहर"
+        },
+        {
+          "en": "Near the inward hydrophobic tails",
+          "hi": "अंदर की जलविरागी पूँछों के पास"
+        }
+      ],
+      "q": {
+        "en": "Where are oily dirt particles held within a soap micelle?",
+        "hi": "साबुन के मिसेल में तेलयुक्त मैल कहाँ रहता है?"
+      },
+      "solution": {
+        "en": "The hydrophobic tails associate with grease.",
+        "hi": "जलविरागी पूँछें चिकनाई से जुड़ती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.soap",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH04-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gypsum",
+          "hi": "जिप्सम"
+        },
+        {
+          "en": "Cooking oil",
+          "hi": "खाद्य तेल"
+        },
+        {
+          "en": "Common salt",
+          "hi": "साधारण नमक"
+        },
+        {
+          "en": "Synthetic detergent",
+          "hi": "कृत्रिम अपमार्जक"
+        }
+      ],
+      "q": {
+        "en": "Which cleaning agent generally works better than soap in hard water?",
+        "hi": "कठोर जल में कौन-सा सफाई पदार्थ सामान्यतः साबुन से बेहतर काम करता है?"
+      },
+      "solution": {
+        "en": "Detergents generally avoid insoluble calcium and magnesium soap scum.",
+        "hi": "अपमार्जक सामान्यतः कैल्शियम और मैग्नीशियम के अविलेय साबुन मैल से बचते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH04.soap",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Carbon and its Compounds",
+    "hi": "कार्बन एवं उसके यौगिक"
+  },
+  "version": "1.0"
+}

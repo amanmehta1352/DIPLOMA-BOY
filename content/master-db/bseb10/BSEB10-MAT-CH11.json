@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH11",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "30 cm",
+          "hi": "30 cm"
+        },
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        }
+      ],
+      "q": {
+        "en": "External point P is 30 cm from centre O. Find the radius of the auxiliary circle with diameter OP.",
+        "hi": "बाह्य बिंदु P और केंद्र O की दूरी 30 सेमी है। OP व्यास वाले सहायक वृत्त की त्रिज्या?"
+      },
+      "solution": {
+        "en": "The midpoint of OP is the auxiliary centre. Radius=OP/2=15 cm.",
+        "hi": "OP का मध्यबिंदु सहायक वृत्त का केंद्र है। त्रिज्या=OP/2=15 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.tangent_construction",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "17 cm",
+          "hi": "17 cm"
+        },
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "32 cm",
+          "hi": "32 cm"
+        }
+      ],
+      "q": {
+        "en": "External point P is 32 cm from centre O. Find the radius of the auxiliary circle with diameter OP.",
+        "hi": "बाह्य बिंदु P और केंद्र O की दूरी 32 सेमी है। OP व्यास वाले सहायक वृत्त की त्रिज्या?"
+      },
+      "solution": {
+        "en": "The midpoint of OP is the auxiliary centre. Radius=OP/2=16 cm.",
+        "hi": "OP का मध्यबिंदु सहायक वृत्त का केंद्र है। त्रिज्या=OP/2=16 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.tangent_construction",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Always congruent",
+          "hi": "सर्वदा सर्वांगसम"
+        },
+        {
+          "en": "Not similar",
+          "hi": "असमरूप"
+        },
+        {
+          "en": "Smaller and similar",
+          "hi": "छोटा और समरूप"
+        },
+        {
+          "en": "Larger and similar",
+          "hi": "बड़ा और समरूप"
+        }
+      ],
+      "q": {
+        "en": "What happens when the scale factor is greater than 1?",
+        "hi": "माप गुणक 1 से अधिक होने पर नया त्रिभुज कैसा होगा?"
+      },
+      "solution": {
+        "en": "Corresponding sides increase by the same factor; angles remain equal.",
+        "hi": "संगत भुजाएँ समान गुणक से बढ़ती हैं; कोण समान रहते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.similar_triangles",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "11 cm",
+          "hi": "11 cm"
+        },
+        {
+          "en": "13 cm",
+          "hi": "13 cm"
+        },
+        {
+          "en": "24 cm",
+          "hi": "24 cm"
+        }
+      ],
+      "q": {
+        "en": "External point P is 24 cm from centre O. Find the radius of the auxiliary circle with diameter OP.",
+        "hi": "बाह्य बिंदु P और केंद्र O की दूरी 24 सेमी है। OP व्यास वाले सहायक वृत्त की त्रिज्या?"
+      },
+      "solution": {
+        "en": "The midpoint of OP is the auxiliary centre. Radius=OP/2=12 cm.",
+        "hi": "OP का मध्यबिंदु सहायक वृत्त का केंद्र है। त्रिज्या=OP/2=12 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.tangent_construction",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "21 cm",
+          "hi": "21 cm"
+        },
+        {
+          "en": "32 cm",
+          "hi": "32 cm"
+        },
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "20 cm",
+          "hi": "20 cm"
+        }
+      ],
+      "q": {
+        "en": "An original triangle has side 12 cm. Find the corresponding side after enlargement by factor 5/3.",
+        "hi": "मूल त्रिभुज की संगत भुजा 12 सेमी है। माप गुणक 5/3 लगाने पर नई भुजा?"
+      },
+      "solution": {
+        "en": "New side=12×5/3=20 cm.",
+        "hi": "नई भुजा=12×5/3=20 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.similar_larger",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ],
+      "q": {
+        "en": "How many equal intervals should be marked on the auxiliary ray from A to divide AB in ratio 3:7?",
+        "hi": "AB को 3:7 में बाँटने के लिए A से निकली सहायक किरण पर कितने बराबर खंड बनाने चाहिए?"
+      },
+      "solution": {
+        "en": "The standard construction uses m+n=3+7=10 equal intervals.",
+        "hi": "मानक रचना में m+n=3+7=10 बराबर खंड लेते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.segment_division",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "22 cm",
+          "hi": "22 cm"
+        },
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "8 cm",
+          "hi": "8 cm"
+        }
+      ],
+      "q": {
+        "en": "An original triangle has side 8 cm. Find the corresponding side after enlargement by factor 7/4.",
+        "hi": "मूल त्रिभुज की संगत भुजा 8 सेमी है। माप गुणक 7/4 लगाने पर नई भुजा?"
+      },
+      "solution": {
+        "en": "New side=8×7/4=14 cm.",
+        "hi": "नई भुजा=8×7/4=14 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.similar_larger",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "13 cm",
+          "hi": "13 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "26 cm",
+          "hi": "26 cm"
+        }
+      ],
+      "q": {
+        "en": "External point P is 26 cm from centre O. Find the radius of the auxiliary circle with diameter OP.",
+        "hi": "बाह्य बिंदु P और केंद्र O की दूरी 26 सेमी है। OP व्यास वाले सहायक वृत्त की त्रिज्या?"
+      },
+      "solution": {
+        "en": "The midpoint of OP is the auxiliary centre. Radius=OP/2=13 cm.",
+        "hi": "OP का मध्यबिंदु सहायक वृत्त का केंद्र है। त्रिज्या=OP/2=13 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.tangent_construction",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Set square alone",
+          "hi": "सेट स्क्वायर मात्र"
+        },
+        {
+          "en": "Compass",
+          "hi": "परकार"
+        },
+        {
+          "en": "Straightedge alone",
+          "hi": "पैमाना मात्र"
+        },
+        {
+          "en": "Protractor alone",
+          "hi": "प्रोट्रैक्टर मात्र"
+        }
+      ],
+      "q": {
+        "en": "Which tool is used to mark equal-radius arcs?",
+        "hi": "समान लंबाई की चापें अंकित करने का मुख्य उपकरण?"
+      },
+      "solution": {
+        "en": "Keeping the compass opening fixed makes arcs of equal radius.",
+        "hi": "परकार की खुलावट समान रखकर बराबर त्रिज्या के चाप बनते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.tools",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "6 cm",
+          "hi": "6 cm"
+        },
+        {
+          "en": "9 cm",
+          "hi": "9 cm"
+        },
+        {
+          "en": "21 cm",
+          "hi": "21 cm"
+        }
+      ],
+      "q": {
+        "en": "Divide AB=21 cm so AP:PB=2:5. Find AP.",
+        "hi": "AB=21 सेमी को AP:PB=2:5 में बाँटना है। AP कितना होगा?"
+      },
+      "solution": {
+        "en": "Total ratio=2+5=7. AP=2/7×21=6 cm.",
+        "hi": "कुल अनुपात=2+5=7। AP=2/7×21=6 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.segment_division",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ],
+      "q": {
+        "en": "How many equal intervals should be marked on the auxiliary ray from A to divide AB in ratio 2:5?",
+        "hi": "AB को 2:5 में बाँटने के लिए A से निकली सहायक किरण पर कितने बराबर खंड बनाने चाहिए?"
+      },
+      "solution": {
+        "en": "The standard construction uses m+n=2+5=7 equal intervals.",
+        "hi": "मानक रचना में m+n=2+5=7 बराबर खंड लेते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.segment_division",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "q": {
+        "en": "How many equal intervals should be marked on the auxiliary ray from A to divide AB in ratio 4:7?",
+        "hi": "AB को 4:7 में बाँटने के लिए A से निकली सहायक किरण पर कितने बराबर खंड बनाने चाहिए?"
+      },
+      "solution": {
+        "en": "The standard construction uses m+n=4+7=11 equal intervals.",
+        "hi": "मानक रचना में m+n=4+7=11 बराबर खंड लेते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.segment_division",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "24 cm",
+          "hi": "24 cm"
+        },
+        {
+          "en": "39 cm",
+          "hi": "39 cm"
+        },
+        {
+          "en": "25 cm",
+          "hi": "25 cm"
+        }
+      ],
+      "q": {
+        "en": "An original triangle has side 15 cm. Find the corresponding side after enlargement by factor 8/5.",
+        "hi": "मूल त्रिभुज की संगत भुजा 15 सेमी है। माप गुणक 8/5 लगाने पर नई भुजा?"
+      },
+      "solution": {
+        "en": "New side=15×8/5=24 cm.",
+        "hi": "नई भुजा=15×8/5=24 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.similar_larger",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "13 cm",
+          "hi": "13 cm"
+        },
+        {
+          "en": "20 cm",
+          "hi": "20 cm"
+        },
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "32 cm",
+          "hi": "32 cm"
+        }
+      ],
+      "q": {
+        "en": "A triangle has a side of 20 cm. A similar triangle is constructed with scale factor 3/5. Find the corresponding new side.",
+        "hi": "त्रिभुज की एक भुजा 20 सेमी है। समरूप त्रिभुज का माप गुणक 3/5 है। संगत नई भुजा?"
+      },
+      "solution": {
+        "en": "New side=original side×scale factor=20×3/5=12 cm.",
+        "hi": "नई भुजा=पुरानी भुजा×माप गुणक=20×3/5=12 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.similar_smaller",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "50 cm",
+          "hi": "50 cm"
+        },
+        {
+          "en": "36 cm",
+          "hi": "36 cm"
+        },
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "35 cm",
+          "hi": "35 cm"
+        }
+      ],
+      "q": {
+        "en": "An original triangle has side 15 cm. Find the corresponding side after enlargement by factor 7/3.",
+        "hi": "मूल त्रिभुज की संगत भुजा 15 सेमी है। माप गुणक 7/3 लगाने पर नई भुजा?"
+      },
+      "solution": {
+        "en": "New side=15×7/3=35 cm.",
+        "hi": "नई भुजा=15×7/3=35 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.similar_larger",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "35 cm",
+          "hi": "35 cm"
+        },
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "50 cm",
+          "hi": "50 cm"
+        }
+      ],
+      "q": {
+        "en": "A triangle has a side of 35 cm. A similar triangle is constructed with scale factor 3/7. Find the corresponding new side.",
+        "hi": "त्रिभुज की एक भुजा 35 सेमी है। समरूप त्रिभुज का माप गुणक 3/7 है। संगत नई भुजा?"
+      },
+      "solution": {
+        "en": "New side=original side×scale factor=35×3/7=15 cm.",
+        "hi": "नई भुजा=पुरानी भुजा×माप गुणक=35×3/7=15 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.similar_smaller",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "8 cm",
+          "hi": "8 cm"
+        },
+        {
+          "en": "22 cm",
+          "hi": "22 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "10 cm",
+          "hi": "10 cm"
+        }
+      ],
+      "q": {
+        "en": "Divide AB=22 cm so AP:PB=4:7. Find AP.",
+        "hi": "AB=22 सेमी को AP:PB=4:7 में बाँटना है। AP कितना होगा?"
+      },
+      "solution": {
+        "en": "Total ratio=4+7=11. AP=4/11×22=8 cm.",
+        "hi": "कुल अनुपात=4+7=11। AP=4/11×22=8 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.segment_division",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "20 cm",
+          "hi": "20 cm"
+        },
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "32 cm",
+          "hi": "32 cm"
+        }
+      ],
+      "q": {
+        "en": "Divide AB=32 cm so AP:PB=3:5. Find AP.",
+        "hi": "AB=32 सेमी को AP:PB=3:5 में बाँटना है। AP कितना होगा?"
+      },
+      "solution": {
+        "en": "Total ratio=3+5=8. AP=3/8×32=12 cm.",
+        "hi": "कुल अनुपात=3+5=8। AP=3/8×32=12 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.segment_division",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "21 cm",
+          "hi": "21 cm"
+        },
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "6 cm",
+          "hi": "6 cm"
+        }
+      ],
+      "q": {
+        "en": "An original triangle has side 6 cm. Find the corresponding side after enlargement by factor 5/2.",
+        "hi": "मूल त्रिभुज की संगत भुजा 6 सेमी है। माप गुणक 5/2 लगाने पर नई भुजा?"
+      },
+      "solution": {
+        "en": "New side=6×5/2=15 cm.",
+        "hi": "नई भुजा=6×5/2=15 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.similar_larger",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "8 cm",
+          "hi": "8 cm"
+        },
+        {
+          "en": "9 cm",
+          "hi": "9 cm"
+        },
+        {
+          "en": "22 cm",
+          "hi": "22 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        }
+      ],
+      "q": {
+        "en": "A triangle has a side of 14 cm. A similar triangle is constructed with scale factor 4/7. Find the corresponding new side.",
+        "hi": "त्रिभुज की एक भुजा 14 सेमी है। समरूप त्रिभुज का माप गुणक 4/7 है। संगत नई भुजा?"
+      },
+      "solution": {
+        "en": "New side=original side×scale factor=14×4/7=8 cm.",
+        "hi": "नई भुजा=पुरानी भुजा×माप गुणक=14×4/7=8 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.similar_smaller",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "50 cm",
+          "hi": "50 cm"
+        },
+        {
+          "en": "35 cm",
+          "hi": "35 cm"
+        },
+        {
+          "en": "20 cm",
+          "hi": "20 cm"
+        },
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        }
+      ],
+      "q": {
+        "en": "Divide AB=50 cm so AP:PB=3:7. Find AP.",
+        "hi": "AB=50 सेमी को AP:PB=3:7 में बाँटना है। AP कितना होगा?"
+      },
+      "solution": {
+        "en": "Total ratio=3+7=10. AP=3/10×50=15 cm.",
+        "hi": "कुल अनुपात=3+7=10। AP=3/10×50=15 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.segment_division",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "10 cm",
+          "hi": "10 cm"
+        },
+        {
+          "en": "11 cm",
+          "hi": "11 cm"
+        },
+        {
+          "en": "20 cm",
+          "hi": "20 cm"
+        },
+        {
+          "en": "9 cm",
+          "hi": "9 cm"
+        }
+      ],
+      "q": {
+        "en": "External point P is 20 cm from centre O. Find the radius of the auxiliary circle with diameter OP.",
+        "hi": "बाह्य बिंदु P और केंद्र O की दूरी 20 सेमी है। OP व्यास वाले सहायक वृत्त की त्रिज्या?"
+      },
+      "solution": {
+        "en": "The midpoint of OP is the auxiliary centre. Radius=OP/2=10 cm.",
+        "hi": "OP का मध्यबिंदु सहायक वृत्त का केंद्र है। त्रिज्या=OP/2=10 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.tangent_construction",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "39 cm",
+          "hi": "39 cm"
+        },
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "24 cm",
+          "hi": "24 cm"
+        }
+      ],
+      "q": {
+        "en": "A triangle has a side of 24 cm. A similar triangle is constructed with scale factor 5/8. Find the corresponding new side.",
+        "hi": "त्रिभुज की एक भुजा 24 सेमी है। समरूप त्रिभुज का माप गुणक 5/8 है। संगत नई भुजा?"
+      },
+      "solution": {
+        "en": "New side=original side×scale factor=24×5/8=15 cm.",
+        "hi": "नई भुजा=पुरानी भुजा×माप गुणक=24×5/8=15 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.similar_smaller",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Circumference formula",
+          "hi": "वृत्त परिधि सूत्र"
+        },
+        {
+          "en": "Basic proportionality theorem",
+          "hi": "आधारभूत समानुपात प्रमेय"
+        },
+        {
+          "en": "Tangent theorem",
+          "hi": "स्पर्शरेखा प्रमेय"
+        },
+        {
+          "en": "Pythagoras theorem",
+          "hi": "पाइथागोरस प्रमेय"
+        }
+      ],
+      "q": {
+        "en": "Which theorem justifies the parallel-line segment division construction?",
+        "hi": "अनुपात में विभाजन की समांतर रेखा वाली रचना का औचित्य किस प्रमेय से मिलता है?"
+      },
+      "solution": {
+        "en": "A parallel line divides two sides of a triangle proportionally.",
+        "hi": "समांतर रेखा त्रिभुज की दो भुजाओं को समान अनुपात में बाँटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.segment_division",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Necessarily complementary",
+          "hi": "पूरक होना आवश्यक"
+        },
+        {
+          "en": "Equal",
+          "hi": "बराबर"
+        },
+        {
+          "en": "Double",
+          "hi": "दोगुने"
+        },
+        {
+          "en": "Half",
+          "hi": "आधे"
+        }
+      ],
+      "q": {
+        "en": "What is the relation between corresponding angles in a similar triangle construction?",
+        "hi": "समरूप त्रिभुज की रचना में संगत कोणों का संबंध क्या है?"
+      },
+      "solution": {
+        "en": "Parallel lines give equal corresponding angles, establishing AA similarity.",
+        "hi": "समांतर रेखाओं से संगत कोण समान होते हैं; AA से समरूपता मिलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.similar_triangles",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "180°",
+          "hi": "180°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ],
+      "q": {
+        "en": "At intersection T of the auxiliary circle with diameter OP and the original circle, what is ∠OTP?",
+        "hi": "OP व्यास वाले वृत्त और मूल वृत्त के प्रतिच्छेद T पर ∠OTP कितना है?"
+      },
+      "solution": {
+        "en": "An angle subtended by a diameter is 90°. Thus OT⊥PT.",
+        "hi": "अर्धवृत्त में व्यास द्वारा बना परिधि कोण 90° होता है। इसलिए OT⊥PT।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.tangent_construction",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ],
+      "q": {
+        "en": "How many equal intervals should be marked on the auxiliary ray from A to divide AB in ratio 5:8?",
+        "hi": "AB को 5:8 में बाँटने के लिए A से निकली सहायक किरण पर कितने बराबर खंड बनाने चाहिए?"
+      },
+      "solution": {
+        "en": "The standard construction uses m+n=5+8=13 equal intervals.",
+        "hi": "मानक रचना में m+n=5+8=13 बराबर खंड लेते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.segment_division",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "21 cm",
+          "hi": "21 cm"
+        },
+        {
+          "en": "7 cm",
+          "hi": "7 cm"
+        },
+        {
+          "en": "6 cm",
+          "hi": "6 cm"
+        }
+      ],
+      "q": {
+        "en": "A triangle has a side of 15 cm. A similar triangle is constructed with scale factor 2/5. Find the corresponding new side.",
+        "hi": "त्रिभुज की एक भुजा 15 सेमी है। समरूप त्रिभुज का माप गुणक 2/5 है। संगत नई भुजा?"
+      },
+      "solution": {
+        "en": "New side=original side×scale factor=15×2/5=6 cm.",
+        "hi": "नई भुजा=पुरानी भुजा×माप गुणक=15×2/5=6 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.similar_smaller",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ],
+      "q": {
+        "en": "How many equal intervals should be marked on the auxiliary ray from A to divide AB in ratio 3:5?",
+        "hi": "AB को 3:5 में बाँटने के लिए A से निकली सहायक किरण पर कितने बराबर खंड बनाने चाहिए?"
+      },
+      "solution": {
+        "en": "The standard construction uses m+n=3+5=8 equal intervals.",
+        "hi": "मानक रचना में m+n=3+5=8 बराबर खंड लेते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.segment_division",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH11-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "24 cm",
+          "hi": "24 cm"
+        },
+        {
+          "en": "18 cm",
+          "hi": "18 cm"
+        },
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "39 cm",
+          "hi": "39 cm"
+        }
+      ],
+      "q": {
+        "en": "Divide AB=39 cm so AP:PB=5:8. Find AP.",
+        "hi": "AB=39 सेमी को AP:PB=5:8 में बाँटना है। AP कितना होगा?"
+      },
+      "solution": {
+        "en": "Total ratio=5+8=13. AP=5/13×39=15 cm.",
+        "hi": "कुल अनुपात=5+8=13। AP=5/13×39=15 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH11.segment_division",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Constructions",
+    "hi": "रचनाएँ"
+  },
+  "version": "1.0"
+}

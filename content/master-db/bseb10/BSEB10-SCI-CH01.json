@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH01",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Change in length only",
+          "hi": "केवल लंबाई बदलना"
+        },
+        {
+          "en": "Evaporation of copper",
+          "hi": "ताँबे का वाष्पन"
+        },
+        {
+          "en": "Formation of copper oxide",
+          "hi": "कॉपर ऑक्साइड बनना"
+        },
+        {
+          "en": "Melting of copper",
+          "hi": "ताँबा पिघलना"
+        }
+      ],
+      "q": {
+        "en": "A clean copper strip develops a black coating on heating in air. What indicates a chemical change?",
+        "hi": "स्वच्छ ताँबे की पट्टी वायु में गरम करने पर काली हो जाती है। रासायनिक परिवर्तन का संकेत क्या है?"
+      },
+      "solution": {
+        "en": "Copper combines with oxygen to form a new substance.",
+        "hi": "ताँबा ऑक्सीजन से जुड़कर नया पदार्थ बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.reaction",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Metal forming an oxide",
+          "hi": "धातु से ऑक्साइड बनना"
+        },
+        {
+          "en": "Ice changing shape",
+          "hi": "बर्फ का आकार बदलना"
+        },
+        {
+          "en": "Formation of a new compound",
+          "hi": "नया यौगिक बनना"
+        },
+        {
+          "en": "Acid producing a new salt",
+          "hi": "अम्ल से नया लवण बनना"
+        }
+      ],
+      "q": {
+        "en": "Which observation alone is insufficient to prove a chemical reaction?",
+        "hi": "कौन-सा अकेला प्रेक्षण रासायनिक अभिक्रिया सिद्ध करने के लिए पर्याप्त नहीं है?"
+      },
+      "solution": {
+        "en": "Shape can change without changing chemical composition.",
+        "hi": "रासायनिक संघटन बदले बिना आकार बदल सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.reaction",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Boiling water",
+          "hi": "जल उबलना"
+        },
+        {
+          "en": "Subliming camphor",
+          "hi": "कपूर का ऊर्ध्वपातन"
+        },
+        {
+          "en": "Vinegar reacting with baking soda",
+          "hi": "सिरके और खाने के सोडे की अभिक्रिया"
+        },
+        {
+          "en": "Drying wet clothes",
+          "hi": "गीले कपड़े सूखना"
+        }
+      ],
+      "q": {
+        "en": "Which example involves formation of a new gas rather than evaporation?",
+        "hi": "किस उदाहरण में वाष्पन के बजाय नई गैस बनती है?"
+      },
+      "solution": {
+        "en": "Acid reacts with bicarbonate to release carbon dioxide.",
+        "hi": "अम्ल बाइकार्बोनेट से अभिक्रिया कर कार्बन डाइऑक्साइड बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.reaction",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "CO",
+          "hi": "CO"
+        },
+        {
+          "en": "CO₂",
+          "hi": "CO₂"
+        },
+        {
+          "en": "O₂",
+          "hi": "O₂"
+        },
+        {
+          "en": "C",
+          "hi": "C"
+        }
+      ],
+      "q": {
+        "en": "In C + O₂ → CO₂, which substance is produced?",
+        "hi": "C + O₂ → CO₂ में कौन-सा पदार्थ बनता है?"
+      },
+      "solution": {
+        "en": "The product is written to the right of the arrow.",
+        "hi": "उत्पाद तीर के दाईं ओर लिखा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.equation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Aqueous solution",
+          "hi": "जलीय विलयन"
+        },
+        {
+          "en": "Solid state",
+          "hi": "ठोस अवस्था"
+        },
+        {
+          "en": "Liquid state",
+          "hi": "द्रव अवस्था"
+        },
+        {
+          "en": "Gaseous state",
+          "hi": "गैसीय अवस्था"
+        }
+      ],
+      "q": {
+        "en": "What does the symbol (g) after CO₂ specify?",
+        "hi": "CO₂ के बाद (g) संकेत क्या दर्शाता है?"
+      },
+      "solution": {
+        "en": "The symbol g denotes a gas.",
+        "hi": "g गैस का अवस्था संकेत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.equation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "CaCO₃(s)",
+          "hi": "CaCO₃(s)"
+        },
+        {
+          "en": "CaCO₃(aq)",
+          "hi": "CaCO₃(aq)"
+        },
+        {
+          "en": "CaCO₃(l)",
+          "hi": "CaCO₃(l)"
+        },
+        {
+          "en": "CaCO₃(g)",
+          "hi": "CaCO₃(g)"
+        }
+      ],
+      "q": {
+        "en": "Which expression correctly represents solid calcium carbonate?",
+        "hi": "ठोस कैल्शियम कार्बोनेट का सही निरूपण कौन-सा है?"
+      },
+      "solution": {
+        "en": "The state symbol s represents a solid.",
+        "hi": "s ठोस अवस्था दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.equation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "q": {
+        "en": "How many oxygen atoms occur in 3CO₂?",
+        "hi": "3CO₂ में ऑक्सीजन के कितने परमाणु हैं?"
+      },
+      "solution": {
+        "en": "Each molecule contains two O atoms; 3 × 2 = 6.",
+        "hi": "प्रति अणु दो O परमाणु हैं; 3 × 2 = 6।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.balance",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "q": {
+        "en": "What coefficient of O₂ balances 2H₂ + □O₂ → 2H₂O?",
+        "hi": "2H₂ + □O₂ → 2H₂O में O₂ का संतुलित गुणांक कितना है?"
+      },
+      "solution": {
+        "en": "Two oxygen atoms are needed for two water molecules.",
+        "hi": "जल के दो अणुओं के लिए दो ऑक्सीजन परमाणु चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.balance",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "q": {
+        "en": "In the smallest whole-number balance of Al + O₂ → Al₂O₃, what is the coefficient of Al?",
+        "hi": "Al + O₂ → Al₂O₃ के न्यूनतम पूर्णांक संतुलन में Al का गुणांक कितना है?"
+      },
+      "solution": {
+        "en": "4Al + 3O₂ → 2Al₂O₃.",
+        "hi": "4Al + 3O₂ → 2Al₂O₃।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.balance",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ],
+      "q": {
+        "en": "What is the coefficient of HCl in Zn + HCl → ZnCl₂ + H₂ when balanced with smallest integers?",
+        "hi": "Zn + HCl → ZnCl₂ + H₂ के न्यूनतम पूर्णांक संतुलन में HCl का गुणांक क्या है?"
+      },
+      "solution": {
+        "en": "Zn + 2HCl → ZnCl₂ + H₂.",
+        "hi": "Zn + 2HCl → ZnCl₂ + H₂।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.balance",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Na + Cl₂ → NaCl",
+          "hi": "Na + Cl₂ → NaCl"
+        },
+        {
+          "en": "2Na + Cl₂ → 2NaCl",
+          "hi": "2Na + Cl₂ → 2NaCl"
+        },
+        {
+          "en": "Na + Cl₂ → 2NaCl",
+          "hi": "Na + Cl₂ → 2NaCl"
+        },
+        {
+          "en": "2Na + Cl₂ → NaCl",
+          "hi": "2Na + Cl₂ → NaCl"
+        }
+      ],
+      "q": {
+        "en": "Which is a balanced equation?",
+        "hi": "कौन-सा समीकरण संतुलित है?"
+      },
+      "solution": {
+        "en": "Both sides contain two Na and two Cl atoms.",
+        "hi": "दोनों ओर दो Na और दो Cl परमाणु हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.balance",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "q": {
+        "en": "What is the total of the smallest coefficients in N₂ + H₂ → NH₃?",
+        "hi": "N₂ + H₂ → NH₃ के न्यूनतम गुणांकों का योग कितना है?"
+      },
+      "solution": {
+        "en": "N₂ + 3H₂ → 2NH₃; 1+3+2=6.",
+        "hi": "N₂ + 3H₂ → 2NH₃; 1+3+2=6।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.balance",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "AgNO₃ + NaCl → AgCl + NaNO₃",
+          "hi": "AgNO₃ + NaCl → AgCl + NaNO₃"
+        },
+        {
+          "en": "CaCO₃ → CaO + CO₂",
+          "hi": "CaCO₃ → CaO + CO₂"
+        },
+        {
+          "en": "2Cu + O₂ → 2CuO",
+          "hi": "2Cu + O₂ → 2CuO"
+        },
+        {
+          "en": "Zn + 2HCl → ZnCl₂ + H₂",
+          "hi": "Zn + 2HCl → ZnCl₂ + H₂"
+        }
+      ],
+      "q": {
+        "en": "Which equation shows two elements forming one compound?",
+        "hi": "कौन-सा समीकरण दो तत्वों से एक यौगिक बनना दर्शाता है?"
+      },
+      "solution": {
+        "en": "Copper and oxygen combine into copper oxide.",
+        "hi": "ताँबा और ऑक्सीजन मिलकर कॉपर ऑक्साइड बनाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.combination",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Four",
+          "hi": "चार"
+        },
+        {
+          "en": "Two",
+          "hi": "दो"
+        },
+        {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        {
+          "en": "One",
+          "hi": "एक"
+        }
+      ],
+      "q": {
+        "en": "A mixture of iron and sulfur forms iron sulfide on heating. How many types of product are represented by Fe + S → FeS?",
+        "hi": "लोहा और सल्फर गरम करने पर आयरन सल्फाइड बनाते हैं। Fe + S → FeS में कितने प्रकार के उत्पाद हैं?"
+      },
+      "solution": {
+        "en": "FeS is the sole product of this equation.",
+        "hi": "इस समीकरण का एकमात्र उत्पाद FeS है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.combination",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Electrical energy",
+          "hi": "विद्युत ऊर्जा"
+        },
+        {
+          "en": "Sound energy",
+          "hi": "ध्वनि ऊर्जा"
+        },
+        {
+          "en": "Gravitational energy",
+          "hi": "गुरुत्वीय ऊर्जा"
+        },
+        {
+          "en": "Wind energy",
+          "hi": "पवन ऊर्जा"
+        }
+      ],
+      "q": {
+        "en": "Which energy source drives the splitting of molten lead bromide during electrolysis?",
+        "hi": "गलित लेड ब्रोमाइड के विद्युत अपघटन में वियोजन किस ऊर्जा से होता है?"
+      },
+      "solution": {
+        "en": "Electrolysis uses an electric current to decompose a compound.",
+        "hi": "विद्युत अपघटन में विद्युत धारा से यौगिक टूटता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.decomposition",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "CaCl₂",
+          "hi": "CaCl₂"
+        },
+        {
+          "en": "CaSO₄",
+          "hi": "CaSO₄"
+        },
+        {
+          "en": "Ca(OH)₂",
+          "hi": "Ca(OH)₂"
+        },
+        {
+          "en": "CaO",
+          "hi": "CaO"
+        }
+      ],
+      "q": {
+        "en": "When CaCO₃ is heated strongly, which solid remains?",
+        "hi": "CaCO₃ को तीव्र गर्म करने पर कौन-सा ठोस बचता है?"
+      },
+      "solution": {
+        "en": "CaCO₃ → CaO + CO₂.",
+        "hi": "CaCO₃ → CaO + CO₂।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.decomposition",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Light causes decomposition",
+          "hi": "प्रकाश वियोजन कराता है"
+        },
+        {
+          "en": "Light creates sodium",
+          "hi": "प्रकाश सोडियम बनाता है"
+        },
+        {
+          "en": "Light freezes them",
+          "hi": "प्रकाश उन्हें जमाता है"
+        },
+        {
+          "en": "Light removes all mass",
+          "hi": "प्रकाश पूरा द्रव्यमान हटाता है"
+        }
+      ],
+      "q": {
+        "en": "Why are silver bromide photographic materials protected from light?",
+        "hi": "सिल्वर ब्रोमाइड वाले फोटोग्राफिक पदार्थ प्रकाश से क्यों बचाए जाते हैं?"
+      },
+      "solution": {
+        "en": "AgBr decomposes on exposure to light.",
+        "hi": "AgBr प्रकाश के संपर्क में वियोजित होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.decomposition",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cl⁻",
+          "hi": "Cl⁻"
+        },
+        {
+          "en": "Na⁺",
+          "hi": "Na⁺"
+        },
+        {
+          "en": "Zn²⁺",
+          "hi": "Zn²⁺"
+        },
+        {
+          "en": "Cu²⁺",
+          "hi": "Cu²⁺"
+        }
+      ],
+      "q": {
+        "en": "A zinc strip is placed in copper sulfate solution. Which ion is added to the solution by zinc?",
+        "hi": "कॉपर सल्फेट विलयन में जस्ता रखने पर जस्ते से कौन-सा आयन विलयन में जुड़ता है?"
+      },
+      "solution": {
+        "en": "Zinc loses electrons to form Zn²⁺.",
+        "hi": "जस्ता इलेक्ट्रॉन छोड़कर Zn²⁺ बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.displacement",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Copper is less reactive",
+          "hi": "ताँबा कम सक्रिय है"
+        },
+        {
+          "en": "Zinc sulfate has no zinc",
+          "hi": "जिंक सल्फेट में जस्ता नहीं है"
+        },
+        {
+          "en": "Copper is a gas",
+          "hi": "ताँबा गैस है"
+        },
+        {
+          "en": "Copper is an insulator",
+          "hi": "ताँबा कुचालक है"
+        }
+      ],
+      "q": {
+        "en": "Why does copper not displace zinc from zinc sulfate solution?",
+        "hi": "ताँबा जिंक सल्फेट विलयन से जस्ते को क्यों नहीं विस्थापित करता?"
+      },
+      "solution": {
+        "en": "A less reactive metal cannot displace a more reactive metal.",
+        "hi": "कम सक्रिय धातु अधिक सक्रिय धातु को विस्थापित नहीं करती।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.displacement",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cl⁻ and NO₃⁻",
+          "hi": "Cl⁻ और NO₃⁻"
+        },
+        {
+          "en": "Na⁺ and Ag⁺",
+          "hi": "Na⁺ और Ag⁺"
+        },
+        {
+          "en": "Na⁺ and NO₃⁻",
+          "hi": "Na⁺ और NO₃⁻"
+        },
+        {
+          "en": "Ag⁺ and Cl⁻",
+          "hi": "Ag⁺ और Cl⁻"
+        }
+      ],
+      "q": {
+        "en": "Which ions form the precipitate in AgNO₃(aq) + NaCl(aq)?",
+        "hi": "AgNO₃(aq) + NaCl(aq) में किन आयनों से अवक्षेप बनता है?"
+      },
+      "solution": {
+        "en": "Ag⁺ and Cl⁻ form insoluble AgCl.",
+        "hi": "Ag⁺ और Cl⁻ अविलेय AgCl बनाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.double_displacement",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "BaSO₄",
+          "hi": "BaSO₄"
+        },
+        {
+          "en": "NaCl",
+          "hi": "NaCl"
+        },
+        {
+          "en": "Na₂O",
+          "hi": "Na₂O"
+        },
+        {
+          "en": "BaO",
+          "hi": "BaO"
+        }
+      ],
+      "q": {
+        "en": "What soluble salt remains after BaCl₂ reacts completely with Na₂SO₄ in water?",
+        "hi": "जल में BaCl₂ और Na₂SO₄ की पूर्ण अभिक्रिया के बाद कौन-सा विलेय लवण रहता है?"
+      },
+      "solution": {
+        "en": "BaSO₄ precipitates and NaCl remains dissolved.",
+        "hi": "BaSO₄ अवक्षेपित होता है और NaCl घुला रहता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.double_displacement",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "O",
+          "hi": "O"
+        },
+        {
+          "en": "N",
+          "hi": "N"
+        },
+        {
+          "en": "H",
+          "hi": "H"
+        },
+        {
+          "en": "Cu",
+          "hi": "Cu"
+        }
+      ],
+      "q": {
+        "en": "In 2Cu + O₂ → 2CuO, which element gains oxygen?",
+        "hi": "2Cu + O₂ → 2CuO में कौन-सा तत्व ऑक्सीजन ग्रहण करता है?"
+      },
+      "solution": {
+        "en": "Copper is oxidised by gaining oxygen.",
+        "hi": "ताँबा ऑक्सीजन ग्रहण करके उपचयित होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.redox",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "ZnO",
+          "hi": "ZnO"
+        },
+        {
+          "en": "CO₂",
+          "hi": "CO₂"
+        },
+        {
+          "en": "Zn",
+          "hi": "Zn"
+        },
+        {
+          "en": "C",
+          "hi": "C"
+        }
+      ],
+      "q": {
+        "en": "In ZnO + C → Zn + CO, which substance is oxidised by gaining oxygen?",
+        "hi": "ZnO + C → Zn + CO में कौन-सा पदार्थ ऑक्सीजन ग्रहण करके उपचयित होता है?"
+      },
+      "solution": {
+        "en": "Carbon gains oxygen to form CO.",
+        "hi": "कार्बन ऑक्सीजन ग्रहण कर CO बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.redox",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Zn",
+          "hi": "Zn"
+        },
+        {
+          "en": "O₂",
+          "hi": "O₂"
+        },
+        {
+          "en": "CO",
+          "hi": "CO"
+        },
+        {
+          "en": "C",
+          "hi": "C"
+        }
+      ],
+      "q": {
+        "en": "In ZnO + C → Zn + CO, which product shows removal of oxygen from ZnO?",
+        "hi": "ZnO + C → Zn + CO में कौन-सा उत्पाद ZnO से ऑक्सीजन हटना दर्शाता है?"
+      },
+      "solution": {
+        "en": "ZnO loses oxygen and becomes Zn.",
+        "hi": "ZnO से ऑक्सीजन हटकर Zn बनता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.redox",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only into light",
+          "hi": "केवल प्रकाश में"
+        },
+        {
+          "en": "Only into new atoms",
+          "hi": "केवल नए परमाणुओं में"
+        },
+        {
+          "en": "To the surroundings",
+          "hi": "परिवेश में"
+        },
+        {
+          "en": "Nowhere",
+          "hi": "कहीं नहीं"
+        }
+      ],
+      "q": {
+        "en": "A beaker becomes warm when quicklime reacts with water. Where does the released energy go?",
+        "hi": "बिना बुझा चूना जल से अभिक्रिया करता है और बीकर गरम होता है। निकली ऊर्जा कहाँ जाती है?"
+      },
+      "solution": {
+        "en": "An exothermic reaction transfers heat to its surroundings.",
+        "hi": "ऊष्माक्षेपी अभिक्रिया परिवेश को ऊष्मा देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.heat",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cooling drives it",
+          "hi": "शीतलन इसे कराता है"
+        },
+        {
+          "en": "Heat is absorbed",
+          "hi": "ऊष्मा अवशोषित होती है"
+        },
+        {
+          "en": "Only sound is absorbed",
+          "hi": "केवल ध्वनि अवशोषित होती है"
+        },
+        {
+          "en": "No energy is needed",
+          "hi": "ऊर्जा नहीं चाहिए"
+        }
+      ],
+      "q": {
+        "en": "Continuous heating is required to decompose calcium carbonate. Which description fits?",
+        "hi": "कैल्शियम कार्बोनेट के वियोजन में लगातार गर्म करना पड़ता है। कौन-सा वर्णन उचित है?"
+      },
+      "solution": {
+        "en": "Thermal decomposition of CaCO₃ is endothermic.",
+        "hi": "CaCO₃ का ऊष्मीय वियोजन ऊष्माशोषी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.heat",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sealed dry oil",
+          "hi": "बंद शुष्क तेल"
+        },
+        {
+          "en": "Dry air without moisture",
+          "hi": "नमी रहित शुष्क वायु"
+        },
+        {
+          "en": "Dry nitrogen",
+          "hi": "शुष्क नाइट्रोजन"
+        },
+        {
+          "en": "Humid air",
+          "hi": "नम वायु"
+        }
+      ],
+      "q": {
+        "en": "Which nail would rust most readily: one kept in humid air or in the listed alternatives?",
+        "hi": "किस दशा में लोहे की कील सबसे आसानी से जंग खाएगी?"
+      },
+      "solution": {
+        "en": "Humid air provides oxygen and water for rusting.",
+        "hi": "नम वायु जंग के लिए ऑक्सीजन और जल देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.corrosion",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "It limits contact with air and moisture",
+          "hi": "वायु और नमी से संपर्क घटाता है"
+        },
+        {
+          "en": "It removes all iron",
+          "hi": "पूरा लोहा हटा देता है"
+        },
+        {
+          "en": "It increases rusting",
+          "hi": "जंग बढ़ाता है"
+        },
+        {
+          "en": "It makes iron a noble gas",
+          "hi": "लोहे को निष्क्रिय गैस बनाता है"
+        }
+      ],
+      "q": {
+        "en": "How does paint protect an iron gate?",
+        "hi": "पेंट लोहे के फाटक को कैसे बचाता है?"
+      },
+      "solution": {
+        "en": "A coating acts as a physical barrier.",
+        "hi": "लेप भौतिक अवरोध बनता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.corrosion",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "It adds more oxygen",
+          "hi": "अधिक ऑक्सीजन जुड़ती है"
+        },
+        {
+          "en": "Lower temperature slows oxidation",
+          "hi": "कम ताप उपचयन धीमा करता है"
+        },
+        {
+          "en": "It increases reaction rate",
+          "hi": "अभिक्रिया दर बढ़ती है"
+        },
+        {
+          "en": "It converts oil to iron",
+          "hi": "तेल लोहा बनता है"
+        }
+      ],
+      "q": {
+        "en": "Why does keeping oily food refrigerated slow rancidity?",
+        "hi": "तेलयुक्त भोजन फ्रिज में रखने से विकृतगंधिता धीमी क्यों होती है?"
+      },
+      "solution": {
+        "en": "Lower temperature generally reduces the rate of oxidation.",
+        "hi": "कम ताप सामान्यतः उपचयन की दर घटाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.rancidity",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH01-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "A closed container away from heat and light",
+          "hi": "ऊष्मा और प्रकाश से दूर बंद पात्र"
+        },
+        {
+          "en": "An open hot pan",
+          "hi": "खुला गरम बर्तन"
+        },
+        {
+          "en": "A container continuously bubbled with oxygen",
+          "hi": "लगातार ऑक्सीजन प्रवाहित पात्र"
+        },
+        {
+          "en": "An open sunny tray",
+          "hi": "धूप में खुली ट्रे"
+        }
+      ],
+      "q": {
+        "en": "Which storage choice best limits oxidation of edible oil?",
+        "hi": "खाद्य तेल का उपचयन सीमित करने के लिए कौन-सा भंडारण श्रेष्ठ है?"
+      },
+      "solution": {
+        "en": "Limiting oxygen exposure, heat and light slows rancidity.",
+        "hi": "ऑक्सीजन संपर्क, ऊष्मा और प्रकाश घटाने से विकृतगंधिता धीमी होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH01.rancidity",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Chemical Reactions and Equations",
+    "hi": "रासायनिक अभिक्रियाएँ एवं समीकरण"
+  },
+  "version": "1.0"
+}

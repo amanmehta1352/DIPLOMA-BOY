@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.ENG.CH14",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pope",
+          "hi": "पोप"
+        },
+        {
+          "en": "Vidyapati",
+          "hi": "विद्यापति"
+        },
+        {
+          "en": "Puran Singh",
+          "hi": "पूरन सिंह"
+        },
+        {
+          "en": "Cowper",
+          "hi": "काउपर"
+        }
+      ],
+      "q": {
+        "en": "Who is the poet of Koel?",
+        "hi": "कोयल कविता के कवि कौन हैं?"
+      },
+      "solution": {
+        "en": "The source credits Puran Singh.",
+        "hi": "स्रोत पूरन सिंह को कवि बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.author",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Crow",
+          "hi": "कौआ"
+        },
+        {
+          "en": "Peacock",
+          "hi": "मोर"
+        },
+        {
+          "en": "A koel",
+          "hi": "कोयल"
+        },
+        {
+          "en": "Sparrow",
+          "hi": "गौरैया"
+        }
+      ],
+      "q": {
+        "en": "Which bird is addressed by the speaker?",
+        "hi": "वक्ता किस पक्षी को संबोधित करता है?"
+      },
+      "solution": {
+        "en": "The poem addresses the hidden singing bird.",
+        "hi": "कविता छिपे हुए गाने वाले पक्षी को संबोधित करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "In mango foliage",
+          "hi": "आम के पत्तों में"
+        },
+        {
+          "en": "In a cave",
+          "hi": "गुफा में"
+        },
+        {
+          "en": "In a desert",
+          "hi": "रेगिस्तान में"
+        },
+        {
+          "en": "On a rooftop",
+          "hi": "छत पर"
+        }
+      ],
+      "q": {
+        "en": "Where does the singer conceal itself?",
+        "hi": "गाने वाला पक्षी कहाँ छिपा है?"
+      },
+      "solution": {
+        "en": "The song comes from among the mango leaves.",
+        "hi": "गीत आम के पत्तों के बीच से आता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "A lesson in arithmetic",
+          "hi": "अंकगणित का पाठ"
+        },
+        {
+          "en": "Many memories",
+          "hi": "अनेक यादें"
+        },
+        {
+          "en": "A desire for a royal title",
+          "hi": "राजकीय उपाधि की इच्छा"
+        },
+        {
+          "en": "A debate about trade",
+          "hi": "व्यापार पर बहस"
+        }
+      ],
+      "q": {
+        "en": "What is stirred in the listener's mind?",
+        "hi": "सुनने वाले के मन में क्या जागता है?"
+      },
+      "solution": {
+        "en": "The piercing notes awaken recollections.",
+        "hi": "तीखे स्वर यादें जगाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "A heap of stones",
+          "hi": "पत्थरों का ढेर"
+        },
+        {
+          "en": "A rainbow",
+          "hi": "इंद्रधनुष"
+        },
+        {
+          "en": "A waterfall",
+          "hi": "झरना"
+        },
+        {
+          "en": "Lightning",
+          "hi": "बिजली"
+        }
+      ],
+      "q": {
+        "en": "What does the poet ask might have scorched the bird?",
+        "hi": "कवि पूछता है किसने पक्षी को झुलसाया होगा?"
+      },
+      "solution": {
+        "en": "The opening question imagines a burning flash.",
+        "hi": "शुरुआती प्रश्न जलाने वाली बिजली की कल्पना करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.imagery",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "A waterfall",
+          "hi": "झरना"
+        },
+        {
+          "en": "A shower of sparks",
+          "hi": "चिंगारियों की बारिश"
+        },
+        {
+          "en": "A rainbow",
+          "hi": "इंद्रधनुष"
+        },
+        {
+          "en": "A snowstorm",
+          "hi": "बर्फीला तूफान"
+        }
+      ],
+      "q": {
+        "en": "What image describes the sharp song spreading through the surroundings?",
+        "hi": "चारों ओर फैलती तीखी तान का बिंब क्या है?"
+      },
+      "solution": {
+        "en": "Sparks communicate the powerful effect of the notes.",
+        "hi": "चिंगारियाँ स्वरों का शक्तिशाली प्रभाव बताती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.imagery",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Love",
+          "hi": "प्रेम"
+        },
+        {
+          "en": "A lesson in arithmetic",
+          "hi": "अंकगणित का पाठ"
+        },
+        {
+          "en": "A plan to win a race",
+          "hi": "दौड़ जीतने की योजना"
+        },
+        {
+          "en": "A desire for a royal title",
+          "hi": "राजकीय उपाधि की इच्छा"
+        }
+      ],
+      "q": {
+        "en": "What force does the bird identify behind its condition?",
+        "hi": "पक्षी अपनी दशा के पीछे कौन-सी शक्ति बताता है?"
+      },
+      "solution": {
+        "en": "Love is described as a fire that changes the bird.",
+        "hi": "प्रेम को पक्षी को बदलने वाली आग कहा गया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "A debate about trade",
+          "hi": "व्यापार पर बहस"
+        },
+        {
+          "en": "A lesson in arithmetic",
+          "hi": "अंकगणित का पाठ"
+        },
+        {
+          "en": "A search for buried treasure",
+          "hi": "दबे खजाने की खोज"
+        },
+        {
+          "en": "Its beloved",
+          "hi": "अपने प्रिय को"
+        }
+      ],
+      "q": {
+        "en": "What is the bird searching for?",
+        "hi": "पक्षी किसे खोज रहा है?"
+      },
+      "solution": {
+        "en": "The questions to the leaves arise from longing for the beloved.",
+        "hi": "पत्तों से प्रश्न प्रिय की तड़प से उठते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Apple blossoms",
+          "hi": "सेब के फूल"
+        },
+        {
+          "en": "Mango blossoms",
+          "hi": "आम की मंजरियाँ"
+        },
+        {
+          "en": "Mustard flowers",
+          "hi": "सरसों के फूल"
+        },
+        {
+          "en": "Rosebuds",
+          "hi": "गुलाब की कलियाँ"
+        }
+      ],
+      "q": {
+        "en": "Which blossoms intensify its longing?",
+        "hi": "कौन-सी मंजरियाँ उसकी तड़प बढ़ाती हैं?"
+      },
+      "solution": {
+        "en": "The mango flowers awaken stronger feelings.",
+        "hi": "आम की मंजरियाँ अधिक तीव्र भाव जगाती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "A desire for a royal title",
+          "hi": "राजकीय उपाधि की इच्छा"
+        },
+        {
+          "en": "Silence",
+          "hi": "मौन"
+        },
+        {
+          "en": "A search for buried treasure",
+          "hi": "दबे खजाने की खोज"
+        },
+        {
+          "en": "A debate about trade",
+          "hi": "व्यापार पर बहस"
+        }
+      ],
+      "q": {
+        "en": "How do the leaves respond to the bird's search?",
+        "hi": "पक्षी की खोज पर पत्ते कैसी प्रतिक्रिया देते हैं?"
+      },
+      "solution": {
+        "en": "The leaves offer no answer to the repeated questions.",
+        "hi": "पत्ते बार-बार के प्रश्नों का उत्तर नहीं देते।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "One",
+          "hi": "एक"
+        },
+        {
+          "en": "Two",
+          "hi": "दो"
+        },
+        {
+          "en": "Five",
+          "hi": "पाँच"
+        },
+        {
+          "en": "Four",
+          "hi": "चार"
+        }
+      ],
+      "q": {
+        "en": "How many principal voices appear in the poem?",
+        "hi": "कविता में कितनी मुख्य आवाजें हैं?"
+      },
+      "solution": {
+        "en": "The poet asks questions and the koel replies.",
+        "hi": "कवि प्रश्न करता है और कोयल जवाब देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "The poet",
+          "hi": "कवि"
+        },
+        {
+          "en": "A soldier",
+          "hi": "सैनिक"
+        },
+        {
+          "en": "A merchant",
+          "hi": "व्यापारी"
+        },
+        {
+          "en": "A king",
+          "hi": "राजा"
+        }
+      ],
+      "q": {
+        "en": "Who speaks first?",
+        "hi": "सबसे पहले कौन बोलता है?"
+      },
+      "solution": {
+        "en": "The opening address is directed towards the bird.",
+        "hi": "आरंभ में कवि पक्षी को संबोधित करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "A king",
+          "hi": "राजा"
+        },
+        {
+          "en": "The koel",
+          "hi": "कोयल"
+        },
+        {
+          "en": "A traveller",
+          "hi": "यात्री"
+        },
+        {
+          "en": "A merchant",
+          "hi": "व्यापारी"
+        }
+      ],
+      "q": {
+        "en": "Who explains the source of the burning feeling?",
+        "hi": "जलन के स्रोत को कौन समझाता है?"
+      },
+      "solution": {
+        "en": "The bird connects its own experience to the fire of love.",
+        "hi": "पक्षी अपने अनुभव को प्रेम की आग से जोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Alliteration",
+          "hi": "अनुप्रास"
+        },
+        {
+          "en": "Rhyme",
+          "hi": "तुक"
+        },
+        {
+          "en": "Onomatopoeia",
+          "hi": "ध्वन्यात्मकता"
+        },
+        {
+          "en": "Personification",
+          "hi": "मानवीकरण"
+        }
+      ],
+      "q": {
+        "en": "What device allows the koel to answer like a human?",
+        "hi": "कोयल को मनुष्य की तरह उत्तर देने वाला उपकरण क्या है?"
+      },
+      "solution": {
+        "en": "The bird is given a human-like voice and feelings.",
+        "hi": "पक्षी को मानवीय आवाज और भावनाएँ दी गई हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.figures",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Onomatopoeia",
+          "hi": "ध्वन्यात्मकता"
+        },
+        {
+          "en": "Pun",
+          "hi": "श्लेष"
+        },
+        {
+          "en": "Metaphor",
+          "hi": "रूपक"
+        },
+        {
+          "en": "Alliteration",
+          "hi": "अनुप्रास"
+        }
+      ],
+      "q": {
+        "en": "What device is used in the expression fire of love?",
+        "hi": "प्रेम की आग में कौन-सा अलंकार है?"
+      },
+      "solution": {
+        "en": "Emotional intensity is represented as literal fire.",
+        "hi": "भावनात्मक तीव्रता को आग के रूप में दिखाया गया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.figures",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Intensity of longing",
+          "hi": "तड़प की तीव्रता"
+        },
+        {
+          "en": "A debate about trade",
+          "hi": "व्यापार पर बहस"
+        },
+        {
+          "en": "A desire for a royal title",
+          "hi": "राजकीय उपाधि की इच्छा"
+        },
+        {
+          "en": "A promise of wealth",
+          "hi": "धन का वादा"
+        }
+      ],
+      "q": {
+        "en": "What does the burning imagery primarily express?",
+        "hi": "जलने के बिंब मुख्यतः क्या व्यक्त करते हैं?"
+      },
+      "solution": {
+        "en": "The fire communicates the strength of emotion rather than a literal accident.",
+        "hi": "आग वास्तविक दुर्घटना नहीं, भावना की शक्ति बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.imagery",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "A search for buried treasure",
+          "hi": "दबे खजाने की खोज"
+        },
+        {
+          "en": "A desire for a royal title",
+          "hi": "राजकीय उपाधि की इच्छा"
+        },
+        {
+          "en": "Wounded yet renewed",
+          "hi": "आहत फिर भी नया"
+        },
+        {
+          "en": "A debate about trade",
+          "hi": "व्यापार पर बहस"
+        }
+      ],
+      "q": {
+        "en": "What apparent contradiction describes the bird?",
+        "hi": "पक्षी का वर्णन कौन-सा प्रत्यक्ष विरोध दिखाता है?"
+      },
+      "solution": {
+        "en": "Love has scorched it and also made it fresh.",
+        "hi": "प्रेम ने उसे झुलसाया और नया भी बनाया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.imagery",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "A written rule",
+          "hi": "लिखित नियम"
+        },
+        {
+          "en": "Burn slightly",
+          "hi": "हल्का झुलसाना"
+        },
+        {
+          "en": "A metal vessel",
+          "hi": "धातु का पात्र"
+        },
+        {
+          "en": "A loud argument",
+          "hi": "तेज बहस"
+        }
+      ],
+      "q": {
+        "en": "What does singe mean?",
+        "hi": "Singe का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The verb refers to superficial burning.",
+        "hi": "क्रिया हल्का जलाने को बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "A distant village",
+          "hi": "दूर का गाँव"
+        },
+        {
+          "en": "A written rule",
+          "hi": "लिखित नियम"
+        },
+        {
+          "en": "Blackened by burning",
+          "hi": "जलकर काला पड़ा"
+        },
+        {
+          "en": "A heavy load",
+          "hi": "भारी बोझ"
+        }
+      ],
+      "q": {
+        "en": "What does charred mean?",
+        "hi": "Charred का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Charring is the result of burning.",
+        "hi": "जलने से कालापन आता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "A mountain path",
+          "hi": "पहाड़ी रास्ता"
+        },
+        {
+          "en": "A written rule",
+          "hi": "लिखित नियम"
+        },
+        {
+          "en": "Hidden",
+          "hi": "छिपा हुआ"
+        },
+        {
+          "en": "A heavy load",
+          "hi": "भारी बोझ"
+        }
+      ],
+      "q": {
+        "en": "What is the meaning of concealed?",
+        "hi": "Concealed का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Something concealed is out of sight.",
+        "hi": "छिपी वस्तु नजर से दूर रहती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "A loud argument",
+          "hi": "तेज बहस"
+        },
+        {
+          "en": "Musical notes",
+          "hi": "स्वर-लहरियाँ"
+        },
+        {
+          "en": "A heavy load",
+          "hi": "भारी बोझ"
+        },
+        {
+          "en": "A mountain path",
+          "hi": "पहाड़ी रास्ता"
+        }
+      ],
+      "q": {
+        "en": "What does strains mean in the context of a song?",
+        "hi": "गीत के संदर्भ में strains क्या हैं?"
+      },
+      "solution": {
+        "en": "The context refers to the bird's melody.",
+        "hi": "संदर्भ पक्षी की धुन का है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "A written rule",
+          "hi": "लिखित नियम"
+        },
+        {
+          "en": "A distant village",
+          "hi": "दूर का गाँव"
+        },
+        {
+          "en": "A metal vessel",
+          "hi": "धातु का पात्र"
+        },
+        {
+          "en": "Ignite or awaken",
+          "hi": "जलाना या जगाना"
+        }
+      ],
+      "q": {
+        "en": "What does kindle mean?",
+        "hi": "Kindle का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The word can refer to fire or emotions.",
+        "hi": "शब्द आग या भावनाओं के लिए प्रयुक्त होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Someone dearly loved",
+          "hi": "अत्यंत प्रिय व्यक्ति"
+        },
+        {
+          "en": "A loud argument",
+          "hi": "तेज बहस"
+        },
+        {
+          "en": "A written rule",
+          "hi": "लिखित नियम"
+        },
+        {
+          "en": "A heavy load",
+          "hi": "भारी बोझ"
+        }
+      ],
+      "q": {
+        "en": "What does beloved refer to?",
+        "hi": "Beloved किसे कहते हैं?"
+      },
+      "solution": {
+        "en": "The beloved is the object of affection.",
+        "hi": "प्रिय स्नेह का केंद्र होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "A loud argument",
+          "hi": "तेज बहस"
+        },
+        {
+          "en": "A distant village",
+          "hi": "दूर का गाँव"
+        },
+        {
+          "en": "A heavy load",
+          "hi": "भारी बोझ"
+        },
+        {
+          "en": "Your",
+          "hi": "तुम्हारा"
+        }
+      ],
+      "q": {
+        "en": "What modern word corresponds to thy?",
+        "hi": "Thy के लिए आधुनिक शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "Thy is an older possessive form.",
+        "hi": "Thy पुराना संबंधवाचक रूप है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "It intensifies the desire to meet its beloved.",
+          "hi": "यह प्रिय से मिलने की चाह बढ़ाता है।"
+        },
+        {
+          "en": "A desire for a royal title",
+          "hi": "राजकीय उपाधि की इच्छा"
+        },
+        {
+          "en": "A search for buried treasure",
+          "hi": "दबे खजाने की खोज"
+        },
+        {
+          "en": "A debate about trade",
+          "hi": "व्यापार पर बहस"
+        }
+      ],
+      "q": {
+        "en": "Why is a green garden not enough to comfort the bird?",
+        "hi": "हरा बगीचा पक्षी को सांत्वना देने के लिए पर्याप्त क्यों नहीं है?"
+      },
+      "solution": {
+        "en": "The fresh surroundings increase rather than remove longing.",
+        "hi": "ताजा परिवेश तड़प मिटाने के बजाय बढ़ाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Outward freshness can coexist with inner pain.",
+          "hi": "बाहरी ताजगी के साथ अंदर पीड़ा रह सकती है।"
+        },
+        {
+          "en": "A search for buried treasure",
+          "hi": "दबे खजाने की खोज"
+        },
+        {
+          "en": "A debate about trade",
+          "hi": "व्यापार पर बहस"
+        },
+        {
+          "en": "A lesson in arithmetic",
+          "hi": "अंकगणित का पाठ"
+        }
+      ],
+      "q": {
+        "en": "What does the contrast between greenery and fire suggest?",
+        "hi": "हरियाली और आग का विरोध क्या बताता है?"
+      },
+      "solution": {
+        "en": "The lively landscape accompanies the koel's burning heart.",
+        "hi": "जीवंत दृश्य कोयल के जलते मन के साथ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Its hiding place draws attention to its song.",
+          "hi": "उसका छिपा स्थान गीत पर ध्यान खींचता है।"
+        },
+        {
+          "en": "A plan to win a race",
+          "hi": "दौड़ जीतने की योजना"
+        },
+        {
+          "en": "A debate about trade",
+          "hi": "व्यापार पर बहस"
+        },
+        {
+          "en": "A desire for a royal title",
+          "hi": "राजकीय उपाधि की इच्छा"
+        }
+      ],
+      "q": {
+        "en": "Why is the bird heard more than seen at first?",
+        "hi": "शुरुआत में पक्षी दिखने से ज्यादा सुनाई क्यों देता है?"
+      },
+      "solution": {
+        "en": "The foliage conceals the bird while the notes reach the listener.",
+        "hi": "पत्ते पक्षी को छिपाते हैं पर स्वर श्रोता तक पहुँचते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "A search for buried treasure",
+          "hi": "दबे खजाने की खोज"
+        },
+        {
+          "en": "A plan to win a race",
+          "hi": "दौड़ जीतने की योजना"
+        },
+        {
+          "en": "They invite the bird to reveal its inner experience.",
+          "hi": "वे पक्षी को आंतरिक अनुभव बताने का अवसर देते हैं।"
+        },
+        {
+          "en": "A desire for a royal title",
+          "hi": "राजकीय उपाधि की इच्छा"
+        }
+      ],
+      "q": {
+        "en": "What is the effect of the poet's questions?",
+        "hi": "कवि के प्रश्नों का क्या प्रभाव है?"
+      },
+      "solution": {
+        "en": "The response connects the opening imagery to love.",
+        "hi": "उत्तर आरंभिक बिंब को प्रेम से जोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Triumphant pride",
+          "hi": "विजयी गर्व"
+        },
+        {
+          "en": "Calm satisfaction",
+          "hi": "शांत संतोष"
+        },
+        {
+          "en": "Comic amusement",
+          "hi": "हास्यपूर्ण मनोरंजन"
+        },
+        {
+          "en": "Restless yearning",
+          "hi": "बेचैन तड़प"
+        }
+      ],
+      "q": {
+        "en": "Which mood dominates the koel's reply?",
+        "hi": "कोयल के उत्तर में कौन-सा भाव प्रमुख है?"
+      },
+      "solution": {
+        "en": "The bird repeatedly seeks its beloved.",
+        "hi": "पक्षी बार-बार प्रिय को खोजता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.tone",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH14-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "A search for buried treasure",
+          "hi": "दबे खजाने की खोज"
+        },
+        {
+          "en": "A plan to win a race",
+          "hi": "दौड़ जीतने की योजना"
+        },
+        {
+          "en": "A debate about trade",
+          "hi": "व्यापार पर बहस"
+        },
+        {
+          "en": "The imagery of fire and emotion",
+          "hi": "आग और भावना का बिंब"
+        }
+      ],
+      "q": {
+        "en": "What unites the two voices of the poem?",
+        "hi": "कविता की दोनों आवाजों को क्या जोड़ता है?"
+      },
+      "solution": {
+        "en": "The speaker's sparks and the bird's love-fire connect their perspectives.",
+        "hi": "वक्ता की चिंगारियाँ और पक्षी की प्रेमाग्नि उनके दृष्टिकोण जोड़ती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH14.theme",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Koel",
+    "hi": "कोयल"
+  },
+  "version": "1.0"
+}

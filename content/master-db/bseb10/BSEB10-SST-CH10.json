@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH10",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rainy season alone",
+          "hi": "केवल वर्षा ऋतु"
+        },
+        {
+          "en": "Zaid",
+          "hi": "जायद"
+        },
+        {
+          "en": "Kharif",
+          "hi": "खरीफ"
+        },
+        {
+          "en": "Rabi",
+          "hi": "रबी"
+        }
+      ],
+      "q": {
+        "en": "In which season is wheat usually grown?",
+        "hi": "गेहूँ सामान्यतः किस ऋतु की फसल है?"
+      },
+      "solution": {
+        "en": "Wheat is generally sown around the onset of the cool season.",
+        "hi": "इसकी बुआई ठंड के मौसम की शुरुआत के आसपास होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.wheat-season",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mustard",
+          "hi": "सरसों"
+        },
+        {
+          "en": "Chickpea",
+          "hi": "चना"
+        },
+        {
+          "en": "Wheat",
+          "hi": "गेहूँ"
+        },
+        {
+          "en": "Rice",
+          "hi": "धान"
+        }
+      ],
+      "q": {
+        "en": "Which crop is an example of one sown with the monsoon?",
+        "hi": "मानसून के साथ बोई जाने वाली फसल का उदाहरण कौन-सा है?"
+      },
+      "solution": {
+        "en": "Rice in India is commonly sown as a kharif crop.",
+        "hi": "धान भारत में सामान्यतः खरीफ में बोया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.rice-season",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Kharif",
+          "hi": "खरीफ"
+        },
+        {
+          "en": "Zaid",
+          "hi": "जायद"
+        },
+        {
+          "en": "Rabi",
+          "hi": "रबी"
+        },
+        {
+          "en": "Winter",
+          "hi": "शीतकाल"
+        }
+      ],
+      "q": {
+        "en": "What is the short summer cropping season called?",
+        "hi": "गर्मी के छोटे फसल मौसम का नाम क्या है?"
+      },
+      "solution": {
+        "en": "Zaid falls between the rabi harvest and the kharif sowing.",
+        "hi": "जायद रबी की कटाई और खरीफ की बुआई के बीच आता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.zaid-season",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pearl millet",
+          "hi": "बाजरा"
+        },
+        {
+          "en": "Wheat",
+          "hi": "गेहूँ"
+        },
+        {
+          "en": "Chickpea",
+          "hi": "चना"
+        },
+        {
+          "en": "Tea",
+          "hi": "चाय"
+        }
+      ],
+      "q": {
+        "en": "What is a common example of plantation farming?",
+        "hi": "बागान खेती का प्रचलित उदाहरण क्या है?"
+      },
+      "solution": {
+        "en": "In many regions tea is grown on organized plantations.",
+        "hi": "चाय का उत्पादन कई जगह संगठित बागानों में किया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.plantation-example",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "All crops need equal amounts of water.",
+          "hi": "सब फसलों को बराबर पानी लगना"
+        },
+        {
+          "en": "Soil always loses all its moisture.",
+          "hi": "मिट्टी की नमी का हमेशा समाप्त होना"
+        },
+        {
+          "en": "It helps manage nutrients and control pests.",
+          "hi": "पोषक तत्वों और कीट नियंत्रण में मदद"
+        },
+        {
+          "en": "The field remains empty all year.",
+          "hi": "पूरे वर्ष खेत खाली रहना"
+        }
+      ],
+      "q": {
+        "en": "What is a benefit of crop rotation?",
+        "hi": "फसल चक्र का लाभ क्या है?"
+      },
+      "solution": {
+        "en": "Changing crops can interrupt pest cycles and vary the use of soil nutrients.",
+        "hi": "फसल बदलने से कुछ कीटों का चक्र टूटता है और पोषक उपयोग में विविधता आती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.crop-rotation-benefits",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Imported prepared foods",
+          "hi": "आयातित तैयार भोजन"
+        },
+        {
+          "en": "Deforestation alone",
+          "hi": "केवल वन कटाई"
+        },
+        {
+          "en": "Improved seeds and irrigation",
+          "hi": "उन्नत बीज और सिंचाई"
+        },
+        {
+          "en": "Removing irrigation from farms",
+          "hi": "खेती में सिंचाई हटाना"
+        }
+      ],
+      "q": {
+        "en": "What was an important part of the initial Green Revolution package?",
+        "hi": "हरित क्रांति के आरंभिक पैकेज में किसका प्रमुख योगदान था?"
+      },
+      "solution": {
+        "en": "Improved varieties required water and other inputs to produce higher yields.",
+        "hi": "उन्नत किस्मों से अधिक उपज के लिए पानी और अन्य निवेश जरूरी थे।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.green-revolution",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Raw materials for factories",
+          "hi": "कारखानों के लिए कच्चा माल"
+        },
+        {
+          "en": "Number of railway passengers",
+          "hi": "रेल यात्रियों की संख्या"
+        },
+        {
+          "en": "Issuing national currency",
+          "hi": "राष्ट्रीय मुद्रा जारी करना"
+        },
+        {
+          "en": "Municipal boundaries",
+          "hi": "नगरों की प्रशासनिक सीमा"
+        }
+      ],
+      "q": {
+        "en": "Which contribution of agriculture is directly relevant to industry?",
+        "hi": "कृषि का कौन-सा योगदान उद्योगों से सीधे जुड़ता है?"
+      },
+      "solution": {
+        "en": "Farming supplies raw materials such as cotton to industry.",
+        "hi": "कृषि उद्योगों के लिए कपास जैसे कच्चे माल उपलब्ध कराती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.agriculture-roles",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Subsistence farming",
+          "hi": "निर्वाह कृषि"
+        },
+        {
+          "en": "Export-oriented farming",
+          "hi": "निर्यात-केंद्रित खेती"
+        },
+        {
+          "en": "Plantation farming",
+          "hi": "बागान कृषि"
+        },
+        {
+          "en": "Commercial farming",
+          "hi": "व्यावसायिक कृषि"
+        }
+      ],
+      "q": {
+        "en": "A farm mainly meets a household’s own food needs. What type of farming is this?",
+        "hi": "खेती का मुख्य लक्ष्य परिवार के भोजन की जरूरत पूरी करना है। यह किस प्रकार की खेती है?"
+      },
+      "solution": {
+        "en": "Subsistence farming primarily meets household needs.",
+        "hi": "निर्वाह खेती में घरेलू जरूरत प्रमुख होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.subsistence",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Subsistence farming",
+          "hi": "निर्वाह खेती"
+        },
+        {
+          "en": "Commercial farming",
+          "hi": "व्यावसायिक खेती"
+        },
+        {
+          "en": "Post-harvest storage",
+          "hi": "फसल कटाई के बाद भंडारण"
+        },
+        {
+          "en": "Rainwater harvesting",
+          "hi": "वर्षाजल संचयन"
+        }
+      ],
+      "q": {
+        "en": "A farmer plans production for sale. Which broad category does this illustrate?",
+        "hi": "किसान बिक्री के लिए उत्पादन की योजना बनाता है। यह मुख्य रूप से किस प्रकार की खेती है?"
+      },
+      "solution": {
+        "en": "Production for sale is characteristic of commercial farming.",
+        "hi": "बाजार में बिक्री के लिए उत्पादन व्यावसायिक खेती की पहचान है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.commercial",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Every type of food crop at once",
+          "hi": "एक साथ हर तरह की खाद्यान्न फसल"
+        },
+        {
+          "en": "A few plants solely for household use",
+          "hi": "सिर्फ घर के उपयोग के लिए कुछ पौधे"
+        },
+        {
+          "en": "Leaving all land empty year-round",
+          "hi": "पूरी जमीन सालभर खाली रखना"
+        },
+        {
+          "en": "Often one cash crop over a large area",
+          "hi": "बड़े क्षेत्र में प्रायः एक नकदी फसल"
+        }
+      ],
+      "q": {
+        "en": "Which arrangement is typical of plantation farming?",
+        "hi": "बागान कृषि में कौन-सी व्यवस्था आम है?"
+      },
+      "solution": {
+        "en": "Plantations often devote a large area to one cash crop.",
+        "hi": "बागानों में बड़े क्षेत्र पर प्रायः एक नकदी फसल का उत्पादन किया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.plantation-features",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Always as the first rain falls",
+          "hi": "हमेशा वर्षा की पहली बूँद के साथ"
+        },
+        {
+          "en": "Before the monsoon sowing",
+          "hi": "मानसून की बुआई से पहले"
+        },
+        {
+          "en": "After the rains",
+          "hi": "बरसात के बाद"
+        },
+        {
+          "en": "Immediately before sowing",
+          "hi": "बुआई से ठीक पहले"
+        }
+      ],
+      "q": {
+        "en": "When is a typical kharif crop harvested?",
+        "hi": "सामान्य खरीफ फसल की कटाई किस समय होती है?"
+      },
+      "solution": {
+        "en": "Kharif crops are generally sown with the monsoon and harvested after the rains.",
+        "hi": "खरीफ की बुआई सामान्यतः मानसून के साथ और कटाई बरसात के बाद होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.kharif-harvest",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Maize is never grown in kharif.",
+          "hi": "मक्का को किसी खरीफ मौसम में नहीं उगाया जाता।"
+        },
+        {
+          "en": "It can be grown in kharif and in other seasons.",
+          "hi": "यह खरीफ में उग सकता है और अन्य ऋतुओं में भी उगाया जा सकता है।"
+        },
+        {
+          "en": "It is exclusively a zaid crop.",
+          "hi": "यह केवल जायद की फसल है।"
+        },
+        {
+          "en": "It is exclusively a rabi crop.",
+          "hi": "यह केवल रबी की फसल है।"
+        }
+      ],
+      "q": {
+        "en": "Which statement about maize cultivation is correct?",
+        "hi": "मक्का की ऋतु के बारे में कौन-सा कथन सही है?"
+      },
+      "solution": {
+        "en": "Maize is an example of a kharif crop, but its growing season can vary with local conditions.",
+        "hi": "मक्का खरीफ का उदाहरण है, पर उसकी खेती का मौसम स्थानीय परिस्थितियों से बदल सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.maize-seasons",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "On the hottest days of summer",
+          "hi": "गर्मी के सबसे गर्म दिनों में"
+        },
+        {
+          "en": "With the first monsoon rain",
+          "hi": "मानसून की पहली बारिश में"
+        },
+        {
+          "en": "At the onset of the cool season",
+          "hi": "ठंड के आरंभ में"
+        },
+        {
+          "en": "In summer before kharif sowing",
+          "hi": "खरीफ की बुआई से पहले गर्मियों में"
+        }
+      ],
+      "q": {
+        "en": "When are rabi crops generally sown?",
+        "hi": "रबी की फसलें सामान्यतः कब बोई जाती हैं?"
+      },
+      "solution": {
+        "en": "Rabi sowing begins as the cool season sets in after the monsoon.",
+        "hi": "मानसून के बाद ठंड शुरू होने पर रबी की बुआई होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.rabi-sowing",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Watermelon and rice",
+          "hi": "तरबूज और धान"
+        },
+        {
+          "en": "Cucumber and watermelon",
+          "hi": "खीरा और तरबूज"
+        },
+        {
+          "en": "Rice and pearl millet",
+          "hi": "धान और बाजरा"
+        },
+        {
+          "en": "Chickpea and mustard",
+          "hi": "चना और सरसों"
+        }
+      ],
+      "q": {
+        "en": "Besides wheat, which pair consists of rabi crops?",
+        "hi": "गेहूँ के अलावा कौन-सी जोड़ी रबी फसलों की है?"
+      },
+      "solution": {
+        "en": "Chickpea and mustard are examples of rabi crops.",
+        "hi": "चना और सरसों रबी में उगाई जाने वाली फसलों के उदाहरण हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.rabi-examples",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mustard and wheat",
+          "hi": "सरसों और गेहूँ"
+        },
+        {
+          "en": "Rice and pearl millet",
+          "hi": "धान और बाजरा"
+        },
+        {
+          "en": "Cucumber and watermelon",
+          "hi": "खीरा और तरबूज"
+        },
+        {
+          "en": "Wheat and chickpea",
+          "hi": "गेहूँ और चना"
+        }
+      ],
+      "q": {
+        "en": "Which pair can be grown in the zaid season?",
+        "hi": "जायद की अवधि में कौन-सी जोड़ी उगाई जा सकती है?"
+      },
+      "solution": {
+        "en": "Cucumber and watermelon are examples of zaid crops.",
+        "hi": "जायद में खीरा और तरबूज जैसी फसलें उगती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.zaid-examples",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Frost and low moisture",
+          "hi": "पाला और कम नमी"
+        },
+        {
+          "en": "Warmth and adequate moisture",
+          "hi": "गर्मी और पर्याप्त नमी"
+        },
+        {
+          "en": "Cool dry air and soil without water",
+          "hi": "ठंडी, शुष्क हवा और बिना पानी की मिट्टी"
+        },
+        {
+          "en": "Severe cold and persistent drought",
+          "hi": "तेज ठंड और लगातार सूखा"
+        }
+      ],
+      "q": {
+        "en": "What conditions does rice need during growth?",
+        "hi": "धान को बढ़वार के दौरान कैसी परिस्थितियाँ चाहिए?"
+      },
+      "solution": {
+        "en": "Warmth and sufficient moisture support rice growth.",
+        "hi": "धान की बढ़वार के लिए गर्मी और पर्याप्त नमी उपयुक्त हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.rice-climate",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Persistent heavy rain at both stages",
+          "hi": "दोनों अवस्थाओं में लगातार तेज वर्षा"
+        },
+        {
+          "en": "Hot during growth and continuously wet during ripening",
+          "hi": "बढ़वार में गर्म और पकने पर लगातार नम मौसम"
+        },
+        {
+          "en": "Cool during growth and relatively dry during ripening",
+          "hi": "बढ़वार में ठंडा और पकने के समय अपेक्षाकृत शुष्क मौसम"
+        },
+        {
+          "en": "Waterlogged while growing and heavy rain during ripening",
+          "hi": "बढ़वार में जलभराव और पकने पर तेज बारिश"
+        }
+      ],
+      "q": {
+        "en": "Which option gives suitable conditions for wheat as it grows and ripens?",
+        "hi": "गेहूँ के लिए बढ़वार और पकने की अनुकूल दशाएँ किस विकल्प में हैं?"
+      },
+      "solution": {
+        "en": "Wheat grows best in cool conditions and ripens in relatively dry weather.",
+        "hi": "गेहूँ को बढ़वार के समय ठंडक और पकने पर अपेक्षाकृत शुष्क दशाएँ पसंद हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.wheat-climate",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Red soil alone",
+          "hi": "लाल मिट्टी ही"
+        },
+        {
+          "en": "Black soil",
+          "hi": "काली मिट्टी"
+        },
+        {
+          "en": "Alluvial soil alone",
+          "hi": "जलोढ़ मिट्टी ही"
+        },
+        {
+          "en": "Laterite soil alone",
+          "hi": "लैटेराइट मिट्टी ही"
+        }
+      ],
+      "q": {
+        "en": "Which soil does the chapter identify as useful for cotton?",
+        "hi": "कपास की खेती के लिए पाठ किस मिट्टी को उपयोगी बताता है?"
+      },
+      "solution": {
+        "en": "The chapter identifies black soil as suitable for cotton.",
+        "hi": "काली मिट्टी को कपास की खेती के लिए उपयोगी बताया गया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.cotton-soil",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "An extremely dry rocky slope",
+          "hi": "अत्यधिक शुष्क चट्टानी ढलान"
+        },
+        {
+          "en": "A dry plain without irrigation",
+          "hi": "शुष्क मैदान जिसमें सिंचाई न हो"
+        },
+        {
+          "en": "A well-drained slope in a humid climate",
+          "hi": "नम जलवायु की अच्छी जल निकासी वाली ढाल"
+        },
+        {
+          "en": "A permanently waterlogged flat field",
+          "hi": "लगातार पानी से भरा समतल खेत"
+        }
+      ],
+      "q": {
+        "en": "Which field is most suitable for tea?",
+        "hi": "चाय के लिए कौन-सा खेत सबसे अनुकूल है?"
+      },
+      "solution": {
+        "en": "Tea benefits from moisture combined with good drainage.",
+        "hi": "चाय के लिए नमी के साथ अच्छी निकासी चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.tea-climate",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "To increase the height of the slope",
+          "hi": "ढाल की ऊँचाई बढ़ाने के लिए"
+        },
+        {
+          "en": "To remove all moisture from the soil",
+          "hi": "मिट्टी का सारा पानी हटाने के लिए"
+        },
+        {
+          "en": "To reduce waterlogging",
+          "hi": "जलभराव कम करने के लिए"
+        },
+        {
+          "en": "To eliminate the crop’s need for moisture",
+          "hi": "फसल में नमी की जरूरत समाप्त करने के लिए"
+        }
+      ],
+      "q": {
+        "en": "Why should excess water drain away from a tea field even when moisture is needed?",
+        "hi": "नमी पर्याप्त होने पर भी चाय के खेत में अतिरिक्त पानी निकलना क्यों जरूरी है?"
+      },
+      "solution": {
+        "en": "Good drainage prevents excess water collecting on moist land.",
+        "hi": "अच्छी निकासी नमी वाली जमीन में अतिरिक्त पानी जमा होने से रोकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.tea-drainage",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Watermelon and mustard alone",
+          "hi": "केवल तरबूज और सरसों"
+        },
+        {
+          "en": "Wheat and, in some areas, rice",
+          "hi": "गेहूँ और कुछ क्षेत्रों में धान"
+        },
+        {
+          "en": "Tea and cucumber alone",
+          "hi": "केवल चाय और खीरा"
+        },
+        {
+          "en": "Cotton and chickpea alone",
+          "hi": "केवल कपास और चना"
+        }
+      ],
+      "q": {
+        "en": "Which crop yields initially rose during the Green Revolution according to the chapter?",
+        "hi": "हरित क्रांति के आरंभ में किन फसलों की उपज बढ़ी, जैसा पाठ में बताया गया है?"
+      },
+      "solution": {
+        "en": "Early yield gains were seen in wheat and in rice in some areas.",
+        "hi": "पहला लाभ गेहूँ और कुछ क्षेत्रों में धान की बढ़ी उपज के रूप में दिखा।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.early-yields",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Continuous single-crop cultivation",
+          "hi": "एक ही फसल लगातार उगाना"
+        },
+        {
+          "en": "Rainwater harvesting",
+          "hi": "वर्षाजल संचयन"
+        },
+        {
+          "en": "Crop storage",
+          "hi": "फसल भंडारण"
+        },
+        {
+          "en": "Crop rotation",
+          "hi": "फसल चक्र"
+        }
+      ],
+      "q": {
+        "en": "On one field, chickpea is grown in rabi and rice in the following kharif. Which method does this illustrate?",
+        "hi": "एक ही खेत में रबी में चना और अगले खरीफ में धान उगाया गया। यह किस पद्धति का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Crop rotation grows different crops in sequence on the same field.",
+        "hi": "फसल चक्र में एक खेत पर अलग फसलें क्रम से उगाई जाती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.crop-rotation-method",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dependence on the price or loss of just one crop",
+          "hi": "किसी एक फसल के दाम या नुकसान पर निर्भरता"
+        },
+        {
+          "en": "Having full information on local markets",
+          "hi": "स्थानीय बाजार की पूरी जानकारी मिलना"
+        },
+        {
+          "en": "Having access to storage",
+          "hi": "भंडारण की सुविधा उपलब्ध होना"
+        },
+        {
+          "en": "Prices of every crop always rising",
+          "hi": "हर फसल के भाव का हमेशा बढ़ना"
+        }
+      ],
+      "q": {
+        "en": "What income risk can decrease if a farmer grows several different crops?",
+        "hi": "किसान कई अलग फसलें उगाए तो आय के किस जोखिम में कमी आ सकती है?"
+      },
+      "solution": {
+        "en": "Diversification makes farm income less dependent on the sale or loss of one crop.",
+        "hi": "फसल विविधीकरण आय को एक फसल की बिक्री या नुकसान पर कम निर्भर करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.diversification",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Growing exactly the same crop every season",
+          "hi": "हर मौसम में ठीक वही फसल लगाना"
+        },
+        {
+          "en": "Crop rotation and balanced nutrition",
+          "hi": "फसल चक्र और संतुलित पोषण"
+        },
+        {
+          "en": "Removing topsoil with residues every season",
+          "hi": "फसल अवशेष के साथ हर बार उपजाऊ मिट्टी हटाना"
+        },
+        {
+          "en": "Unbalanced fertilizer use without regard to soil needs",
+          "hi": "मिट्टी की जरूरत जाने बिना खाद का असंतुलित प्रयोग"
+        }
+      ],
+      "q": {
+        "en": "Which measure helps protect long-term soil fertility while raising output?",
+        "hi": "उपज बढ़ाते हुए लंबे समय तक मिट्टी की उर्वरता बनाए रखने के लिए कौन-सा उपाय बेहतर है?"
+      },
+      "solution": {
+        "en": "Crop rotation and supplying nutrients according to need help maintain soil fertility.",
+        "hi": "फसल चक्र और जरूरत के मुताबिक पोषण मिट्टी की उर्वरता बचाने में मदद करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.balanced-nutrition",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Using leaking channels",
+          "hi": "लीक वाली नालियों का उपयोग"
+        },
+        {
+          "en": "Uncontrolled water flow",
+          "hi": "अनियंत्रित जल बहाव"
+        },
+        {
+          "en": "Keeping fields permanently flooded",
+          "hi": "खेत में लगातार जलभराव"
+        },
+        {
+          "en": "Micro-irrigation",
+          "hi": "सूक्ष्म सिंचाई"
+        }
+      ],
+      "q": {
+        "en": "Which method is identified to improve water-use efficiency in irrigation?",
+        "hi": "सिंचाई में पानी का कुशल इस्तेमाल बढ़ाने के लिए कौन-सा तरीका बताया गया है?"
+      },
+      "solution": {
+        "en": "Micro-irrigation helps apply water in a more controlled way.",
+        "hi": "सूक्ष्म सिंचाई पानी को ज्यादा नियंत्रित तरीके से देने में मदद करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.efficient-irrigation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Safe storage and suitable processing",
+          "hi": "सुरक्षित भंडारण और उपयुक्त प्रसंस्करण"
+        },
+        {
+          "en": "Leaving all grain exposed to rain",
+          "hi": "सारा अनाज खुले में बरसात में छोड़ना"
+        },
+        {
+          "en": "Increasing sowing for the next crop",
+          "hi": "अगली फसल की बुआई बढ़ाना"
+        },
+        {
+          "en": "Irrigating a crop that has already been harvested",
+          "hi": "पहले से कटी फसल को फिर सींचना"
+        }
+      ],
+      "q": {
+        "en": "Which measure directly helps prevent produce from spoiling after harvest?",
+        "hi": "कटाई के बाद किसान की उपज खराब होने से बचाने के लिए कौन-सा उपाय सीधे काम आता है?"
+      },
+      "solution": {
+        "en": "Safe storage and processing can reduce post-harvest losses.",
+        "hi": "सुरक्षित भंडारण और प्रसंस्करण कटाई के बाद की हानि घटा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.post-harvest",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "More sales options can reduce pressure to sell.",
+          "hi": "बेचने के अधिक विकल्प मिलने से बिक्री का दबाव कम हो सकता है।"
+        },
+        {
+          "en": "Crop storage ends everywhere.",
+          "hi": "फसल का भंडारण हर जगह बंद हो जाता है।"
+        },
+        {
+          "en": "Contact with buyers ends.",
+          "hi": "खरीदारों से संपर्क खत्म होता है।"
+        },
+        {
+          "en": "All produce must be given away without payment.",
+          "hi": "हर उपज को बिना भुगतान देना पड़ता है।"
+        }
+      ],
+      "q": {
+        "en": "How can access to suitable markets help farm income?",
+        "hi": "उचित बाजार पहुँच किसान की आय में कैसे मदद कर सकती है?"
+      },
+      "solution": {
+        "en": "Better market access can give farmers more selling options.",
+        "hi": "बेहतर बाजार पहुँच से किसान बिक्री के अधिक विकल्प देख सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.market-access",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Differences in local irrigation, temperature and rainfall",
+          "hi": "स्थानीय सिंचाई, तापमान और बारिश में अंतर"
+        },
+        {
+          "en": "The crop name beginning with a different letter",
+          "hi": "फसल का नाम अलग अक्षर से शुरू होना"
+        },
+        {
+          "en": "The colour of the farm receipt",
+          "hi": "खेत की रसीद के कागज का रंग"
+        },
+        {
+          "en": "The height of the market building",
+          "hi": "बाजार की इमारत की ऊँचाई"
+        }
+      ],
+      "q": {
+        "en": "Why can the sowing time of the same crop differ across regions?",
+        "hi": "एक ही फसल की बुआई का समय अलग इलाकों में बदलने की कौन-सी वजह है?"
+      },
+      "solution": {
+        "en": "Local water and weather conditions affect crop timing.",
+        "hi": "स्थानीय जल और मौसम की दशाएँ फसल का समय प्रभावित करती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.local-calendar",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Copy another region’s calendar exactly.",
+          "hi": "केवल दूसरे इलाके का फसल कैलेंडर हूबहू अपनाना"
+        },
+        {
+          "en": "Select seeds without considering irrigation.",
+          "hi": "सिंचाई की उपलब्धता पर विचार किए बिना बीज चुनना"
+        },
+        {
+          "en": "Always choose the crop that needs the most water.",
+          "hi": "सबसे ज्यादा पानी चाहने वाली फसल हर बार चुनना"
+        },
+        {
+          "en": "Choose a crop suited to local soil, weather and water availability.",
+          "hi": "स्थानीय मिट्टी, मौसम और जल उपलब्धता के अनुसार फसल चुनना"
+        }
+      ],
+      "q": {
+        "en": "Which crop-selection principle fits the chapter in an area with limited water?",
+        "hi": "कम पानी वाले इलाके में फसल चुनते समय कौन-सा सिद्धांत पाठ के अनुकूल है?"
+      },
+      "solution": {
+        "en": "Locally suited seeds and crops can support sustainable resource use.",
+        "hi": "स्थानीय परिस्थितियों के अनुकूल बीज और फसलें संसाधनों के टिकाऊ उपयोग में मदद करती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.crop-matching",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH10-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Fertilizer and farming technology",
+          "hi": "खाद और कृषि तकनीक"
+        },
+        {
+          "en": "Docks and steamships",
+          "hi": "गोदी और भापपोत"
+        },
+        {
+          "en": "City buses and rent controls",
+          "hi": "शहरी बस सेवा और किराया नियंत्रण"
+        },
+        {
+          "en": "Imported prepared food and cloth",
+          "hi": "आयातित तैयार भोजन और कपड़ा"
+        }
+      ],
+      "q": {
+        "en": "Besides seeds and irrigation, what other farm inputs and practices expanded during the Green Revolution?",
+        "hi": "बीज और सिंचाई के अतिरिक्त हरित क्रांति में किन कृषि उपायों का उपयोग बढ़ा?"
+      },
+      "solution": {
+        "en": "The Green Revolution combined improved seeds and irrigation with fertilizer and farming technology.",
+        "hi": "हरित क्रांति में उन्नत बीज, सिंचाई, खाद और कृषि तकनीक के संयुक्त उपयोग पर जोर था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH10.green-revolution-inputs",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Agriculture",
+    "hi": "कृषि"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.ENG.CH25",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Giridhar Jha",
+          "hi": "गिरिधर झा"
+        },
+        {
+          "en": "O. Henry",
+          "hi": "ओ. हेनरी"
+        },
+        {
+          "en": "Premchand",
+          "hi": "प्रेमचंद"
+        },
+        {
+          "en": "John Galsworthy",
+          "hi": "जॉन गॉल्सवर्दी"
+        }
+      ],
+      "q": {
+        "en": "Who is credited with The Last Leaf?",
+        "hi": "द लास्ट लीफ के लेखक कौन हैं?"
+      },
+      "solution": {
+        "en": "The source names O. Henry as the author.",
+        "hi": "स्रोत ओ. हेनरी को लेखक बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.author",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "A teacher",
+          "hi": "शिक्षक"
+        },
+        {
+          "en": "A railway guard",
+          "hi": "रेलवे प्रहरी"
+        },
+        {
+          "en": "A farmer",
+          "hi": "किसान"
+        },
+        {
+          "en": "Johnsy",
+          "hi": "जॉन्सी"
+        }
+      ],
+      "q": {
+        "en": "Which artist falls ill?",
+        "hi": "कौन-सी कलाकार बीमार पड़ती है?"
+      },
+      "solution": {
+        "en": "Johnsy suffers from pneumonia.",
+        "hi": "जॉन्सी निमोनिया से पीड़ित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "A railway guard",
+          "hi": "रेलवे प्रहरी"
+        },
+        {
+          "en": "A teacher",
+          "hi": "शिक्षक"
+        },
+        {
+          "en": "A village merchant",
+          "hi": "गाँव का व्यापारी"
+        },
+        {
+          "en": "Sue",
+          "hi": "सू"
+        }
+      ],
+      "q": {
+        "en": "Who looks after Johnsy?",
+        "hi": "जॉन्सी की देखभाल कौन करता है?"
+      },
+      "solution": {
+        "en": "Sue stays with her ill friend.",
+        "hi": "सू बीमार सहेली के साथ रहती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "A farmer",
+          "hi": "किसान"
+        },
+        {
+          "en": "A village merchant",
+          "hi": "गाँव का व्यापारी"
+        },
+        {
+          "en": "Behrman",
+          "hi": "बेहरमन"
+        },
+        {
+          "en": "A teacher",
+          "hi": "शिक्षक"
+        }
+      ],
+      "q": {
+        "en": "Who paints the leaf?",
+        "hi": "पत्ते का चित्र कौन बनाता है?"
+      },
+      "solution": {
+        "en": "Behrman secretly replaces the fallen leaf with art.",
+        "hi": "बेहरमन गुप्त रूप से गिरे पत्ते की जगह चित्र बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pneumonia",
+          "hi": "निमोनिया"
+        },
+        {
+          "en": "Dengue",
+          "hi": "डेंगू"
+        },
+        {
+          "en": "Measles",
+          "hi": "खसरा"
+        },
+        {
+          "en": "Malaria",
+          "hi": "मलेरिया"
+        }
+      ],
+      "q": {
+        "en": "Which illness affects Johnsy?",
+        "hi": "जॉन्सी को कौन-सी बीमारी होती है?"
+      },
+      "solution": {
+        "en": "The story explicitly describes pneumonia.",
+        "hi": "कहानी स्पष्ट रूप से निमोनिया बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ivy",
+          "hi": "आइवी बेल"
+        },
+        {
+          "en": "Rose bush",
+          "hi": "गुलाब की झाड़ी"
+        },
+        {
+          "en": "Lotus",
+          "hi": "कमल"
+        },
+        {
+          "en": "Mango tree",
+          "hi": "आम का पेड़"
+        }
+      ],
+      "q": {
+        "en": "What kind of plant grows outside her window?",
+        "hi": "उसकी खिड़की के बाहर कौन-सा पौधा उगता है?"
+      },
+      "solution": {
+        "en": "She watches leaves fall from the climbing vine.",
+        "hi": "वह चढ़ने वाली बेल के पत्ते गिरते देखती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "A lesson in astronomy",
+          "hi": "खगोल विज्ञान का पाठ"
+        },
+        {
+          "en": "A discussion about taxation",
+          "hi": "कर पर चर्चा"
+        },
+        {
+          "en": "A plan to win a race",
+          "hi": "दौड़ जीतने की योजना"
+        },
+        {
+          "en": "Her remaining life",
+          "hi": "अपना बचा हुआ जीवन"
+        }
+      ],
+      "q": {
+        "en": "What does Johnsy connect with the falling leaves?",
+        "hi": "जॉन्सी गिरते पत्तों को किससे जोड़ती है?"
+      },
+      "solution": {
+        "en": "She believes her life will end with the final leaf.",
+        "hi": "वह मानती है कि अंतिम पत्ते के साथ उसका जीवन समाप्त होगा।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "A sunny heatwave",
+          "hi": "तेज गर्मी की लहर"
+        },
+        {
+          "en": "A storm",
+          "hi": "तूफान"
+        },
+        {
+          "en": "A calm afternoon",
+          "hi": "शांत दोपहर"
+        },
+        {
+          "en": "A dustless clear day",
+          "hi": "धूल रहित साफ दिन"
+        }
+      ],
+      "q": {
+        "en": "What weather event occurs before the apparent last leaf remains?",
+        "hi": "अंतिम पत्ता बचा दिखने से पहले कौन-सी मौसम घटना होती है?"
+      },
+      "solution": {
+        "en": "The leaf appears to endure a stormy night.",
+        "hi": "पत्ता तूफानी रात सहता हुआ दिखाई देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "A search for buried wealth",
+          "hi": "दबे धन की खोज"
+        },
+        {
+          "en": "A lesson in astronomy",
+          "hi": "खगोल विज्ञान का पाठ"
+        },
+        {
+          "en": "A competition for a title",
+          "hi": "उपाधि की प्रतियोगिता"
+        },
+        {
+          "en": "Her desire to live returns.",
+          "hi": "जीने की इच्छा लौटती है।"
+        }
+      ],
+      "q": {
+        "en": "What changes in Johnsy when the leaf seems to survive?",
+        "hi": "पत्ता बचा दिखने पर जॉन्सी में क्या बदलता है?"
+      },
+      "solution": {
+        "en": "The apparently surviving leaf prompts renewed hope.",
+        "hi": "बचा दिखाई देता पत्ता नई आशा देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Repairing a car",
+          "hi": "कार ठीक करना"
+        },
+        {
+          "en": "Painting",
+          "hi": "चित्रकारी"
+        },
+        {
+          "en": "Racing horses",
+          "hi": "घोड़ों की दौड़"
+        },
+        {
+          "en": "Playing chess",
+          "hi": "शतरंज खेलना"
+        }
+      ],
+      "q": {
+        "en": "What renewed interest does Johnsy show besides eating?",
+        "hi": "भोजन के अलावा जॉन्सी किसमें फिर रुचि दिखाती है?"
+      },
+      "solution": {
+        "en": "She begins thinking about art again.",
+        "hi": "वह फिर कला के बारे में सोचती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Shopkeeper",
+          "hi": "दुकानदार"
+        },
+        {
+          "en": "Judge",
+          "hi": "न्यायाधीश"
+        },
+        {
+          "en": "Painter",
+          "hi": "चित्रकार"
+        },
+        {
+          "en": "Sailor",
+          "hi": "नाविक"
+        }
+      ],
+      "q": {
+        "en": "What is Behrman's occupation?",
+        "hi": "बेहरमन का पेशा क्या है?"
+      },
+      "solution": {
+        "en": "He is a neighbouring artist.",
+        "hi": "वह पड़ोस का कलाकार है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "A plan to win a race",
+          "hi": "दौड़ जीतने की योजना"
+        },
+        {
+          "en": "A search for buried wealth",
+          "hi": "दबे धन की खोज"
+        },
+        {
+          "en": "Creating a masterpiece",
+          "hi": "उत्कृष्ट कलाकृति बनाना"
+        },
+        {
+          "en": "A discussion about taxation",
+          "hi": "कर पर चर्चा"
+        }
+      ],
+      "q": {
+        "en": "What achievement has Behrman long dreamed of?",
+        "hi": "बेहरमन लंबे समय से किस उपलब्धि का सपना देखता है?"
+      },
+      "solution": {
+        "en": "The painted leaf ultimately fulfils that aspiration.",
+        "hi": "चित्रित पत्ता अंततः उसकी आकांक्षा पूरी करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "On a ceiling",
+          "hi": "छत पर"
+        },
+        {
+          "en": "On a book cover",
+          "hi": "किताब के आवरण पर"
+        },
+        {
+          "en": "On the wall",
+          "hi": "दीवार पर"
+        },
+        {
+          "en": "On a table",
+          "hi": "मेज पर"
+        }
+      ],
+      "q": {
+        "en": "Where is the replacement leaf painted?",
+        "hi": "प्रतिस्थापन पत्ता कहाँ चित्रित है?"
+      },
+      "solution": {
+        "en": "It is a realistic painting on the wall, not an actual leaf.",
+        "hi": "यह दीवार पर वास्तविक जैसा चित्र है, असली पत्ता नहीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "It never flutters in the wind.",
+          "hi": "वह हवा में कभी नहीं फड़फड़ाता।"
+        },
+        {
+          "en": "A discussion about taxation",
+          "hi": "कर पर चर्चा"
+        },
+        {
+          "en": "A search for buried wealth",
+          "hi": "दबे धन की खोज"
+        },
+        {
+          "en": "A competition for a title",
+          "hi": "उपाधि की प्रतियोगिता"
+        }
+      ],
+      "q": {
+        "en": "Which observation shows that the leaf is not real?",
+        "hi": "कौन-सा अवलोकन बताता है कि पत्ता असली नहीं है?"
+      },
+      "solution": {
+        "en": "A painted image cannot move like a living leaf.",
+        "hi": "चित्र जीवित पत्ते की तरह हिल नहीं सकता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.clues",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "A school bell",
+          "hi": "विद्यालय घंटी"
+        },
+        {
+          "en": "A ladder",
+          "hi": "सीढ़ी"
+        },
+        {
+          "en": "A wristwatch",
+          "hi": "कलाई घड़ी"
+        },
+        {
+          "en": "A cooking pot",
+          "hi": "खाने का बर्तन"
+        }
+      ],
+      "q": {
+        "en": "Which object suggests that Behrman climbed to paint?",
+        "hi": "कौन-सी वस्तु बताती है कि बेहरमन चित्र बनाने चढ़ा था?"
+      },
+      "solution": {
+        "en": "The moved ladder is evidence of his work outside.",
+        "hi": "हटी हुई सीढ़ी बाहर उसके काम का प्रमाण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.clues",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "A wristwatch",
+          "hi": "कलाई घड़ी"
+        },
+        {
+          "en": "A cooking pot",
+          "hi": "खाने का बर्तन"
+        },
+        {
+          "en": "A school bell",
+          "hi": "विद्यालय घंटी"
+        },
+        {
+          "en": "A lantern",
+          "hi": "लालटेन"
+        }
+      ],
+      "q": {
+        "en": "Which item provides evidence of working in darkness?",
+        "hi": "कौन-सी वस्तु अँधेरे में काम करने का प्रमाण है?"
+      },
+      "solution": {
+        "en": "The lantern is among the clues found after the storm.",
+        "hi": "तूफान के बाद मिली वस्तुओं में लालटेन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.clues",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Black and white",
+          "hi": "काला और सफेद"
+        },
+        {
+          "en": "Green and yellow",
+          "hi": "हरा और पीला"
+        },
+        {
+          "en": "Pink and purple",
+          "hi": "गुलाबी और बैंगनी"
+        },
+        {
+          "en": "Red and blue",
+          "hi": "लाल और नीला"
+        }
+      ],
+      "q": {
+        "en": "What colours are found mixed for the leaf?",
+        "hi": "पत्ते के लिए कौन-से रंग मिले हुए पाए जाते हैं?"
+      },
+      "solution": {
+        "en": "The mixed paints help explain the realistic image.",
+        "hi": "मिले रंग वास्तविक जैसे चित्र की व्याख्या करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.clues",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Freshly ironed",
+          "hi": "ताजे इस्त्री किए"
+        },
+        {
+          "en": "Completely dry",
+          "hi": "पूरी तरह सूखे"
+        },
+        {
+          "en": "Packed in a box",
+          "hi": "डिब्बे में बंद"
+        },
+        {
+          "en": "Soaking wet",
+          "hi": "पूरी तरह भीगे"
+        }
+      ],
+      "q": {
+        "en": "What condition are Behrman's clothes and shoes found in?",
+        "hi": "बेहरमन के कपड़े और जूते किस दशा में मिलते हैं?"
+      },
+      "solution": {
+        "en": "They indicate exposure to the storm.",
+        "hi": "वे तूफान में बाहर होने का संकेत देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.clues",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "A railway guard",
+          "hi": "रेलवे प्रहरी"
+        },
+        {
+          "en": "A village merchant",
+          "hi": "गाँव का व्यापारी"
+        },
+        {
+          "en": "Sue",
+          "hi": "सू"
+        },
+        {
+          "en": "A farmer",
+          "hi": "किसान"
+        }
+      ],
+      "q": {
+        "en": "Who reveals the truth about the leaf?",
+        "hi": "पत्ते की सच्चाई कौन बताता है?"
+      },
+      "solution": {
+        "en": "Sue explains how Behrman created it.",
+        "hi": "सू बताती है कि बेहरमन ने इसे कैसे बनाया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "He dies of pneumonia.",
+          "hi": "वह निमोनिया से मर जाता है।"
+        },
+        {
+          "en": "A competition for a title",
+          "hi": "उपाधि की प्रतियोगिता"
+        },
+        {
+          "en": "A lesson in astronomy",
+          "hi": "खगोल विज्ञान का पाठ"
+        },
+        {
+          "en": "A discussion about taxation",
+          "hi": "कर पर चर्चा"
+        }
+      ],
+      "q": {
+        "en": "What happens to Behrman at the end?",
+        "hi": "अंत में बेहरमन का क्या होता है?"
+      },
+      "solution": {
+        "en": "The final revelation links his death with the act of painting.",
+        "hi": "अंतिम खुलासा उसकी मृत्यु और चित्रकारी के कार्य को जोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "A sporting event",
+          "hi": "खेल आयोजन"
+        },
+        {
+          "en": "A climbing vine",
+          "hi": "चढ़ने वाली बेल"
+        },
+        {
+          "en": "A railway ticket",
+          "hi": "रेल टिकट"
+        },
+        {
+          "en": "A distant city",
+          "hi": "दूर का नगर"
+        }
+      ],
+      "q": {
+        "en": "What does ivy refer to?",
+        "hi": "Ivy किसे कहते हैं?"
+      },
+      "solution": {
+        "en": "Ivy grows along walls and other surfaces.",
+        "hi": "आइवी दीवारों और अन्य सतहों पर चढ़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "A sporting event",
+          "hi": "खेल आयोजन"
+        },
+        {
+          "en": "A railway ticket",
+          "hi": "रेल टिकट"
+        },
+        {
+          "en": "A distant city",
+          "hi": "दूर का नगर"
+        },
+        {
+          "en": "Move lightly in the air",
+          "hi": "हवा में फड़फड़ाना"
+        }
+      ],
+      "q": {
+        "en": "What does flutter mean?",
+        "hi": "Flutter का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Real leaves can flutter when wind blows.",
+        "hi": "हवा चलने पर असली पत्ते फड़फड़ा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "A building caretaker",
+          "hi": "इमारत की देखभाल करने वाला"
+        },
+        {
+          "en": "A sporting event",
+          "hi": "खेल आयोजन"
+        },
+        {
+          "en": "A musical tune",
+          "hi": "संगीत धुन"
+        },
+        {
+          "en": "A railway ticket",
+          "hi": "रेल टिकट"
+        }
+      ],
+      "q": {
+        "en": "What is a janitor?",
+        "hi": "Janitor कौन होता है?"
+      },
+      "solution": {
+        "en": "The term names a person responsible for building upkeep.",
+        "hi": "शब्द इमारत के रखरखाव के जिम्मेदार व्यक्ति को बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "A written contract",
+          "hi": "लिखित अनुबंध"
+        },
+        {
+          "en": "A surface for mixing colours",
+          "hi": "रंग मिलाने की पट्टी"
+        },
+        {
+          "en": "A musical tune",
+          "hi": "संगीत धुन"
+        },
+        {
+          "en": "A distant city",
+          "hi": "दूर का नगर"
+        }
+      ],
+      "q": {
+        "en": "What is a painter's palette?",
+        "hi": "चित्रकार की palette क्या होती है?"
+      },
+      "solution": {
+        "en": "Artists use a palette to hold and mix paint.",
+        "hi": "कलाकार पट्टी पर रंग रखते और मिलाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "A musical tune",
+          "hi": "संगीत धुन"
+        },
+        {
+          "en": "A written contract",
+          "hi": "लिखित अनुबंध"
+        },
+        {
+          "en": "An exceptionally fine work of art",
+          "hi": "असाधारण उत्कृष्ट कलाकृति"
+        },
+        {
+          "en": "A railway ticket",
+          "hi": "रेल टिकट"
+        }
+      ],
+      "q": {
+        "en": "What is a masterpiece?",
+        "hi": "Masterpiece क्या है?"
+      },
+      "solution": {
+        "en": "Behrman's leaf earns this description through its impact.",
+        "hi": "बेहरमन का पत्ता अपने प्रभाव से यह वर्णन पाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Nutrition",
+          "hi": "पोषण"
+        },
+        {
+          "en": "A railway ticket",
+          "hi": "रेल टिकट"
+        },
+        {
+          "en": "A distant city",
+          "hi": "दूर का नगर"
+        },
+        {
+          "en": "A musical tune",
+          "hi": "संगीत धुन"
+        }
+      ],
+      "q": {
+        "en": "What does nourishment mean?",
+        "hi": "Nourishment का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Nourishment supports the body's needs.",
+        "hi": "पोषण शरीर की जरूरतें पूरी करने में मदद करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "A plan to win a race",
+          "hi": "दौड़ जीतने की योजना"
+        },
+        {
+          "en": "A discussion about taxation",
+          "hi": "कर पर चर्चा"
+        },
+        {
+          "en": "A competition for a title",
+          "hi": "उपाधि की प्रतियोगिता"
+        },
+        {
+          "en": "From expected death to hope",
+          "hi": "अपेक्षित मृत्यु से आशा तक"
+        }
+      ],
+      "q": {
+        "en": "How does the symbolic meaning of the leaf change?",
+        "hi": "पत्ते का प्रतीकात्मक अर्थ कैसे बदलता है?"
+      },
+      "solution": {
+        "en": "The same image first discourages and then encourages Johnsy.",
+        "hi": "वही बिंब पहले जॉन्सी को निराश फिर प्रोत्साहित करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "A lesson in astronomy",
+          "hi": "खगोल विज्ञान का पाठ"
+        },
+        {
+          "en": "A competition for a title",
+          "hi": "उपाधि की प्रतियोगिता"
+        },
+        {
+          "en": "It gives another person hope through its realism.",
+          "hi": "यह यथार्थता से दूसरे व्यक्ति को आशा देता है।"
+        },
+        {
+          "en": "A search for buried wealth",
+          "hi": "दबे धन की खोज"
+        }
+      ],
+      "q": {
+        "en": "Why is Behrman's painting called his finest achievement?",
+        "hi": "बेहरमन का चित्र उसकी श्रेष्ठ उपलब्धि क्यों है?"
+      },
+      "solution": {
+        "en": "The painting has a profound human effect, not merely aesthetic value.",
+        "hi": "चित्र का गहरा मानवीय प्रभाव है, केवल सौंदर्य मूल्य नहीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "The apparently natural leaf is revealed as art.",
+          "hi": "प्राकृतिक दिखने वाला पत्ता चित्र निकलता है।"
+        },
+        {
+          "en": "A plan to win a race",
+          "hi": "दौड़ जीतने की योजना"
+        },
+        {
+          "en": "A competition for a title",
+          "hi": "उपाधि की प्रतियोगिता"
+        },
+        {
+          "en": "A search for buried wealth",
+          "hi": "दबे धन की खोज"
+        }
+      ],
+      "q": {
+        "en": "What makes the ending a surprise?",
+        "hi": "अंत आश्चर्यजनक क्यों है?"
+      },
+      "solution": {
+        "en": "The revelation changes the reader's understanding of earlier events.",
+        "hi": "खुलासा पहले की घटनाओं की समझ बदलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH25-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Hope, compassion and the power of art",
+          "hi": "आशा, करुणा और कला की शक्ति"
+        },
+        {
+          "en": "A plan to win a race",
+          "hi": "दौड़ जीतने की योजना"
+        },
+        {
+          "en": "A lesson in astronomy",
+          "hi": "खगोल विज्ञान का पाठ"
+        },
+        {
+          "en": "A competition for a title",
+          "hi": "उपाधि की प्रतियोगिता"
+        }
+      ],
+      "q": {
+        "en": "Which theme is central to the story?",
+        "hi": "कहानी का केंद्रीय विषय क्या है?"
+      },
+      "solution": {
+        "en": "The painted leaf renews Johnsy's will to live.",
+        "hi": "चित्रित पत्ता जॉन्सी की जीने की इच्छा लौटाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH25.theme",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "The Last Leaf",
+    "hi": "अंतिम पत्ता"
+  },
+  "version": "1.0"
+}

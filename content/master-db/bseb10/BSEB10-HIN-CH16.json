@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH16",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Raskhan",
+          "hi": "रसखान"
+        },
+        {
+          "en": "Ghananand",
+          "hi": "घनानंद"
+        },
+        {
+          "en": "Badrinarayan Chaudhary ‘Premghan’",
+          "hi": "बदरीनारायण चौधरी ‘प्रेमघन’"
+        },
+        {
+          "en": "Guru Nanak",
+          "hi": "गुरु नानक"
+        }
+      ],
+      "q": {
+        "en": "Who wrote Swadeshi?",
+        "hi": "स्वदेशी के रचनाकार कौन हैं?"
+      },
+      "solution": {
+        "en": "The poem is by Badrinarayan Chaudhary.",
+        "hi": "कविता बदरीनारायण चौधरी की है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.writer",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dinkar",
+          "hi": "दिनकर"
+        },
+        {
+          "en": "Agyeya",
+          "hi": "अज्ञेय"
+        },
+        {
+          "en": "Premghan",
+          "hi": "प्रेमघन"
+        },
+        {
+          "en": "Pant",
+          "hi": "पंत"
+        }
+      ],
+      "q": {
+        "en": "What is Badrinarayan Chaudhary’s literary name?",
+        "hi": "बदरीनारायण चौधरी का साहित्यिक नाम क्या है?"
+      },
+      "solution": {
+        "en": "He wrote under the name Premghan.",
+        "hi": "वे प्रेमघन नाम से लिखते थे।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.writer",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Savaiya",
+          "hi": "सवैया"
+        },
+        {
+          "en": "Soratha",
+          "hi": "सोरठा"
+        },
+        {
+          "en": "Doha",
+          "hi": "दोहा"
+        },
+        {
+          "en": "Chaupai",
+          "hi": "चौपाई"
+        }
+      ],
+      "q": {
+        "en": "Which metre is used in the poem?",
+        "hi": "कविता किस छंद में रची गई है?"
+      },
+      "solution": {
+        "en": "The poem consists of Dohas.",
+        "hi": "पाठ में दोहे हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.form",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Blind imitation of foreign goods and behaviour",
+          "hi": "विदेशी वस्तुओं और व्यवहार की अंधी नकल"
+        },
+        {
+          "en": "Respect for local language and goods",
+          "hi": "स्थानीय भाषा और वस्तुओं का सम्मान"
+        },
+        {
+          "en": "Encouragement of local production",
+          "hi": "स्थानीय उत्पादन को बढ़ावा"
+        },
+        {
+          "en": "Independent judgment",
+          "hi": "स्वतंत्र विवेक"
+        }
+      ],
+      "q": {
+        "en": "What tendency does the poet criticize?",
+        "hi": "कवि किस प्रवृत्ति की आलोचना करते हैं?"
+      },
+      "solution": {
+        "en": "Unthinking imitation of foreign behaviour is the target.",
+        "hi": "विदेशी व्यवहार की बिना सोचे नकल कविता का निशाना है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.central",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Blind imitation of foreign goods and behaviour",
+          "hi": "विदेशी वस्तुओं और व्यवहार की अंधी नकल"
+        },
+        {
+          "en": "Flattery and a subservient mentality",
+          "hi": "चापलूसी और दास-वृत्ति"
+        },
+        {
+          "en": "Treating only foreign goods as superior",
+          "hi": "केवल विदेशी वस्तु को श्रेष्ठ मानना"
+        },
+        {
+          "en": "Respect for local language and goods",
+          "hi": "स्थानीय भाषा और वस्तुओं का सम्मान"
+        }
+      ],
+      "q": {
+        "en": "What does the poet positively advocate?",
+        "hi": "कवि का सकारात्मक आग्रह क्या है?"
+      },
+      "solution": {
+        "en": "He advocates respect for domestic language and goods.",
+        "hi": "वे अपने देश की भाषा और वस्तुओं का सम्मान चाहते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.central",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Flattery and a subservient mentality",
+          "hi": "चापलूसी और दास-वृत्ति"
+        },
+        {
+          "en": "Self-respect",
+          "hi": "आत्मसम्मान"
+        },
+        {
+          "en": "Independent judgment",
+          "hi": "स्वतंत्र विवेक"
+        },
+        {
+          "en": "Managing one’s own conduct",
+          "hi": "अपना व्यवहार सँभालना"
+        }
+      ],
+      "q": {
+        "en": "What fault in self-proclaimed leaders is criticized?",
+        "hi": "नेतृत्व का दावा करने वालों में किस दोष पर चोट है?"
+      },
+      "solution": {
+        "en": "The poet criticizes flattery and subservience.",
+        "hi": "कवि चापलूसी और पराधीन मानसिकता का विरोध करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.leadership",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Respect for local language and goods",
+          "hi": "स्थानीय भाषा और वस्तुओं का सम्मान"
+        },
+        {
+          "en": "A gap between words and deeds",
+          "hi": "कथन और कर्म का अंतर"
+        },
+        {
+          "en": "Self-respect",
+          "hi": "आत्मसम्मान"
+        },
+        {
+          "en": "Independent judgment",
+          "hi": "स्वतंत्र विवेक"
+        }
+      ],
+      "q": {
+        "en": "What inconsistency does the final satire reveal?",
+        "hi": "अंतिम व्यंग्य में कौन-सी असंगति उजागर होती है?"
+      },
+      "solution": {
+        "en": "Claims conflict with actual conduct.",
+        "hi": "दावे और वास्तविक आचरण में विरोध दिखाई देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.leadership",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Foreign land",
+          "hi": "विदेश"
+        },
+        {
+          "en": "Local market",
+          "hi": "स्थानीय बाजार"
+        },
+        {
+          "en": "Domestic goods or local life",
+          "hi": "अपने देश में बनी वस्तु या स्थानीय जीवन"
+        },
+        {
+          "en": "Subservient or flattering attitude",
+          "hi": "पराधीन या चापलूस सोच"
+        }
+      ],
+      "q": {
+        "en": "What does swadeshi mean?",
+        "hi": "स्वदेशी का आशय क्या है?"
+      },
+      "solution": {
+        "en": "It refers to domestic goods and local life.",
+        "hi": "यह अपने देश की वस्तुओं और स्थानीय जीवन का बोध कराता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Domestic goods or local life",
+          "hi": "अपने देश में बनी वस्तु या स्थानीय जीवन"
+        },
+        {
+          "en": "Local market",
+          "hi": "स्थानीय बाजार"
+        },
+        {
+          "en": "Foreign land",
+          "hi": "विदेश"
+        },
+        {
+          "en": "Exaggerated praise for personal gain",
+          "hi": "लाभ के लिए बढ़ी-चढ़ी प्रशंसा"
+        }
+      ],
+      "q": {
+        "en": "Choose the meaning of pardes.",
+        "hi": "परदेस का अर्थ चुनिए।"
+      },
+      "solution": {
+        "en": "Pardes means foreign land.",
+        "hi": "परदेस का मतलब विदेश है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Foreign land",
+          "hi": "विदेश"
+        },
+        {
+          "en": "Domestic goods or local life",
+          "hi": "अपने देश में बनी वस्तु या स्थानीय जीवन"
+        },
+        {
+          "en": "Local market",
+          "hi": "स्थानीय बाजार"
+        },
+        {
+          "en": "Subservient or flattering attitude",
+          "hi": "पराधीन या चापलूस सोच"
+        }
+      ],
+      "q": {
+        "en": "What place is called a haat?",
+        "hi": "हाट किस स्थान को कहते हैं?"
+      },
+      "solution": {
+        "en": "A haat is a local market.",
+        "hi": "हाट स्थानीय बाजार है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Exaggerated praise for personal gain",
+          "hi": "लाभ के लिए बढ़ी-चढ़ी प्रशंसा"
+        },
+        {
+          "en": "Witty criticism",
+          "hi": "चुटीली आलोचना"
+        },
+        {
+          "en": "Subservient or flattering attitude",
+          "hi": "पराधीन या चापलूस सोच"
+        },
+        {
+          "en": "Domestic goods or local life",
+          "hi": "अपने देश में बनी वस्तु या स्थानीय जीवन"
+        }
+      ],
+      "q": {
+        "en": "What kind of thinking is das-vritti?",
+        "hi": "दास-वृत्ति किस प्रकार की सोच है?"
+      },
+      "solution": {
+        "en": "It is a mentality of dependence and flattery.",
+        "hi": "यह पराधीनता और चापलूसी की मानसिकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Exaggerated praise for personal gain",
+          "hi": "लाभ के लिए बढ़ी-चढ़ी प्रशंसा"
+        },
+        {
+          "en": "Witty criticism",
+          "hi": "चुटीली आलोचना"
+        },
+        {
+          "en": "Self-respect",
+          "hi": "आत्मसम्मान"
+        },
+        {
+          "en": "Independent judgment",
+          "hi": "स्वतंत्र विवेक"
+        }
+      ],
+      "q": {
+        "en": "What is the correct meaning of khushamad?",
+        "hi": "खुशामद का सही अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Exaggerated praise for advantage is flattery.",
+        "hi": "स्वार्थ के लिए अतिशय प्रशंसा खुशामद है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Exaggerated praise for personal gain",
+          "hi": "लाभ के लिए बढ़ी-चढ़ी प्रशंसा"
+        },
+        {
+          "en": "Witty criticism",
+          "hi": "चुटीली आलोचना"
+        },
+        {
+          "en": "Subservient or flattering attitude",
+          "hi": "पराधीन या चापलूस सोच"
+        },
+        {
+          "en": "Local market",
+          "hi": "स्थानीय बाजार"
+        }
+      ],
+      "q": {
+        "en": "What does vyangya mean?",
+        "hi": "व्यंग्य का आशय क्या है?"
+      },
+      "solution": {
+        "en": "Satire wittily criticizes a flaw in behaviour.",
+        "hi": "व्यवहार की कमी पर चुटीली चोट व्यंग्य है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Showing off by speaking English",
+          "hi": "अंग्रेजी बोलने का दिखावा"
+        },
+        {
+          "en": "Respect for local language and goods",
+          "hi": "स्थानीय भाषा और वस्तुओं का सम्मान"
+        },
+        {
+          "en": "Independent judgment",
+          "hi": "स्वतंत्र विवेक"
+        },
+        {
+          "en": "Choosing goods on usefulness",
+          "hi": "वस्तुओं को उपयोगिता के आधार पर चुनना"
+        }
+      ],
+      "q": {
+        "en": "What tendency in speaking English does the poet question?",
+        "hi": "कवि अंग्रेजी बोलने की किस प्रवृत्ति पर सवाल उठाते हैं?"
+      },
+      "solution": {
+        "en": "Showing off through English is criticized.",
+        "hi": "अंग्रेजी का दिखावा उनकी आलोचना का विषय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.language",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Respect for local language and goods",
+          "hi": "स्थानीय भाषा और वस्तुओं का सम्मान"
+        },
+        {
+          "en": "Hesitation to speak Hindi",
+          "hi": "हिंदी बोलने में संकोच"
+        },
+        {
+          "en": "Self-respect",
+          "hi": "आत्मसम्मान"
+        },
+        {
+          "en": "Independent judgment",
+          "hi": "स्वतंत्र विवेक"
+        }
+      ],
+      "q": {
+        "en": "Which behaviour shows neglect of one’s own language?",
+        "hi": "अपनी भाषा की उपेक्षा किस व्यवहार से दिखती है?"
+      },
+      "solution": {
+        "en": "Hesitation to speak Hindi suggests a sense of inferiority.",
+        "hi": "हिंदी बोलने में संकोच आत्महीनता का संकेत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.language",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ostentation",
+          "hi": "दिखावा"
+        },
+        {
+          "en": "Blind imitation",
+          "hi": "अंधानुकरण"
+        },
+        {
+          "en": "Self-respect",
+          "hi": "आत्मसम्मान"
+        },
+        {
+          "en": "Flattery and a subservient mentality",
+          "hi": "चापलूसी और दास-वृत्ति"
+        }
+      ],
+      "q": {
+        "en": "What value is associated with respecting language?",
+        "hi": "भाषा के सम्मान से कौन-सा मूल्य जुड़ता है?"
+      },
+      "solution": {
+        "en": "Respect for one’s language relates to self-respect.",
+        "hi": "अपनी भाषा का सम्मान आत्मसम्मान से जुड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.language",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mountains, rivers and oceans",
+          "hi": "पर्वत, नदी और समुद्र"
+        },
+        {
+          "en": "Home, market and language",
+          "hi": "घर, बाजार और भाषा"
+        },
+        {
+          "en": "Sports, examinations and calculations",
+          "hi": "खेल, परीक्षा और गणना"
+        },
+        {
+          "en": "Teacher, pupil and monastery",
+          "hi": "गुरु, शिष्य और मठ"
+        }
+      ],
+      "q": {
+        "en": "Which spheres recur as examples in the poem?",
+        "hi": "कविता में किन क्षेत्रों के उदाहरण बार-बार आते हैं?"
+      },
+      "solution": {
+        "en": "Home, market and language reveal several dimensions of concern.",
+        "hi": "घर, बाजार और भाषा से चिंता के कई आयाम दिखते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.style",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Encouragement of local production",
+          "hi": "स्थानीय उत्पादन को बढ़ावा"
+        },
+        {
+          "en": "Respect for local language and goods",
+          "hi": "स्थानीय भाषा और वस्तुओं का सम्मान"
+        },
+        {
+          "en": "Choosing goods on usefulness",
+          "hi": "वस्तुओं को उपयोगिता के आधार पर चुनना"
+        },
+        {
+          "en": "Spread of foreign goods",
+          "hi": "विदेशी माल का फैलाव"
+        }
+      ],
+      "q": {
+        "en": "What change in the market concerns the poet?",
+        "hi": "कवि बाजार में किस परिवर्तन से चिंतित हैं?"
+      },
+      "solution": {
+        "en": "The spread of foreign goods concerns him.",
+        "hi": "बाजार में विदेशी वस्तुओं का प्रसार उन्हें चिंतित करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.market",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Treating only foreign goods as superior",
+          "hi": "केवल विदेशी वस्तु को श्रेष्ठ मानना"
+        },
+        {
+          "en": "Blind imitation",
+          "hi": "अंधानुकरण"
+        },
+        {
+          "en": "Flattery and a subservient mentality",
+          "hi": "चापलूसी और दास-वृत्ति"
+        },
+        {
+          "en": "Encouragement of local production",
+          "hi": "स्थानीय उत्पादन को बढ़ावा"
+        }
+      ],
+      "q": {
+        "en": "Buying useful goods from local artisans is a step toward what?",
+        "hi": "स्थानीय कारीगरों की उपयोगी वस्तुएँ खरीदना किस दिशा में कदम है?"
+      },
+      "solution": {
+        "en": "It supports local production.",
+        "hi": "यह स्थानीय उत्पादन को समर्थन देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Independent judgment",
+          "hi": "स्वतंत्र विवेक"
+        },
+        {
+          "en": "Self-respect",
+          "hi": "आत्मसम्मान"
+        },
+        {
+          "en": "Choosing goods on usefulness",
+          "hi": "वस्तुओं को उपयोगिता के आधार पर चुनना"
+        },
+        {
+          "en": "Blind imitation",
+          "hi": "अंधानुकरण"
+        }
+      ],
+      "q": {
+        "en": "What is judging a product superior solely because of its foreign name?",
+        "hi": "केवल विदेशी नाम देखकर किसी वस्तु को श्रेष्ठ कहना क्या है?"
+      },
+      "solution": {
+        "en": "Imitation without judgment is blind imitation.",
+        "hi": "बिना विवेक नकल करना अंधानुकरण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Independent judgment",
+          "hi": "स्वतंत्र विवेक"
+        },
+        {
+          "en": "Blind imitation",
+          "hi": "अंधानुकरण"
+        },
+        {
+          "en": "Ostentation",
+          "hi": "दिखावा"
+        },
+        {
+          "en": "Flattery and a subservient mentality",
+          "hi": "चापलूसी और दास-वृत्ति"
+        }
+      ],
+      "q": {
+        "en": "Which mindset helps avoid blind imitation?",
+        "hi": "किस सोच से अंधानुकरण से बचा जा सकता है?"
+      },
+      "solution": {
+        "en": "Independent judgment enables thoughtful choices.",
+        "hi": "स्वतंत्र विवेक से व्यक्ति सोचकर चुनाव करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Treating only foreign goods as superior",
+          "hi": "केवल विदेशी वस्तु को श्रेष्ठ मानना"
+        },
+        {
+          "en": "Choosing goods on usefulness",
+          "hi": "वस्तुओं को उपयोगिता के आधार पर चुनना"
+        },
+        {
+          "en": "Ostentation",
+          "hi": "दिखावा"
+        },
+        {
+          "en": "Blind imitation",
+          "hi": "अंधानुकरण"
+        }
+      ],
+      "q": {
+        "en": "Which decision uses practical judgment rather than merely origin?",
+        "hi": "किस निर्णय में विदेशी या स्थानीय होने के बजाय व्यावहारिक विचार है?"
+      },
+      "solution": {
+        "en": "A choice based on usefulness shows judgment.",
+        "hi": "उपयोगिता पर आधारित चुनाव विवेक दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Managing one’s own conduct",
+          "hi": "अपना व्यवहार सँभालना"
+        },
+        {
+          "en": "Claiming to manage the country",
+          "hi": "देश का प्रबंध करने का दावा"
+        },
+        {
+          "en": "Encouragement of local production",
+          "hi": "स्थानीय उत्पादन को बढ़ावा"
+        },
+        {
+          "en": "Respect for local language and goods",
+          "hi": "स्थानीय भाषा और वस्तुओं का सम्मान"
+        }
+      ],
+      "q": {
+        "en": "What do the people mocked by the poet claim to do?",
+        "hi": "कवि ऐसे लोगों की खिल्ली उड़ाते हैं जो क्या करने का दावा करते हैं?"
+      },
+      "solution": {
+        "en": "They claim to manage the country without managing their conduct.",
+        "hi": "वे अपना आचरण सँभाले बिना देश चलाने का दावा करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.leadership",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Treating only foreign goods as superior",
+          "hi": "केवल विदेशी वस्तु को श्रेष्ठ मानना"
+        },
+        {
+          "en": "Showing off by speaking English",
+          "hi": "अंग्रेजी बोलने का दिखावा"
+        },
+        {
+          "en": "Ostentation",
+          "hi": "दिखावा"
+        },
+        {
+          "en": "Managing one’s own conduct",
+          "hi": "अपना व्यवहार सँभालना"
+        }
+      ],
+      "q": {
+        "en": "What initial test of genuine leadership is suggested by the satire?",
+        "hi": "सच्चे नेतृत्व की पहली कसौटी इस व्यंग्य से क्या समझ आती है?"
+      },
+      "solution": {
+        "en": "A leader’s conduct should match their claims.",
+        "hi": "नेता का अपना व्यवहार उसके दावों के अनुरूप होना चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.leadership",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Travelogue",
+          "hi": "यात्रा-वृत्तांत"
+        },
+        {
+          "en": "Satire in poetry",
+          "hi": "काव्य में व्यंग्य"
+        },
+        {
+          "en": "Autobiography",
+          "hi": "आत्मकथा"
+        },
+        {
+          "en": "Scientific report",
+          "hi": "वैज्ञानिक रिपोर्ट"
+        }
+      ],
+      "q": {
+        "en": "What is the main literary approach to exposing social flaws?",
+        "hi": "कविता में सामाजिक कमियों को उजागर करने की प्रमुख शैली क्या है?"
+      },
+      "solution": {
+        "en": "The poet exposes flaws through witty criticism.",
+        "hi": "कवि चुटीली आलोचना द्वारा कमियों को प्रकट करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.style",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Self-respect",
+          "hi": "आत्मसम्मान"
+        },
+        {
+          "en": "Independent judgment",
+          "hi": "स्वतंत्र विवेक"
+        },
+        {
+          "en": "Encouragement of local production",
+          "hi": "स्थानीय उत्पादन को बढ़ावा"
+        },
+        {
+          "en": "Ostentation",
+          "hi": "दिखावा"
+        }
+      ],
+      "q": {
+        "en": "Adopting foreign clothing solely for status exemplifies what?",
+        "hi": "विदेशी वेशभूषा को सिर्फ प्रतिष्ठा के लिए अपनाना किसका उदाहरण है?"
+      },
+      "solution": {
+        "en": "Outward display for prestige is ostentation.",
+        "hi": "प्रतिष्ठा का बाहरी प्रदर्शन दिखावा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Encouragement of local production",
+          "hi": "स्थानीय उत्पादन को बढ़ावा"
+        },
+        {
+          "en": "Respect for local language and goods",
+          "hi": "स्थानीय भाषा और वस्तुओं का सम्मान"
+        },
+        {
+          "en": "Choosing goods on usefulness",
+          "hi": "वस्तुओं को उपयोगिता के आधार पर चुनना"
+        },
+        {
+          "en": "Treating only foreign goods as superior",
+          "hi": "केवल विदेशी वस्तु को श्रेष्ठ मानना"
+        }
+      ],
+      "q": {
+        "en": "Which attitude clearly neglects local goods?",
+        "hi": "किस कथन में स्थानीय वस्तुओं के प्रति उपेक्षा स्पष्ट है?"
+      },
+      "solution": {
+        "en": "Treating only foreign goods as superior devalues domestic goods.",
+        "hi": "केवल विदेशी वस्तु को श्रेष्ठ मानना स्थानीय वस्तुओं का अवमूल्यन करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "A gap between words and deeds",
+          "hi": "कथन और कर्म का अंतर"
+        },
+        {
+          "en": "Respect for local language and goods",
+          "hi": "स्थानीय भाषा और वस्तुओं का सम्मान"
+        },
+        {
+          "en": "Self-respect",
+          "hi": "आत्मसम्मान"
+        },
+        {
+          "en": "Independent judgment",
+          "hi": "स्वतंत्र विवेक"
+        }
+      ],
+      "q": {
+        "en": "What personal flaw does the satire associate with political claims?",
+        "hi": "कविता का व्यंग्य राजनीतिक दावे के साथ किस व्यक्तिगत कमी को जोड़ता है?"
+      },
+      "solution": {
+        "en": "Grand claims and contradictory conduct create inconsistency.",
+        "hi": "बड़ा दावा और विपरीत व्यवहार असंगति पैदा करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Self-respect",
+          "hi": "आत्मसम्मान"
+        },
+        {
+          "en": "Independent judgment",
+          "hi": "स्वतंत्र विवेक"
+        },
+        {
+          "en": "Respect for local language and goods",
+          "hi": "स्थानीय भाषा और वस्तुओं का सम्मान"
+        },
+        {
+          "en": "Exaggerated praise for personal gain",
+          "hi": "लाभ के लिए बढ़ी-चढ़ी प्रशंसा"
+        }
+      ],
+      "q": {
+        "en": "Excessive praise of a powerful person for advantage exemplifies what fault?",
+        "hi": "स्वार्थ के लिए शक्तिशाली व्यक्ति की बढ़ी-चढ़ी तारीफ किस दोष का उदाहरण है?"
+      },
+      "solution": {
+        "en": "This is flattery, not genuine respect.",
+        "hi": "यह खुशामद है, वास्तविक सम्मान नहीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH16-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Respect for local language and goods",
+          "hi": "स्थानीय भाषा और वस्तुओं का सम्मान"
+        },
+        {
+          "en": "Blind imitation of foreign goods and behaviour",
+          "hi": "विदेशी वस्तुओं और व्यवहार की अंधी नकल"
+        },
+        {
+          "en": "Flattery and a subservient mentality",
+          "hi": "चापलूसी और दास-वृत्ति"
+        },
+        {
+          "en": "Treating only foreign goods as superior",
+          "hi": "केवल विदेशी वस्तु को श्रेष्ठ मानना"
+        }
+      ],
+      "q": {
+        "en": "What is the central social message of Swadeshi?",
+        "hi": "स्वदेशी का मूल सामाजिक संदेश क्या है?"
+      },
+      "solution": {
+        "en": "The poet urges respect for one’s identity, language and goods.",
+        "hi": "कवि अपनी पहचान, भाषा और वस्तुओं के प्रति सम्मान का आग्रह करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH16.central",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Swadeshi",
+    "hi": "स्वदेशी"
+  },
+  "version": "1.0"
+}

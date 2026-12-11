@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.ENG.CH12",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vidyapati",
+          "hi": "विद्यापति"
+        },
+        {
+          "en": "Puran Singh",
+          "hi": "पूरन सिंह"
+        },
+        {
+          "en": "Pope",
+          "hi": "पोप"
+        },
+        {
+          "en": "Cowper",
+          "hi": "काउपर"
+        }
+      ],
+      "q": {
+        "en": "Who composed the poem?",
+        "hi": "कविता के रचयिता कौन हैं?"
+      },
+      "solution": {
+        "en": "The chapter credits Vidyapati.",
+        "hi": "पाठ में विद्यापति रचनाकार हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.author",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "A king",
+          "hi": "राजा"
+        },
+        {
+          "en": "Madhava",
+          "hi": "माधव"
+        },
+        {
+          "en": "Radha",
+          "hi": "राधा"
+        },
+        {
+          "en": "A traveller",
+          "hi": "यात्री"
+        }
+      ],
+      "q": {
+        "en": "Who is the central sufferer?",
+        "hi": "पीड़ा का केंद्रीय पात्र कौन है?"
+      },
+      "solution": {
+        "en": "The poem describes Radha's distress.",
+        "hi": "कविता राधा की पीड़ा बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rama",
+          "hi": "राम"
+        },
+        {
+          "en": "Krishna",
+          "hi": "कृष्ण"
+        },
+        {
+          "en": "Arjuna",
+          "hi": "अर्जुन"
+        },
+        {
+          "en": "Shiva",
+          "hi": "शिव"
+        }
+      ],
+      "q": {
+        "en": "Madhava is another name for whom here?",
+        "hi": "यहाँ माधव किसका दूसरा नाम है?"
+      },
+      "solution": {
+        "en": "The source identifies Madhava as Krishna.",
+        "hi": "स्रोत माधव को कृष्ण बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "A royal guard",
+          "hi": "राजकीय प्रहरी"
+        },
+        {
+          "en": "A village merchant",
+          "hi": "गाँव का व्यापारी"
+        },
+        {
+          "en": "Radha's companion",
+          "hi": "राधा की सखी"
+        },
+        {
+          "en": "A doctor",
+          "hi": "चिकित्सक"
+        }
+      ],
+      "q": {
+        "en": "Who acts as the messenger?",
+        "hi": "संदेशवाहक की भूमिका कौन निभाती है?"
+      },
+      "solution": {
+        "en": "The concerned friend reports Radha's condition.",
+        "hi": "चिंतित सखी राधा की दशा बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.speaker",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Loss of money",
+          "hi": "धन की हानि"
+        },
+        {
+          "en": "Separation from her beloved",
+          "hi": "प्रिय से वियोग"
+        },
+        {
+          "en": "A failed examination",
+          "hi": "परीक्षा में असफलता"
+        },
+        {
+          "en": "Fear of a storm",
+          "hi": "तूफान का भय"
+        }
+      ],
+      "q": {
+        "en": "What causes Radha's distress?",
+        "hi": "राधा के दुख का कारण क्या है?"
+      },
+      "solution": {
+        "en": "Her suffering comes from longing in separation.",
+        "hi": "उसकी पीड़ा वियोग की तड़प से आती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "To ask for directions",
+          "hi": "रास्ता पूछने"
+        },
+        {
+          "en": "To buy jewellery",
+          "hi": "आभूषण खरीदने"
+        },
+        {
+          "en": "To announce a festival",
+          "hi": "उत्सव की घोषणा करने"
+        },
+        {
+          "en": "To seek help for Radha",
+          "hi": "राधा के लिए सहायता माँगने"
+        }
+      ],
+      "q": {
+        "en": "Why does the companion approach Madhava?",
+        "hi": "सखी माधव के पास क्यों जाती है?"
+      },
+      "solution": {
+        "en": "She hopes Madhava will respond to Radha's suffering.",
+        "hi": "वह चाहती है कि माधव राधा के दुख पर ध्यान दें।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.action",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "A garden",
+          "hi": "बगीचा"
+        },
+        {
+          "en": "A fire",
+          "hi": "आग"
+        },
+        {
+          "en": "A mountain",
+          "hi": "पर्वत"
+        },
+        {
+          "en": "A river",
+          "hi": "एक नदी"
+        }
+      ],
+      "q": {
+        "en": "What is imagined as flowing from Radha's tears?",
+        "hi": "राधा के आँसुओं से क्या बहने की कल्पना है?"
+      },
+      "solution": {
+        "en": "The river exaggerates the extent of her weeping.",
+        "hi": "नदी उसके रोने की मात्रा को बढ़ाकर दिखाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.imagery",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "In a boat",
+          "hi": "नाव में"
+        },
+        {
+          "en": "On a throne",
+          "hi": "सिंहासन पर"
+        },
+        {
+          "en": "In a market",
+          "hi": "बाजार में"
+        },
+        {
+          "en": "Beside a river",
+          "hi": "नदी के किनारे"
+        }
+      ],
+      "q": {
+        "en": "Where does the grief-stricken Radha sit in the image?",
+        "hi": "बिंब में दुखी राधा कहाँ बैठती है?"
+      },
+      "solution": {
+        "en": "The bank is associated with her sadness.",
+        "hi": "नदी का किनारा उसकी उदासी से जुड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "She recites a law.",
+          "hi": "वह कानून सुनाती है।"
+        },
+        {
+          "en": "She responds about something else.",
+          "hi": "वह किसी दूसरी बात का उत्तर देती है।"
+        },
+        {
+          "en": "She laughs at every question.",
+          "hi": "वह हर प्रश्न पर हँसती है।"
+        },
+        {
+          "en": "She answers with exact calculations.",
+          "hi": "वह सटीक गणना से उत्तर देती है।"
+        }
+      ],
+      "q": {
+        "en": "What happens when Radha is asked a question?",
+        "hi": "राधा से प्रश्न पूछने पर क्या होता है?"
+      },
+      "solution": {
+        "en": "Her distracted responses show emotional confusion.",
+        "hi": "उसके भटके उत्तर मानसिक उलझन दिखाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.behaviour",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "She gains strength rapidly.",
+          "hi": "उसकी शक्ति तेजी से बढ़ती है।"
+        },
+        {
+          "en": "She becomes taller.",
+          "hi": "वह लंबी होती जाती है।"
+        },
+        {
+          "en": "She grows thinner.",
+          "hi": "वह दुबली होती जाती है।"
+        },
+        {
+          "en": "She becomes heavier.",
+          "hi": "उसका वजन बढ़ता है।"
+        }
+      ],
+      "q": {
+        "en": "How does Radha's body change over time?",
+        "hi": "समय के साथ राधा के शरीर में क्या बदलाव आता है?"
+      },
+      "solution": {
+        "en": "Her worsening appearance reflects her suffering.",
+        "hi": "बिगड़ता स्वरूप उसकी पीड़ा दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.health",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "A full moon",
+          "hi": "पूर्ण चंद्रमा"
+        },
+        {
+          "en": "A narrow crescent",
+          "hi": "पतली चंद्रकला"
+        },
+        {
+          "en": "A shooting star",
+          "hi": "टूटता तारा"
+        },
+        {
+          "en": "A bright sun",
+          "hi": "चमकीला सूर्य"
+        }
+      ],
+      "q": {
+        "en": "Which celestial shape is used in the closing comparison?",
+        "hi": "अंतिम तुलना में कौन-सा आकाशीय आकार है?"
+      },
+      "solution": {
+        "en": "The narrow moon makes Radha's frailty visible.",
+        "hi": "पतली चंद्रकला राधा की दुर्बलता दिखाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.imagery",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pun",
+          "hi": "श्लेष"
+        },
+        {
+          "en": "Alliteration",
+          "hi": "अनुप्रास"
+        },
+        {
+          "en": "Hyperbole",
+          "hi": "अतिशयोक्ति"
+        },
+        {
+          "en": "Onomatopoeia",
+          "hi": "ध्वन्यात्मकता"
+        }
+      ],
+      "q": {
+        "en": "What literary device is the river of tears?",
+        "hi": "आँसुओं की नदी कौन-सा काव्य उपकरण है?"
+      },
+      "solution": {
+        "en": "The quantity of tears is deliberately exaggerated.",
+        "hi": "आँसुओं की मात्रा जानबूझकर बढ़ाकर कही गई है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.figures",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Irony",
+          "hi": "विडंबना"
+        },
+        {
+          "en": "Rhyme",
+          "hi": "तुक"
+        },
+        {
+          "en": "Simile",
+          "hi": "उपमा"
+        },
+        {
+          "en": "Alliteration",
+          "hi": "अनुप्रास"
+        }
+      ],
+      "q": {
+        "en": "What device links Radha's appearance to the moon?",
+        "hi": "राधा के रूप को चाँद से जोड़ने वाला उपकरण क्या है?"
+      },
+      "solution": {
+        "en": "The poem uses a direct comparison to the crescent.",
+        "hi": "कविता चंद्रकला से सीधी तुलना करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.figures",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Between anger and revenge",
+          "hi": "क्रोध और प्रतिशोध के बीच"
+        },
+        {
+          "en": "Between hope and despair",
+          "hi": "आशा और निराशा के बीच"
+        },
+        {
+          "en": "Between pride and jealousy",
+          "hi": "गर्व और ईर्ष्या के बीच"
+        },
+        {
+          "en": "Between hunger and thirst",
+          "hi": "भूख और प्यास के बीच"
+        }
+      ],
+      "q": {
+        "en": "How do the friends' expectations fluctuate?",
+        "hi": "सखियों की उम्मीदें कैसे बदलती हैं?"
+      },
+      "solution": {
+        "en": "They sometimes expect improvement and sometimes lose hope.",
+        "hi": "वे कभी सुधार की उम्मीद करती हैं और कभी आशा खो देती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "A legal judgment",
+          "hi": "कानूनी निर्णय"
+        },
+        {
+          "en": "A scientific experiment",
+          "hi": "वैज्ञानिक प्रयोग"
+        },
+        {
+          "en": "A concerned friend's report",
+          "hi": "चिंतित सखी का वर्णन"
+        },
+        {
+          "en": "A travel diary",
+          "hi": "यात्रा डायरी"
+        }
+      ],
+      "q": {
+        "en": "What is the poem's main mode of presentation?",
+        "hi": "कविता की मुख्य प्रस्तुति विधि क्या है?"
+      },
+      "solution": {
+        "en": "Radha's state is presented through her friend's observations.",
+        "hi": "राधा की दशा सखी के अवलोकन से सामने आती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Boredom",
+          "hi": "ऊब"
+        },
+        {
+          "en": "Urgency",
+          "hi": "तात्कालिकता"
+        },
+        {
+          "en": "Amusement",
+          "hi": "मनोरंजन"
+        },
+        {
+          "en": "Indifference",
+          "hi": "उदासीनता"
+        }
+      ],
+      "q": {
+        "en": "What does the messenger's hurry indicate?",
+        "hi": "संदेशवाहक की जल्दी क्या दर्शाती है?"
+      },
+      "solution": {
+        "en": "She wants Madhava to know about the condition promptly.",
+        "hi": "वह माधव को जल्दी दशा बताना चाहती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.tone",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "A solid cube",
+          "hi": "ठोस घन"
+        },
+        {
+          "en": "A square",
+          "hi": "वर्ग"
+        },
+        {
+          "en": "A straight line",
+          "hi": "सीधी रेखा"
+        },
+        {
+          "en": "A thin curved moon shape",
+          "hi": "चाँद का पतला मुड़ा आकार"
+        }
+      ],
+      "q": {
+        "en": "What is a crescent?",
+        "hi": "Crescent क्या होता है?"
+      },
+      "solution": {
+        "en": "A crescent is a curved lunar shape.",
+        "hi": "चंद्रकला चाँद का मुड़ा आकार है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Run swiftly",
+          "hi": "तेजी से दौड़ना"
+        },
+        {
+          "en": "Celebrate loudly",
+          "hi": "जोर से उत्सव मनाना"
+        },
+        {
+          "en": "Dwell sadly on a thought",
+          "hi": "दुखद विचार में डूबे रहना"
+        },
+        {
+          "en": "Speak clearly",
+          "hi": "स्पष्ट बोलना"
+        }
+      ],
+      "q": {
+        "en": "What does brood mean here?",
+        "hi": "यहाँ brood का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "Brooding involves repeated unhappy reflection.",
+        "hi": "Brooding में दुखद बात बार-बार सोची जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "School building",
+          "hi": "विद्यालय भवन"
+        },
+        {
+          "en": "Financial institution",
+          "hi": "वित्तीय संस्था"
+        },
+        {
+          "en": "River's edge",
+          "hi": "नदी का किनारा"
+        },
+        {
+          "en": "A heap of books",
+          "hi": "किताबों का ढेर"
+        }
+      ],
+      "q": {
+        "en": "What does bank mean in the river scene?",
+        "hi": "नदी वाले दृश्य में bank का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The context is a river rather than money.",
+        "hi": "संदर्भ धन का नहीं, नदी का है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Prepared",
+          "hi": "तैयार"
+        },
+        {
+          "en": "Certain",
+          "hi": "निश्चिंत"
+        },
+        {
+          "en": "Delighted",
+          "hi": "प्रसन्न"
+        },
+        {
+          "en": "Perplexed",
+          "hi": "उलझा हुआ"
+        }
+      ],
+      "q": {
+        "en": "Which word is closest to confused?",
+        "hi": "Confused के निकटतम अर्थ वाला शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "Confusion means lack of clarity in thought.",
+        "hi": "उलझन विचारों में स्पष्टता की कमी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Give up expectation",
+          "hi": "उम्मीद छोड़ देना"
+        },
+        {
+          "en": "Increase expectation",
+          "hi": "उम्मीद बढ़ाना"
+        },
+        {
+          "en": "Share a meal",
+          "hi": "भोजन बाँटना"
+        },
+        {
+          "en": "Find a path",
+          "hi": "रास्ता ढूँढ़ना"
+        }
+      ],
+      "q": {
+        "en": "What does banish hope mean?",
+        "hi": "Banish hope का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "To banish hope is to drive it away.",
+        "hi": "आशा को मन से निकालना banish hope है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Being apart from a loved one",
+          "hi": "प्रिय से अलग होना"
+        },
+        {
+          "en": "Winning a competition",
+          "hi": "प्रतियोगिता जीतना"
+        },
+        {
+          "en": "Reading together",
+          "hi": "साथ पढ़ना"
+        },
+        {
+          "en": "Changing a name",
+          "hi": "नाम बदलना"
+        }
+      ],
+      "q": {
+        "en": "What is separation in the poem?",
+        "hi": "कविता में separation क्या है?"
+      },
+      "solution": {
+        "en": "The word describes absence from the beloved.",
+        "hi": "शब्द प्रिय की अनुपस्थिति बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Shape by cutting",
+          "hi": "काटकर आकार देना"
+        },
+        {
+          "en": "Soften by heating",
+          "hi": "गर्म करके नरम करना"
+        },
+        {
+          "en": "Join with glue",
+          "hi": "गोंद से जोड़ना"
+        },
+        {
+          "en": "Wash with water",
+          "hi": "पानी से धोना"
+        }
+      ],
+      "q": {
+        "en": "What does carve generally mean?",
+        "hi": "Carve का सामान्य अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Carving forms a shape by cutting material.",
+        "hi": "तराशने में सामग्री काटकर आकार बनाया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "A river of tears",
+          "hi": "आँसुओं की नदी"
+        },
+        {
+          "en": "A quiet lamp",
+          "hi": "शांत दीपक"
+        },
+        {
+          "en": "A narrow doorway",
+          "hi": "संकरी चौखट"
+        },
+        {
+          "en": "A bright jewel",
+          "hi": "चमकीला आभूषण"
+        }
+      ],
+      "q": {
+        "en": "Which image primarily shows the intensity of weeping?",
+        "hi": "कौन-सा बिंब रोने की तीव्रता मुख्य रूप से दिखाता है?"
+      },
+      "solution": {
+        "en": "The imagined river conveys the vast amount of tears.",
+        "hi": "कल्पित नदी आँसुओं की विशाल मात्रा बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.imagery",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Speed of the messenger",
+          "hi": "सखी की गति"
+        },
+        {
+          "en": "Volume of tears",
+          "hi": "आँसुओं की मात्रा"
+        },
+        {
+          "en": "Location of the bank",
+          "hi": "किनारे का स्थान"
+        },
+        {
+          "en": "Physical frailty",
+          "hi": "शारीरिक दुर्बलता"
+        }
+      ],
+      "q": {
+        "en": "Which aspect is emphasised by the crescent rather than the river?",
+        "hi": "नदी के बजाय चंद्रकला किस पहलू पर जोर देती है?"
+      },
+      "solution": {
+        "en": "The crescent visually conveys thinness.",
+        "hi": "चंद्रकला देखने योग्य रूप में दुबलापन बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.imagery",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "She tells an unrelated joke.",
+          "hi": "वह असंबंधित चुटकुला सुनाती है।"
+        },
+        {
+          "en": "She ignores Radha's condition.",
+          "hi": "वह राधा की दशा अनदेखी करती है।"
+        },
+        {
+          "en": "She explains astronomy alone.",
+          "hi": "वह केवल खगोल विज्ञान समझाती है।"
+        },
+        {
+          "en": "Her observations show concern and visible changes.",
+          "hi": "उसके अवलोकन चिंता और दिखाई देने वाले बदलाव दिखाते हैं।"
+        }
+      ],
+      "q": {
+        "en": "Why is the friend's viewpoint effective?",
+        "hi": "सखी का दृष्टिकोण प्रभावी क्यों है?"
+      },
+      "solution": {
+        "en": "A close witness can describe the seriousness of the suffering.",
+        "hi": "निकट की साक्षी पीड़ा की गंभीरता बता सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mind and body",
+          "hi": "मन और शरीर"
+        },
+        {
+          "en": "Wealth and property",
+          "hi": "धन और संपत्ति"
+        },
+        {
+          "en": "Rank and title",
+          "hi": "पद और उपाधि"
+        },
+        {
+          "en": "Clothes and jewellery",
+          "hi": "कपड़े और आभूषण"
+        }
+      ],
+      "q": {
+        "en": "Which two aspects of Radha are affected by longing?",
+        "hi": "तड़प राधा के किन दो पहलुओं को प्रभावित करती है?"
+      },
+      "solution": {
+        "en": "Her confused thoughts and thin body show both effects.",
+        "hi": "उलझे विचार और दुबला शरीर दोनों प्रभाव दिखाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Laughing at another's pain",
+          "hi": "दूसरे की पीड़ा पर हँसना"
+        },
+        {
+          "en": "Seeking support for a distressed companion",
+          "hi": "दुखी साथी के लिए सहायता खोजना"
+        },
+        {
+          "en": "Ignoring repeated distress",
+          "hi": "बार-बार की पीड़ा अनदेखी करना"
+        },
+        {
+          "en": "Spreading rumours for amusement",
+          "hi": "मनोरंजन के लिए अफवाह फैलाना"
+        }
+      ],
+      "q": {
+        "en": "Which action best resembles the friend's concern?",
+        "hi": "कौन-सा कार्य सखी की चिंता से सबसे अधिक मेल खाता है?"
+      },
+      "solution": {
+        "en": "The friend's intervention is motivated by care.",
+        "hi": "सखी का हस्तक्षेप देखभाल की भावना से है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Radha is growing healthier and carefree.",
+          "hi": "राधा अधिक स्वस्थ और चिंतामुक्त हो रही है।"
+        },
+        {
+          "en": "Radha is unhappy in separation.",
+          "hi": "राधा वियोग में दुखी है।"
+        },
+        {
+          "en": "Her friends are anxious.",
+          "hi": "उसकी सखियाँ चिंतित हैं।"
+        },
+        {
+          "en": "Her appearance reflects distress.",
+          "hi": "उसका स्वरूप पीड़ा दर्शाता है।"
+        }
+      ],
+      "q": {
+        "en": "Which reading contradicts the chapter?",
+        "hi": "कौन-सी व्याख्या पाठ के विपरीत है?"
+      },
+      "solution": {
+        "en": "The text shows declining strength, not recovery.",
+        "hi": "पाठ सुधार नहीं, घटती शक्ति दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH12-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cold indifference",
+          "hi": "पूर्ण उदासीनता"
+        },
+        {
+          "en": "Triumphant pride",
+          "hi": "विजय का गर्व"
+        },
+        {
+          "en": "Comic delight",
+          "hi": "हास्य आनंद"
+        },
+        {
+          "en": "Longing and concern",
+          "hi": "विरह और चिंता"
+        }
+      ],
+      "q": {
+        "en": "Which emotional quality dominates the poem?",
+        "hi": "कविता में कौन-सा भाव प्रमुख है?"
+      },
+      "solution": {
+        "en": "The appeal to Madhava centres on Radha's suffering.",
+        "hi": "माधव से निवेदन राधा की पीड़ा पर केंद्रित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH12.tone",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Thinner Than a Crescent",
+    "hi": "चंद्रकला से भी पतली"
+  },
+  "version": "1.0"
+}

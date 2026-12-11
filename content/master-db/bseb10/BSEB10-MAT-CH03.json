@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH03",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "(0, 9)",
+          "hi": "(0, 9)"
+        },
+        {
+          "en": "(10, 0)",
+          "hi": "(10, 0)"
+        },
+        {
+          "en": "(9, 1)",
+          "hi": "(9, 1)"
+        },
+        {
+          "en": "(9, 0)",
+          "hi": "(9, 0)"
+        }
+      ],
+      "q": {
+        "en": "Where does the line 4x+3y=36 meet the x-axis?",
+        "hi": "4x+3y=36 रेखा x-अक्ष को किस बिंदु पर काटती है?"
+      },
+      "solution": {
+        "en": "On the x-axis, y=0.\ny=0 ⇒ 4x=36 ⇒ x=9",
+        "hi": "x-अक्ष पर y=0 होता है।\ny=0 ⇒ 4x=36 ⇒ x=9"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.graph-intercept",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "4x+3y=47",
+          "hi": "4x+3y=47"
+        },
+        {
+          "en": "4x+3y=50",
+          "hi": "4x+3y=50"
+        },
+        {
+          "en": "4x+3y=49",
+          "hi": "4x+3y=49"
+        },
+        {
+          "en": "4x+3y=48",
+          "hi": "4x+3y=48"
+        }
+      ],
+      "q": {
+        "en": "Which equation is satisfied by (9, 4)?",
+        "hi": "(9, 4) किस समीकरण को संतुष्ट करता है?"
+      },
+      "solution": {
+        "en": "Substitute the coordinates into the left side.\n4×9+3×4=48",
+        "hi": "दिए गए निर्देशांक को बाएँ पक्ष में रखें।\n4×9+3×4=48"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.verification",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "(11, 6)",
+          "hi": "(11, 6)"
+        },
+        {
+          "en": "(11, 7)",
+          "hi": "(11, 7)"
+        },
+        {
+          "en": "(6, 11)",
+          "hi": "(6, 11)"
+        },
+        {
+          "en": "(12, 6)",
+          "hi": "(12, 6)"
+        }
+      ],
+      "q": {
+        "en": "Choose the solution of 5x+y=61, 7x−y=71.",
+        "hi": "5x+y=61, 7x−y=71 का हल चुनें।"
+      },
+      "solution": {
+        "en": "Isolate y from the first equation and substitute it into the second.\ny=61−5x\n7x−(61−5x)=71\n(12)x=132 ⇒ x=11; y=6",
+        "hi": "पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\ny=61−5x\n7x−(61−5x)=71\n(12)x=132 ⇒ x=11; y=6"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.substitution",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ],
+      "q": {
+        "en": "3 pencils and 2 pens cost ₹40; 2 pencils and 3 pens cost ₹35. What is the price of one pencil (₹)?",
+        "hi": "3 पेंसिल व 2 पेन ₹40 के हैं; 2 पेंसिल व 3 पेन ₹35 के हैं। एक पेंसिल की कीमत (₹) क्या है?"
+      },
+      "solution": {
+        "en": "Let p,q be pencil and pen prices; eliminate q.\n3p+2q=40; 2p+3q=35\n9p+6q=120; 4p+6q=70\n5p=50 ⇒ p=10",
+        "hi": "पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\n3p+2q=40; 2p+3q=35\n9p+6q=120; 4p+6q=70\n5p=50 ⇒ p=10"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.word-problem",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "6x+5y=96",
+          "hi": "6x+5y=96"
+        },
+        {
+          "en": "6x+5y=95",
+          "hi": "6x+5y=95"
+        },
+        {
+          "en": "6x+5y=98",
+          "hi": "6x+5y=98"
+        },
+        {
+          "en": "6x+5y=97",
+          "hi": "6x+5y=97"
+        }
+      ],
+      "q": {
+        "en": "Which equation is satisfied by (11, 6)?",
+        "hi": "(11, 6) किस समीकरण को संतुष्ट करता है?"
+      },
+      "solution": {
+        "en": "Substitute the coordinates into the left side.\n6×11+5×6=96",
+        "hi": "दिए गए निर्देशांक को बाएँ पक्ष में रखें।\n6×11+5×6=96"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.verification",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ],
+      "q": {
+        "en": "How many real solutions do 6x+8y=10 and 12x+16y=21 have?",
+        "hi": "6x+8y=10 तथा 12x+16y=21 के वास्तविक हलों की संख्या क्या है?"
+      },
+      "solution": {
+        "en": "The left sides are proportional but the right sides are not; the lines are distinct and parallel.\n2×10=20 ≠ 21",
+        "hi": "बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\n2×10=20 ≠ 21"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.consistency",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "(8, 3)",
+          "hi": "(8, 3)"
+        },
+        {
+          "en": "(8, 4)",
+          "hi": "(8, 4)"
+        },
+        {
+          "en": "(3, 8)",
+          "hi": "(3, 8)"
+        },
+        {
+          "en": "(9, 3)",
+          "hi": "(9, 3)"
+        }
+      ],
+      "q": {
+        "en": "Choose the solution of 2x+y=19, 4x−y=29.",
+        "hi": "2x+y=19, 4x−y=29 का हल चुनें।"
+      },
+      "solution": {
+        "en": "Isolate y from the first equation and substitute it into the second.\ny=19−2x\n4x−(19−2x)=29\n(6)x=48 ⇒ x=8; y=3",
+        "hi": "पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\ny=19−2x\n4x−(19−2x)=29\n(6)x=48 ⇒ x=8; y=3"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.substitution",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "q": {
+        "en": "How many real solutions do 3x+5y=7 and 6x+10y=15 have?",
+        "hi": "3x+5y=7 तथा 6x+10y=15 के वास्तविक हलों की संख्या क्या है?"
+      },
+      "solution": {
+        "en": "The left sides are proportional but the right sides are not; the lines are distinct and parallel.\n2×7=14 ≠ 15",
+        "hi": "बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\n2×7=14 ≠ 15"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.consistency",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "(8, 1)",
+          "hi": "(8, 1)"
+        },
+        {
+          "en": "(8, 0)",
+          "hi": "(8, 0)"
+        },
+        {
+          "en": "(9, 0)",
+          "hi": "(9, 0)"
+        },
+        {
+          "en": "(0, 8)",
+          "hi": "(0, 8)"
+        }
+      ],
+      "q": {
+        "en": "Where does the line 3x+2y=24 meet the x-axis?",
+        "hi": "3x+2y=24 रेखा x-अक्ष को किस बिंदु पर काटती है?"
+      },
+      "solution": {
+        "en": "On the x-axis, y=0.\ny=0 ⇒ 3x=24 ⇒ x=8",
+        "hi": "x-अक्ष पर y=0 होता है।\ny=0 ⇒ 3x=24 ⇒ x=8"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.graph-intercept",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ],
+      "q": {
+        "en": "3 pencils and 2 pens cost ₹55; 2 pencils and 3 pens cost ₹50. What is the price of one pencil (₹)?",
+        "hi": "3 पेंसिल व 2 पेन ₹55 के हैं; 2 पेंसिल व 3 पेन ₹50 के हैं। एक पेंसिल की कीमत (₹) क्या है?"
+      },
+      "solution": {
+        "en": "Let p,q be pencil and pen prices; eliminate q.\n3p+2q=55; 2p+3q=50\n9p+6q=165; 4p+6q=100\n5p=65 ⇒ p=13",
+        "hi": "पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\n3p+2q=55; 2p+3q=50\n9p+6q=165; 4p+6q=100\n5p=65 ⇒ p=13"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.word-problem",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "7x+6y=125",
+          "hi": "7x+6y=125"
+        },
+        {
+          "en": "7x+6y=127",
+          "hi": "7x+6y=127"
+        },
+        {
+          "en": "7x+6y=126",
+          "hi": "7x+6y=126"
+        },
+        {
+          "en": "7x+6y=128",
+          "hi": "7x+6y=128"
+        }
+      ],
+      "q": {
+        "en": "Which equation is satisfied by (12, 7)?",
+        "hi": "(12, 7) किस समीकरण को संतुष्ट करता है?"
+      },
+      "solution": {
+        "en": "Substitute the coordinates into the left side.\n7×12+6×7=126",
+        "hi": "दिए गए निर्देशांक को बाएँ पक्ष में रखें।\n7×12+6×7=126"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.verification",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "(12, 0)",
+          "hi": "(12, 0)"
+        },
+        {
+          "en": "(12, 1)",
+          "hi": "(12, 1)"
+        },
+        {
+          "en": "(13, 0)",
+          "hi": "(13, 0)"
+        },
+        {
+          "en": "(0, 12)",
+          "hi": "(0, 12)"
+        }
+      ],
+      "q": {
+        "en": "Where does the line 7x+6y=84 meet the x-axis?",
+        "hi": "7x+6y=84 रेखा x-अक्ष को किस बिंदु पर काटती है?"
+      },
+      "solution": {
+        "en": "On the x-axis, y=0.\ny=0 ⇒ 7x=84 ⇒ x=12",
+        "hi": "x-अक्ष पर y=0 होता है।\ny=0 ⇒ 7x=84 ⇒ x=12"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.graph-intercept",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ],
+      "q": {
+        "en": "Find x when x+y=15 and x−y=5.",
+        "hi": "x+y=15 और x−y=5 में x का मान क्या है?"
+      },
+      "solution": {
+        "en": "Add both equations to eliminate y.\n2x=15+5=20\nx=10",
+        "hi": "दोनों समीकरण जोड़कर y हटाएँ।\n2x=15+5=20\nx=10"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.elimination",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ],
+      "q": {
+        "en": "Find x when x+y=13 and x−y=5.",
+        "hi": "x+y=13 और x−y=5 में x का मान क्या है?"
+      },
+      "solution": {
+        "en": "Add both equations to eliminate y.\n2x=13+5=18\nx=9",
+        "hi": "दोनों समीकरण जोड़कर y हटाएँ।\n2x=13+5=18\nx=9"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.elimination",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ],
+      "q": {
+        "en": "Find x when x+y=11 and x−y=5.",
+        "hi": "x+y=11 और x−y=5 में x का मान क्या है?"
+      },
+      "solution": {
+        "en": "Add both equations to eliminate y.\n2x=11+5=16\nx=8",
+        "hi": "दोनों समीकरण जोड़कर y हटाएँ।\n2x=11+5=16\nx=8"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.elimination",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "(12, 7)",
+          "hi": "(12, 7)"
+        },
+        {
+          "en": "(7, 12)",
+          "hi": "(7, 12)"
+        },
+        {
+          "en": "(12, 8)",
+          "hi": "(12, 8)"
+        },
+        {
+          "en": "(13, 7)",
+          "hi": "(13, 7)"
+        }
+      ],
+      "q": {
+        "en": "Choose the solution of 6x+y=79, 8x−y=89.",
+        "hi": "6x+y=79, 8x−y=89 का हल चुनें।"
+      },
+      "solution": {
+        "en": "Isolate y from the first equation and substitute it into the second.\ny=79−6x\n8x−(79−6x)=89\n(14)x=168 ⇒ x=12; y=7",
+        "hi": "पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\ny=79−6x\n8x−(79−6x)=89\n(14)x=168 ⇒ x=12; y=7"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.substitution",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ],
+      "q": {
+        "en": "Find x when x+y=17 and x−y=5.",
+        "hi": "x+y=17 और x−y=5 में x का मान क्या है?"
+      },
+      "solution": {
+        "en": "Add both equations to eliminate y.\n2x=17+5=22\nx=11",
+        "hi": "दोनों समीकरण जोड़कर y हटाएँ।\n2x=17+5=22\nx=11"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.elimination",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ],
+      "q": {
+        "en": "Find x when x+y=19 and x−y=5.",
+        "hi": "x+y=19 और x−y=5 में x का मान क्या है?"
+      },
+      "solution": {
+        "en": "Add both equations to eliminate y.\n2x=19+5=24\nx=12",
+        "hi": "दोनों समीकरण जोड़कर y हटाएँ।\n2x=19+5=24\nx=12"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.elimination",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "3x+2y=29",
+          "hi": "3x+2y=29"
+        },
+        {
+          "en": "3x+2y=31",
+          "hi": "3x+2y=31"
+        },
+        {
+          "en": "3x+2y=30",
+          "hi": "3x+2y=30"
+        },
+        {
+          "en": "3x+2y=32",
+          "hi": "3x+2y=32"
+        }
+      ],
+      "q": {
+        "en": "Which equation is satisfied by (8, 3)?",
+        "hi": "(8, 3) किस समीकरण को संतुष्ट करता है?"
+      },
+      "solution": {
+        "en": "Substitute the coordinates into the left side.\n3×8+2×3=30",
+        "hi": "दिए गए निर्देशांक को बाएँ पक्ष में रखें।\n3×8+2×3=30"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.verification",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ],
+      "q": {
+        "en": "3 pencils and 2 pens cost ₹45; 2 pencils and 3 pens cost ₹40. What is the price of one pencil (₹)?",
+        "hi": "3 पेंसिल व 2 पेन ₹45 के हैं; 2 पेंसिल व 3 पेन ₹40 के हैं। एक पेंसिल की कीमत (₹) क्या है?"
+      },
+      "solution": {
+        "en": "Let p,q be pencil and pen prices; eliminate q.\n3p+2q=45; 2p+3q=40\n9p+6q=135; 4p+6q=80\n5p=55 ⇒ p=11",
+        "hi": "पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\n3p+2q=45; 2p+3q=40\n9p+6q=135; 4p+6q=80\n5p=55 ⇒ p=11"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.word-problem",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "5x+4y=69",
+          "hi": "5x+4y=69"
+        },
+        {
+          "en": "5x+4y=72",
+          "hi": "5x+4y=72"
+        },
+        {
+          "en": "5x+4y=71",
+          "hi": "5x+4y=71"
+        },
+        {
+          "en": "5x+4y=70",
+          "hi": "5x+4y=70"
+        }
+      ],
+      "q": {
+        "en": "Which equation is satisfied by (10, 5)?",
+        "hi": "(10, 5) किस समीकरण को संतुष्ट करता है?"
+      },
+      "solution": {
+        "en": "Substitute the coordinates into the left side.\n5×10+4×5=70",
+        "hi": "दिए गए निर्देशांक को बाएँ पक्ष में रखें।\n5×10+4×5=70"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.verification",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "q": {
+        "en": "3 pencils and 2 pens cost ₹35; 2 pencils and 3 pens cost ₹30. What is the price of one pencil (₹)?",
+        "hi": "3 पेंसिल व 2 पेन ₹35 के हैं; 2 पेंसिल व 3 पेन ₹30 के हैं। एक पेंसिल की कीमत (₹) क्या है?"
+      },
+      "solution": {
+        "en": "Let p,q be pencil and pen prices; eliminate q.\n3p+2q=35; 2p+3q=30\n9p+6q=105; 4p+6q=60\n5p=45 ⇒ p=9",
+        "hi": "पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\n3p+2q=35; 2p+3q=30\n9p+6q=105; 4p+6q=60\n5p=45 ⇒ p=9"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.word-problem",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "(11, 0)",
+          "hi": "(11, 0)"
+        },
+        {
+          "en": "(10, 0)",
+          "hi": "(10, 0)"
+        },
+        {
+          "en": "(10, 1)",
+          "hi": "(10, 1)"
+        },
+        {
+          "en": "(0, 10)",
+          "hi": "(0, 10)"
+        }
+      ],
+      "q": {
+        "en": "Where does the line 5x+4y=50 meet the x-axis?",
+        "hi": "5x+4y=50 रेखा x-अक्ष को किस बिंदु पर काटती है?"
+      },
+      "solution": {
+        "en": "On the x-axis, y=0.\ny=0 ⇒ 5x=50 ⇒ x=10",
+        "hi": "x-अक्ष पर y=0 होता है।\ny=0 ⇒ 5x=50 ⇒ x=10"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.graph-intercept",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "(9, 4)",
+          "hi": "(9, 4)"
+        },
+        {
+          "en": "(4, 9)",
+          "hi": "(4, 9)"
+        },
+        {
+          "en": "(9, 5)",
+          "hi": "(9, 5)"
+        },
+        {
+          "en": "(10, 4)",
+          "hi": "(10, 4)"
+        }
+      ],
+      "q": {
+        "en": "Choose the solution of 3x+y=31, 5x−y=41.",
+        "hi": "3x+y=31, 5x−y=41 का हल चुनें।"
+      },
+      "solution": {
+        "en": "Isolate y from the first equation and substitute it into the second.\ny=31−3x\n5x−(31−3x)=41\n(8)x=72 ⇒ x=9; y=4",
+        "hi": "पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\ny=31−3x\n5x−(31−3x)=41\n(8)x=72 ⇒ x=9; y=4"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.substitution",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ],
+      "q": {
+        "en": "How many real solutions do 7x+9y=11 and 14x+18y=23 have?",
+        "hi": "7x+9y=11 तथा 14x+18y=23 के वास्तविक हलों की संख्या क्या है?"
+      },
+      "solution": {
+        "en": "The left sides are proportional but the right sides are not; the lines are distinct and parallel.\n2×11=22 ≠ 23",
+        "hi": "बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\n2×11=22 ≠ 23"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.consistency",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ],
+      "q": {
+        "en": "How many real solutions do 4x+6y=8 and 8x+12y=17 have?",
+        "hi": "4x+6y=8 तथा 8x+12y=17 के वास्तविक हलों की संख्या क्या है?"
+      },
+      "solution": {
+        "en": "The left sides are proportional but the right sides are not; the lines are distinct and parallel.\n2×8=16 ≠ 17",
+        "hi": "बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\n2×8=16 ≠ 17"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.consistency",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "q": {
+        "en": "How many real solutions do 5x+7y=9 and 10x+14y=19 have?",
+        "hi": "5x+7y=9 तथा 10x+14y=19 के वास्तविक हलों की संख्या क्या है?"
+      },
+      "solution": {
+        "en": "The left sides are proportional but the right sides are not; the lines are distinct and parallel.\n2×9=18 ≠ 19",
+        "hi": "बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\n2×9=18 ≠ 19"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.consistency",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ],
+      "q": {
+        "en": "3 pencils and 2 pens cost ₹50; 2 pencils and 3 pens cost ₹45. What is the price of one pencil (₹)?",
+        "hi": "3 पेंसिल व 2 पेन ₹50 के हैं; 2 पेंसिल व 3 पेन ₹45 के हैं। एक पेंसिल की कीमत (₹) क्या है?"
+      },
+      "solution": {
+        "en": "Let p,q be pencil and pen prices; eliminate q.\n3p+2q=50; 2p+3q=45\n9p+6q=150; 4p+6q=90\n5p=60 ⇒ p=12",
+        "hi": "पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\n3p+2q=50; 2p+3q=45\n9p+6q=150; 4p+6q=90\n5p=60 ⇒ p=12"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.word-problem",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "(11, 0)",
+          "hi": "(11, 0)"
+        },
+        {
+          "en": "(0, 11)",
+          "hi": "(0, 11)"
+        },
+        {
+          "en": "(12, 0)",
+          "hi": "(12, 0)"
+        },
+        {
+          "en": "(11, 1)",
+          "hi": "(11, 1)"
+        }
+      ],
+      "q": {
+        "en": "Where does the line 6x+5y=66 meet the x-axis?",
+        "hi": "6x+5y=66 रेखा x-अक्ष को किस बिंदु पर काटती है?"
+      },
+      "solution": {
+        "en": "On the x-axis, y=0.\ny=0 ⇒ 6x=66 ⇒ x=11",
+        "hi": "x-अक्ष पर y=0 होता है।\ny=0 ⇒ 6x=66 ⇒ x=11"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.graph-intercept",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH03-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "(10, 6)",
+          "hi": "(10, 6)"
+        },
+        {
+          "en": "(11, 5)",
+          "hi": "(11, 5)"
+        },
+        {
+          "en": "(10, 5)",
+          "hi": "(10, 5)"
+        },
+        {
+          "en": "(5, 10)",
+          "hi": "(5, 10)"
+        }
+      ],
+      "q": {
+        "en": "Choose the solution of 4x+y=45, 6x−y=55.",
+        "hi": "4x+y=45, 6x−y=55 का हल चुनें।"
+      },
+      "solution": {
+        "en": "Isolate y from the first equation and substitute it into the second.\ny=45−4x\n6x−(45−4x)=55\n(10)x=100 ⇒ x=10; y=5",
+        "hi": "पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\ny=45−4x\n6x−(45−4x)=55\n(10)x=100 ⇒ x=10; y=5"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH03.substitution",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Pair of Linear Equations in Two Variables",
+    "hi": "दो चरों वाले रैखिक समीकरण युग्म"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH08",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "8/15",
+          "hi": "8/15"
+        },
+        {
+          "en": "8/17",
+          "hi": "8/17"
+        },
+        {
+          "en": "15/17",
+          "hi": "15/17"
+        },
+        {
+          "en": "17/8",
+          "hi": "17/8"
+        }
+      ],
+      "q": {
+        "en": "In a right triangle, the side opposite acute angle θ is 8 and the hypotenuse is 17. Find sin θ.",
+        "hi": "समकोण त्रिभुज में न्यून कोण θ के सामने की भुजा 8 और कर्ण 17 है। sin θ क्या है?"
+      },
+      "solution": {
+        "en": "Sine = opposite/hypotenuse.\nsin θ=8/17",
+        "hi": "ज्या = लंब/कर्ण।\nsin θ=8/17"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.sine",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "21/29",
+          "hi": "21/29"
+        },
+        {
+          "en": "20/29",
+          "hi": "20/29"
+        },
+        {
+          "en": "20/21",
+          "hi": "20/21"
+        },
+        {
+          "en": "29/20",
+          "hi": "29/20"
+        }
+      ],
+      "q": {
+        "en": "In a right triangle, the side opposite acute angle θ is 20 and the hypotenuse is 29. Find sin θ.",
+        "hi": "समकोण त्रिभुज में न्यून कोण θ के सामने की भुजा 20 और कर्ण 29 है। sin θ क्या है?"
+      },
+      "solution": {
+        "en": "Sine = opposite/hypotenuse.\nsin θ=20/29",
+        "hi": "ज्या = लंब/कर्ण।\nsin θ=20/29"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.sine",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "41/9",
+          "hi": "41/9"
+        },
+        {
+          "en": "41/40",
+          "hi": "41/40"
+        },
+        {
+          "en": "9/40",
+          "hi": "9/40"
+        },
+        {
+          "en": "40/41",
+          "hi": "40/41"
+        }
+      ],
+      "q": {
+        "en": "If cos θ=40/41, find sec θ.",
+        "hi": "यदि cos θ=40/41 है, तो sec θ कितना है?"
+      },
+      "solution": {
+        "en": "Secant is the reciprocal of cosine.\nsec θ=1/cos θ=41/40",
+        "hi": "sec, cos का व्युत्क्रम है।\nsec θ=1/cos θ=41/40"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.reciprocal",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "81/1681",
+          "hi": "81/1681"
+        },
+        {
+          "en": "1681/1600",
+          "hi": "1681/1600"
+        },
+        {
+          "en": "40/41",
+          "hi": "40/41"
+        },
+        {
+          "en": "1600/1681",
+          "hi": "1600/1681"
+        }
+      ],
+      "q": {
+        "en": "For acute θ, if sin θ=9/41, what is cos²θ?",
+        "hi": "यदि न्यून कोण θ के लिए sin θ=9/41 है, तो cos²θ कितना है?"
+      },
+      "solution": {
+        "en": "Use the fundamental identity sin²θ+cos²θ=1.\ncos²θ=1−sin²θ=1−81/1681=1600/1681",
+        "hi": "मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\ncos²θ=1−sin²θ=1−81/1681=1600/1681"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.identity",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "144/169",
+          "hi": "144/169"
+        },
+        {
+          "en": "25/169",
+          "hi": "25/169"
+        },
+        {
+          "en": "169/144",
+          "hi": "169/144"
+        },
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        }
+      ],
+      "q": {
+        "en": "For acute θ, if sin θ=5/13, what is cos²θ?",
+        "hi": "यदि न्यून कोण θ के लिए sin θ=5/13 है, तो cos²θ कितना है?"
+      },
+      "solution": {
+        "en": "Use the fundamental identity sin²θ+cos²θ=1.\ncos²θ=1−sin²θ=1−25/169=144/169",
+        "hi": "मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\ncos²θ=1−sin²θ=1−25/169=144/169"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.identity",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "9/41",
+          "hi": "9/41"
+        },
+        {
+          "en": "40/41",
+          "hi": "40/41"
+        },
+        {
+          "en": "40/9",
+          "hi": "40/9"
+        },
+        {
+          "en": "9/40",
+          "hi": "9/40"
+        }
+      ],
+      "q": {
+        "en": "For acute θ in a right triangle, the opposite side is 9 cm and adjacent side 40 cm. Find tan θ.",
+        "hi": "एक समकोण त्रिभुज में न्यून कोण θ के लिए लंब 9 cm और आधार 40 cm है। tan θ क्या है?"
+      },
+      "solution": {
+        "en": "Tangent = opposite/adjacent.\ntan θ=9/40",
+        "hi": "स्पर्शज्या = लंब/आधार।\ntan θ=9/40"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.tangent",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        },
+        {
+          "en": "5/13",
+          "hi": "5/13"
+        },
+        {
+          "en": "13/5",
+          "hi": "13/5"
+        },
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        }
+      ],
+      "q": {
+        "en": "In a right triangle, the side opposite acute angle θ is 5 and the hypotenuse is 13. Find sin θ.",
+        "hi": "समकोण त्रिभुज में न्यून कोण θ के सामने की भुजा 5 और कर्ण 13 है। sin θ क्या है?"
+      },
+      "solution": {
+        "en": "Sine = opposite/hypotenuse.\nsin θ=5/13",
+        "hi": "ज्या = लंब/कर्ण।\nsin θ=5/13"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.sine",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "289/225",
+          "hi": "289/225"
+        },
+        {
+          "en": "15/17",
+          "hi": "15/17"
+        },
+        {
+          "en": "64/289",
+          "hi": "64/289"
+        },
+        {
+          "en": "225/289",
+          "hi": "225/289"
+        }
+      ],
+      "q": {
+        "en": "For acute θ, if sin θ=8/17, what is cos²θ?",
+        "hi": "यदि न्यून कोण θ के लिए sin θ=8/17 है, तो cos²θ कितना है?"
+      },
+      "solution": {
+        "en": "Use the fundamental identity sin²θ+cos²θ=1.\ncos²θ=1−sin²θ=1−64/289=225/289",
+        "hi": "मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\ncos²θ=1−sin²θ=1−64/289=225/289"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.identity",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "49/625",
+          "hi": "49/625"
+        },
+        {
+          "en": "24/25",
+          "hi": "24/25"
+        },
+        {
+          "en": "625/576",
+          "hi": "625/576"
+        },
+        {
+          "en": "576/625",
+          "hi": "576/625"
+        }
+      ],
+      "q": {
+        "en": "For acute θ, if sin θ=7/25, what is cos²θ?",
+        "hi": "यदि न्यून कोण θ के लिए sin θ=7/25 है, तो cos²θ कितना है?"
+      },
+      "solution": {
+        "en": "Use the fundamental identity sin²θ+cos²θ=1.\ncos²θ=1−sin²θ=1−49/625=576/625",
+        "hi": "मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\ncos²θ=1−sin²θ=1−49/625=576/625"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.identity",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "40/41",
+          "hi": "40/41"
+        },
+        {
+          "en": "9/41",
+          "hi": "9/41"
+        },
+        {
+          "en": "41/9",
+          "hi": "41/9"
+        },
+        {
+          "en": "9/40",
+          "hi": "9/40"
+        }
+      ],
+      "q": {
+        "en": "In a right triangle, the side opposite acute angle θ is 9 and the hypotenuse is 41. Find sin θ.",
+        "hi": "समकोण त्रिभुज में न्यून कोण θ के सामने की भुजा 9 और कर्ण 41 है। sin θ क्या है?"
+      },
+      "solution": {
+        "en": "Sine = opposite/hypotenuse.\nsin θ=9/41",
+        "hi": "ज्या = लंब/कर्ण।\nsin θ=9/41"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.sine",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ],
+      "q": {
+        "en": "Find the exact value of sin 30° + cos 60°.",
+        "hi": "sin 30° + cos 60° का सटीक मान ज्ञात करें।"
+      },
+      "solution": {
+        "en": "Substitute standard angle values and simplify.\n1/2+1/2=1",
+        "hi": "विशिष्ट कोणों के मान रखें और सरल करें।\n1/2+1/2=1"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.standard-angles",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "21/29",
+          "hi": "21/29"
+        },
+        {
+          "en": "21/20",
+          "hi": "21/20"
+        },
+        {
+          "en": "29/21",
+          "hi": "29/21"
+        },
+        {
+          "en": "20/29",
+          "hi": "20/29"
+        }
+      ],
+      "q": {
+        "en": "In a right triangle, the adjacent side to acute θ is 21 and the hypotenuse is 29. Find cos θ.",
+        "hi": "समकोण त्रिभुज में न्यून कोण θ की आसन्न भुजा 21 और कर्ण 29 है। cos θ क्या है?"
+      },
+      "solution": {
+        "en": "Cosine = adjacent/hypotenuse.\ncos θ=21/29",
+        "hi": "कोज्या = आधार/कर्ण।\ncos θ=21/29"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.cosine",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "24/7",
+          "hi": "24/7"
+        },
+        {
+          "en": "7/24",
+          "hi": "7/24"
+        },
+        {
+          "en": "24/25",
+          "hi": "24/25"
+        },
+        {
+          "en": "7/25",
+          "hi": "7/25"
+        }
+      ],
+      "q": {
+        "en": "For acute θ in a right triangle, the opposite side is 7 cm and adjacent side 24 cm. Find tan θ.",
+        "hi": "एक समकोण त्रिभुज में न्यून कोण θ के लिए लंब 7 cm और आधार 24 cm है। tan θ क्या है?"
+      },
+      "solution": {
+        "en": "Tangent = opposite/adjacent.\ntan θ=7/24",
+        "hi": "स्पर्शज्या = लंब/आधार।\ntan θ=7/24"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.tangent",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "8/15",
+          "hi": "8/15"
+        },
+        {
+          "en": "8/17",
+          "hi": "8/17"
+        },
+        {
+          "en": "15/8",
+          "hi": "15/8"
+        },
+        {
+          "en": "15/17",
+          "hi": "15/17"
+        }
+      ],
+      "q": {
+        "en": "For acute θ in a right triangle, the opposite side is 8 cm and adjacent side 15 cm. Find tan θ.",
+        "hi": "एक समकोण त्रिभुज में न्यून कोण θ के लिए लंब 8 cm और आधार 15 cm है। tan θ क्या है?"
+      },
+      "solution": {
+        "en": "Tangent = opposite/adjacent.\ntan θ=8/15",
+        "hi": "स्पर्शज्या = लंब/आधार।\ntan θ=8/15"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.tangent",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "841/441",
+          "hi": "841/441"
+        },
+        {
+          "en": "21/29",
+          "hi": "21/29"
+        },
+        {
+          "en": "400/841",
+          "hi": "400/841"
+        },
+        {
+          "en": "441/841",
+          "hi": "441/841"
+        }
+      ],
+      "q": {
+        "en": "For acute θ, if sin θ=20/29, what is cos²θ?",
+        "hi": "यदि न्यून कोण θ के लिए sin θ=20/29 है, तो cos²θ कितना है?"
+      },
+      "solution": {
+        "en": "Use the fundamental identity sin²θ+cos²θ=1.\ncos²θ=1−sin²θ=1−400/841=441/841",
+        "hi": "मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\ncos²θ=1−sin²θ=1−400/841=441/841"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.identity",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        },
+        {
+          "en": "13/5",
+          "hi": "13/5"
+        },
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        },
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        }
+      ],
+      "q": {
+        "en": "If cos θ=12/13, find sec θ.",
+        "hi": "यदि cos θ=12/13 है, तो sec θ कितना है?"
+      },
+      "solution": {
+        "en": "Secant is the reciprocal of cosine.\nsec θ=1/cos θ=13/12",
+        "hi": "sec, cos का व्युत्क्रम है।\nsec θ=1/cos θ=13/12"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.reciprocal",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "24/25",
+          "hi": "24/25"
+        },
+        {
+          "en": "7/25",
+          "hi": "7/25"
+        },
+        {
+          "en": "25/24",
+          "hi": "25/24"
+        },
+        {
+          "en": "24/7",
+          "hi": "24/7"
+        }
+      ],
+      "q": {
+        "en": "In a right triangle, the adjacent side to acute θ is 24 and the hypotenuse is 25. Find cos θ.",
+        "hi": "समकोण त्रिभुज में न्यून कोण θ की आसन्न भुजा 24 और कर्ण 25 है। cos θ क्या है?"
+      },
+      "solution": {
+        "en": "Cosine = adjacent/hypotenuse.\ncos θ=24/25",
+        "hi": "कोज्या = आधार/कर्ण।\ncos θ=24/25"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.cosine",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "q": {
+        "en": "Find the exact value of tan² 60°.",
+        "hi": "tan² 60° का सटीक मान ज्ञात करें।"
+      },
+      "solution": {
+        "en": "Substitute standard angle values and simplify.\n(√3)²=3",
+        "hi": "विशिष्ट कोणों के मान रखें और सरल करें।\n(√3)²=3"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.standard-angles",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "12/5",
+          "hi": "12/5"
+        },
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        },
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        },
+        {
+          "en": "5/13",
+          "hi": "5/13"
+        }
+      ],
+      "q": {
+        "en": "In a right triangle, the adjacent side to acute θ is 12 and the hypotenuse is 13. Find cos θ.",
+        "hi": "समकोण त्रिभुज में न्यून कोण θ की आसन्न भुजा 12 और कर्ण 13 है। cos θ क्या है?"
+      },
+      "solution": {
+        "en": "Cosine = adjacent/hypotenuse.\ncos θ=12/13",
+        "hi": "कोज्या = आधार/कर्ण।\ncos θ=12/13"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.cosine",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "12/5",
+          "hi": "12/5"
+        },
+        {
+          "en": "5/13",
+          "hi": "5/13"
+        },
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        },
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        }
+      ],
+      "q": {
+        "en": "For acute θ in a right triangle, the opposite side is 5 cm and adjacent side 12 cm. Find tan θ.",
+        "hi": "एक समकोण त्रिभुज में न्यून कोण θ के लिए लंब 5 cm और आधार 12 cm है। tan θ क्या है?"
+      },
+      "solution": {
+        "en": "Tangent = opposite/adjacent.\ntan θ=5/12",
+        "hi": "स्पर्शज्या = लंब/आधार।\ntan θ=5/12"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.tangent",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "29/20",
+          "hi": "29/20"
+        },
+        {
+          "en": "21/29",
+          "hi": "21/29"
+        },
+        {
+          "en": "29/21",
+          "hi": "29/21"
+        },
+        {
+          "en": "20/21",
+          "hi": "20/21"
+        }
+      ],
+      "q": {
+        "en": "If cos θ=21/29, find sec θ.",
+        "hi": "यदि cos θ=21/29 है, तो sec θ कितना है?"
+      },
+      "solution": {
+        "en": "Secant is the reciprocal of cosine.\nsec θ=1/cos θ=29/21",
+        "hi": "sec, cos का व्युत्क्रम है।\nsec θ=1/cos θ=29/21"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.reciprocal",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "15/17",
+          "hi": "15/17"
+        },
+        {
+          "en": "8/15",
+          "hi": "8/15"
+        },
+        {
+          "en": "17/15",
+          "hi": "17/15"
+        },
+        {
+          "en": "17/8",
+          "hi": "17/8"
+        }
+      ],
+      "q": {
+        "en": "If cos θ=15/17, find sec θ.",
+        "hi": "यदि cos θ=15/17 है, तो sec θ कितना है?"
+      },
+      "solution": {
+        "en": "Secant is the reciprocal of cosine.\nsec θ=1/cos θ=17/15",
+        "hi": "sec, cos का व्युत्क्रम है।\nsec θ=1/cos θ=17/15"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.reciprocal",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "7/24",
+          "hi": "7/24"
+        },
+        {
+          "en": "24/25",
+          "hi": "24/25"
+        },
+        {
+          "en": "25/7",
+          "hi": "25/7"
+        },
+        {
+          "en": "7/25",
+          "hi": "7/25"
+        }
+      ],
+      "q": {
+        "en": "In a right triangle, the side opposite acute angle θ is 7 and the hypotenuse is 25. Find sin θ.",
+        "hi": "समकोण त्रिभुज में न्यून कोण θ के सामने की भुजा 7 और कर्ण 25 है। sin θ क्या है?"
+      },
+      "solution": {
+        "en": "Sine = opposite/hypotenuse.\nsin θ=7/25",
+        "hi": "ज्या = लंब/कर्ण।\nsin θ=7/25"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.sine",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ],
+      "q": {
+        "en": "Find the exact value of cos² 30° − sin² 30°.",
+        "hi": "cos² 30° − sin² 30° का सटीक मान ज्ञात करें।"
+      },
+      "solution": {
+        "en": "Substitute standard angle values and simplify.\n3/4−1/4=1/2",
+        "hi": "विशिष्ट कोणों के मान रखें और सरल करें।\n3/4−1/4=1/2"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.standard-angles",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "15/8",
+          "hi": "15/8"
+        },
+        {
+          "en": "8/17",
+          "hi": "8/17"
+        },
+        {
+          "en": "15/17",
+          "hi": "15/17"
+        },
+        {
+          "en": "17/15",
+          "hi": "17/15"
+        }
+      ],
+      "q": {
+        "en": "In a right triangle, the adjacent side to acute θ is 15 and the hypotenuse is 17. Find cos θ.",
+        "hi": "समकोण त्रिभुज में न्यून कोण θ की आसन्न भुजा 15 और कर्ण 17 है। cos θ क्या है?"
+      },
+      "solution": {
+        "en": "Cosine = adjacent/hypotenuse.\ncos θ=15/17",
+        "hi": "कोज्या = आधार/कर्ण।\ncos θ=15/17"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.cosine",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "25/24",
+          "hi": "25/24"
+        },
+        {
+          "en": "24/25",
+          "hi": "24/25"
+        },
+        {
+          "en": "25/7",
+          "hi": "25/7"
+        },
+        {
+          "en": "7/24",
+          "hi": "7/24"
+        }
+      ],
+      "q": {
+        "en": "If cos θ=24/25, find sec θ.",
+        "hi": "यदि cos θ=24/25 है, तो sec θ कितना है?"
+      },
+      "solution": {
+        "en": "Secant is the reciprocal of cosine.\nsec θ=1/cos θ=25/24",
+        "hi": "sec, cos का व्युत्क्रम है।\nsec θ=1/cos θ=25/24"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.reciprocal",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ],
+      "q": {
+        "en": "Find the exact value of tan 45° + cos 0°.",
+        "hi": "tan 45° + cos 0° का सटीक मान ज्ञात करें।"
+      },
+      "solution": {
+        "en": "Substitute standard angle values and simplify.\n1+1=2",
+        "hi": "विशिष्ट कोणों के मान रखें और सरल करें।\n1+1=2"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.standard-angles",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      ],
+      "q": {
+        "en": "Find the exact value of sin² 60°.",
+        "hi": "sin² 60° का सटीक मान ज्ञात करें।"
+      },
+      "solution": {
+        "en": "Substitute standard angle values and simplify.\n(√3/2)²=3/4",
+        "hi": "विशिष्ट कोणों के मान रखें और सरल करें।\n(√3/2)²=3/4"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.standard-angles",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "20/29",
+          "hi": "20/29"
+        },
+        {
+          "en": "20/21",
+          "hi": "20/21"
+        },
+        {
+          "en": "21/20",
+          "hi": "21/20"
+        },
+        {
+          "en": "21/29",
+          "hi": "21/29"
+        }
+      ],
+      "q": {
+        "en": "For acute θ in a right triangle, the opposite side is 20 cm and adjacent side 21 cm. Find tan θ.",
+        "hi": "एक समकोण त्रिभुज में न्यून कोण θ के लिए लंब 20 cm और आधार 21 cm है। tan θ क्या है?"
+      },
+      "solution": {
+        "en": "Tangent = opposite/adjacent.\ntan θ=20/21",
+        "hi": "स्पर्शज्या = लंब/आधार।\ntan θ=20/21"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.tangent",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH08-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "40/41",
+          "hi": "40/41"
+        },
+        {
+          "en": "41/40",
+          "hi": "41/40"
+        },
+        {
+          "en": "40/9",
+          "hi": "40/9"
+        },
+        {
+          "en": "9/41",
+          "hi": "9/41"
+        }
+      ],
+      "q": {
+        "en": "In a right triangle, the adjacent side to acute θ is 40 and the hypotenuse is 41. Find cos θ.",
+        "hi": "समकोण त्रिभुज में न्यून कोण θ की आसन्न भुजा 40 और कर्ण 41 है। cos θ क्या है?"
+      },
+      "solution": {
+        "en": "Cosine = adjacent/hypotenuse.\ncos θ=40/41",
+        "hi": "कोज्या = आधार/कर्ण।\ncos θ=40/41"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH08.cosine",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Introduction to Trigonometry",
+    "hi": "त्रिकोणमिति का परिचय"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH28",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Narmada",
+          "hi": "नर्मदा"
+        },
+        {
+          "en": "Tapti",
+          "hi": "ताप्ती"
+        },
+        {
+          "en": "Kaveri",
+          "hi": "कावेरी"
+        },
+        {
+          "en": "Kosi",
+          "hi": "कोसी"
+        }
+      ],
+      "q": {
+        "en": "Which river is associated with flood risk in North Bihar?",
+        "hi": "उत्तर बिहार में बाढ़ जोखिम से जुड़ी नदी कौन-सी है?"
+      },
+      "solution": {
+        "en": "The Kosi flows through the plains of North Bihar.",
+        "hi": "कोसी उत्तर बिहार के मैदानी क्षेत्र से होकर बहती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.kosi",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Send children to check the river level",
+          "hi": "बच्चों को नदी का स्तर देखने भेजना"
+        },
+        {
+          "en": "Choose a route based on rumours",
+          "hi": "अफवाह के आधार पर रास्ता चुनना"
+        },
+        {
+          "en": "Follow evacuation directions to the designated safe shelter",
+          "hi": "निर्धारित सुरक्षित आश्रय की ओर निर्देशित निकासी"
+        },
+        {
+          "en": "Drive through moving water",
+          "hi": "बहते पानी में वाहन चलाना"
+        }
+      ],
+      "q": {
+        "en": "What is appropriate after a flood warning?",
+        "hi": "बाढ़ चेतावनी के बाद उचित कदम कौन-सा है?"
+      },
+      "solution": {
+        "en": "Official routes and shelters reduce evacuation risk.",
+        "hi": "आधिकारिक निकासी मार्ग और आश्रय जोखिम कम करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.flood-evacuation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Industrial accident",
+          "hi": "औद्योगिक दुर्घटना"
+        },
+        {
+          "en": "Agricultural drought",
+          "hi": "कृषि सूखा"
+        },
+        {
+          "en": "Sea cyclone",
+          "hi": "समुद्री चक्रवात"
+        },
+        {
+          "en": "Seismic hazard",
+          "hi": "भूकंपीय खतरा"
+        }
+      ],
+      "q": {
+        "en": "Low soil moisture for a crop is a sign of what kind of drought?",
+        "hi": "मिट्टी में फसल के लिए नमी की कमी किस सूखे का संकेत है?"
+      },
+      "solution": {
+        "en": "Agricultural drought concerns the water that crops need.",
+        "hi": "कृषि सूखा फसल की जल आवश्यकता से जुड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.agricultural-drought",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Predicting earthquakes",
+          "hi": "भूकंप की भविष्यवाणी में"
+        },
+        {
+          "en": "Emptying all ponds",
+          "hi": "सभी तालाब खाली करने में"
+        },
+        {
+          "en": "Retaining soil moisture",
+          "hi": "मिट्टी की नमी बनाए रखने में"
+        },
+        {
+          "en": "Automatically raising embankments",
+          "hi": "तटबंध की ऊँचाई अपने-आप बढ़ाने में"
+        }
+      ],
+      "q": {
+        "en": "What can mulching help with?",
+        "hi": "मल्चिंग से किसमें मदद मिल सकती है?"
+      },
+      "solution": {
+        "en": "Covering the soil surface slows evaporation.",
+        "hi": "मिट्टी की सतह ढकने से वाष्पीकरण घटता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.mulching",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Take down emergency notices",
+          "hi": "संकट सूचना हटाना"
+        },
+        {
+          "en": "Drink directly from a submerged well",
+          "hi": "जलमग्न कुएँ का पानी सीधे पीना"
+        },
+        {
+          "en": "Arrange safe drinking water and sanitation",
+          "hi": "सुरक्षित पेयजल और स्वच्छता की व्यवस्था"
+        },
+        {
+          "en": "Close rescue routes",
+          "hi": "बचाव मार्ग बंद करना"
+        }
+      ],
+      "q": {
+        "en": "What is a public health priority after floodwater recedes?",
+        "hi": "बाढ़ उतरने के बाद प्राथमिक स्वास्थ्य जरूरत क्या है?"
+      },
+      "solution": {
+        "en": "Floodwater can contaminate drinking-water sources.",
+        "hi": "बाढ़ का पानी पेयजल स्रोतों को दूषित कर सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.safe-water",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Remove every field bund",
+          "hi": "खेत की सभी मेड़ हटाना"
+        },
+        {
+          "en": "Fill ponds with soil in summer",
+          "hi": "गर्मी में तालाब भरकर जमीन बना देना"
+        },
+        {
+          "en": "Harvest rainwater and manage demand for water",
+          "hi": "वर्षाजल संचयन और जल की माँग का प्रबंधन"
+        },
+        {
+          "en": "Extract groundwater without pause",
+          "hi": "अविराम भूजल दोहन"
+        }
+      ],
+      "q": {
+        "en": "Which local measure reduces long-term drought risk?",
+        "hi": "लंबे समय में सूखा जोखिम घटाने का स्थानीय उपाय क्या है?"
+      },
+      "solution": {
+        "en": "Water storage and efficient use protect the available supply.",
+        "hi": "संचयन और कुशल उपयोग से पानी की उपलब्धता बचती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.drought-management",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "River overflow onto surrounding land",
+          "hi": "नदी का किनारों से बाहर फैलना"
+        },
+        {
+          "en": "Higher flow from the upstream catchment",
+          "hi": "ऊपरी जलग्रहण से बढ़ा प्रवाह"
+        },
+        {
+          "en": "Blocked drains",
+          "hi": "निकासी नालियों का जाम"
+        },
+        {
+          "en": "A breach in the embankment",
+          "hi": "तटबंध में दरार"
+        }
+      ],
+      "q": {
+        "en": "A downstream village had no rain, but its river rose after a downpour upstream. What reached the village?",
+        "hi": "नीचे बसे गाँव में बारिश नहीं हुई, पर ऊपरी इलाके में मूसलाधार बारिश के बाद नदी चढ़ी। गाँव तक क्या पहुँचा?"
+      },
+      "solution": {
+        "en": "Runoff from upstream reaches the river downstream.",
+        "hi": "ऊपरी क्षेत्र का बहता पानी नीचे नदी में आता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.upstream-flow",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Higher flow from the upstream catchment",
+          "hi": "ऊपरी जलग्रहण से बढ़ा प्रवाह"
+        },
+        {
+          "en": "A breach in the embankment",
+          "hi": "तटबंध में दरार"
+        },
+        {
+          "en": "Blocked drains",
+          "hi": "निकासी नालियों का जाम"
+        },
+        {
+          "en": "River overflow onto surrounding land",
+          "hi": "नदी का किनारों से बाहर फैलना"
+        }
+      ],
+      "q": {
+        "en": "Part of an earthen bank separating the river and village collapsed. What caused the sudden inflow?",
+        "hi": "नदी के बीच और गाँव के बीच बनी मिट्टी की दीवार का एक भाग टूट गया। अचानक पानी घुसने का कारण क्या है?"
+      },
+      "solution": {
+        "en": "The broken embankment opened a path for the water.",
+        "hi": "टूटे तटबंध से पानी का रास्ता खुल गया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.breach",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Higher flow from the upstream catchment",
+          "hi": "ऊपरी जलग्रहण से बढ़ा प्रवाह"
+        },
+        {
+          "en": "River overflow onto surrounding land",
+          "hi": "नदी का किनारों से बाहर फैलना"
+        },
+        {
+          "en": "Blocked drains",
+          "hi": "निकासी नालियों का जाम"
+        },
+        {
+          "en": "A breach in the embankment",
+          "hi": "तटबंध में दरार"
+        }
+      ],
+      "q": {
+        "en": "The river stays within its banks, but rubbish prevents rainwater leaving the streets. What is the problem?",
+        "hi": "नदी किनारे में है, लेकिन कचरे के कारण बारिश का पानी गलियों से नहीं निकल रहा। समस्या क्या है?"
+      },
+      "solution": {
+        "en": "Blocked drains keep rainwater from draining away.",
+        "hi": "बंद नालियों से वर्षाजल बाहर नहीं जा पाता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.drain-blockage",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Blocked drains",
+          "hi": "निकासी नालियों का जाम"
+        },
+        {
+          "en": "Higher flow from the upstream catchment",
+          "hi": "ऊपरी जलग्रहण से बढ़ा प्रवाह"
+        },
+        {
+          "en": "River overflow onto surrounding land",
+          "hi": "नदी का किनारों से बाहर फैलना"
+        },
+        {
+          "en": "A breach in the embankment",
+          "hi": "तटबंध में दरार"
+        }
+      ],
+      "q": {
+        "en": "A river rises above its natural banks and spreads into fields. What process occurred?",
+        "hi": "नदी का स्तर प्राकृतिक किनारों से ऊँचा हुआ और पानी खेतों में फैल गया। यह कैसे हुआ?"
+      },
+      "solution": {
+        "en": "Excess river water spilled over the banks.",
+        "hi": "नदी का अधिक पानी किनारों के पार चला गया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.overbank",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Land-use planning for the floodplain",
+          "hi": "बाढ़ क्षेत्र का भूमि-उपयोग नियोजन"
+        },
+        {
+          "en": "Deployment of a trained boat operator",
+          "hi": "प्रशिक्षित नाव चालक की तैनाती"
+        },
+        {
+          "en": "Availability of an elevated shelter",
+          "hi": "ऊँचे आश्रय की उपलब्धता"
+        },
+        {
+          "en": "Embankment inspection",
+          "hi": "तटबंध की निगरानी"
+        }
+      ],
+      "q": {
+        "en": "What can reveal new weaknesses in an earthen embankment before the rainy season?",
+        "hi": "बारिश से पहले मिट्टी के तटबंध की नई कमजोरियाँ जानने के लिए क्या करें?"
+      },
+      "solution": {
+        "en": "Inspection can reveal changes such as cracks and erosion.",
+        "hi": "निगरानी से कटाव और दरार जैसे बदलाव पता चलते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.embankment-monitoring",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Availability of an elevated shelter",
+          "hi": "ऊँचे आश्रय की उपलब्धता"
+        },
+        {
+          "en": "Land-use planning for the floodplain",
+          "hi": "बाढ़ क्षेत्र का भूमि-उपयोग नियोजन"
+        },
+        {
+          "en": "Deployment of a trained boat operator",
+          "hi": "प्रशिक्षित नाव चालक की तैनाती"
+        },
+        {
+          "en": "Embankment inspection",
+          "hi": "तटबंध की निगरानी"
+        }
+      ],
+      "q": {
+        "en": "What helps decide where to permit new homes on land that floods each year?",
+        "hi": "हर साल डूबने वाली जमीन पर नए मकानों की अनुमति तय करने के लिए क्या जरूरी है?"
+      },
+      "solution": {
+        "en": "Land-use planning can steer construction away from the highest-risk land.",
+        "hi": "भूमि-उपयोग नियोजन निर्माण को ज्यादा जोखिम वाली जमीन से दूर रख सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.floodplain-planning",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Land-use planning for the floodplain",
+          "hi": "बाढ़ क्षेत्र का भूमि-उपयोग नियोजन"
+        },
+        {
+          "en": "Embankment inspection",
+          "hi": "तटबंध की निगरानी"
+        },
+        {
+          "en": "Deployment of a trained boat operator",
+          "hi": "प्रशिक्षित नाव चालक की तैनाती"
+        },
+        {
+          "en": "Availability of an elevated shelter",
+          "hi": "ऊँचे आश्रय की उपलब्धता"
+        }
+      ],
+      "q": {
+        "en": "What is needed to house families evacuated from low-lying homes beyond the reach of floodwater?",
+        "hi": "निचले घरों से निकाले गए परिवारों को पानी की पहुँच से बाहर ठहराने के लिए क्या चाहिए?"
+      },
+      "solution": {
+        "en": "An elevated shelter provides safe accommodation.",
+        "hi": "ऊँची जगह पर आश्रय रहने के लिए सुरक्षित स्थान देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.shelter",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Deployment of a trained boat operator",
+          "hi": "प्रशिक्षित नाव चालक की तैनाती"
+        },
+        {
+          "en": "Embankment inspection",
+          "hi": "तटबंध की निगरानी"
+        },
+        {
+          "en": "Land-use planning for the floodplain",
+          "hi": "बाढ़ क्षेत्र का भूमि-उपयोग नियोजन"
+        },
+        {
+          "en": "Availability of an elevated shelter",
+          "hi": "ऊँचे आश्रय की उपलब्धता"
+        }
+      ],
+      "q": {
+        "en": "An evacuation team must operate a boat in an inundated area. Who should be assigned?",
+        "hi": "निकासी दल को जलमग्न हिस्से में नाव चलानी है। किसकी व्यवस्था करें?"
+      },
+      "solution": {
+        "en": "A trained operator is prepared for hazardous water conditions.",
+        "hi": "प्रशिक्षित चालक जोखिम वाली जल-स्थिति में नाव संभालने के लिए तैयार होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.boat-rescue",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Hydrological drought",
+          "hi": "जलवैज्ञानिक सूखा"
+        },
+        {
+          "en": "Urban waterlogging",
+          "hi": "शहरी जलभराव"
+        },
+        {
+          "en": "Agricultural drought",
+          "hi": "कृषि सूखा"
+        },
+        {
+          "en": "Meteorological drought",
+          "hi": "मौसम संबंधी सूखा"
+        }
+      ],
+      "q": {
+        "en": "Several months of rainfall are well below the local norm. Which drought do the rainfall figures identify?",
+        "hi": "कई महीनों की वर्षा स्थानीय सामान्य से काफी कम है। वर्षा के आँकड़े किस कमी की पहचान कराते हैं?"
+      },
+      "solution": {
+        "en": "Meteorological drought is identified by a rainfall deficit.",
+        "hi": "मौसम संबंधी सूखा सामान्य से कम वर्षा पर आधारित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.rainfall-deficit",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Meteorological drought",
+          "hi": "मौसम संबंधी सूखा"
+        },
+        {
+          "en": "Hydrological drought",
+          "hi": "जलवैज्ञानिक सूखा"
+        },
+        {
+          "en": "Urban waterlogging",
+          "hi": "शहरी जलभराव"
+        },
+        {
+          "en": "Agricultural drought",
+          "hi": "कृषि सूखा"
+        }
+      ],
+      "q": {
+        "en": "During a long water shortage, both river flow and reservoir storage fall. Which type does this indicate?",
+        "hi": "लंबी जल कमी में नदी का बहाव और जलाशय का भंडार दोनों घटे हैं। किस रूप का संकेत है?"
+      },
+      "solution": {
+        "en": "Hydrological drought concerns rivers, water storage and groundwater.",
+        "hi": "जलवैज्ञानिक सूखा नदी, भंडारण और भूजल से जुड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.reservoir-deficit",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Agricultural drought",
+          "hi": "कृषि सूखा"
+        },
+        {
+          "en": "Meteorological drought",
+          "hi": "मौसम संबंधी सूखा"
+        },
+        {
+          "en": "Urban waterlogging",
+          "hi": "शहरी जलभराव"
+        },
+        {
+          "en": "Hydrological drought",
+          "hi": "जलवैज्ञानिक सूखा"
+        }
+      ],
+      "q": {
+        "en": "A reservoir nearby still has water, but a rainfed crop lacks moisture at its roots. What is happening in the field?",
+        "hi": "सिंचित क्षेत्र के पास जलाशय में पानी है, पर एक असिंचित खेत की फसल जड़ों की नमी की कमी झेल रही है। उस खेत की स्थिति क्या है?"
+      },
+      "solution": {
+        "en": "Agricultural drought can occur when soil does not supply the water a crop needs.",
+        "hi": "फसल की जल जरूरत मिट्टी से पूरी न होने पर कृषि सूखा हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.soil-deficit",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Hydrological drought",
+          "hi": "जलवैज्ञानिक सूखा"
+        },
+        {
+          "en": "Meteorological drought",
+          "hi": "मौसम संबंधी सूखा"
+        },
+        {
+          "en": "Agricultural drought",
+          "hi": "कृषि सूखा"
+        },
+        {
+          "en": "Urban waterlogging",
+          "hi": "शहरी जलभराव"
+        }
+      ],
+      "q": {
+        "en": "After heavy rain, water remains in a low city junction. What is the condition?",
+        "hi": "भारी बारिश के बाद शहर के निचले चौराहे पर पानी जमा रहा। वह दशा क्या है?"
+      },
+      "solution": {
+        "en": "Standing water in a city is urban waterlogging.",
+        "hi": "जमा पानी शहर में जलभराव का उदाहरण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.urban-water",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "A field bund",
+          "hi": "खेत की मेड़"
+        },
+        {
+          "en": "Surface mulch",
+          "hi": "मिट्टी की सतह पर मल्च"
+        },
+        {
+          "en": "Rainwater storage in a pond",
+          "hi": "तालाब में वर्षाजल संचयन"
+        },
+        {
+          "en": "Drip irrigation",
+          "hi": "ड्रिप सिंचाई"
+        }
+      ],
+      "q": {
+        "en": "Which method uses pipes to deliver small amounts of water close to plant roots?",
+        "hi": "किस विधि में पाइप छोटी मात्रा में पानी सीधे पौधे की जड़ के पास देते हैं?"
+      },
+      "solution": {
+        "en": "The drip system delivers water where it is needed.",
+        "hi": "ड्रिप से पानी का लक्षित वितरण होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.drip",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Surface mulch",
+          "hi": "मिट्टी की सतह पर मल्च"
+        },
+        {
+          "en": "Drip irrigation",
+          "hi": "ड्रिप सिंचाई"
+        },
+        {
+          "en": "Rainwater storage in a pond",
+          "hi": "तालाब में वर्षाजल संचयन"
+        },
+        {
+          "en": "A field bund",
+          "hi": "खेत की मेड़"
+        }
+      ],
+      "q": {
+        "en": "Which measure uses raised edges of soil to slow rainwater leaving a field?",
+        "hi": "किस व्यवस्था में खेत के किनारे की उठी हुई मिट्टी बारिश के बहाव को धीमा करती है?"
+      },
+      "solution": {
+        "en": "A bund slows runoff and gives water more time to seep in.",
+        "hi": "मेड़ से बहाव घटता है और पानी को रिसने का अधिक समय मिलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.bund",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "A field bund",
+          "hi": "खेत की मेड़"
+        },
+        {
+          "en": "Rainwater storage in a pond",
+          "hi": "तालाब में वर्षाजल संचयन"
+        },
+        {
+          "en": "Surface mulch",
+          "hi": "मिट्टी की सतह पर मल्च"
+        },
+        {
+          "en": "Drip irrigation",
+          "hi": "ड्रिप सिंचाई"
+        }
+      ],
+      "q": {
+        "en": "Which measure spreads a layer of crop residue directly over the soil?",
+        "hi": "किस उपाय में फसल अवशेष की परत सीधे मिट्टी के ऊपर बिछाई जाती है?"
+      },
+      "solution": {
+        "en": "The layer is mulch, which covers the soil surface.",
+        "hi": "बिछी परत मल्च कहलाती है और मिट्टी को ढकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.surface-cover",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Drip irrigation",
+          "hi": "ड्रिप सिंचाई"
+        },
+        {
+          "en": "A field bund",
+          "hi": "खेत की मेड़"
+        },
+        {
+          "en": "Rainwater storage in a pond",
+          "hi": "तालाब में वर्षाजल संचयन"
+        },
+        {
+          "en": "Surface mulch",
+          "hi": "मिट्टी की सतह पर मल्च"
+        }
+      ],
+      "q": {
+        "en": "Runoff is retained in a dug basin near a settlement for later use. What measure is this?",
+        "hi": "बस्ती के पास खोदे हुए गड्ढे में वर्षा का बहता पानी अगले उपयोग के लिए रोका गया। यह क्या है?"
+      },
+      "solution": {
+        "en": "A pond can store rainwater for later use.",
+        "hi": "तालाब वर्षाजल को जमा करके बाद में उपलब्ध करा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.pond-storage",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "A suitable low-water crop",
+          "hi": "कम पानी वाली उपयुक्त फसल"
+        },
+        {
+          "en": "Timely weather information",
+          "hi": "मौसम की समय पर सूचना"
+        },
+        {
+          "en": "Safe drinking-water supply",
+          "hi": "सुरक्षित पेयजल की आपूर्ति"
+        },
+        {
+          "en": "Advance fodder arrangements",
+          "hi": "चारे की अग्रिम व्यवस्था"
+        }
+      ],
+      "q": {
+        "en": "How can a farmer lower crop water demand before sowing when water is scarce?",
+        "hi": "कम जल उपलब्धता में बुआई से पहले किसान फसल की जल माँग कैसे घटा सकता है?"
+      },
+      "solution": {
+        "en": "A suitable low-water crop can require less irrigation.",
+        "hi": "उपयुक्त कम पानी वाली फसल की सिंचाई की माँग कम हो सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.crop-choice",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Advance fodder arrangements",
+          "hi": "चारे की अग्रिम व्यवस्था"
+        },
+        {
+          "en": "A suitable low-water crop",
+          "hi": "कम पानी वाली उपयुक्त फसल"
+        },
+        {
+          "en": "Timely weather information",
+          "hi": "मौसम की समय पर सूचना"
+        },
+        {
+          "en": "Safe drinking-water supply",
+          "hi": "सुरक्षित पेयजल की आपूर्ति"
+        }
+      ],
+      "q": {
+        "en": "What directly helps ensure food for livestock during a long rainfall shortage?",
+        "hi": "लंबी बारिश की कमी में पशुओं का भोजन सुनिश्चित करने का सीधा उपाय क्या है?"
+      },
+      "solution": {
+        "en": "Arranging fodder in advance helps maintain feed supply.",
+        "hi": "पहले से चारा जुटाने से पशुओं के लिए आपूर्ति बनी रहती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.fodder",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Safe drinking-water supply",
+          "hi": "सुरक्षित पेयजल की आपूर्ति"
+        },
+        {
+          "en": "A suitable low-water crop",
+          "hi": "कम पानी वाली उपयुक्त फसल"
+        },
+        {
+          "en": "Advance fodder arrangements",
+          "hi": "चारे की अग्रिम व्यवस्था"
+        },
+        {
+          "en": "Timely weather information",
+          "hi": "मौसम की समय पर सूचना"
+        }
+      ],
+      "q": {
+        "en": "Village drinking wells are drying up. What is the immediate public health need?",
+        "hi": "गाँव के पीने के कुएँ सूख रहे हैं। जन-स्वास्थ्य की तत्काल जरूरत क्या है?"
+      },
+      "solution": {
+        "en": "An alternate safe supply addresses the shortage of drinking water.",
+        "hi": "वैकल्पिक सुरक्षित आपूर्ति से पीने के पानी की कमी घटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.drinking-supply",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Safe drinking-water supply",
+          "hi": "सुरक्षित पेयजल की आपूर्ति"
+        },
+        {
+          "en": "Timely weather information",
+          "hi": "मौसम की समय पर सूचना"
+        },
+        {
+          "en": "A suitable low-water crop",
+          "hi": "कम पानी वाली उपयुक्त फसल"
+        },
+        {
+          "en": "Advance fodder arrangements",
+          "hi": "चारे की अग्रिम व्यवस्था"
+        }
+      ],
+      "q": {
+        "en": "A farmer wants to know the likelihood of rain before choosing a sowing date. What helps?",
+        "hi": "किसान बुआई का समय चुनने से पहले बारिश की संभावना जानना चाहता है। क्या उपयोगी है?"
+      },
+      "solution": {
+        "en": "Timely weather information can guide the sowing decision.",
+        "hi": "समय पर मौसम सूचना से बुआई का निर्णय बेहतर हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.forecast",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Stay away from the moving-water hazard",
+          "hi": "जलमार्ग की बाधा से दूर रहना"
+        },
+        {
+          "en": "Tell trained rescuers where people are trapped",
+          "hi": "प्रशिक्षित दल को फँसे लोगों की जगह बताना"
+        },
+        {
+          "en": "Assess damage after water recedes",
+          "hi": "पानी उतरने पर क्षति का आकलन"
+        },
+        {
+          "en": "Improve drainage during rehabilitation",
+          "hi": "पुनर्वास में निकासी व्यवस्था सुधारना"
+        }
+      ],
+      "q": {
+        "en": "Fast-moving water covers the road ahead of a vehicle. What is the safe choice at that spot?",
+        "hi": "वाहन के सामने तेज बहाव ने रास्ता ढक दिया है। उस स्थान पर सुरक्षित निर्णय क्या है?"
+      },
+      "solution": {
+        "en": "Driving into moving water can cause loss of control.",
+        "hi": "बहते पानी में वाहन ले जाने से नियंत्रण खो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.road-safety",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Assess damage after water recedes",
+          "hi": "पानी उतरने पर क्षति का आकलन"
+        },
+        {
+          "en": "Tell trained rescuers where people are trapped",
+          "hi": "प्रशिक्षित दल को फँसे लोगों की जगह बताना"
+        },
+        {
+          "en": "Stay away from the moving-water hazard",
+          "hi": "जलमार्ग की बाधा से दूर रहना"
+        },
+        {
+          "en": "Improve drainage during rehabilitation",
+          "hi": "पुनर्वास में निकासी व्यवस्था सुधारना"
+        }
+      ],
+      "q": {
+        "en": "People are seen on a roof across the water. How can you obtain help from a safe spot?",
+        "hi": "दूसरे किनारे घर की छत पर लोग दिखाई दिए। सुरक्षित स्थान से मदद कैसे जुटाएँ?"
+      },
+      "solution": {
+        "en": "An exact location helps trained responders prepare a rescue.",
+        "hi": "सटीक जगह मिलने पर प्रशिक्षित दल बचाव की तैयारी कर सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.rescue-report",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Tell trained rescuers where people are trapped",
+          "hi": "प्रशिक्षित दल को फँसे लोगों की जगह बताना"
+        },
+        {
+          "en": "Stay away from the moving-water hazard",
+          "hi": "जलमार्ग की बाधा से दूर रहना"
+        },
+        {
+          "en": "Improve drainage during rehabilitation",
+          "hi": "पुनर्वास में निकासी व्यवस्था सुधारना"
+        },
+        {
+          "en": "Assess damage after water recedes",
+          "hi": "पानी उतरने पर क्षति का आकलन"
+        }
+      ],
+      "q": {
+        "en": "What post-flood task helps determine what repair assistance homes and farms need?",
+        "hi": "फसल और घरों की मरम्मत सहायता तय करने के लिए बाढ़ के बाद कौन-सा काम करें?"
+      },
+      "solution": {
+        "en": "A damage assessment helps set assistance priorities.",
+        "hi": "क्षति का आकलन सहायता की प्राथमिकताएँ बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.damage-survey",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH28-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Improve drainage during rehabilitation",
+          "hi": "पुनर्वास में निकासी व्यवस्था सुधारना"
+        },
+        {
+          "en": "Tell trained rescuers where people are trapped",
+          "hi": "प्रशिक्षित दल को फँसे लोगों की जगह बताना"
+        },
+        {
+          "en": "Stay away from the moving-water hazard",
+          "hi": "जलमार्ग की बाधा से दूर रहना"
+        },
+        {
+          "en": "Assess damage after water recedes",
+          "hi": "पानी उतरने पर क्षति का आकलन"
+        }
+      ],
+      "q": {
+        "en": "Which improvement has lasting value when rehabilitating a lane that repeatedly floods?",
+        "hi": "बार-बार पानी भरने वाली गली के पुनर्वास में किस सुधार का स्थायी महत्व है?"
+      },
+      "solution": {
+        "en": "Improved drainage can carry accumulated rainwater away safely.",
+        "hi": "बेहतर निकासी से जमा वर्षाजल सुरक्षित दिशा में जा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH28.drainage-recovery",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Natural Disasters and Management – Floods and Droughts",
+    "hi": "प्राकृतिक आपदा एवं प्रबंधन – बाढ़ और सुखाड़"
+  },
+  "version": "1.0"
+}

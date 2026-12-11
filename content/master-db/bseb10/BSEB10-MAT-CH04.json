@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH04",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ],
+      "q": {
+        "en": "How many real roots does x²+18x+82=0 have?",
+        "hi": "x²+18x+82=0 के कितने वास्तविक मूल हैं?"
+      },
+      "solution": {
+        "en": "The discriminant is negative, so there are no real roots.\nD=18²−4×82=−4",
+        "hi": "विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nD=18²−4×82=−4"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.nature-of-roots",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "193",
+          "hi": "193"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "191",
+          "hi": "191"
+        }
+      ],
+      "q": {
+        "en": "Find c if 3x²−48x+c=0 has equal roots.",
+        "hi": "3x²−48x+c=0 के दोनों मूल बराबर हों तो c कितना होगा?"
+      },
+      "solution": {
+        "en": "Set D=0 for equal roots.\nD=0 ⇒ (48)²−4×3c=0\nc=2304/12=192",
+        "hi": "समान मूलों के लिए D=0 रखें।\nD=0 ⇒ (48)²−4×3c=0\nc=2304/12=192"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.equal-roots",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ],
+      "q": {
+        "en": "What is the larger root of 2x²-28x+80=0?",
+        "hi": "2x²-28x+80=0 का बड़ा मूल कौन-सा है?"
+      },
+      "solution": {
+        "en": "Apply the quadratic formula and select the larger root.\nD=-28²−4×2×80=144\nx=(−(-28)±12)/4\nx=4 or 10",
+        "hi": "द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nD=-28²−4×2×80=144\nx=(−(-28)±12)/4\nx=4 or 10"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.quadratic-formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ],
+      "q": {
+        "en": "What is the larger root of 6x²-132x+672=0?",
+        "hi": "6x²-132x+672=0 का बड़ा मूल कौन-सा है?"
+      },
+      "solution": {
+        "en": "Apply the quadratic formula and select the larger root.\nD=-132²−4×6×672=1296\nx=(−(-132)±36)/12\nx=8 or 14",
+        "hi": "द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nD=-132²−4×6×672=1296\nx=(−(-132)±36)/12\nx=8 or 14"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.quadratic-formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "172",
+          "hi": "172"
+        },
+        {
+          "en": "176",
+          "hi": "176"
+        },
+        {
+          "en": "168",
+          "hi": "168"
+        }
+      ],
+      "q": {
+        "en": "Find the discriminant D of 3x²+10x-6=0.",
+        "hi": "3x²+10x-6=0 का विविक्तकर D क्या है?"
+      },
+      "solution": {
+        "en": "Identify a,b,c from standard form and apply the formula.\nD=b²−4ac=10²−4×3×(-6)=172",
+        "hi": "मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nD=b²−4ac=10²−4×3×(-6)=172"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.discriminant",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ],
+      "q": {
+        "en": "A rectangle is 7 m longer than its width and has area 228 m². Find its width (m).",
+        "hi": "एक आयत की लंबाई चौड़ाई से 7 मीटर अधिक है। क्षेत्रफल 228 m² है। चौड़ाई (m) कितनी है?"
+      },
+      "solution": {
+        "en": "Let the width be x; reject the negative length.\nx(x+7)=228\n(x−12)(x+19)=0\nx=12 or −19 ⇒ x=12",
+        "hi": "चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nx(x+7)=228\n(x−12)(x+19)=0\nx=12 or −19 ⇒ x=12"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.word-problem",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ],
+      "q": {
+        "en": "How many real roots does x²+14x+50=0 have?",
+        "hi": "x²+14x+50=0 के कितने वास्तविक मूल हैं?"
+      },
+      "solution": {
+        "en": "The discriminant is negative, so there are no real roots.\nD=14²−4×50=−4",
+        "hi": "विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nD=14²−4×50=−4"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.nature-of-roots",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ],
+      "q": {
+        "en": "What is the larger root of 5x²-100x+455=0?",
+        "hi": "5x²-100x+455=0 का बड़ा मूल कौन-सा है?"
+      },
+      "solution": {
+        "en": "Apply the quadratic formula and select the larger root.\nD=-100²−4×5×455=900\nx=(−(-100)±30)/10\nx=7 or 13",
+        "hi": "द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nD=-100²−4×5×455=900\nx=(−(-100)±30)/10\nx=7 or 13"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.quadratic-formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "q": {
+        "en": "How many real roots does x²+20x+101=0 have?",
+        "hi": "x²+20x+101=0 के कितने वास्तविक मूल हैं?"
+      },
+      "solution": {
+        "en": "The discriminant is negative, so there are no real roots.\nD=20²−4×101=−4",
+        "hi": "विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nD=20²−4×101=−4"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.nature-of-roots",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "304",
+          "hi": "304"
+        },
+        {
+          "en": "300",
+          "hi": "300"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "308",
+          "hi": "308"
+        }
+      ],
+      "q": {
+        "en": "Find the discriminant D of 5x²+12x-8=0.",
+        "hi": "5x²+12x-8=0 का विविक्तकर D क्या है?"
+      },
+      "solution": {
+        "en": "Identify a,b,c from standard form and apply the formula.\nD=b²−4ac=12²−4×5×(-8)=304",
+        "hi": "मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nD=b²−4ac=12²−4×5×(-8)=304"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.discriminant",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "117",
+          "hi": "117"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        }
+      ],
+      "q": {
+        "en": "Find the discriminant D of 2x²+9x-5=0.",
+        "hi": "2x²+9x-5=0 का विविक्तकर D क्या है?"
+      },
+      "solution": {
+        "en": "Identify a,b,c from standard form and apply the formula.\nD=b²−4ac=9²−4×2×(-5)=121",
+        "hi": "मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nD=b²−4ac=9²−4×2×(-5)=121"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.discriminant",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ],
+      "q": {
+        "en": "How many real roots does x²+16x+65=0 have?",
+        "hi": "x²+16x+65=0 के कितने वास्तविक मूल हैं?"
+      },
+      "solution": {
+        "en": "The discriminant is negative, so there are no real roots.\nD=16²−4×65=−4",
+        "hi": "विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nD=16²−4×65=−4"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.nature-of-roots",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ],
+      "q": {
+        "en": "A rectangle is 5 m longer than its width and has area 150 m². Find its width (m).",
+        "hi": "एक आयत की लंबाई चौड़ाई से 5 मीटर अधिक है। क्षेत्रफल 150 m² है। चौड़ाई (m) कितनी है?"
+      },
+      "solution": {
+        "en": "Let the width be x; reject the negative length.\nx(x+5)=150\n(x−10)(x+15)=0\nx=10 or −15 ⇒ x=10",
+        "hi": "चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nx(x+5)=150\n(x−10)(x+15)=0\nx=10 or −15 ⇒ x=10"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.word-problem",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "q": {
+        "en": "Find the positive root of x²+4x-45=0.",
+        "hi": "x²+4x-45=0 का धनात्मक मूल क्या है?"
+      },
+      "solution": {
+        "en": "Set the factors to zero and choose the positive root.\nx²+4x-45=(x−5)(x+9)\nx=5 or -9",
+        "hi": "गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nx²+4x-45=(x−5)(x+9)\nx=5 or -9"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.factorisation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "-8",
+          "hi": "-8"
+        }
+      ],
+      "q": {
+        "en": "Find the positive root of x²+4x-96=0.",
+        "hi": "x²+4x-96=0 का धनात्मक मूल क्या है?"
+      },
+      "solution": {
+        "en": "Set the factors to zero and choose the positive root.\nx²+4x-96=(x−8)(x+12)\nx=8 or -12",
+        "hi": "गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nx²+4x-96=(x−8)(x+12)\nx=8 or -12"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.factorisation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "q": {
+        "en": "How many real roots does x²+12x+37=0 have?",
+        "hi": "x²+12x+37=0 के कितने वास्तविक मूल हैं?"
+      },
+      "solution": {
+        "en": "The discriminant is negative, so there are no real roots.\nD=12²−4×37=−4",
+        "hi": "विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nD=12²−4×37=−4"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.nature-of-roots",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "325",
+          "hi": "325"
+        },
+        {
+          "en": "323",
+          "hi": "323"
+        },
+        {
+          "en": "324",
+          "hi": "324"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        }
+      ],
+      "q": {
+        "en": "Find c if 4x²−72x+c=0 has equal roots.",
+        "hi": "4x²−72x+c=0 के दोनों मूल बराबर हों तो c कितना होगा?"
+      },
+      "solution": {
+        "en": "Set D=0 for equal roots.\nD=0 ⇒ (72)²−4×4c=0\nc=5184/16=324",
+        "hi": "समान मूलों के लिए D=0 रखें।\nD=0 ⇒ (72)²−4×4c=0\nc=5184/16=324"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.equal-roots",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "q": {
+        "en": "A rectangle is 3 m longer than its width and has area 88 m². Find its width (m).",
+        "hi": "एक आयत की लंबाई चौड़ाई से 3 मीटर अधिक है। क्षेत्रफल 88 m² है। चौड़ाई (m) कितनी है?"
+      },
+      "solution": {
+        "en": "Let the width be x; reject the negative length.\nx(x+3)=88\n(x−8)(x+11)=0\nx=8 or −11 ⇒ x=8",
+        "hi": "चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nx(x+3)=88\n(x−8)(x+11)=0\nx=8 or −11 ⇒ x=8"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.word-problem",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "725",
+          "hi": "725"
+        },
+        {
+          "en": "727",
+          "hi": "727"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "726",
+          "hi": "726"
+        }
+      ],
+      "q": {
+        "en": "Find c if 6x²−132x+c=0 has equal roots.",
+        "hi": "6x²−132x+c=0 के दोनों मूल बराबर हों तो c कितना होगा?"
+      },
+      "solution": {
+        "en": "Set D=0 for equal roots.\nD=0 ⇒ (132)²−4×6c=0\nc=17424/24=726",
+        "hi": "समान मूलों के लिए D=0 रखें।\nD=0 ⇒ (132)²−4×6c=0\nc=17424/24=726"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.equal-roots",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ],
+      "q": {
+        "en": "What is the larger root of 3x²-48x+165=0?",
+        "hi": "3x²-48x+165=0 का बड़ा मूल कौन-सा है?"
+      },
+      "solution": {
+        "en": "Apply the quadratic formula and select the larger root.\nD=-48²−4×3×165=324\nx=(−(-48)±18)/6\nx=5 or 11",
+        "hi": "द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nD=-48²−4×3×165=324\nx=(−(-48)±18)/6\nx=5 or 11"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.quadratic-formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "-7",
+          "hi": "-7"
+        }
+      ],
+      "q": {
+        "en": "Find the positive root of x²+4x-77=0.",
+        "hi": "x²+4x-77=0 का धनात्मक मूल क्या है?"
+      },
+      "solution": {
+        "en": "Set the factors to zero and choose the positive root.\nx²+4x-77=(x−7)(x+11)\nx=7 or -11",
+        "hi": "गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nx²+4x-77=(x−7)(x+11)\nx=7 or -11"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.factorisation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ],
+      "q": {
+        "en": "A rectangle is 6 m longer than its width and has area 187 m². Find its width (m).",
+        "hi": "एक आयत की लंबाई चौड़ाई से 6 मीटर अधिक है। क्षेत्रफल 187 m² है। चौड़ाई (m) कितनी है?"
+      },
+      "solution": {
+        "en": "Let the width be x; reject the negative length.\nx(x+6)=187\n(x−11)(x+17)=0\nx=11 or −17 ⇒ x=11",
+        "hi": "चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nx(x+6)=187\n(x−11)(x+17)=0\nx=11 or −17 ⇒ x=11"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.word-problem",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "385",
+          "hi": "385"
+        },
+        {
+          "en": "381",
+          "hi": "381"
+        },
+        {
+          "en": "169",
+          "hi": "169"
+        },
+        {
+          "en": "389",
+          "hi": "389"
+        }
+      ],
+      "q": {
+        "en": "Find the discriminant D of 6x²+13x-9=0.",
+        "hi": "6x²+13x-9=0 का विविक्तकर D क्या है?"
+      },
+      "solution": {
+        "en": "Identify a,b,c from standard form and apply the formula.\nD=b²−4ac=13²−4×6×(-9)=385",
+        "hi": "मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nD=b²−4ac=13²−4×6×(-9)=385"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.discriminant",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ],
+      "q": {
+        "en": "A rectangle is 4 m longer than its width and has area 117 m². Find its width (m).",
+        "hi": "एक आयत की लंबाई चौड़ाई से 4 मीटर अधिक है। क्षेत्रफल 117 m² है। चौड़ाई (m) कितनी है?"
+      },
+      "solution": {
+        "en": "Let the width be x; reject the negative length.\nx(x+4)=117\n(x−9)(x+13)=0\nx=9 or −13 ⇒ x=9",
+        "hi": "चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nx(x+4)=117\n(x−9)(x+13)=0\nx=9 or −13 ⇒ x=9"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.word-problem",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ],
+      "q": {
+        "en": "What is the larger root of 4x²-72x+288=0?",
+        "hi": "4x²-72x+288=0 का बड़ा मूल कौन-सा है?"
+      },
+      "solution": {
+        "en": "Apply the quadratic formula and select the larger root.\nD=-72²−4×4×288=576\nx=(−(-72)±24)/8\nx=6 or 12",
+        "hi": "द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nD=-72²−4×4×288=576\nx=(−(-72)±24)/8\nx=6 or 12"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.quadratic-formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "-9",
+          "hi": "-9"
+        }
+      ],
+      "q": {
+        "en": "Find the positive root of x²+4x-117=0.",
+        "hi": "x²+4x-117=0 का धनात्मक मूल क्या है?"
+      },
+      "solution": {
+        "en": "Set the factors to zero and choose the positive root.\nx²+4x-117=(x−9)(x+13)\nx=9 or -13",
+        "hi": "गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nx²+4x-117=(x−9)(x+13)\nx=9 or -13"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.factorisation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "-6",
+          "hi": "-6"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ],
+      "q": {
+        "en": "Find the positive root of x²+4x-60=0.",
+        "hi": "x²+4x-60=0 का धनात्मक मूल क्या है?"
+      },
+      "solution": {
+        "en": "Set the factors to zero and choose the positive root.\nx²+4x-60=(x−6)(x+10)\nx=6 or -10",
+        "hi": "गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nx²+4x-60=(x−6)(x+10)\nx=6 or -10"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.factorisation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "237",
+          "hi": "237"
+        },
+        {
+          "en": "229",
+          "hi": "229"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "233",
+          "hi": "233"
+        }
+      ],
+      "q": {
+        "en": "Find the discriminant D of 4x²+11x-7=0.",
+        "hi": "4x²+11x-7=0 का विविक्तकर D क्या है?"
+      },
+      "solution": {
+        "en": "Identify a,b,c from standard form and apply the formula.\nD=b²−4ac=11²−4×4×(-7)=233",
+        "hi": "मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nD=b²−4ac=11²−4×4×(-7)=233"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.discriminant",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "500",
+          "hi": "500"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "499",
+          "hi": "499"
+        },
+        {
+          "en": "501",
+          "hi": "501"
+        }
+      ],
+      "q": {
+        "en": "Find c if 5x²−100x+c=0 has equal roots.",
+        "hi": "5x²−100x+c=0 के दोनों मूल बराबर हों तो c कितना होगा?"
+      },
+      "solution": {
+        "en": "Set D=0 for equal roots.\nD=0 ⇒ (100)²−4×5c=0\nc=10000/20=500",
+        "hi": "समान मूलों के लिए D=0 रखें।\nD=0 ⇒ (100)²−4×5c=0\nc=10000/20=500"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.equal-roots",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH04-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        },
+        {
+          "en": "97",
+          "hi": "97"
+        }
+      ],
+      "q": {
+        "en": "Find c if 2x²−28x+c=0 has equal roots.",
+        "hi": "2x²−28x+c=0 के दोनों मूल बराबर हों तो c कितना होगा?"
+      },
+      "solution": {
+        "en": "Set D=0 for equal roots.\nD=0 ⇒ (28)²−4×2c=0\nc=784/8=98",
+        "hi": "समान मूलों के लिए D=0 रखें।\nD=0 ⇒ (28)²−4×2c=0\nc=784/8=98"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH04.equal-roots",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Quadratic Equations",
+    "hi": "द्विघात समीकरण"
+  },
+  "version": "1.0"
+}

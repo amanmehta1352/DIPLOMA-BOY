@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.ENG.CH09",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "In crowded carriages",
+          "hi": "भीड़भरी बग्घियों में"
+        },
+        {
+          "en": "In fields and groves",
+          "hi": "खेतों और झुरमुटों में"
+        },
+        {
+          "en": "Under the brightest town lamps",
+          "hi": "नगर के सबसे तेज़ दीपों के नीचे"
+        },
+        {
+          "en": "In busy theatres",
+          "hi": "व्यस्त रंगशालाओं में"
+        }
+      ],
+      "q": {
+        "en": "Where does Cowper expect health and virtue to flourish most readily?",
+        "hi": "काउपर के अनुसार स्वास्थ्य और सद्गुण कहाँ आसानी से पनपते हैं?"
+      },
+      "solution": {
+        "en": "The fields and groves are where Cowper expects health and virtue to flourish.",
+        "hi": "कवि खेतों और झुरमुटों को स्वस्थ और अच्छे जीवन के लिए अनुकूल मानता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "The grove’s shade",
+          "hi": "झुरमुट की छाया से"
+        },
+        {
+          "en": "A street lamp",
+          "hi": "सड़क के दीप से"
+        },
+        {
+          "en": "The sound of a carriage",
+          "hi": "बग्घी की आवाज़ से"
+        },
+        {
+          "en": "A concert in town",
+          "hi": "शहर के संगीत कार्यक्रम से"
+        }
+      ],
+      "q": {
+        "en": "What offers relief to the thoughtful wanderer at noon?",
+        "hi": "दोपहर में विचारमग्न पथिक को किससे राहत मिलती है?"
+      },
+      "solution": {
+        "en": "The shade of the trees offers a cool place to rest.",
+        "hi": "दोपहर में झुरमुट की छाया पथिक को सांत्वना देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.shade",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "The sun",
+          "hi": "सूरज"
+        },
+        {
+          "en": "An evening star",
+          "hi": "साँझ का तारा"
+        },
+        {
+          "en": "The moon",
+          "hi": "चाँद"
+        },
+        {
+          "en": "A lamp carried by a traveller",
+          "hi": "यात्री के हाथ का दीप"
+        }
+      ],
+      "q": {
+        "en": "What does the “softer satellite” refer to?",
+        "hi": "‘Softer satellite’ किसकी ओर इशारा करता है?"
+      },
+      "solution": {
+        "en": "Cowper means the moon and its gentle light.",
+        "hi": "कवि यहाँ चाँद और उसकी मुलायम रोशनी की बात कर रहा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.light",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "They build new nests.",
+          "hi": "वे नए घोंसले बनाते हैं।"
+        },
+        {
+          "en": "They sing louder in response.",
+          "hi": "वे जवाब में और ज़ोर से गाते हैं।"
+        },
+        {
+          "en": "They fly into an open window.",
+          "hi": "वे खुली खिड़की में उड़कर आते हैं।"
+        },
+        {
+          "en": "One departs in fear and another falls silent.",
+          "hi": "एक डरकर चला जाता है और दूसरा चुप हो जाता है।"
+        }
+      ],
+      "q": {
+        "en": "What effect does intrusive music have on the birds?",
+        "hi": "तेज़, दखल देने वाले संगीत का पक्षियों पर क्या असर होता है?"
+      },
+      "solution": {
+        "en": "The music frightens one bird away and silences the other.",
+        "hi": "शोर थ्रश को डरा देता है और नाइटिंगेल चुप हो जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.birds",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "William Cowper",
+          "hi": "विलियम काउपर"
+        },
+        {
+          "en": "Alexander Pope",
+          "hi": "अलेक्ज़ैंडर पोप"
+        },
+        {
+          "en": "William Wordsworth",
+          "hi": "विलियम वर्ड्सवर्थ"
+        },
+        {
+          "en": "Walter de la Mare",
+          "hi": "वॉल्टर डी ला मेयर"
+        }
+      ],
+      "q": {
+        "en": "Who wrote the poem?",
+        "hi": "कविता के रचयिता कौन हैं?"
+      },
+      "solution": {
+        "en": "William Cowper",
+        "hi": "विलियम काउपर"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.author",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "The town musicians",
+          "hi": "नगर के संगीतकार"
+        },
+        {
+          "en": "God",
+          "hi": "ईश्वर"
+        },
+        {
+          "en": "Town planners",
+          "hi": "नगर नियोजक"
+        },
+        {
+          "en": "The wanderer",
+          "hi": "पथिक"
+        }
+      ],
+      "q": {
+        "en": "Whom does the opening credit with making the country?",
+        "hi": "शुरुआत में गाँव की रचना का श्रेय किसे दिया गया है?"
+      },
+      "solution": {
+        "en": "God",
+        "hi": "ईश्वर"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.origin",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "God",
+          "hi": "ईश्वर"
+        },
+        {
+          "en": "Human beings",
+          "hi": "मनुष्य"
+        },
+        {
+          "en": "The wanderer alone",
+          "hi": "अकेला पथिक"
+        },
+        {
+          "en": "The singing birds",
+          "hi": "गाने वाले पक्षी"
+        }
+      ],
+      "q": {
+        "en": "Who is credited with building towns?",
+        "hi": "नगर बनाने का श्रेय किसे दिया गया है?"
+      },
+      "solution": {
+        "en": "Human beings",
+        "hi": "मनुष्य"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.origin",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Fields and groves",
+          "hi": "खेत और झुरमुट"
+        },
+        {
+          "en": "Crowded squares and paved streets",
+          "hi": "भीड़भरे चौक और पक्की सड़कें"
+        },
+        {
+          "en": "Theatres and carriage stands",
+          "hi": "रंगशालाएँ और बग्घी अड्डे"
+        },
+        {
+          "en": "Shops and lamp posts",
+          "hi": "दुकानें और दीप-स्तंभ"
+        }
+      ],
+      "q": {
+        "en": "Which pair provides the main landscape of the poem?",
+        "hi": "कविता के मुख्य ग्रामीण दृश्य में कौन-सा जोड़ा आता है?"
+      },
+      "solution": {
+        "en": "Fields and groves",
+        "hi": "खेत और झुरमुट"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.picture",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "In the evening",
+          "hi": "साँझ में"
+        },
+        {
+          "en": "At dawn",
+          "hi": "भोर में"
+        },
+        {
+          "en": "At midnight",
+          "hi": "आधी रात में"
+        },
+        {
+          "en": "At noon",
+          "hi": "दोपहर में"
+        }
+      ],
+      "q": {
+        "en": "When does the wanderer seek shade?",
+        "hi": "पथिक कब छाया खोजता है?"
+      },
+      "solution": {
+        "en": "At noon",
+        "hi": "दोपहर में"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.time",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "At noon",
+          "hi": "दोपहर में"
+        },
+        {
+          "en": "At dawn",
+          "hi": "भोर में"
+        },
+        {
+          "en": "In the evening",
+          "hi": "साँझ में"
+        },
+        {
+          "en": "At midnight",
+          "hi": "आधी रात में"
+        }
+      ],
+      "q": {
+        "en": "When is the gentle light among the leaves appreciated?",
+        "hi": "पत्तों के बीच की कोमल रोशनी का आनंद कब लिया जाता है?"
+      },
+      "solution": {
+        "en": "In the evening",
+        "hi": "साँझ में"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.time",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sunlight at noon",
+          "hi": "दोपहर की धूप"
+        },
+        {
+          "en": "Moonlight",
+          "hi": "चाँदनी"
+        },
+        {
+          "en": "Light from town lamps",
+          "hi": "नगर के दीपों की रोशनी"
+        },
+        {
+          "en": "Light from a lantern",
+          "hi": "लालटेन की रोशनी"
+        }
+      ],
+      "q": {
+        "en": "What filters between leaves later in the day?",
+        "hi": "दिन ढलने पर पत्तों के बीच से क्या छनता है?"
+      },
+      "solution": {
+        "en": "Moonlight",
+        "hi": "चाँदनी"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.picture",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Town lamps",
+          "hi": "नगर के दीप"
+        },
+        {
+          "en": "The grove’s shade",
+          "hi": "झुरमुट की छाया"
+        },
+        {
+          "en": "The glow of the moon itself",
+          "hi": "चाँद की अपनी चमक"
+        },
+        {
+          "en": "The birds’ songs",
+          "hi": "पक्षियों के गीत"
+        }
+      ],
+      "q": {
+        "en": "What threatens to outshine the light the poet values?",
+        "hi": "कवि की पसंद की रोशनी को क्या फीका कर सकता है?"
+      },
+      "solution": {
+        "en": "Town lamps",
+        "hi": "नगर के दीप"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.picture",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "A river and a frozen lake",
+          "hi": "नदी और जमी हुई झील"
+        },
+        {
+          "en": "A winter dawn and a summer noon",
+          "hi": "सर्दी की भोर और गर्मी की दोपहर"
+        },
+        {
+          "en": "Two different kinds of theatre",
+          "hi": "दो तरह के रंगमंच"
+        },
+        {
+          "en": "Gentle natural light and strong artificial light",
+          "hi": "कोमल प्राकृतिक और तेज़ कृत्रिम रोशनी"
+        }
+      ],
+      "q": {
+        "en": "What is contrasted by the references to moon and lamps?",
+        "hi": "चाँद और दीप के ज़िक्र से किस बात का अंतर दिखाया गया है?"
+      },
+      "solution": {
+        "en": "Gentle natural light and strong artificial light",
+        "hi": "कोमल प्राकृतिक और तेज़ कृत्रिम रोशनी"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.contrast",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "The crow and sparrow",
+          "hi": "कौआ और गौरैया"
+        },
+        {
+          "en": "The pigeon and duck",
+          "hi": "कबूतर और बतख"
+        },
+        {
+          "en": "The thrush and nightingale",
+          "hi": "थ्रश और नाइटिंगेल"
+        },
+        {
+          "en": "The peacock and myna",
+          "hi": "मोर और मैना"
+        }
+      ],
+      "q": {
+        "en": "Which two songbirds appear in the rural scene?",
+        "hi": "ग्रामीण दृश्य में कौन-से दो गायक पक्षी आते हैं?"
+      },
+      "solution": {
+        "en": "The thrush and nightingale",
+        "hi": "थ्रश और नाइटिंगेल"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.birds",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sight",
+          "hi": "दृष्टि"
+        },
+        {
+          "en": "Hearing",
+          "hi": "श्रवण"
+        },
+        {
+          "en": "Taste",
+          "hi": "स्वाद"
+        },
+        {
+          "en": "Smell",
+          "hi": "गंध"
+        }
+      ],
+      "q": {
+        "en": "Which sense is engaged by the birds’ singing?",
+        "hi": "पक्षियों का गाना किस इंद्रिय से महसूस होता है?"
+      },
+      "solution": {
+        "en": "Hearing",
+        "hi": "श्रवण"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.sense",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sight",
+          "hi": "दृष्टि"
+        },
+        {
+          "en": "Hearing",
+          "hi": "श्रवण"
+        },
+        {
+          "en": "Taste",
+          "hi": "स्वाद"
+        },
+        {
+          "en": "Smell",
+          "hi": "गंध"
+        }
+      ],
+      "q": {
+        "en": "Which sense is chiefly engaged by the light between leaves?",
+        "hi": "पत्तों के बीच की रोशनी मुख्य रूप से किस इंद्रिय से महसूस होती है?"
+      },
+      "solution": {
+        "en": "Sight",
+        "hi": "दृष्टि"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.sense",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "The effects of busy commerce",
+          "hi": "व्यस्त व्यापार का असर"
+        },
+        {
+          "en": "An interest in owning land",
+          "hi": "ज़मीन ख़रीदने की चाह"
+        },
+        {
+          "en": "A longing for a public title",
+          "hi": "सार्वजनिक उपाधि की इच्छा"
+        },
+        {
+          "en": "The hardships of living",
+          "hi": "जीवन की कठिनाइयाँ"
+        }
+      ],
+      "q": {
+        "en": "What does the bitter drink stand for?",
+        "hi": "कड़वा घूँट किसका प्रतीक है?"
+      },
+      "solution": {
+        "en": "The hardships of living",
+        "hi": "जीवन की कठिनाइयाँ"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Wealth and titles",
+          "hi": "धन और उपाधियाँ"
+        },
+        {
+          "en": "Lamps and tickets",
+          "hi": "दीप और टिकट"
+        },
+        {
+          "en": "Health and virtue",
+          "hi": "स्वास्थ्य और सद्गुण"
+        },
+        {
+          "en": "Noise and traffic",
+          "hi": "शोर और यातायात"
+        }
+      ],
+      "q": {
+        "en": "What helps people bear the bitter draught?",
+        "hi": "जीवन का कड़वा घूँट सहने में क्या मदद करता है?"
+      },
+      "solution": {
+        "en": "Health and virtue",
+        "hi": "स्वास्थ्य और सद्गुण"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "A roar from the traffic",
+          "hi": "यातायात का शोर"
+        },
+        {
+          "en": "Birdsong",
+          "hi": "पक्षियों का गीत"
+        },
+        {
+          "en": "Amplified music",
+          "hi": "तेज़ बजता संगीत"
+        },
+        {
+          "en": "A crowded theatre’s applause",
+          "hi": "भरे रंगमंच की तालियाँ"
+        }
+      ],
+      "q": {
+        "en": "Which sound would the speaker choose on a quiet evening?",
+        "hi": "शांत साँझ में वक्ता किस आवाज़ को चुनेगा?"
+      },
+      "solution": {
+        "en": "Birdsong",
+        "hi": "पक्षियों का गीत"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.picture",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Restfulness",
+          "hi": "सुकून"
+        },
+        {
+          "en": "Panic",
+          "hi": "घबराहट"
+        },
+        {
+          "en": "Rivalry",
+          "hi": "प्रतिस्पर्धा"
+        },
+        {
+          "en": "Triumph in battle",
+          "hi": "युद्ध में जीत की खुशी"
+        }
+      ],
+      "q": {
+        "en": "What mood do the shade and gentle light chiefly establish?",
+        "hi": "छाया और कोमल रोशनी से मुख्यतः कैसा भाव बनता है?"
+      },
+      "solution": {
+        "en": "Restfulness",
+        "hi": "सुकून"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.tone",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Win applause",
+          "hi": "तालियाँ पाने का"
+        },
+        {
+          "en": "Set a race record",
+          "hi": "दौड़ का कीर्तिमान बनाने का"
+        },
+        {
+          "en": "Direct town traffic",
+          "hi": "नगर का यातायात चलाने का"
+        },
+        {
+          "en": "Pause and reflect",
+          "hi": "रुककर सोचने का"
+        }
+      ],
+      "q": {
+        "en": "What does the quiet setting give the thoughtful wanderer a chance to do?",
+        "hi": "शांत परिवेश विचारमग्न पथिक को किस बात का मौका देता है?"
+      },
+      "solution": {
+        "en": "Pause and reflect",
+        "hi": "रुककर सोचने का"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Lighting a quiet garden with floodlights",
+          "hi": "शांत बगीचे में तेज़ फ़्लडलाइट लगाना"
+        },
+        {
+          "en": "Holding a loud concert by nests",
+          "hi": "घोंसलों के पास तेज़ संगीत बजाना"
+        },
+        {
+          "en": "Listening to birds outdoors as dusk falls",
+          "hi": "गोधूलि में बाहर पक्षियों का गीत सुनना"
+        },
+        {
+          "en": "Shutting a walker inside a crowded hall",
+          "hi": "पथिक को भीड़भरे हॉल में बंद करना"
+        }
+      ],
+      "q": {
+        "en": "Which modern scene best fits the poet’s preference?",
+        "hi": "कौन-सा आज का दृश्य कवि की पसंद से मेल खाता है?"
+      },
+      "solution": {
+        "en": "Listening to birds outdoors as dusk falls",
+        "hi": "गोधूलि में बाहर पक्षियों का गीत सुनना"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Numerical tables",
+          "hi": "आँकड़ों की तालिकाएँ"
+        },
+        {
+          "en": "Concrete details of light, sound and shade",
+          "hi": "रोशनी, ध्वनि और छाया के ठोस विवरण"
+        },
+        {
+          "en": "A city map",
+          "hi": "शहर का नक्शा"
+        },
+        {
+          "en": "Dialogue between two musicians",
+          "hi": "दो संगीतकारों का संवाद"
+        }
+      ],
+      "q": {
+        "en": "What does the poem use to develop its opening contrast?",
+        "hi": "कविता शुरुआती तुलना को आगे बढ़ाने के लिए किसका उपयोग करती है?"
+      },
+      "solution": {
+        "en": "Concrete details of light, sound and shade",
+        "hi": "रोशनी, ध्वनि और छाया के ठोस विवरण"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.structure",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "moral goodness",
+          "hi": "सद्गुण"
+        },
+        {
+          "en": "a drink or swallow, used here as an image of difficulty",
+          "hi": "पेय का घूँट, यहाँ जीवन की कठिनाई का बिंब"
+        },
+        {
+          "en": "to be present in large quantities",
+          "hi": "भरपूर मात्रा में होना"
+        },
+        {
+          "en": "a small group of trees",
+          "hi": "पेड़ों का झुरमुट"
+        }
+      ],
+      "q": {
+        "en": "What does “virtue” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘virtue’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "moral goodness",
+        "hi": "सद्गुण"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "to be present in large quantities",
+          "hi": "भरपूर मात्रा में होना"
+        },
+        {
+          "en": "a small group of trees",
+          "hi": "पेड़ों का झुरमुट"
+        },
+        {
+          "en": "deep in thought",
+          "hi": "विचार में डूबा हुआ"
+        },
+        {
+          "en": "a drink or swallow, used here as an image of difficulty",
+          "hi": "पेय का घूँट, यहाँ जीवन की कठिनाई का बिंब"
+        }
+      ],
+      "q": {
+        "en": "What does “draught” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘draught’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "a drink or swallow, used here as an image of difficulty",
+        "hi": "पेय का घूँट, यहाँ जीवन की कठिनाई का बिंब"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "a small group of trees",
+          "hi": "पेड़ों का झुरमुट"
+        },
+        {
+          "en": "deep in thought",
+          "hi": "विचार में डूबा हुआ"
+        },
+        {
+          "en": "to be present in large quantities",
+          "hi": "भरपूर मात्रा में होना"
+        },
+        {
+          "en": "to sing in a tuneful way, as a bird does",
+          "hi": "पक्षी का सुर में गाना"
+        }
+      ],
+      "q": {
+        "en": "What does “abound” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘abound’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "to be present in large quantities",
+        "hi": "भरपूर मात्रा में होना"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "deep in thought",
+          "hi": "विचार में डूबा हुआ"
+        },
+        {
+          "en": "a small group of trees",
+          "hi": "पेड़ों का झुरमुट"
+        },
+        {
+          "en": "to sing in a tuneful way, as a bird does",
+          "hi": "पक्षी का सुर में गाना"
+        },
+        {
+          "en": "to obscure or overshadow",
+          "hi": "ढक देना या फीका कर देना"
+        }
+      ],
+      "q": {
+        "en": "What does “grove” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘grove’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "a small group of trees",
+        "hi": "पेड़ों का झुरमुट"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "deep in thought",
+          "hi": "विचार में डूबा हुआ"
+        },
+        {
+          "en": "to sing in a tuneful way, as a bird does",
+          "hi": "पक्षी का सुर में गाना"
+        },
+        {
+          "en": "to obscure or overshadow",
+          "hi": "ढक देना या फीका कर देना"
+        },
+        {
+          "en": "moral goodness",
+          "hi": "सद्गुण"
+        }
+      ],
+      "q": {
+        "en": "What does “pensive” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘pensive’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "deep in thought",
+        "hi": "विचार में डूबा हुआ"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "to obscure or overshadow",
+          "hi": "ढक देना या फीका कर देना"
+        },
+        {
+          "en": "moral goodness",
+          "hi": "सद्गुण"
+        },
+        {
+          "en": "a drink or swallow, used here as an image of difficulty",
+          "hi": "पेय का घूँट, यहाँ जीवन की कठिनाई का बिंब"
+        },
+        {
+          "en": "to sing in a tuneful way, as a bird does",
+          "hi": "पक्षी का सुर में गाना"
+        }
+      ],
+      "q": {
+        "en": "What does “warble” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘warble’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "to sing in a tuneful way, as a bird does",
+        "hi": "पक्षी का सुर में गाना"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH09-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "moral goodness",
+          "hi": "सद्गुण"
+        },
+        {
+          "en": "a drink or swallow, used here as an image of difficulty",
+          "hi": "पेय का घूँट, यहाँ जीवन की कठिनाई का बिंब"
+        },
+        {
+          "en": "to obscure or overshadow",
+          "hi": "ढक देना या फीका कर देना"
+        },
+        {
+          "en": "to be present in large quantities",
+          "hi": "भरपूर मात्रा में होना"
+        }
+      ],
+      "q": {
+        "en": "What does “eclipse” mean as used in this lesson?",
+        "hi": "इस पाठ में ‘eclipse’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "to obscure or overshadow",
+        "hi": "ढक देना या फीका कर देना"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH09.vocabulary",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "God Made the Country",
+    "hi": "ईश्वर ने गाँव बनाया"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH06",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "A national border changes.",
+          "hi": "राष्ट्रीय सीमा बदलना"
+        },
+        {
+          "en": "A well is built in a village.",
+          "hi": "किसी गाँव में एक कुआँ बनना"
+        },
+        {
+          "en": "Only farm productivity increases.",
+          "hi": "सिर्फ खेतों की उत्पादकता बढ़ना"
+        },
+        {
+          "en": "Urban residents make up a growing share of the total population.",
+          "hi": "कुल आबादी में नगरवासियों का हिस्सा बढ़ना"
+        }
+      ],
+      "q": {
+        "en": "Which situation indicates urbanization?",
+        "hi": "कौन-सी स्थिति शहरीकरण का संकेत है?"
+      },
+      "solution": {
+        "en": "Urbanization involves a growing concentration of people in towns and cities.",
+        "hi": "शहरीकरण में आबादी का शहरों में संकेंद्रण बढ़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.urbanization",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "The relocation of factories to the sea",
+          "hi": "शहर की फैक्ट्रियों का समुद्र में जाना"
+        },
+        {
+          "en": "A ban on underground railways",
+          "hi": "भूमिगत रेल की मनाही"
+        },
+        {
+          "en": "The end of cottage-industry exports",
+          "hi": "घरेलू उद्योग का निर्यात बंद होना"
+        },
+        {
+          "en": "Rapid arrivals for work and insufficient housing",
+          "hi": "रोजगार के लिए लोगों का तेज आगमन और अपर्याप्त आवास"
+        }
+      ],
+      "q": {
+        "en": "What was a major cause of overcrowding in industrial London?",
+        "hi": "औद्योगिक लंदन में भीड़भाड़ का प्रमुख कारण क्या था?"
+      },
+      "solution": {
+        "en": "Housing supply failed to keep pace with population growth.",
+        "hi": "आवास आपूर्ति जनसंख्या वृद्धि के साथ तालमेल नहीं रख सकी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.london-housing",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "A building with small rented rooms and shared facilities",
+          "hi": "छोटे किराये के कमरों और साझा सुविधाओं वाला भवन"
+        },
+        {
+          "en": "A cotton market",
+          "hi": "कपास की मंडी"
+        },
+        {
+          "en": "A municipal tax office",
+          "hi": "नगर कर कार्यालय"
+        },
+        {
+          "en": "A merchant ship",
+          "hi": "व्यापारिक जहाज"
+        }
+      ],
+      "q": {
+        "en": "What was a chawl in Bombay’s workers’ housing?",
+        "hi": "बंबई के श्रमिक आवास में ‘चॉल’ का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "Many working families lived in chawls.",
+        "hi": "चॉलों में बहुत से कामगार परिवार रहते थे।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.chawls",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Closed drains",
+          "hi": "बंद नालियाँ"
+        },
+        {
+          "en": "Industrial smoke",
+          "hi": "औद्योगिक धुआँ"
+        },
+        {
+          "en": "Reliable public transport",
+          "hi": "विश्वसनीय सार्वजनिक परिवहन"
+        },
+        {
+          "en": "Rising rents",
+          "hi": "बढ़ता मकान किराया"
+        }
+      ],
+      "q": {
+        "en": "What makes it easier to get to work from outside a city?",
+        "hi": "किस सुविधा से शहर के बाहर से काम पर पहुँचना आसान होता है?"
+      },
+      "solution": {
+        "en": "Transport reduces the effect of distance between home and workplace.",
+        "hi": "परिवहन घर और रोजगार स्थल की दूरी का असर घटाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.public-transport",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Raising the rent",
+          "hi": "किराया बढ़ाना"
+        },
+        {
+          "en": "Increasing exports of raw materials",
+          "hi": "कच्चे माल का निर्यात बढ़ाना"
+        },
+        {
+          "en": "Providing safe drinking water and drainage",
+          "hi": "स्वच्छ पेयजल और निकासी उपलब्ध कराना"
+        },
+        {
+          "en": "Introducing a trade tax",
+          "hi": "नया व्यापार कर लगाना"
+        }
+      ],
+      "q": {
+        "en": "Which measure directly improves sanitation in a settlement?",
+        "hi": "कौन-सा कदम बस्ती में सफाई सीधे सुधारता है?"
+      },
+      "solution": {
+        "en": "Safe water and drainage reduce contamination and the risk of waterborne illness.",
+        "hi": "जल और निकासी से दूषण तथा जलजनित रोगों का जोखिम घटता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.urban-sanitation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "The Frankfurt Assembly and jute",
+          "hi": "फ्रैंकफर्ट सभा और जूट"
+        },
+        {
+          "en": "The Salt March and the Duma",
+          "hi": "नमक मार्च और ड्यूमा"
+        },
+        {
+          "en": "Coalfields and the Congress of Vienna",
+          "hi": "कोयला क्षेत्र और वियना कांग्रेस"
+        },
+        {
+          "en": "The port and cotton mills",
+          "hi": "बंदरगाह और सूती मिलें"
+        }
+      ],
+      "q": {
+        "en": "Which pair was associated with colonial Bombay’s growth?",
+        "hi": "बंबई के औपनिवेशिक विकास से कौन-सा जोड़ा जुड़ा है?"
+      },
+      "solution": {
+        "en": "Maritime trade and the textile industry increased employment in the city.",
+        "hi": "समुद्री व्यापार और वस्त्र उद्योग ने शहर में रोजगार बढ़ाया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.bombay-economy",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "The urban area automatically becomes farmland.",
+          "hi": "शहरी क्षेत्र अपने आप खेती की जमीन बनता है।"
+        },
+        {
+          "en": "The built-up area expands.",
+          "hi": "बस्ती का क्षेत्र फैलता है।"
+        },
+        {
+          "en": "The historic centre automatically disappears.",
+          "hi": "शहर का पुराना केंद्र अपने आप हट जाता है।"
+        },
+        {
+          "en": "The city’s population automatically falls.",
+          "hi": "नगर की पूरी आबादी अपने आप घटती है।"
+        }
+      ],
+      "q": {
+        "en": "How does the formation of new urban neighbourhoods change the physical size of a city?",
+        "hi": "नए शहरी मोहल्ले बनते जाने से नगर के भौतिक आकार में क्या बदलाव आता है?"
+      },
+      "solution": {
+        "en": "Expansion of the built-up area is one aspect of urban growth.",
+        "hi": "शहरी बसावट का विस्तार नगर वृद्धि का एक पहलू है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.urban-expansion",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Closing mills, removing markets and suspending transport",
+          "hi": "मिलें बंद करना, बाजार हटाना और यातायात रोकना"
+        },
+        {
+          "en": "Drawing a municipal boundary alone",
+          "hi": "केवल नगर सीमा खींचना"
+        },
+        {
+          "en": "Renaming streets alone",
+          "hi": "केवल सड़क के नाम बदलना"
+        },
+        {
+          "en": "Industry, trade, administration and transport",
+          "hi": "उद्योग, व्यापार, प्रशासन और परिवहन"
+        }
+      ],
+      "q": {
+        "en": "Which set of activities can create jobs in a city?",
+        "hi": "किस गतिविधि-समूह से शहर में काम के अवसर पैदा हो सकते हैं?"
+      },
+      "solution": {
+        "en": "Activities in those four sectors create different kinds of urban jobs.",
+        "hi": "शहरों में इन चार क्षेत्रों की गतिविधियाँ तरह-तरह के रोजगार पैदा करती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.urban-activities",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "All four factors contribute equally in every city.",
+          "hi": "हर शहर में चारों कारकों का योगदान बराबर होता है।"
+        },
+        {
+          "en": "The same growth factors may contribute differently in the two cities.",
+          "hi": "वृद्धि के कारकों का योगदान दोनों में अलग हो सकता है।"
+        },
+        {
+          "en": "Every city grows only because it has a port.",
+          "hi": "हर शहर केवल बंदरगाह की वजह से बढ़ता है।"
+        },
+        {
+          "en": "Industry never influences a city’s growth.",
+          "hi": "उद्योग किसी शहर की वृद्धि को प्रभावित नहीं करता।"
+        }
+      ],
+      "q": {
+        "en": "What is true when comparing the reasons two cities grow?",
+        "hi": "दो शहरों की वृद्धि की वजहों की तुलना करते समय कौन-सी बात सही है?"
+      },
+      "solution": {
+        "en": "The role of each factor depends on the city’s circumstances.",
+        "hi": "उद्योग, व्यापार, प्रशासन और परिवहन का योगदान शहर की परिस्थितियों पर निर्भर करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.different-cities",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Urban entertainment facilities",
+          "hi": "शहर में मनोरंजन की सुविधा"
+        },
+        {
+          "en": "Good city bus service",
+          "hi": "शहर की अच्छी बस सेवा"
+        },
+        {
+          "en": "Insufficient income in the village",
+          "hi": "गाँव में अपर्याप्त आय"
+        },
+        {
+          "en": "A new city hospital",
+          "hi": "शहर में नया अस्पताल"
+        }
+      ],
+      "q": {
+        "en": "If a family moves to a city because village farming pays too little, what pushed it to migrate?",
+        "hi": "यदि परिवार गाँव की खेती से पर्याप्त कमाई न होने पर शहर जाता है, तो प्रवास का दबाव किससे आया?"
+      },
+      "solution": {
+        "en": "Low village income can push a family to seek a livelihood elsewhere.",
+        "hi": "गाँव में कम आय परिवार को आजीविका के लिए बाहर जाने की ओर धकेल सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.migration-push",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Crop failure in the village",
+          "hi": "गाँव की फसल खराब होना"
+        },
+        {
+          "en": "Lack of jobs in the village",
+          "hi": "गाँव में रोजगार का अभाव"
+        },
+        {
+          "en": "The prospect of a job in a city mill",
+          "hi": "शहर की मिल में नौकरी मिलने की संभावना"
+        },
+        {
+          "en": "Low income from village farming",
+          "hi": "गाँव में खेती से कम आमदनी"
+        }
+      ],
+      "q": {
+        "en": "Which is an example of an attraction drawing migrants to a city?",
+        "hi": "शहर की ओर प्रवास के आकर्षण का उदाहरण कौन-सा है?"
+      },
+      "solution": {
+        "en": "The prospect of urban employment can attract migrants to a city.",
+        "hi": "शहर में काम की संभावना प्रवासियों को वहाँ खींच सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.migration-pull",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dock work, trade and services",
+          "hi": "गोदी का काम, व्यापार और सेवाएँ"
+        },
+        {
+          "en": "Only farming in surrounding fields",
+          "hi": "सिर्फ आसपास के खेतों की खेती"
+        },
+        {
+          "en": "The complete closure of maritime trade",
+          "hi": "समुद्री कारोबार का पूर्ण बंद होना"
+        },
+        {
+          "en": "Changing the city boundaries alone",
+          "hi": "केवल नगर की सीमाएँ बदलना"
+        }
+      ],
+      "q": {
+        "en": "Besides factories, which activities expanded employment in industrial London?",
+        "hi": "औद्योगिक लंदन में कारखानों के अलावा किन गतिविधियों ने रोजगार बढ़ाया?"
+      },
+      "solution": {
+        "en": "Docks, trade and services provided employment alongside industry.",
+        "hi": "गोदी, व्यापार और सेवाओं ने उद्योगों के साथ रोजगार उपलब्ध कराया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.london-jobs",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Low population and vacant homes",
+          "hi": "कम आबादी और खाली मकान"
+        },
+        {
+          "en": "Pollution and poor sanitation",
+          "hi": "प्रदूषण और खराब सफाई"
+        },
+        {
+          "en": "More green space and better drains",
+          "hi": "बढ़ती हरियाली और अच्छे नाले"
+        },
+        {
+          "en": "Clean air and adequate sanitation",
+          "hi": "स्वच्छ हवा और पर्याप्त सफाई"
+        }
+      ],
+      "q": {
+        "en": "Apart from overcrowding, what problems grew in London’s working-class settlements?",
+        "hi": "आवास की भीड़ के अलावा लंदन की श्रमिक बस्तियों में कौन-सी समस्याएँ बढ़ीं?"
+      },
+      "solution": {
+        "en": "Pollution and sanitation problems grew as the population increased rapidly.",
+        "hi": "तेज आबादी वृद्धि के साथ प्रदूषण और सफाई की मुश्किलें भी बढ़ीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.london-environment",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Town planning and housing reform",
+          "hi": "नगर नियोजन और आवास सुधार"
+        },
+        {
+          "en": "Removing duties on textile exports",
+          "hi": "कपड़ा निर्यात पर कर हटाना"
+        },
+        {
+          "en": "Closing industry permanently throughout the city",
+          "hi": "शहर में उद्योग को स्थायी रूप से बंद करना"
+        },
+        {
+          "en": "Closing the city’s courts",
+          "hi": "शहर की अदालतों को बंद करना"
+        }
+      ],
+      "q": {
+        "en": "What reforms were publicly debated as industrial London faced housing problems?",
+        "hi": "औद्योगिक लंदन की आवासीय समस्याओं के बाद किन सुधारों पर सार्वजनिक बहस हुई?"
+      },
+      "solution": {
+        "en": "Housing reform and urban planning became subjects of public debate.",
+        "hi": "आवास और नगर नियोजन की नीतियाँ बस्तियों की समस्याएँ सुधारने की बहस का हिस्सा थीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.london-reform",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Land was scarce and expensive.",
+          "hi": "जमीन कम उपलब्ध थी और महँगी थी।"
+        },
+        {
+          "en": "Individual homes were being distributed free.",
+          "hi": "अलग-अलग घर मुफ्त बाँटे जा रहे थे।"
+        },
+        {
+          "en": "Cotton mills had no demand for workers.",
+          "hi": "सूती मिलों में काम की कोई माँग नहीं थी।"
+        },
+        {
+          "en": "Land was plentiful and very cheap.",
+          "hi": "जमीन प्रचुर थी और उसकी कीमत बहुत कम थी।"
+        }
+      ],
+      "q": {
+        "en": "Why was it hard for workers to find spacious accommodation in Bombay?",
+        "hi": "बंबई में श्रमिकों के लिए पर्याप्त जगह वाले आवास मिलना क्यों कठिन था?"
+      },
+      "solution": {
+        "en": "Land scarcity and cost restricted workers’ housing options.",
+        "hi": "जमीन की कमी और कीमत ने श्रमिकों के आवास विकल्प सीमित किए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.bombay-housing",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Beds and personal clothing",
+          "hi": "बिस्तर और निजी कपड़े"
+        },
+        {
+          "en": "Docks and factory machinery",
+          "hi": "बंदरगाह और कारखाना मशीनें"
+        },
+        {
+          "en": "Post offices and courts",
+          "hi": "डाकघर और अदालतें"
+        },
+        {
+          "en": "Water and toilets",
+          "hi": "पानी और शौचालय"
+        }
+      ],
+      "q": {
+        "en": "Which household facilities did Bombay chawl families generally have to share?",
+        "hi": "बंबई की चॉलों में परिवारों को आम तौर पर कौन-सी घरेलू सुविधाएँ साझा करनी पड़ती थीं?"
+      },
+      "solution": {
+        "en": "Several families in chawls depended on shared water and toilet facilities.",
+        "hi": "कई परिवार चॉलों में एक ही जल और शौचालय व्यवस्था पर निर्भर थे।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.chawl-facilities",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Plans to move every mill onto ships",
+          "hi": "सभी मिलें जहाजों पर ले जाने की योजनाएँ"
+        },
+        {
+          "en": "Projects to reclaim land from the sea",
+          "hi": "समुद्र से जमीन प्राप्त करने की परियोजनाएँ"
+        },
+        {
+          "en": "Projects to flood all farmland permanently",
+          "hi": "खेती की जमीन हर जगह समुद्र में बदलने की परियोजनाएँ"
+        },
+        {
+          "en": "Plans to empty every old home in the city",
+          "hi": "शहर के सारे पुराने घर खाली कराने की योजनाएँ"
+        }
+      ],
+      "q": {
+        "en": "Which projects were undertaken to address land scarcity in Bombay?",
+        "hi": "बंबई में जमीन की कमी से निपटने के लिए कौन-सी परियोजनाएँ चलाई गईं?"
+      },
+      "solution": {
+        "en": "Reclamation projects could make new urban land available.",
+        "hi": "समुद्र से भूमि प्राप्त करने की परियोजनाएँ नई शहरी जमीन उपलब्ध करा सकती थीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.land-reclamation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Schools, hospitals, newspapers and entertainment",
+          "hi": "स्कूल, अस्पताल, अखबार और मनोरंजन"
+        },
+        {
+          "en": "Only mines and forest land",
+          "hi": "केवल खदानें और वन भूमि"
+        },
+        {
+          "en": "Only pastures and irrigated fields",
+          "hi": "केवल चरागाह और सिंचित खेत"
+        },
+        {
+          "en": "Only rural grain stores",
+          "hi": "केवल ग्रामीण अनाज भंडार"
+        }
+      ],
+      "q": {
+        "en": "What kinds of services and opportunities may become more available in a city?",
+        "hi": "शहर में किस तरह की सेवाओं और अवसरों की उपलब्धता बढ़ सकती है?"
+      },
+      "solution": {
+        "en": "Urban life can offer more access points for education, health care, information and recreation.",
+        "hi": "शहरी जीवन में शिक्षा, स्वास्थ्य, सूचना और मनोरंजन के अवसर बढ़ सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.urban-services",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "A municipal boundary automatically makes all services equally accessible.",
+          "hi": "नगर की सीमा सभी के लिए सेवाएँ स्वतः समान कर देती है।"
+        },
+        {
+          "en": "They differ in income, employment and social status.",
+          "hi": "उनकी आय, रोजगार और सामाजिक स्थिति में अंतर होता है।"
+        },
+        {
+          "en": "All residents share the same income and circumstances.",
+          "hi": "सभी निवासियों की आय और परिस्थितियाँ समान होती हैं।"
+        },
+        {
+          "en": "Every urban service depends solely on the weather.",
+          "hi": "शहर की हर सेवा केवल मौसम पर निर्भर है।"
+        }
+      ],
+      "q": {
+        "en": "Why can residents of the same city have unequal access to services?",
+        "hi": "एक ही शहर में रहने वालों को सुविधाएँ बराबर क्यों नहीं मिलतीं?"
+      },
+      "solution": {
+        "en": "Differences in resources and social status affect access to services.",
+        "hi": "संसाधनों और सामाजिक स्थिति में फर्क से सेवाओं तक पहुँच बदलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.unequal-access",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Raising entertainment taxes",
+          "hi": "मनोरंजन कर बढ़ाना"
+        },
+        {
+          "en": "Renaming the city",
+          "hi": "नगर का नाम बदलना"
+        },
+        {
+          "en": "Providing affordable housing",
+          "hi": "किफायती आवास उपलब्ध कराना"
+        },
+        {
+          "en": "Lowering port freight charges",
+          "hi": "बंदरगाह का माल भाड़ा घटाना"
+        }
+      ],
+      "q": {
+        "en": "What measure directly addresses the housing problem of low-paid families unable to afford high rent?",
+        "hi": "कम मजदूरी वाले परिवार महँगा किराया न चुका पाएँ, तो कौन-सा उपाय उनकी आवास समस्या पर सीधे काम करेगा?"
+      },
+      "solution": {
+        "en": "Affordable housing expands residential options for families on low incomes.",
+        "hi": "किफायती आवास से कम आय वाले परिवारों के रहने के विकल्प बढ़ते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.affordable-housing",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "More residential areas to choose from",
+          "hi": "चुनने के लिए अधिक आवासीय इलाके"
+        },
+        {
+          "en": "A requirement to live immediately beside work",
+          "hi": "सिर्फ कार्यस्थल के पास रहने की मजबूरी"
+        },
+        {
+          "en": "Loss of freedom to choose housing",
+          "hi": "आवास चुनने की आज़ादी खत्म होना"
+        },
+        {
+          "en": "Automatically identical rents in every area",
+          "hi": "हर इलाके में स्वचालित रूप से एक-सा किराया"
+        }
+      ],
+      "q": {
+        "en": "If good transport cuts travel time and cost, what benefit may a family seeking housing gain?",
+        "hi": "अगर शहर में अच्छे परिवहन के कारण यात्रा का समय और खर्च घटे, तो मकान ढूँढने वाले परिवार को क्या लाभ हो सकता है?"
+      },
+      "solution": {
+        "en": "Cheaper, quicker journeys make more distant residential areas viable.",
+        "hi": "कम खर्च और समय में आवागमन दूर के आवासीय इलाकों को भी व्यावहारिक बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.housing-choice",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Free private housing for all workers",
+          "hi": "सभी श्रमिकों को मुफ्त निजी आवास"
+        },
+        {
+          "en": "A shortage of low-cost housing",
+          "hi": "कम लागत के आवास की कमी"
+        },
+        {
+          "en": "A large surplus of vacant homes",
+          "hi": "रहने के लिए खाली मकानों की अत्यधिक अधिकता"
+        },
+        {
+          "en": "A requirement to live inside every factory",
+          "hi": "हर फैक्ट्री में रहने की अनिवार्यता"
+        }
+      ],
+      "q": {
+        "en": "What workers’ housing challenge did industrial London and colonial Bombay share?",
+        "hi": "औद्योगिक लंदन और औपनिवेशिक बंबई में मजदूर आवास की कौन-सी चुनौती साझा थी?"
+      },
+      "solution": {
+        "en": "Jobs drew people to both cities, where low-cost accommodation was scarce.",
+        "hi": "दोनों शहरों में रोजगार से आबादी बढ़ी और किफायती आवास की कमी रही।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.city-comparison",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "They cut off trade links with the cities.",
+          "hi": "वे शहर और व्यापार का संपर्क रोकते थे।"
+        },
+        {
+          "en": "They were courts that set rents.",
+          "hi": "वे आवासीय किराया तय करने वाली अदालतें थीं।"
+        },
+        {
+          "en": "They were workers’ private homes.",
+          "hi": "वे श्रमिक परिवारों के निजी घर थे।"
+        },
+        {
+          "en": "They provided trade-related work and employment.",
+          "hi": "वे व्यापार से जुड़े काम और रोजगार देते थे।"
+        }
+      ],
+      "q": {
+        "en": "What urban role did London’s docks and Bombay’s port share?",
+        "hi": "लंदन की गोदी और बंबई के बंदरगाह में कौन-सी समान शहरी भूमिका थी?"
+      },
+      "solution": {
+        "en": "Both supported work connected with maritime activity.",
+        "hi": "दोनों समुद्री गतिविधियों से जुड़े रोजगार के केंद्र थे।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.city-employment",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Global ocean currents",
+          "hi": "समुद्र में बहने वाली वैश्विक धाराएँ"
+        },
+        {
+          "en": "The names of rural crops",
+          "hi": "ग्रामीण फसलों के नाम"
+        },
+        {
+          "en": "Housing, water and transport",
+          "hi": "आवास, पानी और यातायात"
+        },
+        {
+          "en": "The national border",
+          "hi": "देश की अंतरराष्ट्रीय सीमा"
+        }
+      ],
+      "q": {
+        "en": "If a city’s population grows faster than its services, what comes under the most direct pressure?",
+        "hi": "शहर में आबादी तेजी से बढ़े और सेवाएँ उसी गति से न बढ़ें, तो सबसे सीधा दबाव किस पर पड़ेगा?"
+      },
+      "solution": {
+        "en": "Population growth increases demand for housing, water and transport.",
+        "hi": "बढ़ती आबादी का अधिक भार मकानों, जलापूर्ति और परिवहन पर पड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.population-pressure",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Open drains and contaminated water",
+          "hi": "खुले नाले और दूषित पानी"
+        },
+        {
+          "en": "Safe drinking water and covered drains",
+          "hi": "सुरक्षित पेयजल और ढकी नालियाँ"
+        },
+        {
+          "en": "A regular supply of clean water",
+          "hi": "स्वच्छ जल की नियमित आपूर्ति"
+        },
+        {
+          "en": "An effective sewer system",
+          "hi": "प्रभावी सीवर व्यवस्था"
+        }
+      ],
+      "q": {
+        "en": "Which urban condition can increase the risk of waterborne disease?",
+        "hi": "किस शहरी परिस्थिति से जलजनित बीमारी का खतरा बढ़ सकता है?"
+      },
+      "solution": {
+        "en": "Contaminated water and open drains increase the risk of disease spreading.",
+        "hi": "दूषित पानी और खुले नाले रोग फैलने का जोखिम बढ़ाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.health-risks",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Controlling output at a private mill",
+          "hi": "निजी मिल का उत्पादन नियंत्रण"
+        },
+        {
+          "en": "Mandating relocation of the city’s population",
+          "hi": "शहर की आबादी का अनिवार्य स्थानांतरण"
+        },
+        {
+          "en": "Setting port customs duties",
+          "hi": "बंदरगाह पर सीमा शुल्क तय करना"
+        },
+        {
+          "en": "Setting local service priorities and monitoring them",
+          "hi": "स्थानीय सेवाओं की प्राथमिकता और निगरानी"
+        }
+      ],
+      "q": {
+        "en": "If residents report a failing water supply and monitor repairs, what are they taking part in?",
+        "hi": "किसी बस्ती के लोग खराब जलापूर्ति की शिकायत दर्ज करके मरम्मत की निगरानी करें, तो वे किसमें भाग ले रहे हैं?"
+      },
+      "solution": {
+        "en": "By raising problems, residents help set service priorities and monitor improvements.",
+        "hi": "नागरिक समस्याएँ सामने लाकर सेवाओं की प्राथमिकता और उनके सुधार की निगरानी में मदद करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.citizen-participation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Foreign policy and defence",
+          "hi": "विदेश नीति और रक्षा"
+        },
+        {
+          "en": "National currency and customs duties",
+          "hi": "राष्ट्रीय मुद्रा और सीमा शुल्क"
+        },
+        {
+          "en": "Housing and sanitation",
+          "hi": "आवास और स्वच्छता"
+        },
+        {
+          "en": "Maritime treaties and military alliances",
+          "hi": "समुद्री संधियाँ और सैन्य गठबंधन"
+        }
+      ],
+      "q": {
+        "en": "Which pair is identified as a major concern for municipal bodies?",
+        "hi": "नगर निकाय के सामने किस जोड़ी को शहरी जीवन से जुड़े प्रमुख विषय माना गया है?"
+      },
+      "solution": {
+        "en": "Housing and sanitation are municipal concerns that affect conditions in settlements.",
+        "hi": "बस्तियों की स्थिति सुधारने में आवास और स्वच्छता नगर प्रशासन के महत्त्वपूर्ण विषय हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.municipal-issues",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "The need for services decreases as employment grows.",
+          "hi": "रोजगार बढ़ने पर सेवाओं की जरूरत घटती है।"
+        },
+        {
+          "en": "Jobs eliminate the need for water and housing.",
+          "hi": "रोजगार मिलने से पानी और आवास की जरूरत समाप्त होती है।"
+        },
+        {
+          "en": "Urban planning has no relationship to employment.",
+          "hi": "शहरी योजना का रोजगार से कोई संबंध नहीं है।"
+        },
+        {
+          "en": "Urban services should expand alongside employment.",
+          "hi": "रोजगार वृद्धि के साथ नगर सेवाएँ भी बढ़नी चाहिए।"
+        }
+      ],
+      "q": {
+        "en": "A city adds capacity for water, housing and buses as new jobs arrive. What principle does this follow?",
+        "hi": "एक शहर नई नौकरियों के साथ पानी, आवास और बस सेवा की क्षमता भी बढ़ाता है। यह किस समझ पर आधारित है?"
+      },
+      "solution": {
+        "en": "Services need to expand to meet the needs of workers and families who settle in the city.",
+        "hi": "नए श्रमिक और परिवार बसने पर उनकी जरूरतों को पूरा करने के लिए सेवाओं का विस्तार जरूरी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.urban-planning",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Spinning yarn in the cotton mill",
+          "hi": "सूती मिल में धागा कातना"
+        },
+        {
+          "en": "Keeping the shared toilet clean",
+          "hi": "साझा शौचालय की सफाई बनाए रखना"
+        },
+        {
+          "en": "Unloading cargo at the nearby port",
+          "hi": "पास के बंदरगाह में माल उतारना"
+        },
+        {
+          "en": "Printing the city newspaper",
+          "hi": "नगर का अखबार छापना"
+        }
+      ],
+      "q": {
+        "en": "Six families once used one toilet in a chawl. Twelve now use it. What task faces the most direct added pressure?",
+        "hi": "एक चॉल में पहले छह परिवार एक शौचालय उपयोग करते थे। अब बारह परिवार वही शौचालय उपयोग करते हैं। किस काम पर सबसे सीधा दबाव बढ़ेगा?"
+      },
+      "solution": {
+        "en": "When more households depend on one facility, keeping it clean can become harder.",
+        "hi": "एक ही सुविधा पर अधिक परिवार निर्भर हों तो उसे साफ रखना कठिन हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.shared-sanitation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH06-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "The colour of clothing worn at work",
+          "hi": "कार्यस्थल के कपड़ों का रंग"
+        },
+        {
+          "en": "The historic currency used in the city",
+          "hi": "नगर में इस्तेमाल होने वाली ऐतिहासिक मुद्रा"
+        },
+        {
+          "en": "The time and cost of commuting regularly to work",
+          "hi": "काम तक नियमित आने-जाने का समय और खर्च"
+        },
+        {
+          "en": "The names of the city’s old newspapers",
+          "hi": "शहर के पुराने अखबारों के नाम"
+        }
+      ],
+      "q": {
+        "en": "When homes are far from employment centres, what practical factor most directly affects the choice of a home?",
+        "hi": "रोजगार केंद्र और आवासीय इलाका दूर हों, तो घर चुनते समय कौन-सी व्यावहारिक बात सबसे सीधे तय करनी होगी?"
+      },
+      "solution": {
+        "en": "Whether a distant home is practical depends on the time and cost of regular commuting.",
+        "hi": "दूर के आवास से काम तक नियमित आना-जाना समय और खर्च पर निर्भर करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH06.urban-jobs-and-residence",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Urbanization and Urban Life",
+    "hi": "शहरीकरण एवं शहरी जीवन"
+  },
+  "version": "1.0"
+}

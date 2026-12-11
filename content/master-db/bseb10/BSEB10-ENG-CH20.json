@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.ENG.CH20",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "John Galsworthy",
+          "hi": "जॉन गॉल्सवर्दी"
+        },
+        {
+          "en": "Premchand",
+          "hi": "प्रेमचंद"
+        },
+        {
+          "en": "Walter de la Mare",
+          "hi": "वाल्टर डी ला मेयर"
+        },
+        {
+          "en": "Anton Chekhov",
+          "hi": "अंतोन चेखव"
+        }
+      ],
+      "q": {
+        "en": "Who wrote Quality?",
+        "hi": "क्वालिटी किसने लिखी?"
+      },
+      "solution": {
+        "en": "The source identifies Galsworthy as the author.",
+        "hi": "स्रोत गॉल्सवर्दी को लेखक बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.author",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "A schoolteacher",
+          "hi": "शिक्षक"
+        },
+        {
+          "en": "A railway guard",
+          "hi": "रेलवे प्रहरी"
+        },
+        {
+          "en": "The Gessler brothers",
+          "hi": "गेस्लर बंधु"
+        },
+        {
+          "en": "A judge",
+          "hi": "न्यायाधीश"
+        }
+      ],
+      "q": {
+        "en": "Which craftsmen are central to the story?",
+        "hi": "कहानी में कौन-से कारीगर केंद्रीय हैं?"
+      },
+      "solution": {
+        "en": "They make boots by hand.",
+        "hi": "वे हाथ से जूते बनाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rome",
+          "hi": "रोम"
+        },
+        {
+          "en": "Paris",
+          "hi": "पेरिस"
+        },
+        {
+          "en": "Berlin",
+          "hi": "बर्लिन"
+        },
+        {
+          "en": "London",
+          "hi": "लंदन"
+        }
+      ],
+      "q": {
+        "en": "In which city is their business located?",
+        "hi": "उनका कारोबार किस नगर में है?"
+      },
+      "solution": {
+        "en": "The shop operates in London.",
+        "hi": "दुकान लंदन में चलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Furniture",
+          "hi": "फर्नीचर"
+        },
+        {
+          "en": "Books",
+          "hi": "किताबें"
+        },
+        {
+          "en": "Handmade boots",
+          "hi": "हाथ से बने जूते"
+        },
+        {
+          "en": "Watches",
+          "hi": "घड़ियाँ"
+        }
+      ],
+      "q": {
+        "en": "What product do they specialise in?",
+        "hi": "वे किस उत्पाद में विशेषज्ञ हैं?"
+      },
+      "solution": {
+        "en": "The brothers make footwear to order.",
+        "hi": "बंधु माँग के अनुसार जूते बनाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.occupation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Clay",
+          "hi": "मिट्टी"
+        },
+        {
+          "en": "Paper",
+          "hi": "कागज"
+        },
+        {
+          "en": "Glass",
+          "hi": "काँच"
+        },
+        {
+          "en": "Leather",
+          "hi": "चमड़ा"
+        }
+      ],
+      "q": {
+        "en": "Which material does Gessler carefully select?",
+        "hi": "गेस्लर कौन-सी सामग्री सावधानी से चुनता है?"
+      },
+      "solution": {
+        "en": "Good leather is essential to his craft.",
+        "hi": "अच्छा चमड़ा उसकी कारीगरी के लिए आवश्यक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.occupation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Since his retirement",
+          "hi": "सेवानिवृत्ति से"
+        },
+        {
+          "en": "Only since the last order",
+          "hi": "केवल पिछले आदेश से"
+        },
+        {
+          "en": "Since the previous day",
+          "hi": "पिछले दिन से"
+        },
+        {
+          "en": "Since childhood",
+          "hi": "बचपन से"
+        }
+      ],
+      "q": {
+        "en": "Since when has the narrator known the shop?",
+        "hi": "कथावाचक दुकान को कब से जानता है?"
+      },
+      "solution": {
+        "en": "He has a long history as a customer.",
+        "hi": "वह लंबे समय से ग्राहक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Durability",
+          "hi": "टिकाऊपन"
+        },
+        {
+          "en": "Fragility",
+          "hi": "नाजुकता"
+        },
+        {
+          "en": "Inaccurate sizing",
+          "hi": "गलत नाप"
+        },
+        {
+          "en": "Poor stitching",
+          "hi": "खराब सिलाई"
+        }
+      ],
+      "q": {
+        "en": "Which property makes repeat purchases less frequent?",
+        "hi": "कौन-सी विशेषता बार-बार खरीदने की जरूरत घटाती है?"
+      },
+      "solution": {
+        "en": "The boots last for a long time.",
+        "hi": "जूते लंबे समय तक टिकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.quality",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Poor stitching",
+          "hi": "खराब सिलाई"
+        },
+        {
+          "en": "Fragility",
+          "hi": "नाजुकता"
+        },
+        {
+          "en": "Accurate fit",
+          "hi": "सटीक फिटिंग"
+        },
+        {
+          "en": "Low-grade material",
+          "hi": "घटिया सामग्री"
+        }
+      ],
+      "q": {
+        "en": "Which feature matters when boots are made to a person's measure?",
+        "hi": "व्यक्ति के नाप पर जूते बनाते समय कौन-सी विशेषता महत्वपूर्ण है?"
+      },
+      "solution": {
+        "en": "The craftsman pays close attention to fit.",
+        "hi": "कारीगर फिटिंग पर विशेष ध्यान देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.quality",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "It is missing a heel.",
+          "hi": "उसकी एड़ी गायब है।"
+        },
+        {
+          "en": "It creaks.",
+          "hi": "वह चरमराती है।"
+        },
+        {
+          "en": "It is delivered empty.",
+          "hi": "वह खाली पहुँचती है।"
+        },
+        {
+          "en": "It changes colour every day.",
+          "hi": "वह रोज रंग बदलती है।"
+        }
+      ],
+      "q": {
+        "en": "What complaint does the narrator make about one pair?",
+        "hi": "कथावाचक एक जोड़ी के बारे में क्या शिकायत करता है?"
+      },
+      "solution": {
+        "en": "The complaint concerns a noise while wearing the boots.",
+        "hi": "शिकायत जूते पहनने पर होने वाली आवाज से है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Demand double payment",
+          "hi": "दोगुना भुगतान माँगना"
+        },
+        {
+          "en": "Stop making shoes permanently",
+          "hi": "जूते बनाना हमेशा के लिए बंद करना"
+        },
+        {
+          "en": "Refuse to discuss the problem",
+          "hi": "समस्या पर चर्चा से मना करना"
+        },
+        {
+          "en": "Inspect the returned boots",
+          "hi": "लौटाए जूतों की जाँच करना"
+        }
+      ],
+      "q": {
+        "en": "What does Gessler first propose when hearing the complaint?",
+        "hi": "शिकायत सुनकर गेस्लर पहले क्या प्रस्ताव देता है?"
+      },
+      "solution": {
+        "en": "He wants to examine the defect before deciding.",
+        "hi": "वह निर्णय से पहले दोष देखना चाहता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Send the buyer abroad",
+          "hi": "ग्राहक को विदेश भेजना"
+        },
+        {
+          "en": "Remove the price from the bill",
+          "hi": "बिल से कीमत हटाना"
+        },
+        {
+          "en": "Demand double payment",
+          "hi": "दोगुना भुगतान माँगना"
+        },
+        {
+          "en": "Refuse to discuss the problem",
+          "hi": "समस्या पर चर्चा से मना करना"
+        }
+      ],
+      "q": {
+        "en": "What does he offer if the defect cannot be repaired?",
+        "hi": "दोष ठीक न होने पर वह क्या प्रस्ताव देता है?"
+      },
+      "solution": {
+        "en": "He refuses to charge for work he cannot make right.",
+        "hi": "वह ऐसे काम का शुल्क नहीं लेना चाहता जिसे ठीक न कर सके।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "A celebration of military victory",
+          "hi": "सैन्य विजय का उत्सव"
+        },
+        {
+          "en": "A search for a lost map",
+          "hi": "खोए नक्शे की खोज"
+        },
+        {
+          "en": "Expert knowledge of fitting",
+          "hi": "फिटिंग का विशेषज्ञ ज्ञान"
+        },
+        {
+          "en": "A competition in farming",
+          "hi": "खेती की प्रतियोगिता"
+        }
+      ],
+      "q": {
+        "en": "What is demonstrated by locating the painful spot in a boot?",
+        "hi": "जूते के चुभने वाले स्थान को पहचानना क्या दिखाता है?"
+      },
+      "solution": {
+        "en": "His precise diagnosis reveals years of craftsmanship.",
+        "hi": "सटीक पहचान वर्षों की कारीगरी दिखाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Avoiding public attention",
+          "hi": "सार्वजनिक ध्यान से बचना"
+        },
+        {
+          "en": "Delaying every order deliberately",
+          "hi": "हर आदेश जानबूझकर देर करना"
+        },
+        {
+          "en": "Closing stores early",
+          "hi": "दुकान जल्दी बंद करना"
+        },
+        {
+          "en": "Advertising",
+          "hi": "विज्ञापन"
+        }
+      ],
+      "q": {
+        "en": "What attracts customers to big firms?",
+        "hi": "बड़ी कंपनियाँ ग्राहकों को कैसे आकर्षित करती हैं?"
+      },
+      "solution": {
+        "en": "Gessler identifies publicity as an advantage of large firms.",
+        "hi": "गेस्लर प्रचार को बड़ी कंपनियों की बढ़त बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.competition",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Closing stores early",
+          "hi": "दुकान जल्दी बंद करना"
+        },
+        {
+          "en": "Fast delivery",
+          "hi": "तेज आपूर्ति"
+        },
+        {
+          "en": "Refusing new customers",
+          "hi": "नए ग्राहक लेने से मना करना"
+        },
+        {
+          "en": "Delaying every order deliberately",
+          "hi": "हर आदेश जानबूझकर देर करना"
+        }
+      ],
+      "q": {
+        "en": "What service advantage do large businesses have?",
+        "hi": "बड़े व्यवसायों का कौन-सा सेवा लाभ है?"
+      },
+      "solution": {
+        "en": "Many customers are unwilling to wait for handmade boots.",
+        "hi": "कई ग्राहक हाथ से बने जूतों की प्रतीक्षा नहीं करना चाहते।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.competition",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "A competition in farming",
+          "hi": "खेती की प्रतियोगिता"
+        },
+        {
+          "en": "A debate about astronomy",
+          "hi": "खगोल विज्ञान पर बहस"
+        },
+        {
+          "en": "It needs more time and resources.",
+          "hi": "उसमें अधिक समय और संसाधन लगते हैं।"
+        },
+        {
+          "en": "A plan for a new railway",
+          "hi": "नई रेल की योजना"
+        }
+      ],
+      "q": {
+        "en": "Why does careful production create a commercial difficulty?",
+        "hi": "सावधानीपूर्वक उत्पादन व्यावसायिक कठिनाई क्यों पैदा करता है?"
+      },
+      "solution": {
+        "en": "Handmade work cannot always compete with speed and advertising.",
+        "hi": "हस्तनिर्मित काम हमेशा गति और प्रचार से प्रतिस्पर्धा नहीं कर पाता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.competition",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Railway fares and hotels",
+          "hi": "रेल किराया और होटल"
+        },
+        {
+          "en": "Rent and leather",
+          "hi": "किराया और चमड़ा"
+        },
+        {
+          "en": "Gold ornaments and carriages",
+          "hi": "सोने के गहने और बग्घियाँ"
+        },
+        {
+          "en": "Cinema tickets and holidays",
+          "hi": "सिनेमा टिकट और छुट्टियाँ"
+        }
+      ],
+      "q": {
+        "en": "Which recurring expenses consume much of his income?",
+        "hi": "कौन-से नियमित खर्च उसकी आय का बड़ा हिस्सा लेते हैं?"
+      },
+      "solution": {
+        "en": "The new shopkeeper explains these major costs.",
+        "hi": "नया दुकानदार ये बड़े खर्च बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.finances",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "The new shopkeeper",
+          "hi": "नया दुकानदार"
+        },
+        {
+          "en": "A railway guard",
+          "hi": "रेलवे प्रहरी"
+        },
+        {
+          "en": "A judge",
+          "hi": "न्यायाधीश"
+        },
+        {
+          "en": "A schoolteacher",
+          "hi": "शिक्षक"
+        }
+      ],
+      "q": {
+        "en": "Who tells the narrator about Gessler's final circumstances?",
+        "hi": "गेस्लर की अंतिम दशा कथावाचक को कौन बताता है?"
+      },
+      "solution": {
+        "en": "The successor explains his hardship.",
+        "hi": "उत्तराधिकारी उसकी कठिनाई बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "A fall from a roof",
+          "hi": "छत से गिरना"
+        },
+        {
+          "en": "Slow starvation",
+          "hi": "धीरे-धीरे भूख से मृत्यु"
+        },
+        {
+          "en": "An earthquake",
+          "hi": "भूकंप"
+        },
+        {
+          "en": "A road accident",
+          "hi": "सड़क दुर्घटना"
+        }
+      ],
+      "q": {
+        "en": "What cause of death is reported by the new shopkeeper?",
+        "hi": "नए दुकानदार द्वारा मृत्यु का कौन-सा कारण बताया जाता है?"
+      },
+      "solution": {
+        "en": "The doctor is reported to have described starvation.",
+        "hi": "डॉक्टर द्वारा भूख से मृत्यु बताए जाने की बात है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "A debate about astronomy",
+          "hi": "खगोल विज्ञान पर बहस"
+        },
+        {
+          "en": "A competition in farming",
+          "hi": "खेती की प्रतियोगिता"
+        },
+        {
+          "en": "It is taken over by another shopkeeper.",
+          "hi": "दूसरा दुकानदार उसे ले लेता है।"
+        },
+        {
+          "en": "A search for a lost map",
+          "hi": "खोए नक्शे की खोज"
+        }
+      ],
+      "q": {
+        "en": "What becomes of the original shop?",
+        "hi": "मूल दुकान का क्या होता है?"
+      },
+      "solution": {
+        "en": "The narrator returns to find the business changed.",
+        "hi": "कथावाचक लौटकर व्यवसाय बदला हुआ पाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Inaccurate sizing",
+          "hi": "गलत नाप"
+        },
+        {
+          "en": "Poor stitching",
+          "hi": "खराब सिलाई"
+        },
+        {
+          "en": "Excellent",
+          "hi": "उत्कृष्ट"
+        },
+        {
+          "en": "Fragility",
+          "hi": "नाजुकता"
+        }
+      ],
+      "q": {
+        "en": "How is the quality of the last pair described?",
+        "hi": "अंतिम जोड़ी की गुणवत्ता कैसी बताई गई है?"
+      },
+      "solution": {
+        "en": "Gessler's final work remains outstanding despite hardship.",
+        "hi": "कठिनाई के बावजूद गेस्लर का अंतिम काम उत्कृष्ट रहता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "A sporting event",
+          "hi": "खेल आयोजन"
+        },
+        {
+          "en": "A mathematical formula",
+          "hi": "गणितीय सूत्र"
+        },
+        {
+          "en": "A metal container",
+          "hi": "धातु का पात्र"
+        },
+        {
+          "en": "Skill in making things",
+          "hi": "वस्तुएँ बनाने की कुशलता"
+        }
+      ],
+      "q": {
+        "en": "What does craftsmanship mean?",
+        "hi": "Craftsmanship का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "It refers to the quality of skilled manual work.",
+        "hi": "यह कुशल हस्तकार्य की गुणवत्ता बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Produced in the throat",
+          "hi": "गले से निकला"
+        },
+        {
+          "en": "A written invitation",
+          "hi": "लिखित निमंत्रण"
+        },
+        {
+          "en": "A distant city",
+          "hi": "दूर का नगर"
+        },
+        {
+          "en": "A mathematical formula",
+          "hi": "गणितीय सूत्र"
+        }
+      ],
+      "q": {
+        "en": "What does guttural mean?",
+        "hi": "Guttural का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The adjective describes a quality of voice.",
+        "hi": "विशेषण आवाज की प्रकृति बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "A sporting event",
+          "hi": "खेल आयोजन"
+        },
+        {
+          "en": "A metal container",
+          "hi": "धातु का पात्र"
+        },
+        {
+          "en": "A written invitation",
+          "hi": "लिखित निमंत्रण"
+        },
+        {
+          "en": "Make a creaking sound",
+          "hi": "चरमराना"
+        }
+      ],
+      "q": {
+        "en": "What does creak mean?",
+        "hi": "Creak का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The word describes the complained-of boot noise.",
+        "hi": "शब्द जूते की शिकायत वाली आवाज बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Long-lasting",
+          "hi": "लंबे समय तक टिकने वाला"
+        },
+        {
+          "en": "A written invitation",
+          "hi": "लिखित निमंत्रण"
+        },
+        {
+          "en": "A mathematical formula",
+          "hi": "गणितीय सूत्र"
+        },
+        {
+          "en": "A sporting event",
+          "hi": "खेल आयोजन"
+        }
+      ],
+      "q": {
+        "en": "What does durable mean?",
+        "hi": "Durable का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "A durable object resists wear over time.",
+        "hi": "टिकाऊ वस्तु समय के साथ घिसावट सहती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Two weeks",
+          "hi": "दो सप्ताह"
+        },
+        {
+          "en": "One month",
+          "hi": "एक महीना"
+        },
+        {
+          "en": "Three weeks",
+          "hi": "तीन सप्ताह"
+        },
+        {
+          "en": "One week",
+          "hi": "एक सप्ताह"
+        }
+      ],
+      "q": {
+        "en": "How long is a fortnight?",
+        "hi": "Fortnight कितने समय का होता है?"
+      },
+      "solution": {
+        "en": "A fortnight means fourteen days.",
+        "hi": "Fortnight चौदह दिन होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Publicity promoting a product",
+          "hi": "उत्पाद का प्रचार"
+        },
+        {
+          "en": "A metal container",
+          "hi": "धातु का पात्र"
+        },
+        {
+          "en": "A written invitation",
+          "hi": "लिखित निमंत्रण"
+        },
+        {
+          "en": "A sporting event",
+          "hi": "खेल आयोजन"
+        }
+      ],
+      "q": {
+        "en": "What is an advertisement?",
+        "hi": "Advertisement क्या होता है?"
+      },
+      "solution": {
+        "en": "Businesses use advertising to attract buyers.",
+        "hi": "व्यवसाय ग्राहक आकर्षित करने के लिए विज्ञापन करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "A distant city",
+          "hi": "दूर का नगर"
+        },
+        {
+          "en": "Severe deprivation of food",
+          "hi": "भोजन का गंभीर अभाव"
+        },
+        {
+          "en": "A mathematical formula",
+          "hi": "गणितीय सूत्र"
+        },
+        {
+          "en": "A metal container",
+          "hi": "धातु का पात्र"
+        }
+      ],
+      "q": {
+        "en": "What does starvation denote?",
+        "hi": "Starvation किस दशा को दर्शाता है?"
+      },
+      "solution": {
+        "en": "Prolonged insufficient food can cause starvation.",
+        "hi": "लंबे समय तक अपर्याप्त भोजन से गंभीर अभाव होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "A celebration of military victory",
+          "hi": "सैन्य विजय का उत्सव"
+        },
+        {
+          "en": "He combines skill, care and responsibility.",
+          "hi": "वह कौशल, सावधानी और जिम्मेदारी जोड़ता है।"
+        },
+        {
+          "en": "A competition in farming",
+          "hi": "खेती की प्रतियोगिता"
+        },
+        {
+          "en": "A search for a lost map",
+          "hi": "खोए नक्शे की खोज"
+        }
+      ],
+      "q": {
+        "en": "Why does the narrator regard Gessler as an artist?",
+        "hi": "कथावाचक गेस्लर को कलाकार क्यों मानता है?"
+      },
+      "solution": {
+        "en": "His work reflects dedication rather than mere production.",
+        "hi": "उसका काम केवल उत्पादन नहीं, समर्पण दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "A competition in farming",
+          "hi": "खेती की प्रतियोगिता"
+        },
+        {
+          "en": "A debate about astronomy",
+          "hi": "खगोल विज्ञान पर बहस"
+        },
+        {
+          "en": "A search for a lost map",
+          "hi": "खोए नक्शे की खोज"
+        },
+        {
+          "en": "Satisfied customers need new boots less often.",
+          "hi": "संतुष्ट ग्राहकों को नए जूतों की जरूरत कम पड़ती है।"
+        }
+      ],
+      "q": {
+        "en": "What paradox does durability create for the shop?",
+        "hi": "टिकाऊपन दुकान के लिए कौन-सा विरोधाभास पैदा करता है?"
+      },
+      "solution": {
+        "en": "Long-lasting goods reduce the frequency of repeat orders.",
+        "hi": "टिकाऊ वस्तुएँ दोबारा आदेश की आवृत्ति घटाती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH20-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "A debate about astronomy",
+          "hi": "खगोल विज्ञान पर बहस"
+        },
+        {
+          "en": "A search for a lost map",
+          "hi": "खोए नक्शे की खोज"
+        },
+        {
+          "en": "Craftsmanship versus commercial pressure",
+          "hi": "कारीगरी बनाम व्यावसायिक दबाव"
+        },
+        {
+          "en": "A celebration of military victory",
+          "hi": "सैन्य विजय का उत्सव"
+        }
+      ],
+      "q": {
+        "en": "Which conflict is central to the story?",
+        "hi": "कहानी में कौन-सा संघर्ष केंद्रीय है?"
+      },
+      "solution": {
+        "en": "Excellent work does not guarantee financial survival.",
+        "hi": "उत्कृष्ट काम आर्थिक अस्तित्व की गारंटी नहीं देता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH20.theme",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Quality",
+    "hi": "गुणवत्ता"
+  },
+  "version": "1.0"
+}

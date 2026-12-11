@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.ENG.CH23",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "O. Henry",
+          "hi": "ओ हेनरी"
+        },
+        {
+          "en": "Giridhar Jha",
+          "hi": "गिरिधर झा"
+        },
+        {
+          "en": "Katherine Mansfield",
+          "hi": "कैथरीन मैन्सफील्ड"
+        },
+        {
+          "en": "Premchand",
+          "hi": "प्रेमचंद"
+        }
+      ],
+      "q": {
+        "en": "Who wrote Love Defiled?",
+        "hi": "लव डिफाइल्ड किसने लिखी?"
+      },
+      "solution": {
+        "en": "The source credits Giridhar Jha.",
+        "hi": "स्रोत गिरिधर झा को लेखक बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.author",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Second person",
+          "hi": "द्वितीय पुरुष"
+        },
+        {
+          "en": "A stage dialogue only",
+          "hi": "केवल मंचीय संवाद"
+        },
+        {
+          "en": "First person",
+          "hi": "प्रथम पुरुष"
+        },
+        {
+          "en": "Third-person omniscient",
+          "hi": "सर्वज्ञ तृतीय पुरुष"
+        }
+      ],
+      "q": {
+        "en": "Which narrative viewpoint is used?",
+        "hi": "कौन-सा कथन दृष्टिकोण प्रयुक्त है?"
+      },
+      "solution": {
+        "en": "The narrator recounts his own relationship.",
+        "hi": "कथावाचक अपने संबंध का वर्णन करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.form",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Four years",
+          "hi": "चार वर्ष"
+        },
+        {
+          "en": "Eight years",
+          "hi": "आठ वर्ष"
+        },
+        {
+          "en": "Six years",
+          "hi": "छह वर्ष"
+        },
+        {
+          "en": "One year",
+          "hi": "एक वर्ष"
+        }
+      ],
+      "q": {
+        "en": "How long did the relationship last?",
+        "hi": "संबंध कितने वर्ष चला?"
+      },
+      "solution": {
+        "en": "The pair supported each other for eight years.",
+        "hi": "दोनों ने आठ वर्ष एक-दूसरे का साथ दिया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Engineering",
+          "hi": "अभियांत्रिकी"
+        },
+        {
+          "en": "Architecture",
+          "hi": "वास्तुकला"
+        },
+        {
+          "en": "Teaching",
+          "hi": "शिक्षण"
+        },
+        {
+          "en": "IAS officer",
+          "hi": "आईएएस अधिकारी"
+        }
+      ],
+      "q": {
+        "en": "Which career did the narrator initially associate with marriage?",
+        "hi": "कथावाचक शुरू में विवाह को किस पेशे से जोड़ता है?"
+      },
+      "solution": {
+        "en": "His initial ambition is tied to becoming an IAS officer.",
+        "hi": "प्रारंभिक महत्वाकांक्षा आईएएस बनने से जुड़ी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Engineering",
+          "hi": "अभियांत्रिकी"
+        },
+        {
+          "en": "Architecture",
+          "hi": "वास्तुकला"
+        },
+        {
+          "en": "Teaching",
+          "hi": "शिक्षण"
+        },
+        {
+          "en": "Journalism",
+          "hi": "पत्रकारिता"
+        }
+      ],
+      "q": {
+        "en": "Which career does he actually choose?",
+        "hi": "वह वास्तव में कौन-सा पेशा चुनता है?"
+      },
+      "solution": {
+        "en": "He pursues the profession he likes.",
+        "hi": "वह पसंद का पेशा अपनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "She supports him.",
+          "hi": "वह उसका समर्थन करती है।"
+        },
+        {
+          "en": "A lesson in astronomy",
+          "hi": "खगोल विज्ञान का पाठ"
+        },
+        {
+          "en": "A competition for a sports medal",
+          "hi": "खेल पदक की प्रतियोगिता"
+        },
+        {
+          "en": "A plan to travel by ship",
+          "hi": "जहाज से यात्रा की योजना"
+        }
+      ],
+      "q": {
+        "en": "How does his beloved respond to his interest in journalism?",
+        "hi": "उसकी प्रेमिका पत्रकारिता की रुचि पर कैसी प्रतिक्रिया देती है?"
+      },
+      "solution": {
+        "en": "She encourages his chosen work.",
+        "hi": "वह चुने हुए काम को प्रोत्साहित करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "A plan to travel by ship",
+          "hi": "जहाज से यात्रा की योजना"
+        },
+        {
+          "en": "She values him beyond his official rank.",
+          "hi": "वह पद से अलग भी उसे महत्व देती है।"
+        },
+        {
+          "en": "A search for a lost book",
+          "hi": "खोई पुस्तक की खोज"
+        },
+        {
+          "en": "A dispute over a farm",
+          "hi": "खेत पर विवाद"
+        }
+      ],
+      "q": {
+        "en": "What does her initial response about his career suggest?",
+        "hi": "उसके पेशे पर प्रेमिका की शुरुआती प्रतिक्रिया क्या बताती है?"
+      },
+      "solution": {
+        "en": "Her affection is not dependent on an IAS title.",
+        "hi": "उसका स्नेह आईएएस पद पर निर्भर नहीं है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "A search for a lost book",
+          "hi": "खोई पुस्तक की खोज"
+        },
+        {
+          "en": "A plan to travel by ship",
+          "hi": "जहाज से यात्रा की योजना"
+        },
+        {
+          "en": "A competition for a sports medal",
+          "hi": "खेल पदक की प्रतियोगिता"
+        },
+        {
+          "en": "Family opposition",
+          "hi": "परिवार का विरोध"
+        }
+      ],
+      "q": {
+        "en": "What external pressure contributes to their separation?",
+        "hi": "उनके अलगाव में कौन-सा बाहरी दबाव योगदान देता है?"
+      },
+      "solution": {
+        "en": "His family objects to the proposed marriage.",
+        "hi": "परिवार प्रस्तावित विवाह का विरोध करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.conflict",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Arrogance",
+          "hi": "अहंकार"
+        },
+        {
+          "en": "Lack of courage",
+          "hi": "साहस की कमी"
+        },
+        {
+          "en": "Indifference",
+          "hi": "उदासीनता"
+        },
+        {
+          "en": "Vindictiveness",
+          "hi": "प्रतिशोध की भावना"
+        }
+      ],
+      "q": {
+        "en": "What personal weakness contributes to his retreat?",
+        "hi": "पीछे हटने में कौन-सी निजी कमजोरी योगदान देती है?"
+      },
+      "solution": {
+        "en": "He hesitates when commitment becomes difficult.",
+        "hi": "प्रतिबद्धता कठिन होने पर वह हिचकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.conflict",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "A railway station",
+          "hi": "रेलवे स्टेशन"
+        },
+        {
+          "en": "A restaurant",
+          "hi": "रेस्तराँ"
+        },
+        {
+          "en": "A courtroom",
+          "hi": "न्यायालय"
+        },
+        {
+          "en": "A library",
+          "hi": "पुस्तकालय"
+        }
+      ],
+      "q": {
+        "en": "Where does their final meeting before separation occur?",
+        "hi": "अलगाव से पहले अंतिम मुलाकात कहाँ होती है?"
+      },
+      "solution": {
+        "en": "He offers his excuses at the restaurant.",
+        "hi": "वह रेस्तराँ में बहाने देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "School fees",
+          "hi": "विद्यालय शुल्क"
+        },
+        {
+          "en": "Sports rules",
+          "hi": "खेल के नियम"
+        },
+        {
+          "en": "Caste",
+          "hi": "जाति"
+        },
+        {
+          "en": "Weather forecasts",
+          "hi": "मौसम पूर्वानुमान"
+        }
+      ],
+      "q": {
+        "en": "Which social issue is raised among his excuses?",
+        "hi": "उसके बहानों में कौन-सा सामाजिक मुद्दा उठता है?"
+      },
+      "solution": {
+        "en": "Caste and relatives are among the reasons he lists.",
+        "hi": "जाति और रिश्तेदार गिनाए गए कारणों में हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.conflict",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cruelty",
+          "hi": "क्रूरता"
+        },
+        {
+          "en": "Indifference",
+          "hi": "उदासीनता"
+        },
+        {
+          "en": "Patient and composed",
+          "hi": "धैर्यपूर्ण और संयत"
+        },
+        {
+          "en": "Arrogance",
+          "hi": "अहंकार"
+        }
+      ],
+      "q": {
+        "en": "How does the woman behave during their last meeting?",
+        "hi": "अंतिम मुलाकात में महिला कैसा व्यवहार करती है?"
+      },
+      "solution": {
+        "en": "She listens and wishes him well.",
+        "hi": "वह सुनती और उसके अच्छे भविष्य की कामना करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Six years",
+          "hi": "छह वर्ष"
+        },
+        {
+          "en": "Ten years",
+          "hi": "दस वर्ष"
+        },
+        {
+          "en": "Four years",
+          "hi": "चार वर्ष"
+        },
+        {
+          "en": "Two years",
+          "hi": "दो वर्ष"
+        }
+      ],
+      "q": {
+        "en": "After how long do they meet again?",
+        "hi": "कितने समय बाद फिर मिलते हैं?"
+      },
+      "solution": {
+        "en": "The later meeting takes place after a two-year gap.",
+        "hi": "बाद की मुलाकात दो वर्ष के अंतराल के बाद होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "A graduation ceremony",
+          "hi": "स्नातक समारोह"
+        },
+        {
+          "en": "Her wedding reception",
+          "hi": "उसका विवाह स्वागत समारोह"
+        },
+        {
+          "en": "A book fair",
+          "hi": "पुस्तक मेला"
+        },
+        {
+          "en": "A sports competition",
+          "hi": "खेल प्रतियोगिता"
+        }
+      ],
+      "q": {
+        "en": "What event brings them together again?",
+        "hi": "कौन-सा आयोजन उन्हें फिर मिलाता है?"
+      },
+      "solution": {
+        "en": "She invites the narrator to her reception.",
+        "hi": "वह कथावाचक को अपने स्वागत समारोह में बुलाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Engineering",
+          "hi": "अभियांत्रिकी"
+        },
+        {
+          "en": "Teaching",
+          "hi": "शिक्षण"
+        },
+        {
+          "en": "Medicine",
+          "hi": "चिकित्सा"
+        },
+        {
+          "en": "IAS officer",
+          "hi": "आईएएस अधिकारी"
+        }
+      ],
+      "q": {
+        "en": "What is her husband's profession?",
+        "hi": "उसके पति का पेशा क्या है?"
+      },
+      "solution": {
+        "en": "The husband works in the profession the narrator once mentioned.",
+        "hi": "पति उस पेशे में है जिसका कथावाचक ने पहले उल्लेख किया था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Journalism",
+          "hi": "पत्रकारिता"
+        },
+        {
+          "en": "Engineering",
+          "hi": "अभियांत्रिकी"
+        },
+        {
+          "en": "Medicine",
+          "hi": "चिकित्सा"
+        },
+        {
+          "en": "Architecture",
+          "hi": "वास्तुकला"
+        }
+      ],
+      "q": {
+        "en": "What profession had her husband wanted to pursue?",
+        "hi": "उसके पति की इच्छा किस पेशे में जाने की थी?"
+      },
+      "solution": {
+        "en": "His ambition reverses the narrator's earlier career path.",
+        "hi": "उसकी इच्छा कथावाचक के पूर्व पेशेवर मार्ग का उलट है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "A lesson in astronomy",
+          "hi": "खगोल विज्ञान का पाठ"
+        },
+        {
+          "en": "A competition for a sports medal",
+          "hi": "खेल पदक की प्रतियोगिता"
+        },
+        {
+          "en": "The truth about her former relationship",
+          "hi": "अपने पुराने संबंध की सच्चाई"
+        },
+        {
+          "en": "A dispute over a farm",
+          "hi": "खेत पर विवाद"
+        }
+      ],
+      "q": {
+        "en": "What has the woman told her husband?",
+        "hi": "महिला ने पति को क्या बताया है?"
+      },
+      "solution": {
+        "en": "She has been open about the past.",
+        "hi": "वह अतीत के बारे में खुली रही है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "His former relationship",
+          "hi": "अपना पुराना संबंध"
+        },
+        {
+          "en": "A search for a lost book",
+          "hi": "खोई पुस्तक की खोज"
+        },
+        {
+          "en": "A plan to travel by ship",
+          "hi": "जहाज से यात्रा की योजना"
+        },
+        {
+          "en": "A lesson in astronomy",
+          "hi": "खगोल विज्ञान का पाठ"
+        }
+      ],
+      "q": {
+        "en": "What does the narrator keep from his own wife?",
+        "hi": "कथावाचक अपनी पत्नी से क्या छिपाता है?"
+      },
+      "solution": {
+        "en": "His secrecy contrasts with the woman's honesty.",
+        "hi": "उसकी गोपनीयता महिला की ईमानदारी से विपरीत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Arrogance",
+          "hi": "अहंकार"
+        },
+        {
+          "en": "Indifference",
+          "hi": "उदासीनता"
+        },
+        {
+          "en": "Cruelty",
+          "hi": "क्रूरता"
+        },
+        {
+          "en": "Generosity and honesty",
+          "hi": "उदारता और ईमानदारी"
+        }
+      ],
+      "q": {
+        "en": "What quality does the woman's behaviour at the reception reveal?",
+        "hi": "समारोह में महिला का व्यवहार कौन-सा गुण प्रकट करता है?"
+      },
+      "solution": {
+        "en": "She greets him respectfully and has disclosed the past.",
+        "hi": "वह सम्मान से मिलती और अतीत बता चुकी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Regret and self-awareness",
+          "hi": "पछतावा और आत्मबोध"
+        },
+        {
+          "en": "Complete indifference",
+          "hi": "पूर्ण उदासीनता"
+        },
+        {
+          "en": "Triumphant pride",
+          "hi": "विजयी गर्व"
+        },
+        {
+          "en": "Joy over a prize",
+          "hi": "पुरस्कार का आनंद"
+        }
+      ],
+      "q": {
+        "en": "What does the narrator experience as he compares their conduct?",
+        "hi": "दोनों के व्यवहार की तुलना पर कथावाचक क्या अनुभव करता है?"
+      },
+      "solution": {
+        "en": "He recognises the weakness behind his choices.",
+        "hi": "वह अपने निर्णयों की कमजोरी पहचानता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Desecrated or tarnished",
+          "hi": "कलंकित या दूषित"
+        },
+        {
+          "en": "A written contract",
+          "hi": "लिखित अनुबंध"
+        },
+        {
+          "en": "A weather report",
+          "hi": "मौसम रिपोर्ट"
+        },
+        {
+          "en": "A distant city",
+          "hi": "दूर का नगर"
+        }
+      ],
+      "q": {
+        "en": "What does defiled mean?",
+        "hi": "Defiled का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The title suggests damage to the dignity of love.",
+        "hi": "शीर्षक प्रेम की गरिमा को नुकसान का संकेत देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "A musical instrument",
+          "hi": "संगीत वाद्य"
+        },
+        {
+          "en": "A source of emotional support",
+          "hi": "भावनात्मक सहारा"
+        },
+        {
+          "en": "A weather report",
+          "hi": "मौसम रिपोर्ट"
+        },
+        {
+          "en": "A written contract",
+          "hi": "लिखित अनुबंध"
+        }
+      ],
+      "q": {
+        "en": "What is an emotional anchor?",
+        "hi": "Emotional anchor क्या है?"
+      },
+      "solution": {
+        "en": "His beloved gives him confidence and support.",
+        "hi": "प्रेमिका उसे आत्मविश्वास और सहारा देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "A metal container",
+          "hi": "धातु का पात्र"
+        },
+        {
+          "en": "A weather report",
+          "hi": "मौसम रिपोर्ट"
+        },
+        {
+          "en": "A distant city",
+          "hi": "दूर का नगर"
+        },
+        {
+          "en": "Lose courage before a commitment",
+          "hi": "प्रतिबद्धता से पहले हिम्मत खो देना"
+        }
+      ],
+      "q": {
+        "en": "What does get cold feet mean?",
+        "hi": "Get cold feet का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The idiom fits his withdrawal from marriage.",
+        "hi": "मुहावरा विवाह से पीछे हटने पर लागू होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "A written contract",
+          "hi": "लिखित अनुबंध"
+        },
+        {
+          "en": "A metal container",
+          "hi": "धातु का पात्र"
+        },
+        {
+          "en": "Fear or apprehension",
+          "hi": "भय या आशंका"
+        },
+        {
+          "en": "A distant city",
+          "hi": "दूर का नगर"
+        }
+      ],
+      "q": {
+        "en": "What does trepidation mean?",
+        "hi": "Trepidation का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "It describes nervous uncertainty.",
+        "hi": "यह घबराहट वाली अनिश्चितता बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Weak and unconvincing",
+          "hi": "कमजोर और अविश्वसनीय"
+        },
+        {
+          "en": "A written contract",
+          "hi": "लिखित अनुबंध"
+        },
+        {
+          "en": "A musical instrument",
+          "hi": "संगीत वाद्य"
+        },
+        {
+          "en": "A distant city",
+          "hi": "दूर का नगर"
+        }
+      ],
+      "q": {
+        "en": "What does flimsy mean when describing an excuse?",
+        "hi": "बहाने के संदर्भ में flimsy का क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "A flimsy excuse has little sound justification.",
+        "hi": "कमजोर बहाने का ठोस औचित्य नहीं होता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "A written contract",
+          "hi": "लिखित अनुबंध"
+        },
+        {
+          "en": "A distant city",
+          "hi": "दूर का नगर"
+        },
+        {
+          "en": "Longing associated with past memories",
+          "hi": "पुरानी यादों की कसक"
+        },
+        {
+          "en": "A weather report",
+          "hi": "मौसम रिपोर्ट"
+        }
+      ],
+      "q": {
+        "en": "What is nostalgia?",
+        "hi": "Nostalgia क्या है?"
+      },
+      "solution": {
+        "en": "The word concerns feelings about the past.",
+        "hi": "शब्द अतीत से जुड़ी भावनाएँ बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "A musical instrument",
+          "hi": "संगीत वाद्य"
+        },
+        {
+          "en": "A weather report",
+          "hi": "मौसम रिपोर्ट"
+        },
+        {
+          "en": "A fixed artificial smile",
+          "hi": "बनावटी चिपकी मुस्कान"
+        },
+        {
+          "en": "A written contract",
+          "hi": "लिखित अनुबंध"
+        }
+      ],
+      "q": {
+        "en": "What is a plastered grin?",
+        "hi": "Plastered grin क्या है?"
+      },
+      "solution": {
+        "en": "It suggests a smile maintained despite inner discomfort.",
+        "hi": "यह अंदर असहजता के बावजूद बनी मुस्कान का संकेत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "A competition for a sports medal",
+          "hi": "खेल पदक की प्रतियोगिता"
+        },
+        {
+          "en": "It recalls and reverses the narrator's earlier ambition.",
+          "hi": "यह कथावाचक की पुरानी महत्वाकांक्षा याद दिलाकर उलटता है।"
+        },
+        {
+          "en": "A lesson in astronomy",
+          "hi": "खगोल विज्ञान का पाठ"
+        },
+        {
+          "en": "A plan to travel by ship",
+          "hi": "जहाज से यात्रा की योजना"
+        }
+      ],
+      "q": {
+        "en": "Why is the husband's career significant?",
+        "hi": "पति का पेशा महत्वपूर्ण क्यों है?"
+      },
+      "solution": {
+        "en": "The professions reconnect the opening and ending.",
+        "hi": "दोनों पेशे आरंभ और अंत जोड़ते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "His dishonesty damages a valued relationship.",
+          "hi": "उसकी बेईमानी मूल्यवान संबंध को नुकसान पहुँचाती है।"
+        },
+        {
+          "en": "A search for a lost book",
+          "hi": "खोई पुस्तक की खोज"
+        },
+        {
+          "en": "A plan to travel by ship",
+          "hi": "जहाज से यात्रा की योजना"
+        },
+        {
+          "en": "A lesson in astronomy",
+          "hi": "खगोल विज्ञान का पाठ"
+        }
+      ],
+      "q": {
+        "en": "How does the title relate to the narrator's conduct?",
+        "hi": "शीर्षक कथावाचक के व्यवहार से कैसे जुड़ता है?"
+      },
+      "solution": {
+        "en": "The title reflects his failure to uphold the dignity of love.",
+        "hi": "शीर्षक प्रेम की गरिमा बनाए रखने में उसकी विफलता दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH23-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "A dispute over a farm",
+          "hi": "खेत पर विवाद"
+        },
+        {
+          "en": "A plan to travel by ship",
+          "hi": "जहाज से यात्रा की योजना"
+        },
+        {
+          "en": "Honesty and moral courage in relationships",
+          "hi": "संबंधों में ईमानदारी और नैतिक साहस"
+        },
+        {
+          "en": "A competition for a sports medal",
+          "hi": "खेल पदक की प्रतियोगिता"
+        }
+      ],
+      "q": {
+        "en": "Which theme is central to the story?",
+        "hi": "कहानी का केंद्रीय विषय क्या है?"
+      },
+      "solution": {
+        "en": "The woman's openness exposes the narrator's excuses and secrecy.",
+        "hi": "महिला का खुलापन कथावाचक के बहाने और छिपाव उजागर करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH23.theme",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Love Defiled",
+    "hi": "कलंकित प्रेम"
+  },
+  "version": "1.0"
+}

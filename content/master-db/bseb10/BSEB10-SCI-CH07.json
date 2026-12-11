@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH07",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Fat cell",
+          "hi": "वसा कोशिका"
+        },
+        {
+          "en": "Bone cell",
+          "hi": "अस्थि कोशिका"
+        },
+        {
+          "en": "Red blood cell",
+          "hi": "लाल रक्त कोशिका"
+        },
+        {
+          "en": "Neuron",
+          "hi": "न्यूरॉन"
+        }
+      ],
+      "q": {
+        "en": "Which cell is specialised to carry signals over long distances in the body?",
+        "hi": "शरीर में लंबी दूरी तक संदेश पहुँचाने के लिए कौन-सी कोशिका विशिष्ट है?"
+      },
+      "solution": {
+        "en": "Neurons conduct nerve impulses.",
+        "hi": "न्यूरॉन तंत्रिका आवेग चलाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.neurons",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Synaptic gap",
+          "hi": "सिनेप्टिक अंतराल"
+        },
+        {
+          "en": "Axon terminal only",
+          "hi": "केवल अक्षतंतु सिरा"
+        },
+        {
+          "en": "Myelin sheath only",
+          "hi": "केवल माइलिन आवरण"
+        },
+        {
+          "en": "Cell body",
+          "hi": "कोशिका काय"
+        }
+      ],
+      "q": {
+        "en": "What part of a typical neuron contains its nucleus?",
+        "hi": "सामान्य न्यूरॉन के किस भाग में नाभिक होता है?"
+      },
+      "solution": {
+        "en": "The soma contains the nucleus.",
+        "hi": "कोशिका काय में नाभिक होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.neurons",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dendrite → cell body → axon",
+          "hi": "द्रुमिका → कोशिका काय → अक्षतंतु"
+        },
+        {
+          "en": "Dendrite → axon → cell body",
+          "hi": "द्रुमिका → अक्षतंतु → कोशिका काय"
+        },
+        {
+          "en": "Cell body → axon → dendrite",
+          "hi": "कोशिका काय → अक्षतंतु → द्रुमिका"
+        },
+        {
+          "en": "Axon → dendrite → nucleus",
+          "hi": "अक्षतंतु → द्रुमिका → नाभिक"
+        }
+      ],
+      "q": {
+        "en": "Which sequence represents normal signal passage within a typical neuron?",
+        "hi": "सामान्य न्यूरॉन के भीतर संदेश का सही क्रम कौन-सा है?"
+      },
+      "solution": {
+        "en": "Signals typically enter dendrites and travel along the axon.",
+        "hi": "संदेश सामान्यतः द्रुमिका से प्रवेश कर अक्षतंतु में चलते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.neurons",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bone growth",
+          "hi": "अस्थि वृद्धि"
+        },
+        {
+          "en": "Neurotransmitter release",
+          "hi": "तंत्रिका संदेशवाहक का स्राव"
+        },
+        {
+          "en": "Blood clotting",
+          "hi": "रक्त थक्का"
+        },
+        {
+          "en": "Direct movement of the nucleus",
+          "hi": "नाभिक की सीधी गति"
+        }
+      ],
+      "q": {
+        "en": "How is a signal commonly transferred across a chemical synapse?",
+        "hi": "रासायनिक सिनेप्स के पार संदेश सामान्यतः कैसे जाता है?"
+      },
+      "solution": {
+        "en": "Chemical messengers cross the synaptic gap.",
+        "hi": "रासायनिक संदेशवाहक सिनेप्टिक अंतराल पार करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.synapse",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Taste buds",
+          "hi": "स्वाद कलिकाएँ"
+        },
+        {
+          "en": "Muscle fibres",
+          "hi": "पेशीय तंतु"
+        },
+        {
+          "en": "Photoreceptors in the retina",
+          "hi": "रेटिना के प्रकाशग्राही"
+        },
+        {
+          "en": "Kidney tubules",
+          "hi": "वृक्क नलिकाएँ"
+        }
+      ],
+      "q": {
+        "en": "Which structure detects light before a visual nerve signal is sent?",
+        "hi": "दृष्टि तंत्रिका संदेश से पहले प्रकाश कौन-सी संरचना पहचानती है?"
+      },
+      "solution": {
+        "en": "Retinal receptors respond to light.",
+        "hi": "रेटिना के ग्राही प्रकाश पर प्रतिक्रिया करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.receptors",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Convert a stimulus into a nerve signal",
+          "hi": "उद्दीपन को तंत्रिका संदेश में बदलना"
+        },
+        {
+          "en": "Pump blood",
+          "hi": "रक्त पंप करना"
+        },
+        {
+          "en": "Digest starch",
+          "hi": "स्टार्च पचाना"
+        },
+        {
+          "en": "Make urine",
+          "hi": "मूत्र बनाना"
+        }
+      ],
+      "q": {
+        "en": "A skin receptor detects intense heat. What is its role?",
+        "hi": "त्वचा का ग्राही तीव्र ऊष्मा पहचानता है। उसकी भूमिका क्या है?"
+      },
+      "solution": {
+        "en": "Receptors detect stimuli and initiate signalling.",
+        "hi": "ग्राही उद्दीपन पहचानकर संदेश आरंभ करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.receptors",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Motor neuron → receptor → skin",
+          "hi": "प्रेरक न्यूरॉन → ग्राही → त्वचा"
+        },
+        {
+          "en": "Muscle → receptor → brain only",
+          "hi": "पेशी → ग्राही → केवल मस्तिष्क"
+        },
+        {
+          "en": "Spinal cord → receptor → sensory neuron only",
+          "hi": "मेरुरज्जु → ग्राही → केवल संवेदी न्यूरॉन"
+        },
+        {
+          "en": "Receptor → sensory neuron → spinal cord → motor neuron → muscle",
+          "hi": "ग्राही → संवेदी न्यूरॉन → मेरुरज्जु → प्रेरक न्यूरॉन → पेशी"
+        }
+      ],
+      "q": {
+        "en": "Which sequence best describes a simple spinal reflex pathway?",
+        "hi": "सरल मेरुरज्जु प्रतिवर्ती मार्ग का सही क्रम कौन-सा है?"
+      },
+      "solution": {
+        "en": "A spinal reflex uses sensory and motor pathways through the cord.",
+        "hi": "मेरुरज्जु प्रतिवर्त में संवेदी और प्रेरक मार्ग मेरुरज्जु से गुजरते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.reflex",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "It stops blood circulation",
+          "hi": "यह रक्त परिसंचरण रोकता है"
+        },
+        {
+          "en": "It waits for a conscious decision",
+          "hi": "यह सचेत निर्णय की प्रतीक्षा करता है"
+        },
+        {
+          "en": "It produces a rapid protective response",
+          "hi": "यह तेज सुरक्षात्मक प्रतिक्रिया देता है"
+        },
+        {
+          "en": "It prevents every muscle contraction",
+          "hi": "यह हर पेशी संकुचन रोकता है"
+        }
+      ],
+      "q": {
+        "en": "Why is a spinal withdrawal reflex useful during danger?",
+        "hi": "खतरे में मेरुरज्जु द्वारा अंग हटाने वाला प्रतिवर्त उपयोगी क्यों है?"
+      },
+      "solution": {
+        "en": "Rapid withdrawal limits exposure to harmful stimuli.",
+        "hi": "तेजी से हटना हानिकारक उद्दीपन का संपर्क सीमित करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.reflex",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Guard cell",
+          "hi": "द्वार कोशिका"
+        },
+        {
+          "en": "Sensory neuron only",
+          "hi": "केवल संवेदी न्यूरॉन"
+        },
+        {
+          "en": "Motor neuron",
+          "hi": "प्रेरक न्यूरॉन"
+        },
+        {
+          "en": "Red blood cell",
+          "hi": "लाल रक्त कोशिका"
+        }
+      ],
+      "q": {
+        "en": "Which neuron carries commands from the spinal cord to a skeletal muscle?",
+        "hi": "मेरुरज्जु से कंकालीय पेशी तक निर्देश कौन-सा न्यूरॉन ले जाता है?"
+      },
+      "solution": {
+        "en": "Motor neurons carry signals to effectors.",
+        "hi": "प्रेरक न्यूरॉन प्रभावकों तक संदेश ले जाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.reflex",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Choosing a route",
+          "hi": "मार्ग चुनना"
+        },
+        {
+          "en": "Writing an essay",
+          "hi": "निबंध लिखना"
+        },
+        {
+          "en": "Solving an equation",
+          "hi": "समीकरण हल करना"
+        },
+        {
+          "en": "Blinking when an object suddenly approaches the eye",
+          "hi": "वस्तु अचानक आँख के पास आने पर पलक झपकना"
+        }
+      ],
+      "q": {
+        "en": "Which is an example of an involuntary protective reflex?",
+        "hi": "अनैच्छिक सुरक्षात्मक प्रतिवर्त का उदाहरण कौन-सा है?"
+      },
+      "solution": {
+        "en": "Blinking can occur automatically to protect the eye.",
+        "hi": "आँख की रक्षा के लिए पलक स्वतः झपक सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.reflex",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Kidney",
+          "hi": "वृक्क"
+        },
+        {
+          "en": "Spinal nerve only",
+          "hi": "केवल मेरु तंत्रिका"
+        },
+        {
+          "en": "Cerebrum",
+          "hi": "प्रमस्तिष्क"
+        },
+        {
+          "en": "Pancreas",
+          "hi": "अग्न्याशय"
+        }
+      ],
+      "q": {
+        "en": "Which part is most directly involved in interpreting a conscious thought?",
+        "hi": "सचेत विचार के विश्लेषण में कौन-सा भाग सबसे सीधे जुड़ा है?"
+      },
+      "solution": {
+        "en": "The cerebrum supports conscious thinking and interpretation.",
+        "hi": "प्रमस्तिष्क सचेत चिंतन और विश्लेषण में सहायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.brain",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Spinal disc",
+          "hi": "मेरु डिस्क"
+        },
+        {
+          "en": "Olfactory receptor",
+          "hi": "घ्राणग्राही"
+        },
+        {
+          "en": "Cerebellum",
+          "hi": "अनुमस्तिष्क"
+        },
+        {
+          "en": "Pituitary alone",
+          "hi": "केवल पीयूष ग्रंथि"
+        }
+      ],
+      "q": {
+        "en": "Which brain region helps a person maintain coordinated posture while cycling?",
+        "hi": "साइकिल चलाते समय समन्वित मुद्रा बनाए रखने में मस्तिष्क का कौन-सा भाग मदद करता है?"
+      },
+      "solution": {
+        "en": "The cerebellum coordinates balance and movement.",
+        "hi": "अनुमस्तिष्क संतुलन और गति का समन्वय करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.brain",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dendrite",
+          "hi": "द्रुमिका"
+        },
+        {
+          "en": "Retina",
+          "hi": "रेटिना"
+        },
+        {
+          "en": "Medulla",
+          "hi": "मेडुला"
+        },
+        {
+          "en": "Cerebral cortex only",
+          "hi": "केवल प्रमस्तिष्क वल्कुट"
+        }
+      ],
+      "q": {
+        "en": "Which region regulates many automatic functions such as blood pressure?",
+        "hi": "रक्तचाप जैसे कई स्वचालित कार्यों का नियमन कौन-सा भाग करता है?"
+      },
+      "solution": {
+        "en": "The medulla controls several involuntary functions.",
+        "hi": "मेडुला अनेक अनैच्छिक कार्य नियंत्रित करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.brain",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bile",
+          "hi": "पित्त"
+        },
+        {
+          "en": "Saliva",
+          "hi": "लार"
+        },
+        {
+          "en": "Urine",
+          "hi": "मूत्र"
+        },
+        {
+          "en": "Cerebrospinal fluid",
+          "hi": "मस्तिष्कमेरु द्रव"
+        }
+      ],
+      "q": {
+        "en": "What is the protective fluid around the brain and spinal cord called?",
+        "hi": "मस्तिष्क और मेरुरज्जु के आसपास सुरक्षात्मक द्रव क्या कहलाता है?"
+      },
+      "solution": {
+        "en": "Cerebrospinal fluid cushions the central nervous system.",
+        "hi": "मस्तिष्कमेरु द्रव केंद्रीय तंत्रिका तंत्र को झटकों से बचाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.brain",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Always toward soil",
+          "hi": "सदैव मिट्टी की ओर"
+        },
+        {
+          "en": "Toward the light",
+          "hi": "प्रकाश की ओर"
+        },
+        {
+          "en": "Always away from light",
+          "hi": "सदैव प्रकाश से दूर"
+        },
+        {
+          "en": "No direction ever",
+          "hi": "कभी किसी दिशा में नहीं"
+        }
+      ],
+      "q": {
+        "en": "A potted seedling is illuminated only from one side. Which direction does its shoot generally bend?",
+        "hi": "गमले के अंकुर को केवल एक ओर से प्रकाश मिलता है। उसका प्ररोह सामान्यतः किस ओर झुकता है?"
+      },
+      "solution": {
+        "en": "Shoots generally exhibit positive phototropism.",
+        "hi": "प्ररोह सामान्यतः धनात्मक प्रकाशानुवर्तन दिखाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.plant_movement",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Taste",
+          "hi": "स्वाद"
+        },
+        {
+          "en": "Gravity",
+          "hi": "गुरुत्व"
+        },
+        {
+          "en": "Sound",
+          "hi": "ध्वनि"
+        },
+        {
+          "en": "Heat alone",
+          "hi": "केवल ऊष्मा"
+        }
+      ],
+      "q": {
+        "en": "A root grows downward even when a seed is placed sideways. What stimulus explains this?",
+        "hi": "बीज को तिरछा रखने पर भी जड़ नीचे बढ़ती है। कौन-सा उद्दीपन इसे समझाता है?"
+      },
+      "solution": {
+        "en": "Roots show positive gravitropism.",
+        "hi": "जड़ें धनात्मक गुरुत्वानुवर्तन दिखाती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.plant_movement",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gravity only",
+          "hi": "केवल गुरुत्व"
+        },
+        {
+          "en": "Sound",
+          "hi": "ध्वनि"
+        },
+        {
+          "en": "Smell",
+          "hi": "गंध"
+        },
+        {
+          "en": "Touch",
+          "hi": "स्पर्श"
+        }
+      ],
+      "q": {
+        "en": "A tendril coils around a support. Which stimulus initiates its directional growth?",
+        "hi": "प्रतानी सहारे के चारों ओर लिपटती है। कौन-सा उद्दीपन दिशात्मक वृद्धि आरंभ करता है?"
+      },
+      "solution": {
+        "en": "Contact causes thigmotropic growth in tendrils.",
+        "hi": "संपर्क से प्रतानी में स्पर्शानुवर्ती वृद्धि होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.plant_movement",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Shoot bending toward light",
+          "hi": "प्ररोह का प्रकाश की ओर झुकना"
+        },
+        {
+          "en": "Root growth downward",
+          "hi": "जड़ का नीचे बढ़ना"
+        },
+        {
+          "en": "Tendril growth around support",
+          "hi": "प्रतानी का सहारे पर बढ़ना"
+        },
+        {
+          "en": "Rapid folding of Mimosa leaves",
+          "hi": "छुईमुई की पत्तियों का तेजी से मुड़ना"
+        }
+      ],
+      "q": {
+        "en": "Which movement is not primarily a growth movement?",
+        "hi": "कौन-सी गति मुख्यतः वृद्धि गति नहीं है?"
+      },
+      "solution": {
+        "en": "Mimosa folding involves changes in cell turgor.",
+        "hi": "छुईमुई का मुड़ना कोशिकीय स्फीति परिवर्तन से होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.plant_movement",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Shaded side",
+          "hi": "छायादार ओर"
+        },
+        {
+          "en": "Root cap only",
+          "hi": "केवल मूल टोपी"
+        },
+        {
+          "en": "Outside the plant",
+          "hi": "पौधे के बाहर"
+        },
+        {
+          "en": "Illuminated side only",
+          "hi": "केवल प्रकाशित ओर"
+        }
+      ],
+      "q": {
+        "en": "In a shoot lit from one side, auxin accumulation on which side promotes bending?",
+        "hi": "एक ओर से प्रकाशित प्ररोह में किस ओर ऑक्सिन का संचय झुकाव बढ़ाता है?"
+      },
+      "solution": {
+        "en": "Greater elongation on the shaded side bends the shoot toward light.",
+        "hi": "छायादार ओर अधिक लंबाई बढ़ने से प्ररोह प्रकाश की ओर झुकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.plant_hormones",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cytokinin",
+          "hi": "साइटोकाइनिन"
+        },
+        {
+          "en": "Adrenaline",
+          "hi": "एड्रिनलिन"
+        },
+        {
+          "en": "Thyroxine",
+          "hi": "थायरॉक्सिन"
+        },
+        {
+          "en": "Insulin",
+          "hi": "इंसुलिन"
+        }
+      ],
+      "q": {
+        "en": "Which hormone would most directly promote cell division in growing plant tissue?",
+        "hi": "बढ़ते पादप ऊतक में कौन-सा हार्मोन सीधे कोशिका विभाजन बढ़ाता है?"
+      },
+      "solution": {
+        "en": "Cytokinins stimulate cell division.",
+        "hi": "साइटोकाइनिन कोशिका विभाजन को प्रेरित करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.plant_hormones",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Thyroxine",
+          "hi": "थायरॉक्सिन"
+        },
+        {
+          "en": "Abscisic acid",
+          "hi": "एब्सिसिक अम्ल"
+        },
+        {
+          "en": "Testosterone",
+          "hi": "टेस्टोस्टेरोन"
+        },
+        {
+          "en": "Insulin",
+          "hi": "इंसुलिन"
+        }
+      ],
+      "q": {
+        "en": "Which plant hormone is associated with stomatal closure during water stress?",
+        "hi": "जल तनाव में रंध्र बंद करने से कौन-सा पादप हार्मोन जुड़ा है?"
+      },
+      "solution": {
+        "en": "ABA helps plants reduce water loss.",
+        "hi": "ABA पौधों में जल हानि घटाने में मदद करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.plant_hormones",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Adrenaline",
+          "hi": "एड्रिनलिन"
+        },
+        {
+          "en": "Pepsin",
+          "hi": "पेप्सिन"
+        },
+        {
+          "en": "Gibberellin",
+          "hi": "जिबरेलिन"
+        },
+        {
+          "en": "Glucagon",
+          "hi": "ग्लूकागॉन"
+        }
+      ],
+      "q": {
+        "en": "Which plant hormone is often associated with elongation of stems?",
+        "hi": "तनों की लंबाई बढ़ने से प्रायः कौन-सा पादप हार्मोन जुड़ा है?"
+      },
+      "solution": {
+        "en": "Gibberellins promote stem elongation.",
+        "hi": "जिबरेलिन तने की लंबाई बढ़ाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.plant_hormones",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Through the oesophagus",
+          "hi": "ग्रासनली से"
+        },
+        {
+          "en": "Through blood",
+          "hi": "रक्त के माध्यम से"
+        },
+        {
+          "en": "Through the trachea only",
+          "hi": "केवल श्वासनली से"
+        },
+        {
+          "en": "Through bones only",
+          "hi": "केवल हड्डियों से"
+        }
+      ],
+      "q": {
+        "en": "How do hormones usually travel from endocrine glands to distant targets?",
+        "hi": "अंतःस्रावी ग्रंथियों से दूर लक्ष्य तक हार्मोन सामान्यतः कैसे जाते हैं?"
+      },
+      "solution": {
+        "en": "Endocrine hormones enter circulation.",
+        "hi": "अंतःस्रावी हार्मोन रक्त परिसंचरण में प्रवेश करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.endocrine",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Adrenaline",
+          "hi": "एड्रिनलिन"
+        },
+        {
+          "en": "Insulin",
+          "hi": "इंसुलिन"
+        },
+        {
+          "en": "Thyroxine",
+          "hi": "थायरॉक्सिन"
+        },
+        {
+          "en": "Growth hormone",
+          "hi": "वृद्धि हार्मोन"
+        }
+      ],
+      "q": {
+        "en": "After a meal, which hormone helps reduce elevated blood glucose?",
+        "hi": "भोजन के बाद बढ़े रक्त ग्लूकोज को घटाने में कौन-सा हार्मोन मदद करता है?"
+      },
+      "solution": {
+        "en": "Insulin promotes glucose uptake and storage.",
+        "hi": "इंसुलिन ग्लूकोज ग्रहण और संचय को बढ़ाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.endocrine",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Testis",
+          "hi": "वृषण"
+        },
+        {
+          "en": "Thyroid",
+          "hi": "थायरॉइड"
+        },
+        {
+          "en": "Pancreas",
+          "hi": "अग्न्याशय"
+        },
+        {
+          "en": "Adrenal",
+          "hi": "अधिवृक्क"
+        }
+      ],
+      "q": {
+        "en": "Which gland produces thyroxine?",
+        "hi": "कौन-सी ग्रंथि थायरॉक्सिन बनाती है?"
+      },
+      "solution": {
+        "en": "Thyroxine is secreted by the thyroid gland.",
+        "hi": "थायरॉक्सिन थायरॉइड ग्रंथि से स्रवित होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.endocrine",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Adrenaline",
+          "hi": "एड्रिनलिन"
+        },
+        {
+          "en": "Auxin",
+          "hi": "ऑक्सिन"
+        },
+        {
+          "en": "Cytokinin",
+          "hi": "साइटोकाइनिन"
+        },
+        {
+          "en": "Pepsin",
+          "hi": "पेप्सिन"
+        }
+      ],
+      "q": {
+        "en": "Which hormone helps prepare the body for a sudden emergency?",
+        "hi": "अचानक आपात स्थिति के लिए शरीर को तैयार करने वाला हार्मोन कौन-सा है?"
+      },
+      "solution": {
+        "en": "Adrenaline supports the fight-or-flight response.",
+        "hi": "एड्रिनलिन संकट की लड़ो-या-भागो प्रतिक्रिया में सहायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.endocrine",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "It always halves",
+          "hi": "यह सदैव आधी होती है"
+        },
+        {
+          "en": "It never changes",
+          "hi": "यह कभी नहीं बदलती"
+        },
+        {
+          "en": "It increases",
+          "hi": "यह बढ़ती है"
+        },
+        {
+          "en": "It must become zero",
+          "hi": "यह शून्य हो जाती है"
+        }
+      ],
+      "q": {
+        "en": "What may occur to heart rate during an adrenaline response?",
+        "hi": "एड्रिनलिन प्रतिक्रिया के दौरान हृदय दर में क्या हो सकता है?"
+      },
+      "solution": {
+        "en": "Adrenaline prepares muscles by increasing cardiac activity.",
+        "hi": "एड्रिनलिन हृदय क्रिया बढ़ाकर पेशियों को तैयार करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.endocrine",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Amylase",
+          "hi": "ऐमाइलेज"
+        },
+        {
+          "en": "Auxin",
+          "hi": "ऑक्सिन"
+        },
+        {
+          "en": "Gibberellin",
+          "hi": "जिबरेलिन"
+        },
+        {
+          "en": "Oestrogen",
+          "hi": "एस्ट्रोजन"
+        }
+      ],
+      "q": {
+        "en": "Which hormone is strongly associated with female secondary sexual characteristics?",
+        "hi": "मादा के द्वितीयक लैंगिक लक्षणों से कौन-सा हार्मोन प्रमुखता से जुड़ा है?"
+      },
+      "solution": {
+        "en": "Oestrogen contributes to development of these traits.",
+        "hi": "एस्ट्रोजन इन लक्षणों के विकास में सहायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.endocrine",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Thyroid hormone synthesis is impaired",
+          "hi": "थायरॉइड हार्मोन संश्लेषण बाधित होता है"
+        },
+        {
+          "en": "Nerves become bones",
+          "hi": "तंत्रिकाएँ हड्डी बनती हैं"
+        },
+        {
+          "en": "Insulin becomes starch",
+          "hi": "इंसुलिन स्टार्च बनता है"
+        },
+        {
+          "en": "Oxygen is absent from all blood",
+          "hi": "सारे रक्त में ऑक्सीजन नहीं होती"
+        }
+      ],
+      "q": {
+        "en": "Why can a deficiency of dietary iodine lead to goitre?",
+        "hi": "आहार में आयोडीन की कमी से घेंघा क्यों हो सकता है?"
+      },
+      "solution": {
+        "en": "Iodine is required to synthesise thyroid hormones.",
+        "hi": "थायरॉइड हार्मोन बनाने में आयोडीन आवश्यक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.endocrine",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH07-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Often slower and longer-lasting",
+          "hi": "प्रायः धीमे और लंबे समय तक प्रभावी"
+        },
+        {
+          "en": "Never reach target cells",
+          "hi": "लक्ष्य कोशिकाओं तक कभी नहीं पहुँचते"
+        },
+        {
+          "en": "Always instantaneous and brief",
+          "hi": "सदैव तत्काल और क्षणिक"
+        },
+        {
+          "en": "Require no receptors",
+          "hi": "ग्राही की जरूरत नहीं होती"
+        }
+      ],
+      "q": {
+        "en": "Compared with nerve signals, hormonal signals typically have which feature?",
+        "hi": "तंत्रिका संदेशों की तुलना में हार्मोनल संदेशों की सामान्य विशेषता क्या है?"
+      },
+      "solution": {
+        "en": "Blood-borne hormones often have a longer duration of effect.",
+        "hi": "रक्त से पहुँचने वाले हार्मोन का प्रभाव प्रायः अधिक देर रहता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH07.coordination",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Control and Coordination",
+    "hi": "नियंत्रण एवं समन्वय"
+  },
+  "version": "1.0"
+}

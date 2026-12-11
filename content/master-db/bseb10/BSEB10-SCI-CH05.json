@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH05",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Identical sample size",
+          "hi": "नमूनों का समान आकार"
+        },
+        {
+          "en": "Same label colour",
+          "hi": "लेबल का समान रंग"
+        },
+        {
+          "en": "Same container shape",
+          "hi": "पात्रों का समान आकार"
+        },
+        {
+          "en": "Similar reactions with other substances",
+          "hi": "अन्य पदार्थों से समान अभिक्रियाएँ"
+        }
+      ],
+      "q": {
+        "en": "Which observation is most useful when grouping chemically similar elements?",
+        "hi": "रासायनिक समान तत्वों को वर्गीकृत करते समय कौन-सा प्रेक्षण सबसे उपयोगी है?"
+      },
+      "solution": {
+        "en": "Chemical behaviour is a basis for classification.",
+        "hi": "रासायनिक व्यवहार वर्गीकरण का आधार है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.classification",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "He, Ne, Ar",
+          "hi": "He, Ne, Ar"
+        },
+        {
+          "en": "Na, Mg, Al",
+          "hi": "Na, Mg, Al"
+        },
+        {
+          "en": "H, C, O",
+          "hi": "H, C, O"
+        },
+        {
+          "en": "Cl, Br, I",
+          "hi": "Cl, Br, I"
+        }
+      ],
+      "q": {
+        "en": "Which set is a recognised Döbereiner triad?",
+        "hi": "कौन-सा समूह डोबेरेनर का मान्य त्रिक है?"
+      },
+      "solution": {
+        "en": "Chlorine, bromine and iodine show similar properties and approximate mass relation.",
+        "hi": "क्लोरीन, ब्रोमीन और आयोडीन समान गुण और लगभग द्रव्यमान संबंध दिखाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.triads",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "128 u",
+          "hi": "128 u"
+        },
+        {
+          "en": "64 u",
+          "hi": "64 u"
+        },
+        {
+          "en": "44 u",
+          "hi": "44 u"
+        },
+        {
+          "en": "48 u",
+          "hi": "48 u"
+        }
+      ],
+      "q": {
+        "en": "If two outer members of a hypothetical triad have masses 40 and 88 u, what approximate middle mass fits the rule?",
+        "hi": "काल्पनिक त्रिक के बाहरी सदस्यों के द्रव्यमान 40 और 88 u हैं। नियम के अनुसार मध्य द्रव्यमान लगभग कितना होगा?"
+      },
+      "solution": {
+        "en": "The mean is (40+88)/2=64 u.",
+        "hi": "औसत (40+88)/2=64 u है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.triads",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Every element was a gas",
+          "hi": "हर तत्व गैस था"
+        },
+        {
+          "en": "Few sets satisfied both mass and property relationships",
+          "hi": "कम समूह द्रव्यमान और गुण दोनों संबंध पूरा करते थे"
+        },
+        {
+          "en": "No elements reacted",
+          "hi": "कोई तत्व अभिक्रिया नहीं करता था"
+        },
+        {
+          "en": "All elements had equal masses",
+          "hi": "सभी तत्वों का द्रव्यमान समान था"
+        }
+      ],
+      "q": {
+        "en": "Why could the triad rule not classify all known elements?",
+        "hi": "त्रिक नियम सभी ज्ञात तत्वों का वर्गीकरण क्यों नहीं कर सका?"
+      },
+      "solution": {
+        "en": "Only a limited number formed suitable triads.",
+        "hi": "सीमित संख्या में उपयुक्त त्रिक बने।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.triads",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ],
+      "q": {
+        "en": "In Newlands' arrangement, an element at position 2 should resemble which position under the octave rule?",
+        "hi": "न्यूलैंड्स व्यवस्था में अष्टक नियम के अनुसार स्थान 2 का तत्व किस स्थान से समान होगा?"
+      },
+      "solution": {
+        "en": "Counting inclusively, the eighth from 2 is 9.",
+        "hi": "स्थान 2 से समावेशी गणना में आठवाँ स्थान 9 है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.octaves",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "It used atomic numbers from the start",
+          "hi": "शुरू से परमाणु संख्या ली गई"
+        },
+        {
+          "en": "It included only isotopes",
+          "hi": "केवल समस्थानिक थे"
+        },
+        {
+          "en": "It had no ordering",
+          "hi": "कोई क्रम नहीं था"
+        },
+        {
+          "en": "No gaps were left for new elements",
+          "hi": "नए तत्वों के लिए रिक्त स्थान नहीं छोड़े गए"
+        }
+      ],
+      "q": {
+        "en": "What assumption limited Newlands' arrangement as new elements were discovered?",
+        "hi": "नए तत्वों की खोज पर न्यूलैंड्स की व्यवस्था किस मान्यता से सीमित हुई?"
+      },
+      "solution": {
+        "en": "The arrangement did not accommodate future discoveries well.",
+        "hi": "व्यवस्था भविष्य की खोजों को ठीक से समायोजित नहीं करती थी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.octaves",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Oxides and hydrides",
+          "hi": "ऑक्साइड और हाइड्राइड"
+        },
+        {
+          "en": "Only proteins",
+          "hi": "केवल प्रोटीन"
+        },
+        {
+          "en": "Only polymers",
+          "hi": "केवल बहुलक"
+        },
+        {
+          "en": "Only oils",
+          "hi": "केवल तेल"
+        }
+      ],
+      "q": {
+        "en": "Which chemical compounds helped Mendeleev compare element properties?",
+        "hi": "मेंडलीफ को तत्वों के गुण तुलना करने में किन यौगिकों ने मदद की?"
+      },
+      "solution": {
+        "en": "Their formulas reflected chemical similarities and valency.",
+        "hi": "इनके सूत्र रासायनिक समानता और संयोजकता दर्शाते थे।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.mendeleev",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "He assigned every element equal mass",
+          "hi": "सभी तत्वों को समान द्रव्यमान दिया"
+        },
+        {
+          "en": "He predicted no properties",
+          "hi": "उन्होंने कोई गुण नहीं बताया"
+        },
+        {
+          "en": "Later discoveries could test predicted properties",
+          "hi": "बाद की खोजें अनुमानित गुणों की जाँच कर सकती थीं"
+        },
+        {
+          "en": "He ignored all experiments",
+          "hi": "उन्होंने सारे प्रयोग अनदेखे किए"
+        }
+      ],
+      "q": {
+        "en": "What made Mendeleev's predictions scientifically valuable?",
+        "hi": "मेंडलीफ की भविष्यवाणियाँ वैज्ञानिक रूप से मूल्यवान क्यों थीं?"
+      },
+      "solution": {
+        "en": "Newly discovered elements confirmed several predictions.",
+        "hi": "नए खोजे गए तत्वों ने कई भविष्यवाणियाँ पुष्ट कीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.mendeleev",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Germanium",
+          "hi": "जर्मेनियम"
+        },
+        {
+          "en": "Sodium",
+          "hi": "सोडियम"
+        },
+        {
+          "en": "Gallium",
+          "hi": "गैलियम"
+        },
+        {
+          "en": "Neon",
+          "hi": "नियॉन"
+        }
+      ],
+      "q": {
+        "en": "Which element matched the predicted eka-silicon?",
+        "hi": "कौन-सा तत्व अनुमानित एका-सिलिकॉन से मेल खाता है?"
+      },
+      "solution": {
+        "en": "Germanium matched Mendeleev's eka-silicon prediction.",
+        "hi": "जर्मेनियम मेंडलीफ की एका-सिलिकॉन भविष्यवाणी से मेल खाता था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.mendeleev",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "It forms no compounds",
+          "hi": "यह यौगिक नहीं बनाता"
+        },
+        {
+          "en": "It has no nucleus",
+          "hi": "इसका नाभिक नहीं है"
+        },
+        {
+          "en": "It is heavier than all metals",
+          "hi": "यह सभी धातुओं से भारी है"
+        },
+        {
+          "en": "It resembles both alkali metals and halogens in some respects",
+          "hi": "कुछ गुणों में क्षार धातुओं और हैलोजन दोनों जैसा है"
+        }
+      ],
+      "q": {
+        "en": "Why was hydrogen's placement difficult in Mendeleev's table?",
+        "hi": "मेंडलीफ की सारणी में हाइड्रोजन का स्थान कठिन क्यों था?"
+      },
+      "solution": {
+        "en": "Hydrogen shows similarities to more than one family.",
+        "hi": "हाइड्रोजन एक से अधिक परिवारों से समानता दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.mendeleev",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Different periods necessarily",
+          "hi": "अनिवार्यतः अलग आवर्त"
+        },
+        {
+          "en": "Neither has a position",
+          "hi": "दोनों का कोई स्थान नहीं"
+        },
+        {
+          "en": "Different groups necessarily",
+          "hi": "अनिवार्यतः अलग समूह"
+        },
+        {
+          "en": "Same position",
+          "hi": "एक ही स्थान"
+        }
+      ],
+      "q": {
+        "en": "Two atoms have 17 protons each but different neutron numbers. How are they placed in the modern table?",
+        "hi": "दो परमाणुओं में 17-17 प्रोटॉन लेकिन अलग न्यूट्रॉन संख्या है। आधुनिक सारणी में उनका स्थान कैसे होगा?"
+      },
+      "solution": {
+        "en": "Isotopes have the same atomic number.",
+        "hi": "समस्थानिकों की परमाणु संख्या समान होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.modern",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ],
+      "q": {
+        "en": "What is the atomic number of an element with 12 protons?",
+        "hi": "12 प्रोटॉन वाले तत्व की परमाणु संख्या क्या है?"
+      },
+      "solution": {
+        "en": "Atomic number equals proton count.",
+        "hi": "परमाणु संख्या प्रोटॉन संख्या के बराबर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.modern",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Element properties with atomic number",
+          "hi": "परमाणु संख्या के साथ तत्वों के गुण"
+        },
+        {
+          "en": "Temperature with page number",
+          "hi": "पृष्ठ संख्या के साथ ताप"
+        },
+        {
+          "en": "Sample mass with container size",
+          "hi": "पात्र आकार के साथ नमूना द्रव्यमान"
+        },
+        {
+          "en": "Colour labels with dates",
+          "hi": "तिथि के साथ लेबल रंग"
+        }
+      ],
+      "q": {
+        "en": "Which property is periodic in the modern periodic law?",
+        "hi": "आधुनिक आवर्त नियम में किसके गुण आवर्ती होते हैं?"
+      },
+      "solution": {
+        "en": "Properties recur as atomic number increases.",
+        "hi": "परमाणु संख्या बढ़ने पर गुणों की पुनरावृत्ति होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.modern",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "q": {
+        "en": "Which period contains an element with configuration 2,8,3?",
+        "hi": "विन्यास 2,8,3 वाला तत्व किस आवर्त में है?"
+      },
+      "solution": {
+        "en": "Three occupied shells indicate period 3.",
+        "hi": "तीन भरे हुए कोश आवर्त 3 दर्शाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.period",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ],
+      "q": {
+        "en": "An element has configuration 2,6. How many occupied shells does it have?",
+        "hi": "तत्व का विन्यास 2,6 है। उसके कितने इलेक्ट्रॉनयुक्त कोश हैं?"
+      },
+      "solution": {
+        "en": "Electrons occupy the first two shells.",
+        "hi": "इलेक्ट्रॉन पहले दो कोशों में हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.period",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ],
+      "q": {
+        "en": "Which group contains a main-group element with configuration 2,8,6?",
+        "hi": "विन्यास 2,8,6 वाला मुख्य समूह तत्व किस समूह में है?"
+      },
+      "solution": {
+        "en": "Six valence electrons correspond to group 16.",
+        "hi": "छह संयोजी इलेक्ट्रॉन समूह 16 दर्शाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.group",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "2,2 and 2,8,7",
+          "hi": "2,2 और 2,8,7"
+        },
+        {
+          "en": "2,1 and 2,8,1",
+          "hi": "2,1 और 2,8,1"
+        },
+        {
+          "en": "2,6 and 2,8,8",
+          "hi": "2,6 और 2,8,8"
+        },
+        {
+          "en": "2,4 and 2,8,2",
+          "hi": "2,4 और 2,8,2"
+        }
+      ],
+      "q": {
+        "en": "Which pair of configurations suggests the same main group?",
+        "hi": "कौन-सा विन्यास युग्म समान मुख्य समूह का संकेत देता है?"
+      },
+      "solution": {
+        "en": "Both have one valence electron and belong to group 1.",
+        "hi": "दोनों में एक संयोजी इलेक्ट्रॉन है और समूह 1 में हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.group",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Neon",
+          "hi": "नियॉन"
+        },
+        {
+          "en": "Bromine",
+          "hi": "ब्रोमीन"
+        },
+        {
+          "en": "Magnesium",
+          "hi": "मैग्नीशियम"
+        },
+        {
+          "en": "Lithium",
+          "hi": "लिथियम"
+        }
+      ],
+      "q": {
+        "en": "Which element is in the same group as fluorine?",
+        "hi": "कौन-सा तत्व फ्लोरीन के समान समूह में है?"
+      },
+      "solution": {
+        "en": "Fluorine and bromine are halogens in group 17.",
+        "hi": "फ्लोरीन और ब्रोमीन समूह 17 के हैलोजन हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.group",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ],
+      "q": {
+        "en": "What is the usual valency of an element with configuration 2,8,5?",
+        "hi": "विन्यास 2,8,5 वाले तत्व की सामान्य संयोजकता क्या है?"
+      },
+      "solution": {
+        "en": "It needs three more electrons to complete the octet.",
+        "hi": "अष्टक पूरा करने के लिए तीन और इलेक्ट्रॉन चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.valency",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ],
+      "q": {
+        "en": "An atom has configuration 2,8,8. What is its usual valency?",
+        "hi": "परमाणु का विन्यास 2,8,8 है। उसकी सामान्य संयोजकता क्या है?"
+      },
+      "solution": {
+        "en": "The outer shell is complete.",
+        "hi": "बाहरी कोश पूर्ण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.valency",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "q": {
+        "en": "What is the usual valency of an atom with configuration 2,7?",
+        "hi": "विन्यास 2,7 वाले परमाणु की सामान्य संयोजकता क्या है?"
+      },
+      "solution": {
+        "en": "It needs one electron to complete its octet.",
+        "hi": "अष्टक पूरा करने के लिए एक इलेक्ट्रॉन चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.valency",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Both always identical",
+          "hi": "दोनों सदैव समान"
+        },
+        {
+          "en": "Li",
+          "hi": "Li"
+        },
+        {
+          "en": "Na",
+          "hi": "Na"
+        },
+        {
+          "en": "Neither has a radius",
+          "hi": "किसी की त्रिज्या नहीं"
+        }
+      ],
+      "q": {
+        "en": "Which atom is generally larger, Li or Na?",
+        "hi": "सामान्यतः Li और Na में कौन-सा परमाणु बड़ा है?"
+      },
+      "solution": {
+        "en": "Na has one additional occupied shell.",
+        "hi": "Na में एक अतिरिक्त इलेक्ट्रॉनयुक्त कोश है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.size",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "An additional shell at every step",
+          "hi": "हर कदम पर नया कोश"
+        },
+        {
+          "en": "Electrons disappear completely",
+          "hi": "इलेक्ट्रॉन पूरी तरह लुप्त होते हैं"
+        },
+        {
+          "en": "Proton count decreases",
+          "hi": "प्रोटॉन संख्या घटती है"
+        },
+        {
+          "en": "Increasing nuclear charge in the same shell",
+          "hi": "समान कोश में नाभिकीय आवेश बढ़ना"
+        }
+      ],
+      "q": {
+        "en": "Why does atomic size generally decrease from Na to Cl across period 3?",
+        "hi": "आवर्त 3 में Na से Cl तक परमाणु आकार सामान्यतः क्यों घटता है?"
+      },
+      "solution": {
+        "en": "Greater nuclear attraction pulls the outer electrons closer.",
+        "hi": "अधिक नाभिकीय आकर्षण बाहरी इलेक्ट्रॉनों को पास खींचता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.size",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Li",
+          "hi": "Li"
+        },
+        {
+          "en": "Rb",
+          "hi": "Rb"
+        },
+        {
+          "en": "K",
+          "hi": "K"
+        },
+        {
+          "en": "Na",
+          "hi": "Na"
+        }
+      ],
+      "q": {
+        "en": "Among Li, Na, K and Rb, which generally has the smallest atomic radius?",
+        "hi": "Li, Na, K और Rb में सामान्यतः सबसे छोटी परमाणु त्रिज्या किसकी है?"
+      },
+      "solution": {
+        "en": "Atomic radius increases down group 1.",
+        "hi": "समूह 1 में नीचे परमाणु त्रिज्या बढ़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.size",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Magnesium",
+          "hi": "मैग्नीशियम"
+        },
+        {
+          "en": "None of these",
+          "hi": "इनमें कोई नहीं"
+        },
+        {
+          "en": "Argon",
+          "hi": "आर्गन"
+        },
+        {
+          "en": "Chlorine",
+          "hi": "क्लोरीन"
+        }
+      ],
+      "q": {
+        "en": "Which element in period 3 is typically more metallic than sulfur?",
+        "hi": "आवर्त 3 में कौन-सा तत्व सल्फर से अधिक धात्विक है?"
+      },
+      "solution": {
+        "en": "Magnesium is a metal to the left of sulfur.",
+        "hi": "मैग्नीशियम सल्फर के बाईं ओर की धातु है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.metallic",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "It has a full outer shell",
+          "hi": "उसका बाहरी कोश पूर्ण है"
+        },
+        {
+          "en": "Its outer electron is farther from the nucleus",
+          "hi": "उसका बाहरी इलेक्ट्रॉन नाभिक से अधिक दूर है"
+        },
+        {
+          "en": "It has fewer occupied shells",
+          "hi": "उसमें कम इलेक्ट्रॉनयुक्त कोश हैं"
+        },
+        {
+          "en": "It has no electrons",
+          "hi": "उसमें इलेक्ट्रॉन नहीं हैं"
+        }
+      ],
+      "q": {
+        "en": "Why does potassium generally lose its outer electron more readily than lithium?",
+        "hi": "पोटैशियम सामान्यतः लिथियम से बाहरी इलेक्ट्रॉन अधिक आसानी से क्यों खोता है?"
+      },
+      "solution": {
+        "en": "Greater distance and shielding reduce attraction to the outer electron.",
+        "hi": "अधिक दूरी और परिरक्षण बाहरी इलेक्ट्रॉन का आकर्षण घटाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.metallic",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Fluorine",
+          "hi": "फ्लोरीन"
+        },
+        {
+          "en": "None",
+          "hi": "कोई नहीं"
+        },
+        {
+          "en": "Astatine",
+          "hi": "ऐस्टैटीन"
+        },
+        {
+          "en": "All exactly equal",
+          "hi": "सभी बिल्कुल समान"
+        }
+      ],
+      "q": {
+        "en": "Which halogen generally has greater non-metallic character than iodine?",
+        "hi": "किस हैलोजन का अधात्विक गुण सामान्यतः आयोडीन से अधिक है?"
+      },
+      "solution": {
+        "en": "Non-metallic character generally increases up a group.",
+        "hi": "समूह में ऊपर अधात्विक गुण सामान्यतः बढ़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.nonmetallic",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "2,8,7,3",
+          "hi": "2,8,7,3"
+        },
+        {
+          "en": "2,8,8,1",
+          "hi": "2,8,8,1"
+        },
+        {
+          "en": "2,8,8,2",
+          "hi": "2,8,8,2"
+        },
+        {
+          "en": "2,8,10",
+          "hi": "2,8,10"
+        }
+      ],
+      "q": {
+        "en": "An element has 20 electrons in a neutral atom. Which configuration is correct?",
+        "hi": "उदासीन परमाणु में 20 इलेक्ट्रॉन हैं। सही विन्यास कौन-सा है?"
+      },
+      "solution": {
+        "en": "Calcium has two electrons in its fourth shell.",
+        "hi": "कैल्शियम के चौथे कोश में दो इलेक्ट्रॉन हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.modern",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Period 2, group 18",
+          "hi": "आवर्त 2, समूह 18"
+        },
+        {
+          "en": "Period 3, group 12",
+          "hi": "आवर्त 3, समूह 12"
+        },
+        {
+          "en": "Period 3, group 2",
+          "hi": "आवर्त 3, समूह 2"
+        },
+        {
+          "en": "Period 2, group 3",
+          "hi": "आवर्त 2, समूह 3"
+        }
+      ],
+      "q": {
+        "en": "Which period and group describe the configuration 2,8,2?",
+        "hi": "विन्यास 2,8,2 का आवर्त और समूह क्या है?"
+      },
+      "solution": {
+        "en": "Three shells and two valence electrons identify Mg.",
+        "hi": "तीन कोश और दो संयोजी इलेक्ट्रॉन Mg की पहचान हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.modern",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH05-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Hydrogen",
+          "hi": "हाइड्रोजन"
+        },
+        {
+          "en": "Beryllium",
+          "hi": "बेरिलियम"
+        },
+        {
+          "en": "Helium",
+          "hi": "हीलियम"
+        },
+        {
+          "en": "Lithium",
+          "hi": "लिथियम"
+        }
+      ],
+      "q": {
+        "en": "Which element's outer shell is complete with just two electrons?",
+        "hi": "किस तत्व का बाहरी कोश केवल दो इलेक्ट्रॉनों से पूर्ण है?"
+      },
+      "solution": {
+        "en": "The first shell is full with two electrons.",
+        "hi": "पहला कोश दो इलेक्ट्रॉनों से पूर्ण होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH05.modern",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Periodic Classification of Elements",
+    "hi": "तत्वों का आवर्त वर्गीकरण"
+  },
+  "version": "1.0"
+}

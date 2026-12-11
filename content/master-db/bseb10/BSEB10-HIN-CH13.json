@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH13",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Guru Nanak",
+          "hi": "गुरु नानक"
+        },
+        {
+          "en": "Raskhan",
+          "hi": "रसखान"
+        },
+        {
+          "en": "Ghananand",
+          "hi": "घनानंद"
+        },
+        {
+          "en": "Premghan",
+          "hi": "प्रेमघन"
+        }
+      ],
+      "q": {
+        "en": "Who composed both verses?",
+        "hi": "दोनों पदों की रचना किसने की है?"
+      },
+      "solution": {
+        "en": "Both verses are by Guru Nanak.",
+        "hi": "दोनों पद गुरु नानक के हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.writer",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Saguna Rama devotion",
+          "hi": "सगुण राम भक्ति"
+        },
+        {
+          "en": "Nirguna devotion",
+          "hi": "निर्गुण भक्ति"
+        },
+        {
+          "en": "Krishna-lila poetry",
+          "hi": "कृष्ण लीला काव्य"
+        },
+        {
+          "en": "Riti-era romantic poetry",
+          "hi": "रीतिकालीन शृंगार"
+        }
+      ],
+      "q": {
+        "en": "Which devotional tradition do the verses belong to?",
+        "hi": "पदों का संबंध किस भक्ति-परंपरा से है?"
+      },
+      "solution": {
+        "en": "The text belongs to Nirguna devotion.",
+        "hi": "पाठ निर्गुण भक्ति परंपरा से जुड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.tradition",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Royal splendour",
+          "hi": "राजसी वैभव"
+        },
+        {
+          "en": "Accumulation of wealth",
+          "hi": "धन संचय"
+        },
+        {
+          "en": "Remembrance of God",
+          "hi": "ईश्वर का स्मरण"
+        },
+        {
+          "en": "Physical strength",
+          "hi": "शारीरिक बल"
+        }
+      ],
+      "q": {
+        "en": "What is the main emphasis of the first verse?",
+        "hi": "पहले पद का प्रमुख आग्रह क्या है?"
+      },
+      "solution": {
+        "en": "Remembrance of God underpins a meaningful life.",
+        "hi": "नाम-स्मरण सार्थक जीवन का आधार है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.first",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Greed",
+          "hi": "लोभ"
+        },
+        {
+          "en": "Revenge",
+          "hi": "प्रतिशोध"
+        },
+        {
+          "en": "Equanimity",
+          "hi": "समभाव"
+        },
+        {
+          "en": "Ostentation",
+          "hi": "दिखावा"
+        }
+      ],
+      "q": {
+        "en": "Which human quality is emphasized in the second verse?",
+        "hi": "दूसरे पद में किस मानवीय गुण पर विशेष बल है?"
+      },
+      "solution": {
+        "en": "The second verse teaches balance in contrasting circumstances.",
+        "hi": "दूसरा पद विपरीत परिस्थितियों में संतुलन सिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.second",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "The guru’s teaching",
+          "hi": "गुरु का उपदेश"
+        },
+        {
+          "en": "Pride in wealth",
+          "hi": "धन का अहंकार"
+        },
+        {
+          "en": "Fear of criticism",
+          "hi": "निंदा का भय"
+        },
+        {
+          "en": "Royal orders",
+          "hi": "राजसी आदेश"
+        }
+      ],
+      "q": {
+        "en": "What guides the devotee’s mind?",
+        "hi": "साधक के मन को दिशा कौन देता है?"
+      },
+      "solution": {
+        "en": "The guru’s word guides genuine devotion.",
+        "hi": "गुरु का शब्द सच्ची साधना की दिशा बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.guru",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "They always increase wealth.",
+          "hi": "वे सदा धन बढ़ाते हैं।"
+        },
+        {
+          "en": "They stop all journeys.",
+          "hi": "वे सभी यात्राएँ रोकते हैं।"
+        },
+        {
+          "en": "Inner devotion is also necessary.",
+          "hi": "आंतरिक साधना भी आवश्यक है।"
+        },
+        {
+          "en": "They change language.",
+          "hi": "वे भाषा बदल देते हैं।"
+        }
+      ],
+      "q": {
+        "en": "Why are outward religious observances alone insufficient?",
+        "hi": "केवल बाहरी धार्मिक आचरण क्यों पर्याप्त नहीं हैं?"
+      },
+      "solution": {
+        "en": "Without understanding and remembrance, outward acts have limited spiritual benefit.",
+        "hi": "सच्ची समझ और स्मरण बिना बाहरी कर्मों का आध्यात्मिक लाभ सीमित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.first",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Avoids arrogance.",
+          "hi": "अहंकार से बचता है।"
+        },
+        {
+          "en": "Always becomes proud.",
+          "hi": "अवश्य घमंड करता है।"
+        },
+        {
+          "en": "Becomes angry.",
+          "hi": "क्रोध में आ जाता है।"
+        },
+        {
+          "en": "Gives up devotion.",
+          "hi": "साधना छोड़ देता है।"
+        }
+      ],
+      "q": {
+        "en": "How does an equanimous person respond to praise?",
+        "hi": "प्रशंसा मिलने पर समभाव वाला व्यक्ति कैसा रहता है?"
+      },
+      "solution": {
+        "en": "Praise does not divert him from discernment.",
+        "hi": "प्रशंसा उसे विवेक से विचलित नहीं करती।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.second",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "A desire for revenge",
+          "hi": "प्रतिशोध की भावना"
+        },
+        {
+          "en": "Greed",
+          "hi": "लोभ"
+        },
+        {
+          "en": "Mental balance",
+          "hi": "मानसिक संतुलन"
+        },
+        {
+          "en": "Vanity",
+          "hi": "दंभ"
+        }
+      ],
+      "q": {
+        "en": "What does the ideal devotee maintain when criticized?",
+        "hi": "निंदा का सामना करते हुए आदर्श साधक क्या बनाए रखता है?"
+      },
+      "solution": {
+        "en": "Equanimity means remaining balanced despite criticism.",
+        "hi": "निंदा से टूटे बिना संतुलित रहना समभाव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.second",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Freedom from attachment to wealth",
+          "hi": "धन के प्रति आसक्ति से मुक्त दृष्टि"
+        },
+        {
+          "en": "Encouragement to collect gold",
+          "hi": "सोना जुटाने की प्रेरणा"
+        },
+        {
+          "en": "Scientific testing of soil",
+          "hi": "मिट्टी का वैज्ञानिक परीक्षण"
+        },
+        {
+          "en": "Gem trading",
+          "hi": "रत्नों का व्यापार"
+        }
+      ],
+      "q": {
+        "en": "What idea does the example of gold and earth convey?",
+        "hi": "सोने और मिट्टी के उदाहरण से कौन-सा विचार सामने आता है?"
+      },
+      "solution": {
+        "en": "The devotee does not judge them through greed.",
+        "hi": "साधक लोभ के आधार पर दोनों का मूल्य नहीं तय करता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.second",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "A lamp going out",
+          "hi": "दीपक का बुझना"
+        },
+        {
+          "en": "Water merging with water",
+          "hi": "जल का जल में मिलना"
+        },
+        {
+          "en": "A mountain breaking",
+          "hi": "पर्वत का टूटना"
+        },
+        {
+          "en": "A cloud thundering",
+          "hi": "बादल का गरजना"
+        }
+      ],
+      "q": {
+        "en": "Which image represents becoming one with God?",
+        "hi": "ईश्वर में एकाकार होने के लिए कौन-सा बिंब प्रयुक्त है?"
+      },
+      "solution": {
+        "en": "Merging water streams symbolize spiritual unity.",
+        "hi": "दो जलधाराओं का मिलन आध्यात्मिक एकता की उपमा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.imagery",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Without",
+          "hi": "बिना"
+        },
+        {
+          "en": "With",
+          "hi": "साथ"
+        },
+        {
+          "en": "Above",
+          "hi": "ऊपर"
+        },
+        {
+          "en": "After",
+          "hi": "बाद"
+        }
+      ],
+      "q": {
+        "en": "What does binu mean in modern Hindi?",
+        "hi": "बिनु का आधुनिक हिंदी अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Binu means without.",
+        "hi": "बिनु का अर्थ बिना होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Useful",
+          "hi": "उपयोगी"
+        },
+        {
+          "en": "Hard",
+          "hi": "कठोर"
+        },
+        {
+          "en": "Dense",
+          "hi": "सघन"
+        },
+        {
+          "en": "In vain",
+          "hi": "व्यर्थ"
+        }
+      ],
+      "q": {
+        "en": "What does birathe mean?",
+        "hi": "बिरथे शब्द किस अर्थ में आया है?"
+      },
+      "solution": {
+        "en": "Birathe means futile or in vain.",
+        "hi": "बिरथे का भाव निष्फल या व्यर्थ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "In the world",
+          "hi": "जगत में"
+        },
+        {
+          "en": "In the river",
+          "hi": "नदी में"
+        },
+        {
+          "en": "In the monastery",
+          "hi": "मठ में"
+        },
+        {
+          "en": "Outside the house",
+          "hi": "घर के बाहर"
+        }
+      ],
+      "q": {
+        "en": "What does jagi mean?",
+        "hi": "जगि का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Jagi means in the world.",
+        "hi": "जगि जगत में होने का भाव देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "A merchant’s announcement",
+          "hi": "व्यापारी की घोषणा"
+        },
+        {
+          "en": "A river’s flow",
+          "hi": "नदी का प्रवाह"
+        },
+        {
+          "en": "The guru’s instructive word",
+          "hi": "गुरु का शिक्षाप्रद वचन"
+        },
+        {
+          "en": "A king’s decree",
+          "hi": "राजा का फरमान"
+        }
+      ],
+      "q": {
+        "en": "What does gursabad denote?",
+        "hi": "गुरसबद किसे कहते हैं?"
+      },
+      "solution": {
+        "en": "Gursabad denotes the guru’s teaching.",
+        "hi": "गुरसबद गुरु की शिक्षा को दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Silver",
+          "hi": "चाँदी"
+        },
+        {
+          "en": "Gold",
+          "hi": "सोना"
+        },
+        {
+          "en": "Iron",
+          "hi": "लोहा"
+        },
+        {
+          "en": "Copper",
+          "hi": "ताँबा"
+        }
+      ],
+      "q": {
+        "en": "Kanchan is a poetic name for which metal?",
+        "hi": "कंचन किस धातु का काव्यात्मक नाम है?"
+      },
+      "solution": {
+        "en": "Kanchan means gold.",
+        "hi": "कंचन का अर्थ सोना है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "A balanced outlook in contrasting situations",
+          "hi": "विपरीत स्थितियों में संतुलित दृष्टि"
+        },
+        {
+          "en": "Anger in every situation",
+          "hi": "हर स्थिति में क्रोध"
+        },
+        {
+          "en": "Constant desire for wealth",
+          "hi": "निरंतर धन की चाह"
+        },
+        {
+          "en": "Imitation of others",
+          "hi": "दूसरों की नकल"
+        }
+      ],
+      "q": {
+        "en": "Which is the correct meaning of sambhav?",
+        "hi": "समभाव का सही अर्थ कौन-सा है?"
+      },
+      "solution": {
+        "en": "Sambhav denotes equanimity.",
+        "hi": "समभाव मानसिक संतुलन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Attachment",
+          "hi": "आसक्ति"
+        },
+        {
+          "en": "Liberation",
+          "hi": "मुक्ति"
+        },
+        {
+          "en": "Bondage",
+          "hi": "बंधन"
+        },
+        {
+          "en": "Greed",
+          "hi": "लोभ"
+        }
+      ],
+      "q": {
+        "en": "What is release from spiritual bondage called?",
+        "hi": "आध्यात्मिक बंधनों से छुटकारे को क्या कहते हैं?"
+      },
+      "solution": {
+        "en": "Mukti denotes spiritual freedom.",
+        "hi": "मुक्ति आध्यात्मिक स्वतंत्रता का भाव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Denying that difficulty exists",
+          "hi": "कठिनाई के अस्तित्व से इनकार करना"
+        },
+        {
+          "en": "Retaining discernment amid difficulty",
+          "hi": "कठिनाई रहते हुए भी विवेक बनाए रखना"
+        },
+        {
+          "en": "Blaming others for every difficulty",
+          "hi": "हर कठिनाई पर दूसरों को दोष देना"
+        },
+        {
+          "en": "Trying to increase sorrow",
+          "hi": "दुःख बढ़ाने का प्रयास करना"
+        }
+      ],
+      "q": {
+        "en": "What does equanimity mean in relation to difficulties?",
+        "hi": "समभाव का अर्थ कठिनाइयों के संदर्भ में क्या है?"
+      },
+      "solution": {
+        "en": "Equanimity is a balanced response to difficulty.",
+        "hi": "समभाव कठिन परिस्थिति में संतुलित प्रतिक्रिया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Increasing wealth",
+          "hi": "धन का बढ़ना"
+        },
+        {
+          "en": "Growing physically",
+          "hi": "शरीर का बड़ा होना"
+        },
+        {
+          "en": "Increasing anger",
+          "hi": "क्रोध का बढ़ना"
+        },
+        {
+          "en": "Diminishing ego",
+          "hi": "अहंकार का कम होना"
+        }
+      ],
+      "q": {
+        "en": "What transformation does the merging-water simile suggest?",
+        "hi": "जल के मिलन की उपमा किस परिवर्तन का संकेत है?"
+      },
+      "solution": {
+        "en": "Absorption in God diminishes ego.",
+        "hi": "ईश्वर में लीनता के साथ अहंभाव कम होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Inner devotion",
+          "hi": "आंतरिक साधना"
+        },
+        {
+          "en": "Outward splendour",
+          "hi": "बाहरी वैभव"
+        },
+        {
+          "en": "Control over others",
+          "hi": "दूसरों पर अधिकार"
+        },
+        {
+          "en": "Competition for wealth",
+          "hi": "धन की प्रतिस्पर्धा"
+        }
+      ],
+      "q": {
+        "en": "What spiritual foundation do both verses share?",
+        "hi": "दोनों पदों में साझा आध्यात्मिक आधार क्या है?"
+      },
+      "solution": {
+        "en": "Both verses emphasize inner transformation.",
+        "hi": "दोनों पद भीतर के परिवर्तन को महत्व देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.comparison",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Trade, then war",
+          "hi": "व्यापार, फिर युद्ध"
+        },
+        {
+          "en": "Equanimity, then trade",
+          "hi": "समभाव, फिर व्यापार"
+        },
+        {
+          "en": "Splendour, then sport",
+          "hi": "वैभव, फिर खेल"
+        },
+        {
+          "en": "Remembrance, then equanimity",
+          "hi": "नाम-स्मरण, फिर समभाव"
+        }
+      ],
+      "q": {
+        "en": "What is the correct sequence of themes in the two verses?",
+        "hi": "पहले और दूसरे पद के विषयों का सही क्रम क्या है?"
+      },
+      "solution": {
+        "en": "The first focuses on remembrance and the second on balance.",
+        "hi": "पहला नाम-स्मरण और दूसरा संतुलन पर केंद्रित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.comparison",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pride in victory and revenge in defeat",
+          "hi": "जीत पर घमंड और हार पर बदला"
+        },
+        {
+          "en": "Learning from defeat and remaining humble in victory",
+          "hi": "हार में सीखना और जीत में विनम्र रहना"
+        },
+        {
+          "en": "Quarrelling over every criticism",
+          "hi": "हर आलोचना पर झगड़ा"
+        },
+        {
+          "en": "Deceiving for gain",
+          "hi": "लाभ के लिए छल करना"
+        }
+      ],
+      "q": {
+        "en": "Which behaviour exemplifies equanimity?",
+        "hi": "किस व्यवहार में समभाव स्पष्ट है?"
+      },
+      "solution": {
+        "en": "Retaining discernment in both situations is equanimity.",
+        "hi": "दोनों परिस्थितियों में विवेक बनाए रखना समभाव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Merely displaying religious attire",
+          "hi": "केवल धार्मिक वेश का प्रदर्शन करना"
+        },
+        {
+          "en": "Envying others’ wealth",
+          "hi": "दूसरों के धन से ईर्ष्या करना"
+        },
+        {
+          "en": "Deceiving despite hearing teachings",
+          "hi": "उपदेश सुनकर भी छल करना"
+        },
+        {
+          "en": "Reflecting on conduct with devotion",
+          "hi": "श्रद्धा के साथ अपने आचरण पर विचार करना"
+        }
+      ],
+      "q": {
+        "en": "Which example matches the first verse’s message?",
+        "hi": "कौन-सा उदाहरण पहले पद के संदेश से मेल खाता है?"
+      },
+      "solution": {
+        "en": "Genuine devotion requires understanding of mind and conduct.",
+        "hi": "सच्ची साधना में मन और आचरण की समझ आवश्यक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Accumulation of possessions",
+          "hi": "भौतिक संपत्ति का संग्रह"
+        },
+        {
+          "en": "Travel planning",
+          "hi": "यात्रा की योजना"
+        },
+        {
+          "en": "Artistic practice",
+          "hi": "कला का अभ्यास"
+        },
+        {
+          "en": "A balanced outlook free from greed",
+          "hi": "लोभ से मुक्त संतुलित दृष्टि"
+        }
+      ],
+      "q": {
+        "en": "If someone looks down on others because of wealth, which ideal are they violating?",
+        "hi": "यदि कोई व्यक्ति धन के कारण दूसरों को कम समझे तो वह किस आदर्श से दूर है?"
+      },
+      "solution": {
+        "en": "The gold and earth example teaches freedom from attachment.",
+        "hi": "सोने और मिट्टी का उदाहरण आसक्ति से मुक्ति सिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "A merchant’s",
+          "hi": "व्यापारी की"
+        },
+        {
+          "en": "A king’s",
+          "hi": "राजा की"
+        },
+        {
+          "en": "A soldier’s",
+          "hi": "सैनिक की"
+        },
+        {
+          "en": "The guru’s",
+          "hi": "गुरु की"
+        }
+      ],
+      "q": {
+        "en": "According to the second verse, whose grace enables a deep connection with God?",
+        "hi": "दूसरे पद में ईश्वर से गहरा संबंध किसकी कृपा से संभव होता है?"
+      },
+      "solution": {
+        "en": "The guru’s grace leads the devotee towards God.",
+        "hi": "गुरु की कृपा साधक को ईश्वर की ओर ले जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.guru",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pun",
+          "hi": "श्लेष"
+        },
+        {
+          "en": "Simile",
+          "hi": "उपमा"
+        },
+        {
+          "en": "Word repetition",
+          "hi": "यमक"
+        },
+        {
+          "en": "Paradox",
+          "hi": "विरोधाभास"
+        }
+      ],
+      "q": {
+        "en": "What poetic device is illustrated by comparing spiritual union to merging water?",
+        "hi": "जल के जल में मिलन को किस काव्य-प्रयोग के रूप में समझा जा सकता है?"
+      },
+      "solution": {
+        "en": "The similarity to merging water illustrates spiritual union.",
+        "hi": "जल के मिलन से एकाकार होने की समानता समझाई जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.style",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cost of clothing",
+          "hi": "वस्त्रों की कीमत"
+        },
+        {
+          "en": "Travel distance",
+          "hi": "यात्रा की दूरी"
+        },
+        {
+          "en": "Spiritual meaningfulness",
+          "hi": "जीवन की आध्यात्मिक सार्थकता"
+        },
+        {
+          "en": "Business accounts",
+          "hi": "व्यापार का हिसाब"
+        }
+      ],
+      "q": {
+        "en": "Which aspect of life is associated with remembrance of God?",
+        "hi": "ईश्वर-स्मरण का संबंध जीवन के किस पक्ष से है?"
+      },
+      "solution": {
+        "en": "The first verse links remembrance to a meaningful life.",
+        "hi": "पहला पद स्मरण को जीवन की सार्थकता से जोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Devotion and discernment",
+          "hi": "श्रद्धा और विवेक"
+        },
+        {
+          "en": "Compassion and love",
+          "hi": "करुणा और प्रेम"
+        },
+        {
+          "en": "Balance and humility",
+          "hi": "संतुलन और विनम्रता"
+        },
+        {
+          "en": "Greed and anger",
+          "hi": "लोभ और क्रोध"
+        }
+      ],
+      "q": {
+        "en": "Which emotions are ideally restrained in the second verse?",
+        "hi": "दूसरे पद में किन भावों पर नियंत्रण का आदर्श दिखाई देता है?"
+      },
+      "solution": {
+        "en": "Greed and anger obstruct the devotee’s balance.",
+        "hi": "लोभ और क्रोध साधक के संतुलन में बाधा हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.second",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Display for prestige",
+          "hi": "प्रतिष्ठा के लिए प्रदर्शन"
+        },
+        {
+          "en": "Diminishing ego and deepening absorption in God",
+          "hi": "अहंकार घटाकर ईश्वर में गहरी लीनता"
+        },
+        {
+          "en": "Collecting wealth in every situation",
+          "hi": "हर परिस्थिति में धन जुटाना"
+        },
+        {
+          "en": "Dominating others",
+          "hi": "दूसरों पर प्रभुत्व पाना"
+        }
+      ],
+      "q": {
+        "en": "Which option correctly expresses the spiritual goal of the verses?",
+        "hi": "पदों का आध्यात्मिक लक्ष्य किस विकल्प में सही व्यक्त है?"
+      },
+      "solution": {
+        "en": "Devotion aims beyond ego towards unity with God.",
+        "hi": "साधना का लक्ष्य अहंभाव से आगे ईश्वर में एकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.central",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH13-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ritual alone and arrogance",
+          "hi": "कर्मकांड मात्र और अहंकार"
+        },
+        {
+          "en": "Competition for wealth and fame",
+          "hi": "धन और प्रसिद्धि की होड़"
+        },
+        {
+          "en": "True devotion, discernment and equanimity",
+          "hi": "सच्ची भक्ति, विवेक और समभाव"
+        },
+        {
+          "en": "Anger and revenge",
+          "hi": "क्रोध और प्रतिशोध"
+        }
+      ],
+      "q": {
+        "en": "What outlook on life do both verses promote?",
+        "hi": "गुरु नानक के दोनों पद किस जीवन-दृष्टि को बढ़ावा देते हैं?"
+      },
+      "solution": {
+        "en": "Both works advocate inner devotion and balanced living.",
+        "hi": "दोनों रचनाएँ आंतरिक साधना और संतुलित जीवन का समर्थन करती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH13.central",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Life Without God's Name · The Person Unshaken by Sorrow",
+    "hi": "राम नाम बिनु बिरथे जगि जनमा · जो नर दुख में दुख नहिं माने"
+  },
+  "version": "1.0"
+}

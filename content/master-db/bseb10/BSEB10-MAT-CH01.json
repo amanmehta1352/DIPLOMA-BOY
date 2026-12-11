@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH01",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ],
+      "q": {
+        "en": "What is the remainder on dividing 107 by 12?",
+        "hi": "107 को 12 से भाग देने पर शेषफल क्या होगा?"
+      },
+      "solution": {
+        "en": "Use Euclid’s division form a=bq+r to read the remainder.\n107 = 12×8 + 11",
+        "hi": "यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\n107 = 12×8 + 11"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.euclid-division",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "1008",
+          "hi": "1008"
+        },
+        {
+          "en": "1152",
+          "hi": "1152"
+        },
+        {
+          "en": "1080",
+          "hi": "1080"
+        },
+        {
+          "en": "2160",
+          "hi": "2160"
+        }
+      ],
+      "q": {
+        "en": "Find the LCM of 216 and 360.",
+        "hi": "216 और 360 का LCM कितना है?"
+      },
+      "solution": {
+        "en": "Find the HCF by prime factors or Euclid’s method, then use the product relation.\nHCF = 72\nLCM = 216×360/72 = 1080",
+        "hi": "अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nHCF = 72\nLCM = 216×360/72 = 1080"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.lcm",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "q": {
+        "en": "What is the exponent of 2 in the prime factorisation of 28?",
+        "hi": "28 के अभाज्य गुणनखंडन में 2 की घात क्या है?"
+      },
+      "solution": {
+        "en": "Divide repeatedly by 2 until the odd prime remains.\n28 = 2^2×7",
+        "hi": "2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\n28 = 2^2×7"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.prime-factorisation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "23/9",
+          "hi": "23/9"
+        },
+        {
+          "en": "4.25",
+          "hi": "4.25"
+        },
+        {
+          "en": "√23",
+          "hi": "√23"
+        },
+        {
+          "en": "√64",
+          "hi": "√64"
+        }
+      ],
+      "q": {
+        "en": "Which value cannot be expressed as a ratio of two integers?",
+        "hi": "कौन-सा मान दो पूर्णांकों के अनुपात के रूप में नहीं लिखा जा सकता?"
+      },
+      "solution": {
+        "en": "23 is not a perfect square, so √23 is irrational. √64 = 8 is an integer and the remaining choices are rational.",
+        "hi": "23 पूर्ण वर्ग नहीं है, इसलिए √23 अपरिमेय है। √64 = 8 पूर्णांक है और शेष विकल्प परिमेय हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.irrationality",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "462",
+          "hi": "462"
+        },
+        {
+          "en": "539",
+          "hi": "539"
+        },
+        {
+          "en": "385",
+          "hi": "385"
+        },
+        {
+          "en": "924",
+          "hi": "924"
+        }
+      ],
+      "q": {
+        "en": "Find the LCM of 154 and 231.",
+        "hi": "154 और 231 का LCM कितना है?"
+      },
+      "solution": {
+        "en": "Find the HCF by prime factors or Euclid’s method, then use the product relation.\nHCF = 77\nLCM = 154×231/77 = 462",
+        "hi": "अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nHCF = 77\nLCM = 154×231/77 = 462"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.lcm",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "q": {
+        "en": "What is the exponent of 2 in the prime factorisation of 88?",
+        "hi": "88 के अभाज्य गुणनखंडन में 2 की घात क्या है?"
+      },
+      "solution": {
+        "en": "Divide repeatedly by 2 until the odd prime remains.\n88 = 2^3×11",
+        "hi": "2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\n88 = 2^3×11"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.prime-factorisation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "q": {
+        "en": "After how many decimal places does 13/80 terminate in its simplest form?",
+        "hi": "सरल रूप में 13/80 का दशमलव प्रसार कितने दशमलव स्थानों पर समाप्त होगा?"
+      },
+      "solution": {
+        "en": "The numerator and denominator are coprime; take the larger exponent to make a power of ten.\n80 = 2^4×5^1\nmax(4, 1) = 4",
+        "hi": "अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\n80 = 2^4×5^1\nmax(4, 1) = 4"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.decimal-expansion",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "3.25",
+          "hi": "3.25"
+        },
+        {
+          "en": "√19",
+          "hi": "√19"
+        },
+        {
+          "en": "19/9",
+          "hi": "19/9"
+        },
+        {
+          "en": "√49",
+          "hi": "√49"
+        }
+      ],
+      "q": {
+        "en": "Identify the irrational number among the options.",
+        "hi": "दिए गए विकल्पों में अपरिमेय संख्या पहचानें।"
+      },
+      "solution": {
+        "en": "19 is not a perfect square, so √19 is irrational. √49 = 7 is an integer and the remaining choices are rational.",
+        "hi": "19 पूर्ण वर्ग नहीं है, इसलिए √19 अपरिमेय है। √49 = 7 पूर्णांक है और शेष विकल्प परिमेय हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.irrationality",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "935",
+          "hi": "935"
+        },
+        {
+          "en": "2040",
+          "hi": "2040"
+        },
+        {
+          "en": "1105",
+          "hi": "1105"
+        },
+        {
+          "en": "1020",
+          "hi": "1020"
+        }
+      ],
+      "q": {
+        "en": "Find the LCM of 255 and 340.",
+        "hi": "255 और 340 का LCM कितना है?"
+      },
+      "solution": {
+        "en": "Find the HCF by prime factors or Euclid’s method, then use the product relation.\nHCF = 85\nLCM = 255×340/85 = 1020",
+        "hi": "अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nHCF = 85\nLCM = 255×340/85 = 1020"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.lcm",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ],
+      "q": {
+        "en": "What is the remainder on dividing 131 by 14?",
+        "hi": "131 को 14 से भाग देने पर शेषफल क्या होगा?"
+      },
+      "solution": {
+        "en": "Use Euclid’s division form a=bq+r to read the remainder.\n131 = 14×9 + 5",
+        "hi": "यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\n131 = 14×9 + 5"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.euclid-division",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ],
+      "q": {
+        "en": "After how many decimal places does 9/625 terminate in its simplest form?",
+        "hi": "सरल रूप में 9/625 का दशमलव प्रसार कितने दशमलव स्थानों पर समाप्त होगा?"
+      },
+      "solution": {
+        "en": "The numerator and denominator are coprime; take the larger exponent to make a power of ten.\n625 = 2^0×5^4\nmax(0, 4) = 4",
+        "hi": "अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\n625 = 2^0×5^4\nmax(0, 4) = 4"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.decimal-expansion",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ],
+      "q": {
+        "en": "What is the exponent of 2 in the prime factorisation of 208?",
+        "hi": "208 के अभाज्य गुणनखंडन में 2 की घात क्या है?"
+      },
+      "solution": {
+        "en": "Divide repeatedly by 2 until the odd prime remains.\n208 = 2^4×13",
+        "hi": "2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\n208 = 2^4×13"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.prime-factorisation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "q": {
+        "en": "What is the remainder on dividing 83 by 9?",
+        "hi": "83 को 9 से भाग देने पर शेषफल क्या होगा?"
+      },
+      "solution": {
+        "en": "Use Euclid’s division form a=bq+r to read the remainder.\n83 = 9×9 + 2",
+        "hi": "यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\n83 = 9×9 + 2"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.euclid-division",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "2028",
+          "hi": "2028"
+        },
+        {
+          "en": "1976",
+          "hi": "1976"
+        },
+        {
+          "en": "2002",
+          "hi": "2002"
+        },
+        {
+          "en": "4004",
+          "hi": "4004"
+        }
+      ],
+      "q": {
+        "en": "Find the LCM of 182 and 286.",
+        "hi": "182 और 286 का LCM कितना है?"
+      },
+      "solution": {
+        "en": "Find the HCF by prime factors or Euclid’s method, then use the product relation.\nHCF = 26\nLCM = 182×286/26 = 2002",
+        "hi": "अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nHCF = 26\nLCM = 182×286/26 = 2002"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.lcm",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "132",
+          "hi": "132"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        }
+      ],
+      "q": {
+        "en": "Find the HCF of 132 and 198.",
+        "hi": "132 और 198 का HCF क्या है?"
+      },
+      "solution": {
+        "en": "Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\n198 = 132×1 + 66\n132 = 66×2 + 0\nHCF = 66",
+        "hi": "यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\n198 = 132×1 + 66\n132 = 66×2 + 0\nHCF = 66"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.hcf",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "77",
+          "hi": "77"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "76",
+          "hi": "76"
+        },
+        {
+          "en": "154",
+          "hi": "154"
+        }
+      ],
+      "q": {
+        "en": "Find the HCF of 154 and 231.",
+        "hi": "154 और 231 का HCF क्या है?"
+      },
+      "solution": {
+        "en": "Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\n231 = 154×1 + 77\n154 = 77×2 + 0\nHCF = 77",
+        "hi": "यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\n231 = 154×1 + 77\n154 = 77×2 + 0\nHCF = 77"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.hcf",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "√81",
+          "hi": "√81"
+        },
+        {
+          "en": "29/9",
+          "hi": "29/9"
+        },
+        {
+          "en": "√29",
+          "hi": "√29"
+        },
+        {
+          "en": "5.25",
+          "hi": "5.25"
+        }
+      ],
+      "q": {
+        "en": "Which number is not rational?",
+        "hi": "कौन-सी संख्या परिमेय नहीं है?"
+      },
+      "solution": {
+        "en": "29 is not a perfect square, so √29 is irrational. √81 = 9 is an integer and the remaining choices are rational.",
+        "hi": "29 पूर्ण वर्ग नहीं है, इसलिए √29 अपरिमेय है। √81 = 9 पूर्णांक है और शेष विकल्प परिमेय हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.irrationality",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "q": {
+        "en": "After how many decimal places does 23/160 terminate in its simplest form?",
+        "hi": "सरल रूप में 23/160 का दशमलव प्रसार कितने दशमलव स्थानों पर समाप्त होगा?"
+      },
+      "solution": {
+        "en": "The numerator and denominator are coprime; take the larger exponent to make a power of ten.\n160 = 2^5×5^1\nmax(5, 1) = 5",
+        "hi": "अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\n160 = 2^5×5^1\nmax(5, 1) = 5"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.decimal-expansion",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ],
+      "q": {
+        "en": "What is the remainder on dividing 71 by 8?",
+        "hi": "71 को 8 से भाग देने पर शेषफल क्या होगा?"
+      },
+      "solution": {
+        "en": "Use Euclid’s division form a=bq+r to read the remainder.\n71 = 8×8 + 7",
+        "hi": "यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\n71 = 8×8 + 7"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.euclid-division",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "q": {
+        "en": "After how many decimal places does 19/125 terminate in its simplest form?",
+        "hi": "सरल रूप में 19/125 का दशमलव प्रसार कितने दशमलव स्थानों पर समाप्त होगा?"
+      },
+      "solution": {
+        "en": "The numerator and denominator are coprime; take the larger exponent to make a power of ten.\n125 = 2^0×5^3\nmax(0, 3) = 3",
+        "hi": "अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\n125 = 2^0×5^3\nmax(0, 3) = 3"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.decimal-expansion",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "q": {
+        "en": "What is the remainder on dividing 47 by 6?",
+        "hi": "47 को 6 से भाग देने पर शेषफल क्या होगा?"
+      },
+      "solution": {
+        "en": "Use Euclid’s division form a=bq+r to read the remainder.\n47 = 6×7 + 5",
+        "hi": "यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\n47 = 6×7 + 5"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.euclid-division",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ],
+      "q": {
+        "en": "What is the exponent of 2 in the prime factorisation of 544?",
+        "hi": "544 के अभाज्य गुणनखंडन में 2 की घात क्या है?"
+      },
+      "solution": {
+        "en": "Divide repeatedly by 2 until the odd prime remains.\n544 = 2^5×17",
+        "hi": "2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\n544 = 2^5×17"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.prime-factorisation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "√100",
+          "hi": "√100"
+        },
+        {
+          "en": "√31",
+          "hi": "√31"
+        },
+        {
+          "en": "6.25",
+          "hi": "6.25"
+        },
+        {
+          "en": "31/9",
+          "hi": "31/9"
+        }
+      ],
+      "q": {
+        "en": "Which option has a nonterminating, nonrepeating decimal expansion?",
+        "hi": "किस विकल्प का दशमलव प्रसार असांत और अनावर्ती है?"
+      },
+      "solution": {
+        "en": "31 is not a perfect square, so √31 is irrational. √100 = 10 is an integer and the remaining choices are rational.",
+        "hi": "31 पूर्ण वर्ग नहीं है, इसलिए √31 अपरिमेय है। √100 = 10 पूर्णांक है और शेष विकल्प परिमेय हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.irrationality",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "170",
+          "hi": "170"
+        },
+        {
+          "en": "86",
+          "hi": "86"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        }
+      ],
+      "q": {
+        "en": "Find the HCF of 255 and 340.",
+        "hi": "255 और 340 का HCF क्या है?"
+      },
+      "solution": {
+        "en": "Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\n340 = 255×1 + 85\n255 = 85×3 + 0\nHCF = 85",
+        "hi": "यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\n340 = 255×1 + 85\n255 = 85×3 + 0\nHCF = 85"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.hcf",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ],
+      "q": {
+        "en": "What is the exponent of 2 in the prime factorisation of 1216?",
+        "hi": "1216 के अभाज्य गुणनखंडन में 2 की घात क्या है?"
+      },
+      "solution": {
+        "en": "Divide repeatedly by 2 until the odd prime remains.\n1216 = 2^6×19",
+        "hi": "2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\n1216 = 2^6×19"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.prime-factorisation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "q": {
+        "en": "After how many decimal places does 7/40 terminate in its simplest form?",
+        "hi": "सरल रूप में 7/40 का दशमलव प्रसार कितने दशमलव स्थानों पर समाप्त होगा?"
+      },
+      "solution": {
+        "en": "The numerator and denominator are coprime; take the larger exponent to make a power of ten.\n40 = 2^3×5^1\nmax(3, 1) = 3",
+        "hi": "अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\n40 = 2^3×5^1\nmax(3, 1) = 3"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.decimal-expansion",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "73",
+          "hi": "73"
+        },
+        {
+          "en": "71",
+          "hi": "71"
+        }
+      ],
+      "q": {
+        "en": "Find the HCF of 216 and 360.",
+        "hi": "216 और 360 का HCF क्या है?"
+      },
+      "solution": {
+        "en": "Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\n360 = 216×1 + 144\n216 = 144×1 + 72\n144 = 72×2 + 0\nHCF = 72",
+        "hi": "यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\n360 = 216×1 + 144\n216 = 144×1 + 72\n144 = 72×2 + 0\nHCF = 72"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.hcf",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "√11",
+          "hi": "√11"
+        },
+        {
+          "en": "2.25",
+          "hi": "2.25"
+        },
+        {
+          "en": "11/9",
+          "hi": "11/9"
+        },
+        {
+          "en": "√36",
+          "hi": "√36"
+        }
+      ],
+      "q": {
+        "en": "Which number is irrational?",
+        "hi": "निम्न में कौन-सी संख्या अपरिमेय है?"
+      },
+      "solution": {
+        "en": "11 is not a perfect square, so √11 is irrational. √36 = 6 is an integer and the remaining choices are rational.",
+        "hi": "11 पूर्ण वर्ग नहीं है, इसलिए √11 अपरिमेय है। √36 = 6 पूर्णांक है और शेष विकल्प परिमेय हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.irrationality",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        }
+      ],
+      "q": {
+        "en": "Find the HCF of 182 and 286.",
+        "hi": "182 और 286 का HCF क्या है?"
+      },
+      "solution": {
+        "en": "Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\n286 = 182×1 + 104\n182 = 104×1 + 78\n104 = 78×1 + 26\n78 = 26×3 + 0\nHCF = 26",
+        "hi": "यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\n286 = 182×1 + 104\n182 = 104×1 + 78\n104 = 78×1 + 26\n78 = 26×3 + 0\nHCF = 26"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.hcf",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH01-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "792",
+          "hi": "792"
+        },
+        {
+          "en": "462",
+          "hi": "462"
+        },
+        {
+          "en": "396",
+          "hi": "396"
+        },
+        {
+          "en": "330",
+          "hi": "330"
+        }
+      ],
+      "q": {
+        "en": "Find the LCM of 132 and 198.",
+        "hi": "132 और 198 का LCM कितना है?"
+      },
+      "solution": {
+        "en": "Find the HCF by prime factors or Euclid’s method, then use the product relation.\nHCF = 66\nLCM = 132×198/66 = 396",
+        "hi": "अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nHCF = 66\nLCM = 132×198/66 = 396"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH01.lcm",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Real Numbers",
+    "hi": "वास्तविक संख्याएँ"
+  },
+  "version": "1.0"
+}

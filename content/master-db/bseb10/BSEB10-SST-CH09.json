@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH09",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Identify and survey the region’s resources.",
+          "hi": "क्षेत्र के संसाधनों की पहचान और सर्वेक्षण"
+        },
+        {
+          "en": "Extract all resources at once.",
+          "hi": "सब संसाधन तुरंत निकालना"
+        },
+        {
+          "en": "Stop imports first.",
+          "hi": "पहले आयात रोकना"
+        },
+        {
+          "en": "Assign the land one use only.",
+          "hi": "भूमि का एक ही उपयोग तय करना"
+        }
+      ],
+      "q": {
+        "en": "What is a logical first step in resource planning?",
+        "hi": "संसाधन नियोजन का पहला तर्कसंगत कदम क्या है?"
+      },
+      "solution": {
+        "en": "Planners need to know the quantity, quality and location of resources before planning use.",
+        "hi": "मात्रा, गुणवत्ता और स्थान जानकर उपयोग की योजना बनती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.resource-planning",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Black",
+          "hi": "काली"
+        },
+        {
+          "en": "Red",
+          "hi": "लाल"
+        },
+        {
+          "en": "Alluvial",
+          "hi": "जलोढ़"
+        },
+        {
+          "en": "Laterite",
+          "hi": "लैटेराइट"
+        }
+      ],
+      "q": {
+        "en": "Which soil is formed from river deposits?",
+        "hi": "नदी के निक्षेप से कौन-सी मिट्टी बनती है?"
+      },
+      "solution": {
+        "en": "Rivers deposit transported silt, sand and clay.",
+        "hi": "नदी लाई गई गाद, रेत और चिकनी सामग्री जमाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.alluvial-soil",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Fresh river silt",
+          "hi": "नदी की नई गाद"
+        },
+        {
+          "en": "Very high salt content",
+          "hi": "नमक की बहुत अधिक मात्रा"
+        },
+        {
+          "en": "Extremely fast drainage",
+          "hi": "अत्यधिक तेज जल निकास"
+        },
+        {
+          "en": "Moisture retention",
+          "hi": "नमी धारण क्षमता"
+        }
+      ],
+      "q": {
+        "en": "What property makes black soil useful for cotton?",
+        "hi": "काली मिट्टी किस गुण के कारण कपास के लिए उपयोगी मानी जाती है?"
+      },
+      "solution": {
+        "en": "Black soil can retain moisture for a long time.",
+        "hi": "यह मिट्टी लंबे समय तक नमी रख सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.black-soil",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Removing vegetation from the slope",
+          "hi": "ढाल को वनस्पति से खाली करना"
+        },
+        {
+          "en": "Removing all field bunds",
+          "hi": "सभी मेड़ हटाना"
+        },
+        {
+          "en": "Deep ploughing downhill",
+          "hi": "ढाल की दिशा में गहरी जुताई"
+        },
+        {
+          "en": "Contour ploughing",
+          "hi": "समोच्च जुताई"
+        }
+      ],
+      "q": {
+        "en": "Which measure reduces the washing away of soil on a hillside?",
+        "hi": "पहाड़ी ढाल पर कौन-सा उपाय पानी के साथ मिट्टी का बहाव घटाता है?"
+      },
+      "solution": {
+        "en": "Ploughing along lines of equal elevation slows water runoff.",
+        "hi": "समान ऊँचाई के साथ जुताई से बहते पानी की गति घटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.contour-ploughing",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Continuous overpumping",
+          "hi": "लगातार अतिरिक्त पंपिंग"
+        },
+        {
+          "en": "Filling in ponds",
+          "hi": "तालाबों को पाट देना"
+        },
+        {
+          "en": "Allowing rainwater to infiltrate",
+          "hi": "वर्षाजल को जमीन के भीतर जाने देना"
+        },
+        {
+          "en": "Covering more ground with impermeable surfaces",
+          "hi": "अधिक क्षेत्र को अभेद्य सतह से ढकना"
+        }
+      ],
+      "q": {
+        "en": "What helps recharge groundwater?",
+        "hi": "भूजल पुनर्भरण में क्या मदद करता है?"
+      },
+      "solution": {
+        "en": "Some of the water entering the soil reaches the aquifer.",
+        "hi": "मिट्टी में प्रवेश करने वाला कुछ पानी जलभृत तक पहुँचता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.groundwater-recharge",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Iron ore",
+          "hi": "लौह अयस्क"
+        },
+        {
+          "en": "Copper ore",
+          "hi": "ताँबा अयस्क"
+        },
+        {
+          "en": "Mica",
+          "hi": "अभ्रक"
+        },
+        {
+          "en": "Bauxite",
+          "hi": "बॉक्साइट"
+        }
+      ],
+      "q": {
+        "en": "Which is an example of a non-metallic mineral?",
+        "hi": "अधात्विक खनिज का उदाहरण क्या है?"
+      },
+      "solution": {
+        "en": "Extracting a metal from mica is not its principal use.",
+        "hi": "अभ्रक से धातु निकालना इसका मुख्य उपयोग नहीं है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.mica",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Floods cease everywhere.",
+          "hi": "बाढ़ हर जगह समाप्त होती है"
+        },
+        {
+          "en": "Soil minerals form automatically.",
+          "hi": "मिट्टी में खनिज अपने-आप बनते हैं"
+        },
+        {
+          "en": "Animal movement and reproduction can be disrupted.",
+          "hi": "जीवों की आवाजाही और प्रजनन बाधित हो सकते हैं"
+        },
+        {
+          "en": "All organisms gain new habitat.",
+          "hi": "सभी जीवों के लिए नया आवास बनता है"
+        }
+      ],
+      "q": {
+        "en": "What can happen when forest habitat is fragmented?",
+        "hi": "वन में आवास खंडन का क्या असर होता है?"
+      },
+      "solution": {
+        "en": "Animals may find it harder to move between isolated patches of habitat.",
+        "hi": "अलग पड़े आवासों के बीच जीवों की आवाजाही कठिन हो सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.habitat-fragmentation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Both wind and coal are renewable.",
+          "hi": "पवन और कोयला दोनों नवीकरणीय"
+        },
+        {
+          "en": "Solar energy is renewable and petroleum is non-renewable.",
+          "hi": "सौर ऊर्जा नवीकरणीय और पेट्रोलियम अनवीकरणीय"
+        },
+        {
+          "en": "Petroleum is renewable and sunlight is non-renewable.",
+          "hi": "पेट्रोलियम नवीकरणीय और सूर्य अनवीकरणीय"
+        },
+        {
+          "en": "Coal is renewable and wind is non-renewable.",
+          "hi": "कोयला नवीकरणीय और पवन अनवीकरणीय"
+        }
+      ],
+      "q": {
+        "en": "Which pair is classified correctly?",
+        "hi": "कौन-सा जोड़ा सही वर्गीकृत है?"
+      },
+      "solution": {
+        "en": "Petroleum reserves do not regenerate on a human timescale.",
+        "hi": "पेट्रोलियम भंडार मानव समयमान पर फिर नहीं बनते।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.energy-classification",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only look at the amount of electricity.",
+          "hi": "केवल बिजली की मात्रा देखें"
+        },
+        {
+          "en": "Consider irrigation and power along with displacement and environmental change.",
+          "hi": "सिंचाई और बिजली के साथ विस्थापन व पर्यावरणीय बदलाव भी देखें"
+        },
+        {
+          "en": "Consider only building costs.",
+          "hi": "केवल निर्माण लागत देखें"
+        },
+        {
+          "en": "Ignore the population downstream.",
+          "hi": "नदी के नीचे की आबादी की अनदेखी करें"
+        }
+      ],
+      "q": {
+        "en": "How should the impact of a large dam be assessed?",
+        "hi": "बड़े बाँध के प्रभाव का आकलन किस तरह करना चाहिए?"
+      },
+      "solution": {
+        "en": "Resource decisions involve benefits, costs and how they are distributed.",
+        "hi": "संसाधन निर्णय में लाभ, लागत और वितरण तीनों मायने रखते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.dam-assessment",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Its use is technically possible, economically viable and socially acceptable.",
+          "hi": "उपयोग तकनीकी रूप से संभव, आर्थिक रूप से व्यवहार्य और सामाजिक रूप से स्वीकार्य हो।"
+        },
+        {
+          "en": "It has a distinctive colour but no technology exists to use it.",
+          "hi": "उसका रंग अलग हो और उसे इस्तेमाल करने की कोई तकनीक न हो।"
+        },
+        {
+          "en": "It is found somewhere without any consideration of its usefulness.",
+          "hi": "वह कहीं पाया जाए और उसकी उपयोगिता पर विचार ही न हो।"
+        },
+        {
+          "en": "It can be extracted regardless of cost and social acceptance.",
+          "hi": "उसे निकालना संभव हो लेकिन उपयोग की लागत और सामाजिक स्वीकार्यता मायने न रखें।"
+        }
+      ],
+      "q": {
+        "en": "Under what conditions can a natural material be used as a resource?",
+        "hi": "किस स्थिति में किसी प्राकृतिक पदार्थ का उपयोग संसाधन के रूप में संभव माना जाएगा?"
+      },
+      "solution": {
+        "en": "Resource use depends on technology, cost and social acceptance.",
+        "hi": "संसाधन का उपयोग तकनीक, लागत और सामाजिक स्वीकार्यता तीनों पर निर्भर करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.resource-criteria",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Human resource, natural, human-made",
+          "hi": "मानव संसाधन, प्राकृतिक, मानव-निर्मित"
+        },
+        {
+          "en": "Natural, human-made, human resource",
+          "hi": "प्राकृतिक, मानव-निर्मित, मानव संसाधन"
+        },
+        {
+          "en": "Human-made, human resource, natural",
+          "hi": "मानव-निर्मित, मानव संसाधन, प्राकृतिक"
+        },
+        {
+          "en": "Natural, human resource, human-made",
+          "hi": "प्राकृतिक, मानव संसाधन, मानव-निर्मित"
+        }
+      ],
+      "q": {
+        "en": "How are water, a road and a skill correctly classified?",
+        "hi": "जल, सड़क और कौशल का सही वर्गीकरण कौन-सा है?"
+      },
+      "solution": {
+        "en": "Water occurs naturally, roads are built and skills are human capabilities.",
+        "hi": "जल प्राकृतिक है, सड़क मनुष्य बनाता है और कौशल लोगों की क्षमता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.resource-types",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Every district has exactly the same amount of every resource.",
+          "hi": "हर जिले में एक ही संसाधन समान मात्रा में होता है।"
+        },
+        {
+          "en": "A district’s needs are determined solely by its name.",
+          "hi": "जिलों की जरूरतें केवल उनके नाम से तय होती हैं।"
+        },
+        {
+          "en": "Local availability makes no difference to resource use.",
+          "hi": "स्थानीय उपलब्धता संसाधन उपयोग पर असर नहीं डालती।"
+        },
+        {
+          "en": "Available resources and local needs may differ.",
+          "hi": "उपलब्ध संसाधन और स्थानीय जरूरतें अलग हो सकती हैं।"
+        }
+      ],
+      "q": {
+        "en": "Why is local planning needed when two districts have different amounts of resources?",
+        "hi": "दो जिलों में संसाधन अलग-अलग मात्रा में हों, तो स्थानीय योजना क्यों जरूरी होगी?"
+      },
+      "solution": {
+        "en": "Planning should match the resources and needs of each area.",
+        "hi": "योजना उस क्षेत्र की उपलब्धता और जरूरतों से मेल खानी चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.uneven-distribution",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Available labour, technology, institutions and costs",
+          "hi": "उपलब्ध श्रम, तकनीक, संस्थाएँ और लागत"
+        },
+        {
+          "en": "Only the colours on the map",
+          "hi": "सिर्फ नक्शे के रंग"
+        },
+        {
+          "en": "Only the length of the district’s name",
+          "hi": "सिर्फ जिले के नाम की लंबाई"
+        },
+        {
+          "en": "Only the price of an old newspaper",
+          "hi": "सिर्फ पुराने अखबार का मूल्य"
+        }
+      ],
+      "q": {
+        "en": "Local resources have been surveyed. What should be assessed before deciding how to use them?",
+        "hi": "स्थानीय संसाधनों का सर्वेक्षण हो चुका है। उपयोग तय करने से पहले किसका आकलन करना चाहिए?"
+      },
+      "solution": {
+        "en": "These factors help determine whether a proposed use is practicable.",
+        "hi": "इनका आकलन बताता है कि प्रस्तावित उपयोग व्यवहार में संभव है या नहीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.resource-assessment",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Meeting present water needs while protecting future supply",
+          "hi": "आज की जल जरूरतें पूरी करते हुए भविष्य की आपूर्ति बचाना"
+        },
+        {
+          "en": "Paving every open surface rather than allowing recharge",
+          "hi": "पुनर्भरण की जगह हर खुली सतह पक्की कर देना"
+        },
+        {
+          "en": "Pumping an aquifer dry today",
+          "hi": "आज ही जलभृत का सारा पानी निकाल लेना"
+        },
+        {
+          "en": "Felling all forests without considering future needs",
+          "hi": "भविष्य की आवश्यकता देखे बिना सारे वन काटना"
+        }
+      ],
+      "q": {
+        "en": "Which decision illustrates sustainable development?",
+        "hi": "कौन-सा निर्णय सतत विकास का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Sustainable development meets present needs while preserving the ability of future generations to meet theirs.",
+        "hi": "सतत विकास वर्तमान जरूरत पूरी करते हुए आने वाली पीढ़ियों की क्षमता सुरक्षित रखता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.sustainable-use",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "A road is built on the field.",
+          "hi": "मैदान पर सड़क बनती है।"
+        },
+        {
+          "en": "Houses are built on the field.",
+          "hi": "मैदान पर घर बनाए जाते हैं।"
+        },
+        {
+          "en": "A factory is built on the field.",
+          "hi": "मैदान पर कारखाना बनाया जाता है।"
+        },
+        {
+          "en": "Livestock graze on a field.",
+          "hi": "मैदान पर पशु चरते हैं।"
+        }
+      ],
+      "q": {
+        "en": "Which example shows land being used as pasture?",
+        "hi": "किस उदाहरण में भूमि का उपयोग चरागाह के रूप में हो रहा है?"
+      },
+      "solution": {
+        "en": "Pasture is land used for grazing livestock.",
+        "hi": "चरागाह पशुओं के चरने के लिए इस्तेमाल होने वाली भूमि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.land-use",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Organic matter alone",
+          "hi": "केवल कार्बनिक पदार्थ"
+        },
+        {
+          "en": "Sodium salts",
+          "hi": "सोडियम लवण"
+        },
+        {
+          "en": "Calcium carbonate alone",
+          "hi": "केवल कैल्शियम कार्बोनेट"
+        },
+        {
+          "en": "Iron compounds",
+          "hi": "लौह यौगिक"
+        }
+      ],
+      "q": {
+        "en": "Which compounds are associated with the colour of red soil?",
+        "hi": "लाल मिट्टी का रंग किन यौगिकों से जुड़ा होता है?"
+      },
+      "solution": {
+        "en": "The colour of red soil is associated with iron compounds.",
+        "hi": "लाल मिट्टी का रंग लौह यौगिकों से जुड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.red-soil",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Fresh river silt",
+          "hi": "नदी की ताजा गाद"
+        },
+        {
+          "en": "Black soil",
+          "hi": "काली मिट्टी"
+        },
+        {
+          "en": "Alluvial soil",
+          "hi": "जलोढ़ मिट्टी"
+        },
+        {
+          "en": "Laterite soil",
+          "hi": "लैटेराइट मिट्टी"
+        }
+      ],
+      "q": {
+        "en": "Where is intense leaching associated with soil formation?",
+        "hi": "तीव्र निक्षालन की प्रक्रिया किस मिट्टी के निर्माण से जुड़ी है?"
+      },
+      "solution": {
+        "en": "Intense leaching can contribute to the formation of laterite soil.",
+        "hi": "तीव्र निक्षालन से लैटेराइट मिट्टी बन सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.laterite-soil",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Running water and wind",
+          "hi": "बहता पानी और पवन"
+        },
+        {
+          "en": "Sunlight and shade",
+          "hi": "सूर्य का प्रकाश और छाया"
+        },
+        {
+          "en": "Still air and low light",
+          "hi": "स्थिर हवा और कम रोशनी"
+        },
+        {
+          "en": "Changes in soil colour alone",
+          "hi": "केवल मिट्टी के रंग में बदलाव"
+        }
+      ],
+      "q": {
+        "en": "Which natural agents can directly carry away soil from an exposed field?",
+        "hi": "खुले खेत की ऊपरी मिट्टी को सीधे बहा या उड़ा सकने वाले प्राकृतिक कारक कौन-से हैं?"
+      },
+      "solution": {
+        "en": "Wind and running water can remove fertile topsoil.",
+        "hi": "तेज हवा या बहता पानी उपजाऊ ऊपरी मिट्टी को हटा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.erosion-agents",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Community conservation",
+          "hi": "सामुदायिक संरक्षण"
+        },
+        {
+          "en": "Overgrazing",
+          "hi": "अतिचराई"
+        },
+        {
+          "en": "Regulating grazing",
+          "hi": "चराई का नियमन"
+        },
+        {
+          "en": "Planting trees",
+          "hi": "वृक्षारोपण"
+        }
+      ],
+      "q": {
+        "en": "Which human activity can remove pasture cover and increase land degradation?",
+        "hi": "किस मानवीय गतिविधि से चरागाह की वनस्पति घटकर भूमि क्षरण बढ़ सकता है?"
+      },
+      "solution": {
+        "en": "Sustained excessive grazing puts pressure on plant cover.",
+        "hi": "लगातार जरूरत से अधिक चराई वनस्पति पर दबाव बढ़ाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.overgrazing",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Removing vegetation",
+          "hi": "वनस्पति हटाना"
+        },
+        {
+          "en": "Ploughing straight downhill",
+          "hi": "ढाल की दिशा में जुताई"
+        },
+        {
+          "en": "Terrace farming",
+          "hi": "सीढ़ीदार खेती"
+        },
+        {
+          "en": "Overgrazing",
+          "hi": "अतिचराई"
+        }
+      ],
+      "q": {
+        "en": "What soil conservation method turns a slope into a series of level plots?",
+        "hi": "ढाल को छोटे समतल खेतों में बाँटकर मिट्टी बचाने की विधि क्या है?"
+      },
+      "solution": {
+        "en": "Terraces can slow runoff and reduce soil erosion on slopes.",
+        "hi": "सीढ़ीनुमा खेत ढाल पर पानी की गति और मृदा कटाव कम कर सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.terracing",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only identifying minerals",
+          "hi": "केवल खनिज की पहचान में"
+        },
+        {
+          "en": "Drinking, irrigation and industry",
+          "hi": "पीने, सिंचाई और उद्योग में"
+        },
+        {
+          "en": "Only preparing electricity bills",
+          "hi": "सिर्फ बिजली बिल तैयार करने में"
+        },
+        {
+          "en": "Only painting road markings",
+          "hi": "केवल सड़क चिह्न बनाने में"
+        }
+      ],
+      "q": {
+        "en": "What are common uses of water from rain, rivers and groundwater?",
+        "hi": "वर्षा, नदियों और भूजल से प्राप्त पानी किन कार्यों में लगाया जाता है?"
+      },
+      "solution": {
+        "en": "Water sources meet household, agricultural and industrial needs.",
+        "hi": "जल स्रोत घरेलू, कृषि और औद्योगिक जरूरतें पूरी करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.water-uses",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Metal recycling",
+          "hi": "धातु पुनर्चक्रण"
+        },
+        {
+          "en": "Fragmenting wildlife habitat",
+          "hi": "वन्यजीव आवास का खंडन"
+        },
+        {
+          "en": "Water storage",
+          "hi": "जल भंडारण"
+        },
+        {
+          "en": "Excavating alluvial soil",
+          "hi": "जलोढ़ मिट्टी की खुदाई"
+        }
+      ],
+      "q": {
+        "en": "Holding water during the rains for use in dry months illustrates what function of a dam?",
+        "hi": "वर्षा के समय पानी रोककर सूखे महीनों के लिए रखना बाँध के किस काम का उदाहरण है?"
+      },
+      "solution": {
+        "en": "A dam can store water for later use.",
+        "hi": "बाँध पानी जमा कर बाद में उपयोग के लिए उपलब्ध करा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.dam-storage",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sealing open ground with an impermeable layer",
+          "hi": "खुले मैदान पर अभेद्य परत बिछाना"
+        },
+        {
+          "en": "Overpumping an aquifer",
+          "hi": "जलभृत से जरूरत से अधिक पानी निकालना"
+        },
+        {
+          "en": "Rainwater harvesting",
+          "hi": "वर्षाजल संचयन"
+        },
+        {
+          "en": "Filling in ponds",
+          "hi": "तालाब पाटना"
+        }
+      ],
+      "q": {
+        "en": "Which measure can collect rainwater locally for use or conservation?",
+        "hi": "कौन-सा विकल्प स्थानीय स्तर पर वर्षा का पानी इकट्ठा करके उपयोग या संरक्षण की सुविधा देता है?"
+      },
+      "solution": {
+        "en": "Rainwater harvesting collects rainfall locally for use or conservation.",
+        "hi": "वर्षाजल संचयन में स्थानीय उपयोग या संरक्षण के लिए बारिश का पानी एकत्र किया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.local-water",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Planting trees, building bunds, controlling grazing and collecting water",
+          "hi": "पेड़ लगाना, मेड़ बनाना, चराई नियंत्रित करना और पानी जमा करना"
+        },
+        {
+          "en": "Overgrazing and overpumping water",
+          "hi": "अतिचराई और पानी की अतिरिक्त पंपिंग"
+        },
+        {
+          "en": "Cutting all trees and removing bunds",
+          "hi": "सभी पेड़ काटना और मेड़ हटाना"
+        },
+        {
+          "en": "Filling ponds and increasing rapid runoff",
+          "hi": "तालाब भरना और ढाल पर तेज बहाव बढ़ाना"
+        }
+      ],
+      "q": {
+        "en": "Which set of actions suits a plan to conserve both land and water across a watershed?",
+        "hi": "कौन-सा समूह जलागम क्षेत्र में भूमि और पानी दोनों बचाने की योजना के अनुकूल है?"
+      },
+      "solution": {
+        "en": "Watershed management combines measures for vegetation, soil and water.",
+        "hi": "जलागम प्रबंधन कई उपायों से वनस्पति, मिट्टी और जल को साथ संभालता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.watershed-management",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Trees turn rain into faster runoff.",
+          "hi": "पेड़ बारिश को तेज बहाव में बदल देते हैं।"
+        },
+        {
+          "en": "Trees increase erosion of fertile topsoil.",
+          "hi": "पेड़ मिट्टी की उपजाऊ परत का कटाव बढ़ाते हैं।"
+        },
+        {
+          "en": "Roots wash the soil away.",
+          "hi": "जड़ें मिट्टी को दूर बहा देती हैं।"
+        },
+        {
+          "en": "Roots hold soil and vegetation slows runoff.",
+          "hi": "जड़ें मिट्टी को थामती हैं और वनस्पति बहाव धीमा करती है।"
+        }
+      ],
+      "q": {
+        "en": "How does vegetation on a slope help protect fertile soil?",
+        "hi": "ढाल पर वनस्पति बनी रहने से उपजाऊ मिट्टी की रक्षा कैसे होती है?"
+      },
+      "solution": {
+        "en": "Vegetation cuts erosion by binding soil and slowing runoff.",
+        "hi": "वनस्पति मिट्टी बाँधकर और पानी का बहाव धीमा करके अपरदन घटाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.forests-and-soil",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "The sediment in the pond automatically doubles.",
+          "hi": "तालाब में गाद अपने आप दोगुनी होती है।"
+        },
+        {
+          "en": "Less sediment can leave more room for water.",
+          "hi": "कम गाद भरने से पानी के लिए ज्यादा जगह बच सकती है।"
+        },
+        {
+          "en": "The pond immediately loses all water storage capacity.",
+          "hi": "तालाब की सारी जलधारण क्षमता तुरंत समाप्त हो जाती है।"
+        },
+        {
+          "en": "Pond space decreases even though erosion has not increased.",
+          "hi": "मिट्टी का कटाव बढ़े बिना तालाब की जगह कम हो जाती है।"
+        }
+      ],
+      "q": {
+        "en": "How can less erosion on a slope help the storage capacity of a pond below it?",
+        "hi": "ढाल पर मृदा अपरदन कम होने से नीचे के तालाब की भंडारण क्षमता को क्या फायदा हो सकता है?"
+      },
+      "solution": {
+        "en": "With less soil washing down, sediment accumulates more slowly in the pond.",
+        "hi": "कम मिट्टी बहकर आने से तालाब में गाद धीमे जमा होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.sedimentation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Tree planting and protected areas",
+          "hi": "वृक्षारोपण और संरक्षित क्षेत्र"
+        },
+        {
+          "en": "Deforestation and fire",
+          "hi": "वन कटाव और आग"
+        },
+        {
+          "en": "Community monitoring and sustainable use",
+          "hi": "सामुदायिक निगरानी और सतत उपयोग"
+        },
+        {
+          "en": "Regulated grazing and forest protection",
+          "hi": "चराई का नियमन और वन संरक्षण"
+        }
+      ],
+      "q": {
+        "en": "Besides habitat fragmentation, which two threats can reduce forest biodiversity?",
+        "hi": "आवास खंडन के अलावा कौन-से दो खतरे वन जैव विविधता घटा सकते हैं?"
+      },
+      "solution": {
+        "en": "Deforestation and fire can diminish habitats and forest life.",
+        "hi": "वन कटाव और आग से रहने के स्थान और वन का जीवन घट सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.biodiversity",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Village communities monitor compliance with conservation rules.",
+          "hi": "ग्रामीण समुदाय संरक्षण के नियमों की निगरानी करें।"
+        },
+        {
+          "en": "Illegal felling increases in protected areas.",
+          "hi": "संरक्षित क्षेत्रों में अवैध कटाई बढ़े।"
+        },
+        {
+          "en": "Villagers remove all local conservation rules.",
+          "hi": "गाँव वाले सभी स्थानीय संरक्षण नियम हटाएँ।"
+        },
+        {
+          "en": "All communities are excluded from conservation.",
+          "hi": "सभी समुदायों को संरक्षण से दूर रखा जाए।"
+        }
+      ],
+      "q": {
+        "en": "Besides protected areas, what local participation can strengthen forest conservation?",
+        "hi": "संरक्षित क्षेत्र बनाने के साथ स्थानीय स्तर पर कौन-सी भागीदारी वन संरक्षण को मजबूत कर सकती है?"
+      },
+      "solution": {
+        "en": "Local communities can help make rules and monitor whether they are followed.",
+        "hi": "स्थानीय समुदाय नियम बनाने और उनका पालन देखने में योगदान कर सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.community-conservation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Iron ore",
+          "hi": "लौह अयस्क"
+        },
+        {
+          "en": "Solar energy",
+          "hi": "सौर ऊर्जा"
+        },
+        {
+          "en": "Groundwater",
+          "hi": "भूजल"
+        },
+        {
+          "en": "Mica",
+          "hi": "अभ्रक"
+        }
+      ],
+      "q": {
+        "en": "Which example is a metallic mineral?",
+        "hi": "कौन-सा उदाहरण धात्विक खनिज का है?"
+      },
+      "solution": {
+        "en": "Iron ore is a source of iron.",
+        "hi": "लौह अयस्क से लोहा प्राप्त किया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.metallic-minerals",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH09-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Every mineral is automatically regenerated.",
+          "hi": "हर खनिज अपने आप नया बन जाता है।"
+        },
+        {
+          "en": "It can reduce the need to mine fresh ore.",
+          "hi": "नए अयस्क की खुदाई की जरूरत घट सकती है।"
+        },
+        {
+          "en": "It always doubles the need for fresh ore.",
+          "hi": "नए अयस्क की जरूरत हमेशा दोगुनी होती है।"
+        },
+        {
+          "en": "It only increases water storage in rivers.",
+          "hi": "सिर्फ नदियों का जल भंडारण बढ़ता है।"
+        }
+      ],
+      "q": {
+        "en": "How does recovering and reusing metal from scrap conserve minerals?",
+        "hi": "कबाड़ से धातु निकालकर फिर उपयोग करने से खनिज संरक्षण कैसे होता है?"
+      },
+      "solution": {
+        "en": "Recycled metal can replace some of the metal that would otherwise come from newly mined ore.",
+        "hi": "पुनर्चक्रित धातु नए अयस्क से मिलने वाली कुछ धातु की जगह ले सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH09.mineral-recycling",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "India: Resources and Their Use",
+    "hi": "भारत : संसाधन एवं उपयोग"
+  },
+  "version": "1.0"
+}

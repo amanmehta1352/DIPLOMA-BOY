@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH16",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Defence",
+          "hi": "रक्षा"
+        },
+        {
+          "en": "Cleaning village roads",
+          "hi": "ग्राम सड़क की सफाई"
+        },
+        {
+          "en": "Police",
+          "hi": "पुलिस"
+        },
+        {
+          "en": "Public order",
+          "hi": "सार्वजनिक व्यवस्था"
+        }
+      ],
+      "q": {
+        "en": "What is an example of a subject on India’s Union List?",
+        "hi": "भारतीय संघ सूची का उदाहरण क्या है?"
+      },
+      "solution": {
+        "en": "Defence is a national subject.",
+        "hi": "रक्षा राष्ट्रीय स्तर का विषय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.union-list",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Public order",
+          "hi": "सार्वजनिक व्यवस्था"
+        },
+        {
+          "en": "Education",
+          "hi": "शिक्षा"
+        },
+        {
+          "en": "Currency",
+          "hi": "मुद्रा"
+        },
+        {
+          "en": "Foreign policy",
+          "hi": "विदेश नीति"
+        }
+      ],
+      "q": {
+        "en": "Which subject is on the Concurrent List?",
+        "hi": "समवर्ती सूची में कौन-सा विषय है?"
+      },
+      "solution": {
+        "en": "Both the Centre and the states can make laws on education.",
+        "hi": "शिक्षा पर केंद्र और राज्य दोनों को कानून बनाने की शक्ति है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.concurrent-list",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only panchayat employees",
+          "hi": "केवल पंचायत कर्मचारी"
+        },
+        {
+          "en": "Only the mukhiya",
+          "hi": "केवल मुखिया"
+        },
+        {
+          "en": "Voters registered in the panchayat area",
+          "hi": "पंचायत क्षेत्र की सूची में दर्ज मतदाता"
+        },
+        {
+          "en": "Only block officials",
+          "hi": "केवल प्रखंड अधिकारी"
+        }
+      ],
+      "q": {
+        "en": "Who belongs to the Gram Sabha?",
+        "hi": "ग्राम सभा में कौन शामिल होता है?"
+      },
+      "solution": {
+        "en": "The Gram Sabha directly comprises the registered local voters.",
+        "hi": "ग्राम सभा सीधे स्थानीय मतदाताओं का निकाय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.gram-sabha",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Zila Parishad",
+          "hi": "जिला परिषद"
+        },
+        {
+          "en": "Gram Kachahari",
+          "hi": "ग्राम कचहरी"
+        },
+        {
+          "en": "Panchayat Samiti",
+          "hi": "पंचायत समिति"
+        },
+        {
+          "en": "Municipal Corporation",
+          "hi": "नगर निगम"
+        }
+      ],
+      "q": {
+        "en": "Which body functions at block level in Bihar’s panchayati raj?",
+        "hi": "बिहार में प्रखंड स्तरीय पंचायती निकाय कौन-सा है?"
+      },
+      "solution": {
+        "en": "The Panchayat Samiti is above the Gram Panchayat and below the Zila Parishad.",
+        "hi": "ग्राम पंचायत के ऊपर और जिला परिषद के नीचे पंचायत समिति होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.block-panchayat",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "The term of the Lok Sabha",
+          "hi": "लोकसभा के कार्यकाल से"
+        },
+        {
+          "en": "Press taxes",
+          "hi": "प्रेस पर कर"
+        },
+        {
+          "en": "Foreign policy",
+          "hi": "विदेश नीति"
+        },
+        {
+          "en": "Urban local bodies",
+          "hi": "नगरीय निकाय"
+        }
+      ],
+      "q": {
+        "en": "What does the 74th Constitutional Amendment principally concern?",
+        "hi": "74वाँ संविधान संशोधन मुख्यतः किससे जुड़ा है?"
+      },
+      "solution": {
+        "en": "It strengthened the constitutional framework for municipalities.",
+        "hi": "इसने नगर निकायों के संवैधानिक ढाँचे को मजबूत किया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.constitution-amendment-74",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Preparing all state budgets",
+          "hi": "सभी राज्य बजट स्वयं बनाना"
+        },
+        {
+          "en": "Resolving disputes over jurisdiction",
+          "hi": "अधिकार क्षेत्र के विवादों का समाधान"
+        },
+        {
+          "en": "Making laws on the government’s behalf",
+          "hi": "सरकार की ओर से कानून बनाना"
+        },
+        {
+          "en": "Contesting national and state elections",
+          "hi": "केंद्र और राज्य के चुनाव लड़ना"
+        }
+      ],
+      "q": {
+        "en": "What is the role of an independent judiciary in a federation?",
+        "hi": "संघवाद में स्वतंत्र न्यायपालिका का काम क्या है?"
+      },
+      "solution": {
+        "en": "The judiciary can clarify the limits of powers under the Constitution.",
+        "hi": "न्यायपालिका संविधान के अनुसार अधिकारों की सीमा स्पष्ट कर सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.federal-judiciary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "A party’s election symbol",
+          "hi": "राजनीतिक दल का चुनाव चिह्न"
+        },
+        {
+          "en": "A local newspaper",
+          "hi": "स्थानीय समाचार पत्र"
+        },
+        {
+          "en": "The Constitution",
+          "hi": "संविधान"
+        },
+        {
+          "en": "One department’s annual letter",
+          "hi": "एक विभाग का वार्षिक पत्र"
+        }
+      ],
+      "q": {
+        "en": "What is the basis for the distribution of powers among levels of government in federalism?",
+        "hi": "संघवाद में शासन के अलग स्तरों को अधिकार किस आधार पर मिलते हैं?"
+      },
+      "solution": {
+        "en": "The Constitution divides authority among levels of government.",
+        "hi": "संविधान शासन के स्तरों के बीच अधिकार बाँटता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.federalism",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Local institutions take all powers from the national government.",
+          "hi": "स्थानीय संस्थाएँ केंद्र की सभी शक्तियाँ ले लेती हैं।"
+        },
+        {
+          "en": "Each level has some powers of its own.",
+          "hi": "हर स्तर के पास कुछ अपने अधिकार होते हैं।"
+        },
+        {
+          "en": "Every level has identical constitutional powers.",
+          "hi": "हर स्तर को संविधान में बिल्कुल वही शक्तियाँ मिलती हैं।"
+        },
+        {
+          "en": "States get all their powers from temporary verbal permission.",
+          "hi": "सभी राज्यों के सारे अधिकार अस्थायी मौखिक अनुमति से आते हैं।"
+        }
+      ],
+      "q": {
+        "en": "Which statement about the powers of each level in a federation is correct?",
+        "hi": "संघीय व्यवस्था में हर स्तर के अधिकारों के बारे में कौन-सा कथन सही है?"
+      },
+      "solution": {
+        "en": "A federation assigns powers constitutionally to different levels.",
+        "hi": "संघवाद में अलग स्तरों के अधिकार संवैधानिक रूप से निर्धारित होते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.federal-autonomy",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Foreign policy and currency",
+          "hi": "विदेश नीति और मुद्रा"
+        },
+        {
+          "en": "Municipal drains and drinking water",
+          "hi": "नगर नालियाँ और पेयजल"
+        },
+        {
+          "en": "Forests and education",
+          "hi": "वन और शिक्षा"
+        },
+        {
+          "en": "Police and public order",
+          "hi": "पुलिस और सार्वजनिक व्यवस्था"
+        }
+      ],
+      "q": {
+        "en": "Besides defence, which pair consists of Union List subjects?",
+        "hi": "रक्षा के अलावा संघ सूची में किस जोड़ी के दोनों विषय आते हैं?"
+      },
+      "solution": {
+        "en": "Foreign policy and currency are national legislative subjects.",
+        "hi": "विदेश नीति और मुद्रा राष्ट्रीय स्तर के विधायी विषय हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.union-other",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "State List",
+          "hi": "राज्य सूची"
+        },
+        {
+          "en": "Union List",
+          "hi": "संघ सूची"
+        },
+        {
+          "en": "Concurrent List",
+          "hi": "समवर्ती सूची"
+        },
+        {
+          "en": "Residuary subjects",
+          "hi": "अवशिष्ट विषय"
+        }
+      ],
+      "q": {
+        "en": "Which legislative list includes police and public order?",
+        "hi": "पुलिस और सार्वजनिक व्यवस्था किस विधायी सूची में हैं?"
+      },
+      "solution": {
+        "en": "The chapter places both police and public order on the State List.",
+        "hi": "पाठ पुलिस और सार्वजनिक व्यवस्था दोनों को राज्य सूची से जोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.state-list",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Foreign policy",
+          "hi": "विदेश नीति"
+        },
+        {
+          "en": "Defence",
+          "hi": "रक्षा"
+        },
+        {
+          "en": "Currency",
+          "hi": "मुद्रा"
+        },
+        {
+          "en": "Forests",
+          "hi": "वन"
+        }
+      ],
+      "q": {
+        "en": "Besides education, which subject can both the Centre and the states legislate on?",
+        "hi": "शिक्षा के अलावा कौन-सा विषय ऐसा है जिस पर केंद्र और राज्य दोनों कानून बना सकते हैं?"
+      },
+      "solution": {
+        "en": "Forests are on the Concurrent List.",
+        "hi": "वन समवर्ती सूची में हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.concurrent-forests",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Panchayat Samiti",
+          "hi": "पंचायत समिति"
+        },
+        {
+          "en": "Gram Sabha",
+          "hi": "ग्राम सभा"
+        },
+        {
+          "en": "Municipal Council",
+          "hi": "नगर परिषद"
+        },
+        {
+          "en": "Parliament",
+          "hi": "संसद"
+        }
+      ],
+      "q": {
+        "en": "Who normally legislates on residuary subjects outside India’s three constitutional lists?",
+        "hi": "भारतीय संविधान की तीन सूचियों में शामिल न होने वाले अवशिष्ट विषयों पर सामान्यतः कौन कानून बनाता है?"
+      },
+      "solution": {
+        "en": "The chapter says that residuary legislative subjects normally fall under Parliament.",
+        "hi": "पाठ के अनुसार अवशिष्ट विधायी विषय सामान्यतः संसद के अधिकार में हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.residuary-powers",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Regional linguistic identities",
+          "hi": "क्षेत्रीय भाषाई पहचान"
+        },
+        {
+          "en": "Compulsory use of just one language",
+          "hi": "एक ही भाषा बोलने की अनिवार्यता"
+        },
+        {
+          "en": "Only the Centre’s financial powers",
+          "hi": "केवल केंद्र के वित्तीय अधिकार"
+        },
+        {
+          "en": "Eliminating all distinct state identities",
+          "hi": "राज्यों की अलग पहचान समाप्त करना"
+        }
+      ],
+      "q": {
+        "en": "What did the linguistic reorganization of states accommodate in administration?",
+        "hi": "भाषाई आधार पर राज्यों के पुनर्गठन से किसे प्रशासन में जगह मिली?"
+      },
+      "solution": {
+        "en": "Reorganization on linguistic lines recognized regional identities in administration.",
+        "hi": "भाषाई पुनर्गठन ने प्रशासन में क्षेत्रीय पहचान को मान्यता दी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.linguistic-reorganization",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "The Union is prohibited from using both Hindi and English.",
+          "hi": "संघ में हिंदी और अंग्रेजी दोनों का उपयोग प्रतिबंधित है।"
+        },
+        {
+          "en": "Hindi is the Union’s official language and English continues in use under law.",
+          "hi": "हिंदी संघ की राजभाषा है और अंग्रेजी का उपयोग भी कानून के तहत जारी है।"
+        },
+        {
+          "en": "English is the sole Union official language and Hindi is prohibited.",
+          "hi": "केवल अंग्रेजी संघ की राजभाषा है और हिंदी का उपयोग प्रतिबंधित है।"
+        },
+        {
+          "en": "Any local body may change the Union’s official language by adopting its own.",
+          "hi": "हर स्थानीय निकाय अपनी भाषा से संघ की राजभाषा बदल सकता है।"
+        }
+      ],
+      "q": {
+        "en": "What is correct about the Union official language and the use of English?",
+        "hi": "संघ की राजभाषा और अंग्रेजी के उपयोग के बारे में कौन-सा कथन सही है?"
+      },
+      "solution": {
+        "en": "Hindi is the Union’s official language. English continues in use under legal provisions.",
+        "hi": "संघ की राजभाषा हिंदी है। अंग्रेजी का प्रयोग विधिक प्रावधानों के तहत जारी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.union-language",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Define the official languages of every state",
+          "hi": "देश के सभी राज्यों की भाषा तय करना"
+        },
+        {
+          "en": "Ban any official language arrangement",
+          "hi": "भाषा के लिए किसी भी व्यवस्था की मनाही करना"
+        },
+        {
+          "en": "Make provisions for their own official languages",
+          "hi": "अपनी राजभाषा के लिए प्रावधान करना"
+        },
+        {
+          "en": "Unilaterally change the Union’s official language",
+          "hi": "संघ की राजभाषा अकेले बदल देना"
+        }
+      ],
+      "q": {
+        "en": "What does the Constitution allow states to do regarding official languages?",
+        "hi": "राज्यों की राजभाषा के बारे में संविधान क्या करने देता है?"
+      },
+      "solution": {
+        "en": "States may make provisions for their own official languages.",
+        "hi": "राज्यों को अपनी प्रशासनिक भाषा के विषय में प्रावधान करने का अधिकार है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.state-languages",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Private village celebrations alone",
+          "hi": "केवल गाँव के निजी समारोह"
+        },
+        {
+          "en": "A family’s choice of language alone",
+          "hi": "केवल परिवार की भाषा का चुनाव"
+        },
+        {
+          "en": "Private shop names alone",
+          "hi": "केवल दुकानों के निजी नाम"
+        },
+        {
+          "en": "Finance, disaster management and development programmes",
+          "hi": "वित्त, आपदा प्रबंधन और विकास योजनाएँ"
+        }
+      ],
+      "q": {
+        "en": "Which work does the chapter identify as needing cooperation between the Centre and states?",
+        "hi": "किस काम के लिए केंद्र और राज्यों के सहयोग की जरूरत पाठ में दी गई है?"
+      },
+      "solution": {
+        "en": "These areas involve common needs that require coordination across levels.",
+        "hi": "इन क्षेत्रों की साझा जरूरतें अलग स्तरों के समन्वय से पूरी होती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.intergovernmental-cooperation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "By blocking information about local relief",
+          "hi": "स्थानीय राहत की सूचना रोककर"
+        },
+        {
+          "en": "By withdrawing all maps of the river’s course",
+          "hi": "नदी की दिशा बताने वाले नक्शे बंद करके"
+        },
+        {
+          "en": "By cancelling membership in the Gram Sabha",
+          "hi": "ग्राम सभा की सदस्यता रद्द करके"
+        },
+        {
+          "en": "By providing national response forces, funding or forecast information",
+          "hi": "राष्ट्रीय बल, वित्तीय सहायता या पूर्वानुमान सूचना देकर"
+        }
+      ],
+      "q": {
+        "en": "How can the Centre support a state carrying out local rescue during a major flood?",
+        "hi": "बड़ी बाढ़ के दौरान राज्य के स्थानीय बचाव के साथ केंद्र किस तरह मदद कर सकता है?"
+      },
+      "solution": {
+        "en": "The chapter describes national resources for a major flood as an example of cooperation.",
+        "hi": "पाठ में बड़ी बाढ़ पर केंद्र की अतिरिक्त संसाधन मदद को सहयोग का उदाहरण बताया गया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.flood-response",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Parliament",
+          "hi": "संसद"
+        },
+        {
+          "en": "Gram Panchayat",
+          "hi": "ग्राम पंचायत"
+        },
+        {
+          "en": "Municipal Corporation",
+          "hi": "नगर निगम"
+        },
+        {
+          "en": "Zila Parishad",
+          "hi": "जिला परिषद"
+        }
+      ],
+      "q": {
+        "en": "Which elected body carries out local plans at village level in Bihar?",
+        "hi": "बिहार के गाँव की स्थानीय योजनाएँ चलाने वाला निर्वाचित निकाय कौन-सा है?"
+      },
+      "solution": {
+        "en": "The Gram Panchayat works on local services and plans at village level.",
+        "hi": "ग्राम पंचायत गाँव की स्थानीय सेवाओं और योजनाओं में काम करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.gram-panchayat",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gram Panchayat",
+          "hi": "ग्राम पंचायत"
+        },
+        {
+          "en": "Panchayat Samiti",
+          "hi": "पंचायत समिति"
+        },
+        {
+          "en": "Nagar Panchayat",
+          "hi": "नगर पंचायत"
+        },
+        {
+          "en": "Zila Parishad",
+          "hi": "जिला परिषद"
+        }
+      ],
+      "q": {
+        "en": "Which Panchayati Raj body operates at the district level in Bihar?",
+        "hi": "बिहार के पंचायती राज में जिला स्तर पर कौन-सा निकाय काम करता है?"
+      },
+      "solution": {
+        "en": "The Zila Parishad is the district-level body of rural local government.",
+        "hi": "जिला परिषद ग्रामीण स्थानीय शासन का जिला स्तरीय निकाय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.district-tier",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Zila Parishad → Panchayat Samiti → Gram Panchayat",
+          "hi": "जिला परिषद → पंचायत समिति → ग्राम पंचायत"
+        },
+        {
+          "en": "Gram Panchayat → Zila Parishad → Panchayat Samiti",
+          "hi": "ग्राम पंचायत → जिला परिषद → पंचायत समिति"
+        },
+        {
+          "en": "Gram Panchayat → Panchayat Samiti → Zila Parishad",
+          "hi": "ग्राम पंचायत → पंचायत समिति → जिला परिषद"
+        },
+        {
+          "en": "Panchayat Samiti → Gram Panchayat → Zila Parishad",
+          "hi": "पंचायत समिति → ग्राम पंचायत → जिला परिषद"
+        }
+      ],
+      "q": {
+        "en": "What is the correct order of rural Panchayati Raj bodies in Bihar from village to district?",
+        "hi": "बिहार के ग्रामीण पंचायती निकायों का गाँव से जिला तक सही क्रम क्या है?"
+      },
+      "solution": {
+        "en": "The three bodies work at village, block and district levels respectively.",
+        "hi": "तीन निकाय क्रम से गाँव, प्रखंड और जिले पर काम करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.rural-order",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gram Sabha",
+          "hi": "ग्राम सभा"
+        },
+        {
+          "en": "Federal judiciary",
+          "hi": "संघीय न्यायपालिका"
+        },
+        {
+          "en": "Parliamentary foreign affairs committee",
+          "hi": "संसद की विदेश मामलों की समिति"
+        },
+        {
+          "en": "Municipal Corporation",
+          "hi": "नगर निगम"
+        }
+      ],
+      "q": {
+        "en": "Where can registered local voters directly participate in discussing and monitoring village plans?",
+        "hi": "किस मंच पर स्थानीय मतदाता गाँव की योजनाओं पर चर्चा और निगरानी में सीधे भाग ले सकते हैं?"
+      },
+      "solution": {
+        "en": "The Gram Sabha lets voters participate in local planning and monitoring.",
+        "hi": "ग्राम सभा स्थानीय योजना और निगरानी में मतदाताओं की भागीदारी का मंच है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.gram-sabha-role",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Conducting foreign policy",
+          "hi": "विदेश नीति संचालित करना"
+        },
+        {
+          "en": "Handling specified local disputes under the law",
+          "hi": "कानून में तय कुछ स्थानीय विवादों पर काम करना"
+        },
+        {
+          "en": "Making all national laws",
+          "hi": "सभी राष्ट्रीय कानून बनाना"
+        },
+        {
+          "en": "Issuing currency",
+          "hi": "मुद्रा जारी करना"
+        }
+      ],
+      "q": {
+        "en": "What work does Bihar’s Gram Kachahari carry out?",
+        "hi": "बिहार की ग्राम कचहरी किस काम से जुड़ी है?"
+      },
+      "solution": {
+        "en": "The Gram Kachahari handles local disputes specified by law.",
+        "hi": "ग्राम कचहरी की भूमिका कानून में तय स्थानीय विवादों तक सीमित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.gram-kachahari",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Municipal Council, Gram Panchayat and Zila Parishad",
+          "hi": "नगर परिषद, ग्राम पंचायत और जिला परिषद"
+        },
+        {
+          "en": "Gram Panchayat, Panchayat Samiti and Zila Parishad",
+          "hi": "ग्राम पंचायत, पंचायत समिति और जिला परिषद"
+        },
+        {
+          "en": "Nagar Panchayat, Municipal Council and Municipal Corporation",
+          "hi": "नगर पंचायत, नगर परिषद और नगर निगम"
+        },
+        {
+          "en": "Gram Sabha, Gram Kachahari and Panchayat Samiti",
+          "hi": "ग्राम सभा, ग्राम कचहरी और पंचायत समिति"
+        }
+      ],
+      "q": {
+        "en": "Which group consists entirely of urban local bodies?",
+        "hi": "कौन-सा समूह केवल नगरीय स्थानीय निकायों का है?"
+      },
+      "solution": {
+        "en": "Nagar Panchayats, Municipal Councils and Municipal Corporations are categories of urban institutions.",
+        "hi": "नगर पंचायत, नगर परिषद और नगर निगम नगरीय संस्थाओं की श्रेणियाँ हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.urban-bodies",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "73rd",
+          "hi": "73वाँ"
+        },
+        {
+          "en": "42nd",
+          "hi": "42वाँ"
+        },
+        {
+          "en": "74th",
+          "hi": "74वाँ"
+        },
+        {
+          "en": "44th",
+          "hi": "44वाँ"
+        }
+      ],
+      "q": {
+        "en": "Which constitutional amendment is linked to the framework for panchayats?",
+        "hi": "पंचायतों के संवैधानिक ढाँचे से कौन-सा संशोधन जुड़ा है?"
+      },
+      "solution": {
+        "en": "The 73rd Amendment concerns panchayats.",
+        "hi": "73वाँ संशोधन पंचायतों से जुड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.constitution-amendment-73",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Every decision will become part of national foreign policy.",
+          "hi": "हर फैसला देश की विदेश नीति में दर्ज होगा।"
+        },
+        {
+          "en": "Residents’ experience will be excluded.",
+          "hi": "स्थानीय लोगों का अनुभव फैसले से बाहर रहेगा।"
+        },
+        {
+          "en": "The decision can reflect local needs and experience.",
+          "hi": "फैसला स्थानीय जरूरत और अनुभव के आधार पर हो सकता है।"
+        },
+        {
+          "en": "All villages will necessarily have identical drains.",
+          "hi": "सभी गाँवों की नालियाँ अनिवार्य रूप से एक जैसी होंगी।"
+        }
+      ],
+      "q": {
+        "en": "What is an advantage of letting a local body set a village’s drainage priorities?",
+        "hi": "गाँव की नाली की प्राथमिकता स्थानीय निकाय तय करे तो कौन-सा व्यावहारिक लाभ हो सकता है?"
+      },
+      "solution": {
+        "en": "Decentralization brings local knowledge into local decisions.",
+        "hi": "विकेंद्रीकरण स्थानीय जानकारी को स्थानीय फैसलों से जोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.decentralization",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "A complete ban on local budgets",
+          "hi": "स्थानीय बजट की पूरी मनाही"
+        },
+        {
+          "en": "Local elections, reservations and adequate resources",
+          "hi": "स्थानीय चुनाव, आरक्षण और पर्याप्त संसाधन"
+        },
+        {
+          "en": "Suspending elections, withdrawing funds and ending participation",
+          "hi": "चुनाव रोकना, वित्त हटाना और जनभागीदारी खत्म करना"
+        },
+        {
+          "en": "Renaming the body only",
+          "hi": "सिर्फ निकाय का नाम बदलना"
+        }
+      ],
+      "q": {
+        "en": "Which arrangements help local bodies work effectively?",
+        "hi": "स्थानीय निकायों के प्रभावी काम के लिए किन व्यवस्थाओं की जरूरत है?"
+      },
+      "solution": {
+        "en": "Elections, representation and resources strengthen local institutions.",
+        "hi": "चुनाव, प्रतिनिधित्व और संसाधन स्थानीय संस्थाओं की क्षमता बढ़ाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.local-capacity",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Voters’ personal incomes",
+          "hi": "मतदाताओं की व्यक्तिगत आय"
+        },
+        {
+          "en": "All school textbooks in the country",
+          "hi": "देश के सभी स्कूलों की पाठ्यपुस्तकें"
+        },
+        {
+          "en": "Gram Kachahari meeting dates",
+          "hi": "ग्राम कचहरी की बैठक की तारीखें"
+        },
+        {
+          "en": "Subjects of legislation",
+          "hi": "कानून बनाने के विषय"
+        }
+      ],
+      "q": {
+        "en": "What do the Union, State and Concurrent Lists primarily distribute?",
+        "hi": "संघ, राज्य और समवर्ती सूचियाँ मुख्यतः क्या बाँटती हैं?"
+      },
+      "solution": {
+        "en": "The lists specify which levels have power to legislate on different subjects.",
+        "hi": "सूचियाँ तय करती हैं कि अलग विषयों पर किस स्तर को विधायी अधिकार है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.constitutional-lists",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Provide adequate funding alongside the responsibility.",
+          "hi": "जिम्मेदारी के साथ काम के लिए पर्याप्त वित्त देना"
+        },
+        {
+          "en": "Remove permission to discuss sanitation.",
+          "hi": "सफाई पर चर्चा की अनुमति हटाना"
+        },
+        {
+          "en": "Eliminate the need for local accounts.",
+          "hi": "स्थानीय स्तर के खातों की जरूरत खत्म करना"
+        },
+        {
+          "en": "Remove local staff from all services.",
+          "hi": "स्थानीय कर्मचारियों को हर सेवा से हटाना"
+        }
+      ],
+      "q": {
+        "en": "A municipality is assigned sanitation but given no funding. What would make decentralization effective?",
+        "hi": "नगर निकाय को सफाई की जिम्मेदारी मिली, लेकिन कोई वित्त नहीं मिला। प्रभावी विकेंद्रीकरण के लिए क्या जरूरी है?"
+      },
+      "solution": {
+        "en": "Providing a local service requires financial means as well as authority.",
+        "hi": "सेवा चलाने के लिए अधिकार के साथ वित्तीय साधन भी चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.funding-and-powers",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "A Gram Panchayat runs foreign policy. Drinking water is a Union List example.",
+          "hi": "विदेश नीति ग्राम पंचायत चलाती है। पेयजल संघ सूची का उदाहरण है।"
+        },
+        {
+          "en": "Only the Gram Kachahari is responsible for both.",
+          "hi": "दोनों का जिम्मेदार केवल ग्राम कचहरी है।"
+        },
+        {
+          "en": "Drinking-water provision is a local service. Foreign policy is a Union subject.",
+          "hi": "पेयजल व्यवस्था स्थानीय काम है। विदेश नीति संघ का विषय है।"
+        },
+        {
+          "en": "A Nagar Panchayat issues currency. Drainage cannot be a local responsibility.",
+          "hi": "मुद्रा नगर पंचायत जारी करती है। नाली पंचायत का काम नहीं हो सकती।"
+        }
+      ],
+      "q": {
+        "en": "Which pairing correctly distinguishes a local service from a national responsibility?",
+        "hi": "कौन-सा विषय स्थानीय काम और विदेश नीति के बीच सही फर्क दिखाता है?"
+      },
+      "solution": {
+        "en": "Drinking water is a local service, while foreign policy is a national subject.",
+        "hi": "स्थानीय सेवाओं में पेयजल आता है और विदेश नीति राष्ट्रीय स्तर का विषय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.local-issues",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH16-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Block information between both levels.",
+          "hi": "दोनों स्तरों के बीच सूचना रोकना"
+        },
+        {
+          "en": "Abandon the Constitution in every joint programme.",
+          "hi": "हर साझा योजना में संविधान को छोड़ देना"
+        },
+        {
+          "en": "Remove all state powers whenever a problem is shared.",
+          "hi": "साझा समस्या आते ही राज्य की सारी शक्तियाँ हटाना"
+        },
+        {
+          "en": "Coordinate while acting within their respective powers.",
+          "hi": "अपने अधिकारों के भीतर रहते हुए समन्वय करना"
+        }
+      ],
+      "q": {
+        "en": "Even when the Centre and states have distinct powers, what federal approach suits a shared problem?",
+        "hi": "केंद्र व राज्य की अलग शक्तियाँ तय होने पर भी साझा समस्या पर कौन-सा तरीका संघवाद के अनुकूल है?"
+      },
+      "solution": {
+        "en": "Cooperation within constitutional powers allows both levels to address shared needs.",
+        "hi": "संविधान की अधिकार सीमाओं के भीतर सहयोग से साझा जरूरतों पर काम किया जा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH16.cooperation-and-autonomy",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "How Power Sharing Works",
+    "hi": "सत्ता में साझेदारी की कार्यप्रणाली"
+  },
+  "version": "1.0"
+}

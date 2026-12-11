@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH23",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Deposits, loans, payments and insurance",
+          "hi": "जमा, ऋण, भुगतान और बीमा"
+        },
+        {
+          "en": "Farming, mining, weaving and harvesting",
+          "hi": "खेती, खनन, बुनाई और कटाई"
+        },
+        {
+          "en": "Construction, irrigation, fishing and excavation",
+          "hi": "निर्माण, सिंचाई, मछली पालन और खुदाई"
+        },
+        {
+          "en": "Voting, legislation, justice and census",
+          "hi": "मतदान, कानून निर्माण, न्याय और जनगणना"
+        }
+      ],
+      "q": {
+        "en": "Which group consists entirely of common financial services?",
+        "hi": "किस समूह में सभी वित्तीय संस्थाओं की सामान्य सेवाएँ हैं?"
+      },
+      "solution": {
+        "en": "Financial institutions provide money and risk-related services.",
+        "hi": "वित्तीय संस्थाएँ धन और जोखिम से संबंधित सेवाएँ देती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.financial-services",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Private loan from family",
+          "hi": "परिवार से निजी उधार"
+        },
+        {
+          "en": "Private loan from a neighbour",
+          "hi": "पड़ोसी से निजी उधार"
+        },
+        {
+          "en": "Loan from a cooperative bank",
+          "hi": "सहकारी बैंक से ऋण"
+        },
+        {
+          "en": "Private loan from a moneylender",
+          "hi": "साहूकार से निजी उधार"
+        }
+      ],
+      "q": {
+        "en": "Which example illustrates borrowing from an institutional lender?",
+        "hi": "नियमबद्ध ऋण संस्था से उधार लेने का उदाहरण क्या है?"
+      },
+      "solution": {
+        "en": "A cooperative bank is an institutional source of credit.",
+        "hi": "सहकारी बैंक संस्थागत साख का स्रोत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.institutional-credit",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Agricultural produce market",
+          "hi": "कृषि उत्पाद मंडी"
+        },
+        {
+          "en": "India's central bank",
+          "hi": "भारत का केंद्रीय बैंक"
+        },
+        {
+          "en": "Private insurance company",
+          "hi": "निजी बीमा कंपनी"
+        },
+        {
+          "en": "Village council",
+          "hi": "ग्राम पंचायत"
+        }
+      ],
+      "q": {
+        "en": "What is the institutional role of RBI?",
+        "hi": "RBI का संस्थागत दर्जा क्या है?"
+      },
+      "solution": {
+        "en": "RBI performs central banking functions.",
+        "hi": "RBI केंद्रीय बैंक के कार्य करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.rbi",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Primary agricultural credit society",
+          "hi": "प्राथमिक कृषि साख समिति"
+        },
+        {
+          "en": "RBI",
+          "hi": "RBI"
+        },
+        {
+          "en": "Gram assembly",
+          "hi": "ग्राम सभा"
+        },
+        {
+          "en": "General insurance company",
+          "hi": "सामान्य बीमा कंपनी"
+        }
+      ],
+      "q": {
+        "en": "Which institution has primary responsibility for conducting monetary policy in India?",
+        "hi": "मौद्रिक नीति के संचालन की प्रमुख जिम्मेदारी किस संस्था की है?"
+      },
+      "solution": {
+        "en": "Monetary policy is a key function of RBI.",
+        "hi": "मौद्रिक नीति RBI के प्रमुख कार्यों में है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.rbi",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Village council",
+          "hi": "ग्राम पंचायत"
+        },
+        {
+          "en": "Local traders' association",
+          "hi": "स्थानीय व्यापारी संघ"
+        },
+        {
+          "en": "Railway Board",
+          "hi": "रेलवे बोर्ड"
+        },
+        {
+          "en": "RBI",
+          "hi": "RBI"
+        }
+      ],
+      "q": {
+        "en": "Which major central institution supervises regulated banks in India?",
+        "hi": "विनियमित बैंकों की निगरानी से संबंधित प्रमुख केंद्रीय संस्था कौन है?"
+      },
+      "solution": {
+        "en": "RBI plays a role in banking regulation and supervision.",
+        "hi": "RBI बैंकिंग विनियमन और पर्यवेक्षण में भूमिका निभाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.rbi",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cooperative bank",
+          "hi": "सहकारी बैंक"
+        },
+        {
+          "en": "Regional rural bank",
+          "hi": "क्षेत्रीय ग्रामीण बैंक"
+        },
+        {
+          "en": "Government of India",
+          "hi": "भारत सरकार"
+        },
+        {
+          "en": "NABARD",
+          "hi": "NABARD"
+        }
+      ],
+      "q": {
+        "en": "Who issues the one-rupee banknote in India?",
+        "hi": "भारत में एक रुपये का नोट कौन जारी करता है?"
+      },
+      "solution": {
+        "en": "The one-rupee note is issued by the Government of India.",
+        "hi": "एक रुपये का नोट भारत सरकार द्वारा जारी होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.currency",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Indian Railways",
+          "hi": "भारतीय रेलवे"
+        },
+        {
+          "en": "District court",
+          "hi": "जिला न्यायालय"
+        },
+        {
+          "en": "Commercial bank",
+          "hi": "वाणिज्यिक बैंक"
+        },
+        {
+          "en": "Parliament",
+          "hi": "संसद"
+        }
+      ],
+      "q": {
+        "en": "Which institution would an employee normally approach to open an account for salary deposits?",
+        "hi": "किसी कर्मचारी को वेतन जमा करने के लिए सामान्यतः किस संस्था से खाता खोलना चाहिए?"
+      },
+      "solution": {
+        "en": "Commercial banks provide deposit accounts to customers.",
+        "hi": "वाणिज्यिक बैंक ग्राहकों को जमा खाते देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.commercial-bank",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Election Commission",
+          "hi": "निर्वाचन आयोग"
+        },
+        {
+          "en": "Village court",
+          "hi": "ग्राम न्यायालय"
+        },
+        {
+          "en": "Meteorological department",
+          "hi": "मौसम विभाग"
+        },
+        {
+          "en": "Commercial bank",
+          "hi": "वाणिज्यिक बैंक"
+        }
+      ],
+      "q": {
+        "en": "A shopkeeper needs a business loan under formal rules. Which institution provides such customer services?",
+        "hi": "एक दुकानदार को कारोबार के लिए नियमों के तहत ऋण चाहिए। कौन-सी संस्था ऐसी ग्राहक सेवा देती है?"
+      },
+      "solution": {
+        "en": "Banks serve eligible customers' credit needs.",
+        "hi": "बैंक पात्र ग्राहकों की ऋण जरूरतों की सेवा करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.commercial-bank",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Payment service",
+          "hi": "भुगतान सेवा"
+        },
+        {
+          "en": "Insurance risk assessment",
+          "hi": "बीमा जोखिम आकलन"
+        },
+        {
+          "en": "Currency printing",
+          "hi": "नोट छपाई"
+        },
+        {
+          "en": "Agricultural production",
+          "hi": "कृषि उत्पादन"
+        }
+      ],
+      "q": {
+        "en": "A bank transfers funds from one customer's account to another. What service is this?",
+        "hi": "बैंक द्वारा एक ग्राहक से दूसरे ग्राहक के खाते में धन भेजना कौन-सी सेवा है?"
+      },
+      "solution": {
+        "en": "Account-to-account transfer is a payment facility.",
+        "hi": "खातों के बीच धन हस्तांतरण भुगतान सुविधा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.commercial-bank",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "RBI—monetary policy, commercial bank—customer deposits",
+          "hi": "RBI—मौद्रिक नीति, वाणिज्यिक बैंक—ग्राहक जमा"
+        },
+        {
+          "en": "RBI—harvesting, commercial bank—elections",
+          "hi": "RBI—फसल कटाई, वाणिज्यिक बैंक—चुनाव"
+        },
+        {
+          "en": "RBI—school exams, commercial bank—justice",
+          "hi": "RBI—स्कूल परीक्षा, वाणिज्यिक बैंक—न्याय"
+        },
+        {
+          "en": "RBI—transport, commercial bank—road construction",
+          "hi": "RBI—परिवहन, वाणिज्यिक बैंक—सड़क निर्माण"
+        }
+      ],
+      "q": {
+        "en": "Which pairing correctly matches RBI and a commercial bank to their roles?",
+        "hi": "RBI और वाणिज्यिक बैंक की भूमिकाओं का सही मेल कौन-सा है?"
+      },
+      "solution": {
+        "en": "The central bank handles policy while commercial banks serve customers.",
+        "hi": "केंद्रीय बैंक नीति संभालता है और वाणिज्यिक बैंक ग्राहक सेवाएँ देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.rbi-bank",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Operating metros only in large cities",
+          "hi": "सिर्फ महानगरों में मेट्रो संचालन"
+        },
+        {
+          "en": "Foreign border security",
+          "hi": "विदेशी सीमा सुरक्षा"
+        },
+        {
+          "en": "Designing school curricula",
+          "hi": "विद्यालय पाठ्यक्रम निर्माण"
+        },
+        {
+          "en": "Financial access in rural areas",
+          "hi": "ग्रामीण क्षेत्रों में वित्तीय पहुँच"
+        }
+      ],
+      "q": {
+        "en": "What is a primary focus of regional rural banks?",
+        "hi": "क्षेत्रीय ग्रामीण बैंकों का प्रमुख ध्यान किस पर है?"
+      },
+      "solution": {
+        "en": "These banks focus on rural financial needs.",
+        "hi": "ये बैंक ग्रामीण वित्तीय जरूरतों पर जोर देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.rrb",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Railway station",
+          "hi": "रेलवे स्टेशन"
+        },
+        {
+          "en": "Regional rural bank",
+          "hi": "क्षेत्रीय ग्रामीण बैंक"
+        },
+        {
+          "en": "Police station",
+          "hi": "पुलिस थाना"
+        },
+        {
+          "en": "District museum",
+          "hi": "जिला संग्रहालय"
+        }
+      ],
+      "q": {
+        "en": "Which institution can be particularly useful for providing formal banking to a village entrepreneur?",
+        "hi": "गाँव के छोटे उद्यमी को औपचारिक बैंकिंग सेवा देने में कौन-सी संस्था विशेष रूप से उपयोगी हो सकती है?"
+      },
+      "solution": {
+        "en": "Regional rural banks extend services to rural customers.",
+        "hi": "क्षेत्रीय ग्रामीण बैंक ग्रामीण ग्राहकों तक सेवाएँ पहुँचाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.rrb",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "State tourism corporation",
+          "hi": "राज्य पर्यटन निगम"
+        },
+        {
+          "en": "National museum",
+          "hi": "राष्ट्रीय संग्रहालय"
+        },
+        {
+          "en": "Urban transport authority",
+          "hi": "शहरी परिवहन प्राधिकरण"
+        },
+        {
+          "en": "Primary agricultural credit society",
+          "hi": "प्राथमिक कृषि साख समिति"
+        }
+      ],
+      "q": {
+        "en": "Which cooperative institution is directly associated with local farmers' credit needs?",
+        "hi": "किसानों की स्थानीय साख जरूरतों से सीधे जुड़ी सहकारी संस्था का उदाहरण क्या है?"
+      },
+      "solution": {
+        "en": "Primary agricultural credit societies are linked to local farm finance.",
+        "hi": "प्राथमिक कृषि साख समितियाँ स्थानीय कृषि वित्त से जुड़ी हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.cooperative",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Closing all private businesses",
+          "hi": "सभी निजी व्यवसायों को बंद करना"
+        },
+        {
+          "en": "Helping meet members' credit needs",
+          "hi": "सदस्यों की ऋण जरूरतों को पूरा करने में सहायता"
+        },
+        {
+          "en": "Changing monetary policy",
+          "hi": "मुद्रा नीति को बदलना"
+        },
+        {
+          "en": "Conducting parliamentary elections",
+          "hi": "संसद का चुनाव कराना"
+        }
+      ],
+      "q": {
+        "en": "What is a major purpose of cooperative credit arrangements?",
+        "hi": "सहकारी साख व्यवस्था का एक प्रमुख उद्देश्य क्या है?"
+      },
+      "solution": {
+        "en": "Cooperative credit institutions provide member-based financial support.",
+        "hi": "सहकारी साख संस्थाएँ सदस्य आधारित वित्तीय सहायता देती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.cooperative",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Space tourism",
+          "hi": "अंतरिक्ष पर्यटन"
+        },
+        {
+          "en": "Agriculture and rural development",
+          "hi": "कृषि और ग्रामीण विकास"
+        },
+        {
+          "en": "Naval warfare",
+          "hi": "समुद्री युद्ध"
+        },
+        {
+          "en": "Film censorship",
+          "hi": "फिल्म सेंसरशिप"
+        }
+      ],
+      "q": {
+        "en": "NABARD is especially associated with development finance for which area?",
+        "hi": "NABARD किस क्षेत्र के विकास वित्त से विशेष रूप से जुड़ा है?"
+      },
+      "solution": {
+        "en": "NABARD supports rural development and agricultural finance.",
+        "hi": "NABARD ग्रामीण विकास और कृषि वित्त को समर्थन देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.nabard",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Resources available for lending can increase",
+          "hi": "ऋण देने के लिए वित्तीय संसाधन बढ़ सकते हैं"
+        },
+        {
+          "en": "Every customer receives free money",
+          "hi": "हर ग्राहक को मुफ्त धन मिलता है"
+        },
+        {
+          "en": "All loans are automatically waived",
+          "hi": "सभी ऋण स्वतः माफ हो जाते हैं"
+        },
+        {
+          "en": "Banking regulations end",
+          "hi": "बैंकिंग नियम समाप्त होते हैं"
+        }
+      ],
+      "q": {
+        "en": "How can an eligible rural lender benefit from refinancing?",
+        "hi": "ग्रामीण ऋण देने वाली पात्र संस्था को पुनर्वित्त मिलने से क्या लाभ हो सकता है?"
+      },
+      "solution": {
+        "en": "Refinancing supports a lender's financial capacity.",
+        "hi": "पुनर्वित्त ऋणदाता की वित्तीय क्षमता को सहारा देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.nabard",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Wages",
+          "hi": "मजदूरी"
+        },
+        {
+          "en": "Value added",
+          "hi": "मूल्य संवर्धन"
+        },
+        {
+          "en": "Premium",
+          "hi": "प्रीमियम"
+        },
+        {
+          "en": "Net exports",
+          "hi": "शुद्ध निर्यात"
+        }
+      ],
+      "q": {
+        "en": "What is the payment made to obtain protection under an insurance contract called?",
+        "hi": "बीमा अनुबंध में सुरक्षा प्राप्त करने के लिए दिया जाने वाला भुगतान क्या कहलाता है?"
+      },
+      "solution": {
+        "en": "A premium is the cost of insurance coverage under policy terms.",
+        "hi": "प्रीमियम पॉलिसी की शर्तों के अनुसार बीमा सुरक्षा की लागत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.insurance",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Height of bank building",
+          "hi": "बैंक की इमारत की ऊँचाई"
+        },
+        {
+          "en": "Policy terms",
+          "hi": "पॉलिसी की शर्तें"
+        },
+        {
+          "en": "Policyholder's favourite movie",
+          "hi": "बीमाधारक की पसंदीदा फिल्म"
+        },
+        {
+          "en": "Banknote serial number",
+          "hi": "नोट का क्रमांक"
+        }
+      ],
+      "q": {
+        "en": "What determines payment when a loss arises from an insured risk?",
+        "hi": "किसी बीमित जोखिम से नुकसान होने पर भुगतान का आधार क्या होता है?"
+      },
+      "solution": {
+        "en": "Insurance protection is defined by the contract.",
+        "hi": "बीमा का संरक्षण अनुबंध में निर्धारित होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.insurance",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Insurance covers specified risks, deposits hold one's funds",
+          "hi": "बीमा निर्दिष्ट जोखिम की सुरक्षा देता है, जमा अपना धन रखने की सुविधा"
+        },
+        {
+          "en": "Both only print notes",
+          "hi": "दोनों केवल नोट छापते हैं"
+        },
+        {
+          "en": "Insurance covers every loss unconditionally",
+          "hi": "बीमा हर नुकसान को बिना शर्त भरता है"
+        },
+        {
+          "en": "Deposits are only for elections",
+          "hi": "जमा केवल चुनाव के लिए है"
+        }
+      ],
+      "q": {
+        "en": "What is a correct distinction between insurance and a savings deposit?",
+        "hi": "बीमा और बचत जमा के बीच सही अंतर क्या है?"
+      },
+      "solution": {
+        "en": "Insurance and deposits serve different financial needs.",
+        "hi": "बीमा और जमा अलग वित्तीय आवश्यकताएँ पूरी करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.insurance",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Local vegetable market",
+          "hi": "स्थानीय सब्जी बाजार"
+        },
+        {
+          "en": "Second-hand goods shop",
+          "hi": "पुरानी वस्तुओं की दुकान"
+        },
+        {
+          "en": "Capital market",
+          "hi": "पूंजी बाजार"
+        },
+        {
+          "en": "Weekly livestock market",
+          "hi": "साप्ताहिक पशु हाट"
+        }
+      ],
+      "q": {
+        "en": "Which market is primarily associated with raising long-term capital?",
+        "hi": "लंबी अवधि के लिए पूंजी जुटाने से कौन-सा बाजार मुख्य रूप से जुड़ा है?"
+      },
+      "solution": {
+        "en": "Capital markets facilitate long-term investment and finance.",
+        "hi": "पूंजी बाजार दीर्घकालीन निवेश और वित्त जुटाने का साधन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.capital-market",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Daily barter",
+          "hi": "दैनिक वस्तु विनिमय"
+        },
+        {
+          "en": "Cash payment alone",
+          "hi": "नकद भुगतान मात्र"
+        },
+        {
+          "en": "Short-term private borrowing alone",
+          "hi": "अल्पकालीन निजी उधार मात्र"
+        },
+        {
+          "en": "Capital market instruments",
+          "hi": "पूंजी बाजार के साधन"
+        }
+      ],
+      "q": {
+        "en": "Which financial arrangement is mainly associated with long-term investment?",
+        "hi": "किस वित्तीय व्यवस्था का प्रमुख संबंध दीर्घकालीन निवेश से है?"
+      },
+      "solution": {
+        "en": "Capital markets help raise longer-term funds.",
+        "hi": "पूंजी बाजार लंबी अवधि के धन जुटाने में सहायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.capital-market",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Printing government notes",
+          "hi": "सरकारी नोट छापना"
+        },
+        {
+          "en": "Setting national monetary policy",
+          "hi": "राष्ट्रीय मौद्रिक नीति तय करना"
+        },
+        {
+          "en": "Running a court",
+          "hi": "न्यायालय चलाना"
+        },
+        {
+          "en": "Helping access banking services",
+          "hi": "बैंकिंग सेवाओं तक पहुँच में सहायता"
+        }
+      ],
+      "q": {
+        "en": "What is the role of a banking correspondent in a remote village associated with?",
+        "hi": "दूरस्थ गाँव में बैंक मित्र की भूमिका किससे जुड़ी है?"
+      },
+      "solution": {
+        "en": "Banking correspondents can expand local access to banking.",
+        "hi": "बैंक मित्र स्थानीय स्तर पर बैंकिंग पहुँच बढ़ा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.bank-mitra",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Self-help group",
+          "hi": "स्वयं सहायता समूह"
+        },
+        {
+          "en": "Capital market regulator",
+          "hi": "पूंजी बाजार नियामक"
+        },
+        {
+          "en": "Foreign exchange reserves",
+          "hi": "विदेशी मुद्रा भंडार"
+        },
+        {
+          "en": "Central bank",
+          "hi": "केंद्रीय बैंक"
+        }
+      ],
+      "q": {
+        "en": "Ten women pool savings regularly and give a member a small loan. What does this illustrate?",
+        "hi": "दस महिलाएँ नियमित रूप से धन जमा कर सदस्य को छोटा ऋण देती हैं। यह किस व्यवस्था का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Group savings and internal lending are common SHG functions.",
+        "hi": "सामूहिक बचत और आंतरिक ऋण SHG के सामान्य कार्य हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.shg",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Helping meet members' small credit needs",
+          "hi": "सदस्यों की छोटी ऋण जरूरतें पूरी करने में मदद"
+        },
+        {
+          "en": "Receiving authority to print currency",
+          "hi": "नोट छापने का अधिकार मिलना"
+        },
+        {
+          "en": "Automatic waiver of every member's debt",
+          "hi": "हर सदस्य का ऋण स्वतः माफ होना"
+        },
+        {
+          "en": "Ending interest rules",
+          "hi": "ब्याज नियमों का अंत होना"
+        }
+      ],
+      "q": {
+        "en": "What is one financial benefit of regular group savings?",
+        "hi": "समूह की नियमित बचत का एक वित्तीय लाभ क्या है?"
+      },
+      "solution": {
+        "en": "Pooled savings can support internal loans.",
+        "hi": "एकत्रित बचत आंतरिक ऋण का आधार हो सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.shg",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Commercial bank loan",
+          "hi": "वाणिज्यिक बैंक का ऋण"
+        },
+        {
+          "en": "Regional rural bank loan",
+          "hi": "क्षेत्रीय ग्रामीण बैंक का ऋण"
+        },
+        {
+          "en": "Cooperative bank loan",
+          "hi": "सहकारी बैंक का ऋण"
+        },
+        {
+          "en": "Private borrowing from a relative",
+          "hi": "रिश्तेदार से निजी उधार"
+        }
+      ],
+      "q": {
+        "en": "Which source is an example of non-institutional credit?",
+        "hi": "कौन-सा स्रोत गैर-संस्थागत ऋण का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Personal borrowing can occur outside formal banking.",
+        "hi": "व्यक्तिगत उधार औपचारिक बैंकिंग व्यवस्था के बाहर हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.non-institutional",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Access to financial services",
+          "hi": "वित्तीय सेवाओं तक पहुँच"
+        },
+        {
+          "en": "Equal income for every family",
+          "hi": "हर परिवार की आय समान होना"
+        },
+        {
+          "en": "Zero interest on every loan",
+          "hi": "प्रत्येक ऋण पर शून्य ब्याज"
+        },
+        {
+          "en": "Guaranteed yield for all crops",
+          "hi": "सभी फसलों की निश्चित उपज"
+        }
+      ],
+      "q": {
+        "en": "What can expanded bank branches and banking correspondents in Bihar improve?",
+        "hi": "बिहार में बैंक शाखाएँ और बैंक मित्र बढ़ने से किस सुविधा का विस्तार हो सकता है?"
+      },
+      "solution": {
+        "en": "Local service points can make banking more accessible.",
+        "hi": "स्थानीय सेवा बिंदु बैंकिंग तक पहुँच आसान बना सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.financial-access",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Changing the bank's monetary policy",
+          "hi": "बैंक की मुद्रा नीति बदलना"
+        },
+        {
+          "en": "Improved productive capacity",
+          "hi": "उत्पादन क्षमता में सुधार"
+        },
+        {
+          "en": "Guaranteed profit in all seasons",
+          "hi": "हर मौसम में निश्चित लाभ"
+        },
+        {
+          "en": "Elimination of all costs",
+          "hi": "सभी लागत समाप्त होना"
+        }
+      ],
+      "q": {
+        "en": "A farmer buys irrigation equipment with a loan. What is a potential economic benefit?",
+        "hi": "किसान ऋण से सिंचाई उपकरण खरीदता है। इस वित्तीय सेवा का संभावित आर्थिक लाभ क्या है?"
+      },
+      "solution": {
+        "en": "Productive equipment can support output.",
+        "hi": "उपयोगी उपकरण उत्पादन में सहायता कर सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.productive-finance",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only staff uniform",
+          "hi": "केवल कर्मचारी की वर्दी"
+        },
+        {
+          "en": "Clear cost and repayment terms",
+          "hi": "लागत और भुगतान की स्पष्ट शर्तें"
+        },
+        {
+          "en": "Only advertising music",
+          "hi": "केवल विज्ञापन का संगीत"
+        },
+        {
+          "en": "Only office colour",
+          "hi": "सिर्फ कार्यालय का रंग"
+        }
+      ],
+      "q": {
+        "en": "What should be checked about a financial institution's loan before borrowing?",
+        "hi": "ऋण लेने से पहले वित्तीय संस्था की कौन-सी बात जाँचना उपयोगी है?"
+      },
+      "solution": {
+        "en": "Transparent terms support financial decisions.",
+        "hi": "पारदर्शी शर्तें वित्तीय निर्णय में सहायक हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.financial-literacy",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "By setting the number of banknotes",
+          "hi": "नोटों की संख्या तय करके"
+        },
+        {
+          "en": "By eliminating all business risk",
+          "hi": "सभी व्यापारिक जोखिम समाप्त करके"
+        },
+        {
+          "en": "By reducing the burden of specified financial shocks",
+          "hi": "निर्दिष्ट आर्थिक झटकों का बोझ कम करके"
+        },
+        {
+          "en": "By setting prices of every good",
+          "hi": "हर वस्तु का मूल्य तय करके"
+        }
+      ],
+      "q": {
+        "en": "How can insurance contribute to economic development?",
+        "hi": "बीमा आर्थिक विकास में किस प्रकार योगदान दे सकता है?"
+      },
+      "solution": {
+        "en": "Subject to policy terms, insurance can reduce the financial impact of losses.",
+        "hi": "पॉलिसी की शर्तों पर बीमा हानि का आर्थिक प्रभाव घटा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.financial-development",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH23-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "At a sports ground",
+          "hi": "खेल मैदान में"
+        },
+        {
+          "en": "On a railway platform",
+          "hi": "रेलवे प्लेटफॉर्म पर"
+        },
+        {
+          "en": "At a customer-serving bank",
+          "hi": "ग्राहक सेवा देने वाले बैंक में"
+        },
+        {
+          "en": "At a library",
+          "hi": "पुस्तकालय में"
+        }
+      ],
+      "q": {
+        "en": "Where can a family obtain deposit, transfer and formal credit services together?",
+        "hi": "परिवार को धन सुरक्षित रखने, भेजने और औपचारिक ऋण की सुविधा एक साथ कहाँ मिल सकती है?"
+      },
+      "solution": {
+        "en": "Banks provide deposit, payment and credit services.",
+        "hi": "बैंक जमा, भुगतान और ऋण की सेवाएँ देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH23.financial-services",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Our Financial Institutions",
+    "hi": "हमारी वित्तीय संस्थाएँ"
+  },
+  "version": "1.0"
+}
