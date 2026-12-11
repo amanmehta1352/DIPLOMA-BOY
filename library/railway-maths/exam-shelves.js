@@ -67,7 +67,13 @@ const RailwayMaths = (() => {
   // shown for practice because it is at the same level as one of them.
   function books(subject, setup, legacyExam, examFilter) {
     const slug = subject?.subject?.slug;
-    const shelf = catalog.filter(book => (book.subject || 'maths') === slug);
+    // School books (e.g. Bihar Board Class 10) are made for one school level only and are shown only there,
+    // on the subject shelf whose slug is listed in book.subjects.
+    if (isSchool(subject?.level)) {
+      return catalog.filter(book => book.school && (book.levels || []).includes(subject.level) &&
+        (book.subjects || [book.subject]).includes(slug)).map(book => ({ ...book, own: true }));
+    }
+    const shelf = catalog.filter(book => !book.school && (book.subject || 'maths') === slug);
     if (!shelf.length) return [];
     if (setup?.qual) {
       const targets = [...new Set((subject.forTags || [])
