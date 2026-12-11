@@ -12,6 +12,7 @@ const check = (name, v) => (v ? ok : bad).push(name);
 (async () => {
   await new Promise(r => srv.listen(0, r)); const URL = 'http://127.0.0.1:' + srv.address().port + '/';
   fs.mkdirSync(SHOTS, { recursive: true });
+  check('index and next ship the same application', fs.readFileSync(path.join(ROOT, 'index.html')).equals(fs.readFileSync(path.join(ROOT, 'next.html'))));
   const b = await chromium.launch(process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM } : {});
   const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
   const p = await ctx.newPage(); const errs = [], reqs = [];
@@ -336,6 +337,8 @@ const check = (name, v) => (v ? ok : bad).push(name);
       /सामान्य विज्ञान/.test(await page.locator('#appGrid .app-icon.sel').innerText()) && await chapter.isVisible());
     await page.evaluate(() => navigator.serviceWorker.register('sw.js'));
     await page.waitForFunction(() => navigator.serviceWorker.controller);
+    check('service worker installs the db-v40 app shell with reader assets', await page.evaluate(async () =>
+      (await caches.keys()).includes('shell-db-v40-gradovia-link') && !!await caches.match('library/railway-maths/reader-exams.js')));
     await page.evaluate(f => fetch('library/railway-maths/' + f).then(response => response.text()), file);
     await page.waitForFunction(async f => !!await caches.match('library/railway-maths/' + f), file);
     await gd.setOffline(true);
