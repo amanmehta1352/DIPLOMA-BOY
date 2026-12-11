@@ -338,6 +338,7 @@ const GradoviaClass10 = (() => {
     { id: 'urdu', en: 'URDU', hi: 'उर्दू', label: 'Urdu', slugs: ['urdu'] },
   ];
   let CTX = null;
+  let LAST = null; // filters chosen on this shelf, kept when the library is drawn again (Back from a book)
   const ROOTS = new WeakMap(), PENDING = {};
   const ls = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
   const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
@@ -373,7 +374,7 @@ const GradoviaClass10 = (() => {
       ${v.cat.id === 'qb' ? '<span class="c10-qbstrip"></span>' : ''}
       <span class="c10-covtop"><span class="c10-logo">◆ GRADOVIA<br>ACADEMY</span><span class="c10-class">CLASS 10</span></span>
       <span class="c10-series">${esc(v.ser.short)}</span>
-      <span class="c10-subject">${esc(v.subj.en)}</span>
+      <span class="c10-subject"${v.subj.en.length > 8 ? ' style="font-size:20px;line-height:1.05"' : ''}>${esc(v.subj.en)}</span>
       <span class="c10-category">${esc(v.cat.name)}</span>
       <span class="c10-tag">${esc(v.cat.tag)}</span>${motif(v.cat)}
       <span class="c10-covfoot"><span>BIHAR BOARD</span><span class="c10-year">2027</span></span></span>`;
@@ -383,7 +384,10 @@ const GradoviaClass10 = (() => {
     if (!v.content) return L('जल्द आ रहा है', 'Coming Soon');
     const base = (v.content.chapters ? v.content.chapters + ' ' + L('अध्याय', 'chapters') + ' · ' : '') +
       (v.content.questions || 0).toLocaleString('en-IN') + ' ' + L('प्रश्न', 'Q');
-    return v.content.state === 'partial' ? base + ' · ' + L('अभी इतना तैयार है', 'ready so far') : base;
+    // say which language the book is in: Level-1 guides exist in one language only
+    const file = v.content.file || '';
+    const lang = /^bseb10-l1-english/.test(file) ? 'English' : /^bseb10-l1-/.test(file) ? L('हिंदी', 'Hindi') : L('हिंदी + English', 'Hindi + English');
+    return base + ' · ' + lang + (v.content.state === 'partial' ? ' · ' + L('अभी इतना तैयार है', 'ready so far') : '');
   }
   function render(root) {
     const { views, state } = ROOTS.get(root), L = CTX.L, esc = CTX.esc;
@@ -443,7 +447,8 @@ const GradoviaClass10 = (() => {
       CTX = ctx;
       const subj = SUBJECTS.find(s => s.slugs.includes(initialSlug)) || SUBJECTS[0];
       const id = 'c10' + Math.random().toString(36).slice(2, 9);
-      PENDING[id] = { views: buildViews(catalog || []), state: { subject: subj.id, cat: 'all', series: 'all', selected: null } };
+      if (!LAST || LAST.slug !== initialSlug) LAST = { slug: initialSlug, state: { subject: subj.id, cat: 'all', series: 'all', selected: null } };
+      PENDING[id] = { views: buildViews(catalog || []), state: LAST.state };
       return '<div data-c10-root="' + id + '"></div>';
     },
     mount(scopeEl) {
