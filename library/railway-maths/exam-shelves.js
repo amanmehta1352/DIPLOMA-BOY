@@ -91,6 +91,14 @@ const RailwayMaths = (() => {
   const bookLevels = book => book.levels ||
     [...new Set(bookTargets(book).map(t => families[t]?.level).filter(Boolean))];
 
+  function examFor(subject, setup, legacyExam, examFilter) {
+    const tags = (subject?.forTags || []).filter(tag => !examFilter || tag.en === examFilter);
+    const selected = tags.map(tag => tag.target).filter(Boolean);
+    const fallback = examFilter ? [] : (setup?.exams || []);
+    const legacy = (legacyExam || '').startsWith('exam:') ? [legacyExam.slice(5)] : [];
+    return [...selected, ...fallback, ...legacy].find(RailwayExamFilter.level);
+  }
+
   // Returns the books for a subject shelf; own = made for one of the student's exams, otherwise
   // shown for practice because it is at the same level as one of them.
   function books(subject, setup, legacyExam, examFilter) {
@@ -104,20 +112,24 @@ const RailwayMaths = (() => {
     }
     const shelf = catalog.filter(book => !book.school && (book.subject || 'maths') === slug);
     if (!shelf.length) return [];
+    const preferred = examFor(subject, setup, legacyExam, examFilter);
     if (setup?.qual) {
       const targets = [...new Set((subject.forTags || [])
         .filter(tag => !examFilter || tag.en === examFilter).map(tag => tag.target))];
       const levels = targets.map(t => families[t]?.level).filter(level => level && !isSchool(level));
       return shelf.map(book => {
-        const own = bookTargets(book).some(t => targets.includes(t));
-        const same = !own && bookLevels(book).some(level => levels.includes(level));
-        return own || same ? { ...book, own } : null;
+        const own = bookTargets(book).find(t => targets.includes(t));
+        const recognized = targets.map(RailwayExamFilter.level).filter(Boolean);
+        const sameLevel = bookTargets(book).find(t => recognized.includes(RailwayExamFilter.level(t)));
+        const same = recognized.length ? !!sameLevel : bookLevels(book).some(level => levels.includes(level));
+        const exam = book.examCounts ? preferred : (own || sameLevel);
+        return own || same ? { ...book, own: !!own, exam } : null;
       }).filter(Boolean).sort((a, b) => b.own - a.own);
     }
     const legacyTarget = (legacyExam || '').startsWith('exam:') ? legacyExam.slice(5) : '';
     return shelf.filter(book => bookTargets(book).some(t => t === legacyTarget ||
-      (legacyTarget === ntpc && [graduate, undergraduate].includes(t)))).map(book => ({ ...book, own: true }));
+      (legacyTarget === ntpc && [graduate, undergraduate].includes(t)))).map(book => ({ ...book, own: true, exam: preferred }));
   }
 
-  return { root, load, configure, target, eligibleTargets, auditedQualification, books, catalog: () => catalog.slice() };
+  return { root, load, configure, target, eligibleTargets, auditedQualification, examFor, books, catalog: () => catalog.slice() };
 })();

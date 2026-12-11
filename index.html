@@ -752,6 +752,7 @@ button.gb-act{cursor:pointer}
   <div class="reader-nav hidden" id="readerNav"><button id="rPrev">‹</button><button id="rNext">›</button></div>
 </div>
 
+<script src="library/railway-maths/reader-exams.js"></script>
 <script src="library/railway-maths/exam-shelves.js"></script>
 <script src="library/railway-maths/book-shelf.js"></script>
 <script>
@@ -1073,7 +1074,9 @@ function railwayMathsBooks(book){
 /* how many books the shelf really shows (chapter files of one subject are one book) */
 function shelfBookCount(b){ return new Set(railwayMathsBooks(b).map(e=>GradoviaBooks._classify(e).key)).size; }
 function gbCtx(){ return {L,esc,streak:()=>streakDays(),
-  open:(file,title)=>{ const host=BOOKS.find(x=>x.id===LIB.sel)||BOOKS.find(x=>x.owned); if(host) openRailwayBook(host.id,file,title); else window.open(RailwayMaths.root+encodeURIComponent(file),'_blank'); }}; }
+  open:(file,title,exam,filter)=>{ const host=BOOKS.find(x=>x.id===LIB.sel)||BOOKS.find(x=>x.owned);
+    if(host) openRailwayBook(host.id,file,title,exam,filter);
+    else window.open(RailwayMaths.root+RailwayExamFilter.selection(file,exam,filter),'_blank'); }}; }
 function railwayMathsPanel(book){
   const books=railwayMathsBooks(book);
   if(!books.length) return '';
@@ -1090,7 +1093,8 @@ function railwayMathsPanel(book){
 function scienceDiscoverPanel(selBook){
   if(!DB.level||String(DB.level).startsWith('class_')) return '';
   if(selBook&&selBook.subject&&selBook.subject.slug==='general-science') return '';
-  const entries=(RailwayMaths.catalog?RailwayMaths.catalog():[]).filter(b=>b.subject==='general-science');
+  const exam=RailwayMaths.examFor(selBook,DB.setup,DB.exam,LIB.exam);
+  const entries=RailwayMaths.catalog().filter(b=>b.subject==='general-science').map(b=>({...b,exam}));
   if(!entries.length) return '';
   return GradoviaBooks.panel([{head:`🔬 ${L('रेलवे विज्ञान PYQ · विषयवार किताबें','Railway Science PYQ · Subject-wise books')}`,entries}],gbCtx());
 }
@@ -1261,8 +1265,8 @@ function openPageBook(bookId,i){ const b=BOOKS.find(x=>x.id===bookId), pg=pgOf(b
   renderFoundation(true); haptic(10);
   try{ history.pushState({book:1},''); }catch(e){} }
 /* a Railway PYQ book opens inside the app (back button, reading time counted), not as a separate page */
-function openRailwayBook(bookId,file,title){ const b=BOOKS.find(x=>x.id===bookId); if(!b||!file) return;
-  bookState={bookId,pg:RailwayMaths.root+encodeURIComponent(file),ext:title||file,ch:null,mode:'reader',tab:null};
+function openRailwayBook(bookId,file,title,exam,filter){ const b=BOOKS.find(x=>x.id===bookId); if(!b||!file) return;
+  bookState={bookId,pg:RailwayMaths.root+RailwayExamFilter.selection(file,exam,filter),ext:title||file,ch:null,mode:'reader',tab:null};
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
   document.getElementById('foundation-layer').classList.add('active');
   document.getElementById('bottomNavWrap').classList.add('hidden');

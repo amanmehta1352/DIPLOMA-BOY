@@ -22,6 +22,7 @@ async function cacheAppShell() {
     ...SHELL_FILES,
     RAILWAY_MATHS + 'catalog.json',
     RAILWAY_MATHS + 'exam-shelves.js',
+    RAILWAY_MATHS + 'reader-exams.js',
     RAILWAY_MATHS + 'book-shelf.js',
   ]);
 }
@@ -36,11 +37,11 @@ self.addEventListener('activate', e => {
     .then(() => self.clients.claim()));
 });
 
-async function staleWhileRevalidate(req, cacheName, fallbackUrl) {
+async function staleWhileRevalidate(req, cacheName, fallbackUrl, cacheKey = req) {
   const cache = await caches.open(cacheName);
-  const cached = await cache.match(req, { ignoreVary: true });
+  const cached = await cache.match(cacheKey, { ignoreVary: true });
   const network = fetch(req).then(res => {
-    if (res && res.ok) cache.put(req, res.clone());
+    if (res && res.ok) cache.put(cacheKey, res.clone());
     return res;
   }).catch(() => null);
   if (cached) { network.catch(() => {}); return cached; }
@@ -64,7 +65,9 @@ self.addEventListener('fetch', e => {
     return;
   }
   if (url.origin === self.location.origin) {
-    e.respondWith(staleWhileRevalidate(req, SHELL, req.mode === 'navigate' ? './index.html' : null));
+    // Exam query parameters only change client-side filtering. A downloaded book serves every exam.
+    const bookKey = /\/library\/railway-maths\/[^/]+\.html$/.test(url.pathname) ? url.origin + url.pathname : req;
+    e.respondWith(staleWhileRevalidate(req, SHELL, req.mode === 'navigate' ? './index.html' : null, bookKey));
     return;
   }
   if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {

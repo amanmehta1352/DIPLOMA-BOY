@@ -254,6 +254,60 @@ const check = (name, v) => (v ? ok : bad).push(name);
     }
     await school.close();
   }
+  // Open actual Group D material from the library, including the mixed-exam science reader.
+  {
+    const gd = await b.newContext({ viewport: { width: 393, height: 844 } });
+    const page = await gd.newPage();
+    await page.addInitScript(() => {
+      if (!localStorage.getItem('diploma_boy_v4')) localStorage.setItem('diploma_boy_v4', JSON.stringify({
+        level: 'class_9_10', setup: { qual: 'class-10', status: 'passed', course: false, exams: ['rrb-group-d'] },
+      }));
+    });
+    await page.goto(URL);
+    await page.waitForFunction(() => SERVER_OK && BOOKS.some(book => book.subject?.slug === 'maths'));
+    await page.click('.nav-item[data-view=library]');
+    await page.locator('#appGrid [data-book]').filter({ hasText: 'गणित' }).first().click();
+    const maths = await page.locator('[data-gb-book^="whole:"]').evaluateAll(cards => cards.map(card => card.dataset.gbBook));
+    check('Group D maths shelf offers only its exam and the same-level RPF Constable book',
+      maths.some(key => key.includes('group-d')) && maths.some(key => key.includes('rpf-constable')) &&
+      maths.every(key => /group-d|rpf-constable/.test(key)));
+    await page.locator('#appGrid [data-book]').filter({ hasText: 'सामान्य विज्ञान' }).first().click();
+    const physics = page.locator('[data-gb-book=phys]').first();
+    const count = await page.evaluate(() => RailwayMaths.catalog().filter(book => book.file.startsWith('rrb-science-phys-'))
+      .reduce((sum, book) => sum + book.examCounts.matric, 0));
+    check('science cover shows the profile count', (await physics.innerText()).includes(`${count.toLocaleString('en-IN')} प्रश्न`));
+    await physics.click();
+    const file = 'rrb-science-phys-01-unit-measurement.html';
+    const entry = await page.evaluate(f => RailwayMaths.catalog().find(book => book.file === f), file);
+    const chapter = page.locator(`.gb-chrow[data-gb-open="${file}"]`).first();
+    check('science chapter row shows the same filtered count', (await chapter.innerText()).includes(`${entry.examCounts.matric} प्रश्न`));
+    await chapter.click();
+    const frameEl = await page.waitForSelector('iframe[src*="exam=rrb-group-d"]');
+    const reader = await frameEl.contentFrame();
+    await reader.waitForSelector('[data-f=PROFILE].on');
+    const first = await reader.evaluate(() => {
+      window.gotoQ(1);
+      return Array.from({ length: 50 }, () => {
+        const q = document.querySelector('.yqblk');
+        const result = [q.id, q.querySelector('.ysrc').innerText];
+        document.getElementById('bnext').click();
+        return result;
+      });
+    });
+    check('first 50 Group D reader questions are distinct and at the right level', new Set(first.map(x => x[0])).size === 50 &&
+      first.every(([, tag]) => /group[ –-]*d|rpf constable/i.test(tag) && !/(?:JE|SSE|NTPC)/i.test(tag)));
+    await reader.click('[data-f=ALL]');
+    await reader.evaluate(() => window.gotoQ(1));
+    check('All chip restores the original exam mix', /NTPC/.test(await reader.locator('.ysrc').innerText()));
+    await page.evaluate(() => navigator.serviceWorker.register('sw.js'));
+    await page.waitForFunction(() => navigator.serviceWorker.controller);
+    await page.evaluate(f => fetch('library/railway-maths/' + f).then(response => response.text()), file);
+    await page.waitForFunction(async f => !!await caches.match('library/railway-maths/' + f), file);
+    await gd.setOffline(true);
+    await page.goto(URL + 'library/railway-maths/' + file + '?exam=rrb-group-d');
+    check('downloaded science book opens with the same filter offline', await page.waitForSelector('[data-f=PROFILE].on').then(Boolean));
+    await gd.close();
+  }
   await b.close(); srv.close();
   console.log('PASS', ok.length, ok.join(' | '));
   if (bad.length) { console.log('FAIL', bad.length, bad.join(' | ')); if (errs.length) console.log('errors:', errs); process.exit(1); }

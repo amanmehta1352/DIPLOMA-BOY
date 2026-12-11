@@ -47,7 +47,7 @@ const GradoviaBooks = (() => {
   const EXAM_CHIPS = [['ALL', 'सभी', 'All'], ['GROUPD', 'Group D', 'Group D'], ['NTPC', 'NTPC', 'NTPC'],
     ['JE', 'RRB JE', 'RRB JE'], ['ALP', 'ALP', 'ALP'], ['RPF', 'RPF', 'RPF']];
   let CTX = null;
-  let LAST_SEL = null, LAST_EXAM = 'ALL'; // open subject book, restored when the library is drawn again
+  let LAST_SEL = null, LAST_EXAM = null; // open subject book, restored when the library is drawn again
   const ROOTS = new WeakMap(), PENDING = {}; // root element -> {sections, state} so two shelves can live on one page
 
   const ls = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
@@ -95,6 +95,8 @@ const GradoviaBooks = (() => {
       pct: e.questions ? Math.min(100, Math.round(attempted / e.questions * 100)) : 0,
       acc: attempted ? Math.round(good / attempted * 100) : null };
   }
+  const questionCount = (entry, filter) => entry.examCounts?.[filter || RailwayExamFilter.level(entry.exam)] ?? entry.questions;
+  const groupCount = (group, filter) => group.chapters.reduce((sum, chapter) => sum + questionCount(chapter.e, filter), 0);
   function buildGroups(entries) {
     const seen = new Set(), groups = new Map();
     entries.forEach(e => {
@@ -109,9 +111,10 @@ const GradoviaBooks = (() => {
     });
     groups.forEach(g => {
       g.chapters.sort((a, b) => (+a.cl.no || 0) - (+b.cl.no || 0));
-      g.questions = g.chapters.reduce((a, c) => a + (c.e.questions || 0), 0);
+      g.questions = groupCount(g);
+      const allQuestions = g.chapters.reduce((a, c) => a + c.e.questions, 0);
       g.attempted = g.chapters.reduce((a, c) => a + c.st.attempted, 0);
-      g.pct = g.questions ? Math.min(100, Math.round(g.attempted / g.questions * 100)) : 0;
+      g.pct = allQuestions ? Math.min(100, Math.round(g.attempted / allQuestions * 100)) : 0;
       g.bytes = g.chapters.reduce((a, c) => a + (SIZES[c.e.file] || 0), 0);
       g.title = g.whole ? g.chapters[0].e.title : (g.meta ? CTX.L(g.meta.hi, g.meta.en) : g.key);
       g.series = g.whole ? '' : (g.meta && g.meta.series) || '';
@@ -167,7 +170,7 @@ const GradoviaBooks = (() => {
     if (cont) h += `<button class="gb-continue" data-gb-open="${esc(cont.e.file)}">
       <span class="gb-cont-tag">▶ ${L('जारी रखो', 'Continue')}</span>
       <b>${esc(cont.g.title)}${cont.cl.whole ? '' : ' · ' + L('अध्याय', 'Ch') + ' ' + esc(cont.cl.no) + ' — ' + esc(chapterTitle(cont.e, cont.cl))}</b>
-      <small>${cont.st.pct}% ${L('पूरा', 'done')} · ${cont.e.questions.toLocaleString('en-IN')} ${L('प्रश्न', 'questions')}</small>${bar(cont.st.pct, cont.g.c1)}</button>`;
+      <small>${cont.st.pct}% ${L('पूरा', 'done')} · ${questionCount(cont.e).toLocaleString('en-IN')} ${L('प्रश्न', 'questions')}</small>${bar(cont.st.pct, cont.g.c1)}</button>`;
     h += `<div class="gb-actions">
       <div class="gb-act"><b>${L('आज का लक्ष्य', "Today's goal")}</b><small>${today}/20 ${L('सवाल', 'questions')}${streak ? ' · ' + streak + ' ' + L('दिन की streak', 'day streak') : ''}</small>${bar(Math.min(100, today / 20 * 100), '#e8c766')}</div>
       <button class="gb-act" data-gb-list="wrong"><b>${L('मेरे गलत सवाल', 'My wrong questions')}</b><small>${wrong} ${L('सवाल — revision', 'questions — revision')}</small></button>
@@ -195,6 +198,8 @@ const GradoviaBooks = (() => {
   function bookHtml(g, state) {
     const L = CTX.L, esc = CTX.esc;
     const q = state.q.trim().toLowerCase();
+    const count = groupCount(g, state.exam);
+    const profile = RailwayExamFilter.level(g.chapters[0].e.exam);
     const rows = g.chapters.filter(c => !q || chapterTitle(c.e, c.cl).toLowerCase().includes(q) || String(c.cl.no).includes(q));
     let h = `<button class="xi-back" data-gb-book=""><span class="dot" style="background:linear-gradient(160deg,${g.c1},${g.c2})"></span>
       <span>‹ ${esc(g.title)}<small>${L('सारी किताबें देखें', 'See all books')}</small></span></button>
@@ -209,16 +214,15 @@ const GradoviaBooks = (() => {
       </div>`;
     if (!g.whole) {
       h += `<div class="gb-search"><input data-gb-search value="${esc(state.q)}" placeholder="${L('Chapter खोजो — जैसे Light, रोग, 08', 'Search chapter — e.g. Light, 08')}"></div>`;
-      if (g.meta && g.meta.examFilter) h += `<div class="gb-chips">${EXAM_CHIPS.map(([k, hi, en]) =>
-        `<button class="lib-chip${state.exam === k ? ' on' : ''}" data-gb-exam="${k}">${esc(L(hi, en))}</button>`).join('')}
-        ${state.exam !== 'ALL' ? `<small>${L('chapter खुलते ही उसी exam के सवाल लगेंगे', 'the chapter opens filtered to that exam')}</small>` : ''}</div>`;
+      if (g.meta && g.meta.examFilter) h += `<div class="gb-chips">${(profile ? [['', 'आपके स्तर के प्रश्न', 'Your level'], ...EXAM_CHIPS] : EXAM_CHIPS).map(([k, hi, en]) =>
+        `<button class="lib-chip${(state.exam ?? (profile ? '' : 'ALL')) === k ? ' on' : ''}" data-gb-exam="${k}">${esc(L(hi, en))}</button>`).join('')}</div>`;
       h += `<div class="gb-listhead"><b>${L('अध्याय सूची', 'Chapters')}</b><span>${rows.length}/${g.chapters.length}</span></div>` +
         (rows.length ? rows.map(c => `<button class="gb-chrow" data-gb-open="${esc(c.e.file)}">
           <span><b>${esc(c.cl.no)}. ${esc(chapterTitle(c.e, c.cl))}</b>
           ${c.st.pct >= 100 ? `<small class="gb-done">✓ ${L('पूरा', 'Done')}</small>`
             : c.st.attempted && c.st.acc != null && c.st.attempted >= 5 && c.st.acc < 65 ? `<small class="gb-weak">${L('कमज़ोर', 'Weak')} · ${c.st.acc}% ${L('सही', 'correct')}</small>`
             : c.st.attempted ? `<small>${c.st.pct}% ${L('पूरा', 'done')}${c.st.acc != null ? ' · ' + c.st.acc + '% ' + L('सही', 'correct') : ''}</small>` : ''}</span>
-          <span class="gb-qn">${c.e.questions.toLocaleString('en-IN')} ${L('प्रश्न', 'Q')} ›</span>
+          <span class="gb-qn">${questionCount(c.e, state.exam).toLocaleString('en-IN')} ${L('प्रश्न', 'Q')} ›</span>
           ${c.st.attempted && c.st.pct < 100 ? bar(c.st.pct, g.c1) : ''}</button>`).join('')
         : `<div class="gb-empty">${L('इस नाम का chapter नहीं मिला।', 'No chapter by that name.')}</div>`);
     } else {
@@ -242,16 +246,15 @@ const GradoviaBooks = (() => {
       if (!(typeof cur === 'number' && cur >= 3)) lsSet(k, 3);
     }
     lsSet('gradovia-shelf-last', { file, ts: Date.now() });
-    CTX.open(file, c.e.title);
-    const exam = c.g.meta && c.g.meta.examFilter ? state.exam : 'ALL';
-    if (exam !== 'ALL' || gotoQ) { // same-origin reader: apply its own filter / jump to the question
-      let tries = 0;
-      const tick = () => { const f = document.querySelector('#foundationContent iframe');
-        try { const w = f && f.contentWindow;
-          if (w && (w.setFilter || w.gotoQ)) { if (gotoQ && w.gotoQ) w.gotoQ(gotoQ); else if (exam !== 'ALL' && w.setFilter) w.setFilter(exam); return; }
-        } catch (e) { return; }
-        if (++tries < 40) setTimeout(tick, 250); };
-      setTimeout(tick, 300);
+    const exam = c.e.exam;
+    // Restarting a saved question is an explicit request to open that exact item.
+    const filter = c.e.examCounts ? (gotoQ ? 'ALL' : state.exam) : null;
+    CTX.open(file, c.e.title, exam, filter);
+    if (gotoQ) {
+      const frame = document.querySelector('#foundationContent iframe');
+      const go = () => frame?.contentWindow?.gotoQ?.(gotoQ);
+      if (frame?.contentWindow?.gotoQ) go();
+      else frame?.addEventListener('load', go, { once: true });
     }
   }
   async function downloadBook(g, msg) {
@@ -267,7 +270,7 @@ const GradoviaBooks = (() => {
   function wire(root) {
     const { sections, state } = ROOTS.get(root);
     root.querySelectorAll('[data-gb-book]').forEach(el => el.addEventListener('click', () => {
-      state.sel = LAST_SEL = el.dataset.gbBook || null; state.q = ''; state.list = null; render(root);
+      state.sel = LAST_SEL = el.dataset.gbBook || null; state.q = ''; state.list = null; state.exam = LAST_EXAM = null; render(root);
       root.scrollIntoView && root.scrollIntoView({ block: 'start' });
     }));
     root.querySelectorAll('[data-gb-list]').forEach(el => el.addEventListener('click', () => {
@@ -276,7 +279,7 @@ const GradoviaBooks = (() => {
     root.querySelectorAll('[data-gb-open]').forEach(el => el.addEventListener('click', () =>
       openChapter(root, el.dataset.gbOpen, el.dataset.gbQ ? +el.dataset.gbQ : null)));
     root.querySelectorAll('[data-gb-exam]').forEach(el => el.addEventListener('click', () => {
-      state.exam = LAST_EXAM = el.dataset.gbExam; render(root);
+      state.exam = LAST_EXAM = el.dataset.gbExam || null; render(root);
     }));
     const inp = root.querySelector('[data-gb-search]');
     if (inp) inp.addEventListener('input', () => {
@@ -296,7 +299,7 @@ const GradoviaBooks = (() => {
       const built = sections.map(s => ({ head: s.head, groups: buildGroups(s.entries) })).filter(s => s.groups.length);
       const id = 'gb' + Math.random().toString(36).slice(2, 9);
       const sel = built.some(s => s.groups.some(g => g.key === LAST_SEL)) ? LAST_SEL : null;
-      PENDING[id] = { sections: built, state: { sel, exam: sel ? LAST_EXAM : 'ALL', q: '', list: null } };
+      PENDING[id] = { sections: built, state: { sel, exam: sel ? LAST_EXAM : null, q: '', list: null } };
       return '<div data-gb-root="' + id + '"></div>';
     },
     mount(scopeEl) {
