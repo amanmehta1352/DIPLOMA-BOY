@@ -932,6 +932,82 @@
     ]
   },
   {
+    "title": "बिहार बोर्ड कक्षा 10 — सामाजिक विज्ञान अभ्यास MCQ / Social Science Practice MCQ",
+    "questions": 960,
+    "chapters": 32,
+    "file": "bseb10-practice-sst-v1.0.html",
+    "school": true,
+    "kind": "practice",
+    "levels": [
+      "class_9_10"
+    ],
+    "subject": "social-science-history-geography-political-science-economics",
+    "subjects": [
+      "social-science-history-geography-political-science-economics",
+      "social-science"
+    ]
+  },
+  {
+    "title": "बिहार बोर्ड कक्षा 10 — हिंदी अभ्यास MCQ / Hindi Practice MCQ",
+    "questions": 1230,
+    "chapters": 41,
+    "file": "bseb10-practice-hindi-v1.0.html",
+    "school": true,
+    "kind": "practice",
+    "levels": [
+      "class_9_10"
+    ],
+    "subject": "hindi",
+    "subjects": [
+      "hindi"
+    ]
+  },
+  {
+    "title": "बिहार बोर्ड कक्षा 10 — अंग्रेज़ी अभ्यास MCQ / English Practice MCQ",
+    "questions": 900,
+    "chapters": 30,
+    "file": "bseb10-practice-english-v1.0.html",
+    "school": true,
+    "kind": "practice",
+    "levels": [
+      "class_9_10"
+    ],
+    "subject": "english",
+    "subjects": [
+      "english"
+    ]
+  },
+  {
+    "title": "बिहार बोर्ड कक्षा 10 — गणित अभ्यास MCQ / Mathematics Practice MCQ",
+    "questions": 450,
+    "chapters": 15,
+    "file": "bseb10-practice-maths-v1.0.html",
+    "school": true,
+    "kind": "practice",
+    "levels": [
+      "class_9_10"
+    ],
+    "subject": "mathematics",
+    "subjects": [
+      "mathematics"
+    ]
+  },
+  {
+    "title": "बिहार बोर्ड कक्षा 10 — विज्ञान अभ्यास MCQ / Science Practice MCQ",
+    "questions": 480,
+    "chapters": 16,
+    "file": "bseb10-practice-science-v1.0.html",
+    "school": true,
+    "kind": "practice",
+    "levels": [
+      "class_9_10"
+    ],
+    "subject": "science",
+    "subjects": [
+      "science"
+    ]
+  },
+  {
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 01 Chemical Reactions and Equations",
     "questions": 52,
     "file": "bseb10-pyq-science-ch01-v1.1.html",
