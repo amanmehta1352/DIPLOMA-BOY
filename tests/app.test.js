@@ -205,6 +205,31 @@ const check = (name, v) => (v ? ok : bad).push(name);
     check('general awareness / general science: one book each', await ps2.evaluate(() => ['general-awareness', 'general-science'].every(s => BOOKS.filter(b => !b.course && b.subject && b.subject.slug === s).length <= 1)));
     check('my course: no chapter in two semesters', await ps2.evaluate(() => { const seen = {}; return BOOKS.filter(b => b.course && b.kind === 'atoms').every(b => b.chapters.every(c => { const k = c.n; if (seen[k] && seen[k] !== b.stage) return false; seen[k] = b.stage; return true; })); }));
     await c2.close(); }
+  // Check the published setup configuration and a restored profile with obsolete goals.
+  const targets = await p.evaluate(() => {
+    const get = q => RailwayMaths.eligibleTargets(setupQual(q), 'passed').map(e => e.target);
+    return {
+      class10: get('class-10'), class10Pass: get('class-10-pass'), class12: get('class-12-pass'),
+      iti: get('iti-mechanical'), copa: get('iti-copa'), diploma: get('diploma-mechanical'), civil: get('diploma-civil'),
+      army: targetName(setupQual('class-10'), 'agniveer-army').en,
+      restored: setupPlan({ qual: 'class-10', status: 'passed', course: false,
+        exams: ['police-constable', 'rrb-ntpc', 'rrb-group-d'] }).flatMap(shelf => shelf.tags.map(tag => tag.target)),
+    };
+  });
+  const tenOnly = ['rrb-group-d', 'rpf-constable', 'ssc-gd', 'ssc-mts', 'agniveer-army'];
+  check('Class 10 pass: matriculation targets remain and higher-qualification targets are omitted',
+    [targets.class10, targets.class10Pass].every(goals => tenOnly.every(t => goals.includes(t)) &&
+      ['police-constable', 'rrb-alp', 'rrb-ntpc-undergraduate', 'rrb-ministerial-isolated'].every(t => !goals.includes(t))) &&
+    targets.army === 'Army Agniveer (General Duty)');
+  check('Class 12 keeps Bihar Police eligibility and only the NTPC undergraduate variant',
+    ['police-constable', 'rrb-ntpc-undergraduate'].every(t => targets.class12.includes(t)) &&
+    ['rrb-ntpc-graduate', 'rrb-alp', 'rrb-ministerial-isolated'].every(t => !targets.class12.includes(t)));
+  check('ITI and diploma ALP goals require eligible trades or branches',
+    [targets.iti, targets.diploma].every(goals => goals.includes('rrb-alp')) &&
+    [targets.copa, targets.civil].every(goals => !goals.includes('rrb-alp') && !goals.includes('rrb-ministerial-isolated')));
+  check('restored Class 10 profile only builds shelves for eligible exams',
+    targets.restored.length > 0 && targets.restored.every(t => t === 'rrb-group-d'));
+
   // Both school courses use the same RPC level but only Class 10 has Bihar Board books.
   for (const [entry, grade] of [['index.html', 9], ['index.html', 10], ['next.html', 9], ['next.html', 10]]) {
     const school = await b.newPage({ viewport: { width: 393, height: 844 } });

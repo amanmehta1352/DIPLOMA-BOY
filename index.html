@@ -2022,7 +2022,8 @@ const CATS=[{id:'school',hi:'स्कूल (कक्षा 6–12, 10वी�
   {id:'graduation',hi:'स्नातक (B.Tech, B.Sc, B.Com, B.A., B.Ed, LLB, MBBS…)',en:'Graduation (B.Tech, B.Sc, B.Com, B.A., B.Ed, LLB, MBBS…)',icon:'🎓'},{id:'postgrad',hi:'स्नातकोत्तर / शोध (M.Sc, MBA, MCA, PhD…)',en:'Postgraduate / Research (M.Sc, MBA, MCA, PhD…)',icon:'🔬'}];
 async function loadSetupCfg(){ if(SETUP_CFG) return SETUP_CFG; try{ SETUP_CFG=RailwayMaths.configure(await sbGet('rpc/get_setup_config')); }catch(e){ SETUP_CFG=null; } return SETUP_CFG; }
 function setupQual(slug){ return ((SETUP_CFG||{}).quals||[]).find(q=>q.slug===slug)||null; }
-function targetName(q,t){ const x=(q.exams||[]).find(e=>e.target===t)||{}; if(x.hi) return {hi:x.hi,en:x.en};
+function targetName(q,t){ if(t==='police-constable'&&curState()==='BR') return {hi:'बिहार पुलिस कांस्टेबल',en:'Bihar Police Constable'};
+  const x=(q.exams||[]).find(e=>e.target===t)||{}; if(x.hi) return {hi:x.hi,en:x.en};
   const f=((SETUP_CFG||{}).families||{})[t]; if(!f) return {hi:t,en:t};
   const br=q.branch&&(f.subjects||[]).some(x=>x==='branch-engineering'||x==='branch-or-trade')?BRANCH_NAME[q.branch]:null;   // a JE paper is taken in the student's own branch
   const n=br?{hi:`${f.hi} (${br.hi})`,en:`${f.en} (${br.en})`}:{hi:f.hi,en:f.en}, si=STATE_WISE.includes(t)&&stateInfo(curState());
@@ -2038,8 +2039,10 @@ function setupPlan(s){
   const q=setupQual(s.qual); if(!q) return [];
   const raw=[];
   if(s.course) (q.course||[]).forEach(c=>raw.push({level:q.level,subj:c.subject,units:c.units||null,tag:{hi:'मेरा कोर्स',en:'My course'},rank:0}));
+  const eligible=new Set(RailwayMaths.eligibleTargets(q,s.status).map(e=>e.target));
   (s.exams||[]).forEach((savedTarget,i)=>{ const t=RailwayMaths.target(savedTarget,q), name={...targetName(q,t),target:t};
     if(t.startsWith('level:')){ raw.push({level:t.slice(6),subj:'*',units:null,tag:name,rank:1+i,branch:q.branch}); return; }
+    if(RailwayMaths.auditedQualification(q)&&!eligible.has(t)) return;
     const f=(SETUP_CFG.families||{})[t]; if(!f) return;
     const subs=f.subjects&&f.subjects.length?f.subjects:['*'];
     subs.forEach(tok=>{ let [sj,u]=String(tok).split(':');
@@ -2197,7 +2200,8 @@ function renderSetup(){
     if(q.passed_ok) h+=`<p class="su-help">${L('एक चुनें।','Pick one.')}</p>${opt(W.status==='studying',L('📖 अभी पढ़ रहा/रही हूँ','📖 Still studying'),'data-status="studying"')}${opt(W.status==='passed',L('✅ पास कर चुका/चुकी हूँ','✅ Already passed'),'data-status="passed"')}`;
     if(q.stages&&W.status!=='passed') h+=`<h3 class="su-q" style="margin-top:16px">${L(`कौन-सा ${q.stages.label_hi}?`,`Which ${q.stages.label_en}?`)}</h3>
       <div class="su-chips">${q.stages.list.map(x=>`<button class="su-chip${W.stage===x?' on':''}" data-stage="${x}">${esc(x)}</button>`).join('')}</div>`; }
-  if(k==='goals'){ const ex=(q.exams||[]).filter(e=>(e.status==='any'||W.status==='passed')&&examForState(e.target,W.state)), hasCourse=(q.course||[]).length>0;
+  if(k==='goals'){ const ex=RailwayMaths.eligibleTargets(q,W.status).filter(e=>examForState(e.target,W.state)), hasCourse=(q.course||[]).length>0;
+    const available=new Set(ex.map(e=>e.target)); W.exams=new Set([...W.exams].filter(t=>available.has(t)));
     h=`<h3 class="su-q">${L('आपको क्या-क्या पढ़ना है?','What do you want to study?')}</h3><p class="su-help">${L('जितने चाहें उतने चुनें। ये परीक्षा की तैयारी के विकल्प हैं। आवेदन की पात्रता आधिकारिक अधिसूचना में देखें।','Pick as many as you like. These options are for exam preparation. See the official recruitment notice for application eligibility.')}</p>
       <label class="su-state"><span>📍 ${L('आपका राज्य (ऐच्छिक)','Your state (optional)')}</span><select id="suState"><option value="">${L('— सभी राज्य —','— All states —')}</option>${STATES.map(x=>`<option value="${x.c}"${W.state===x.c?' selected':''}>${esc(L(x.hi,x.en))}</option>`).join('')}</select></label>`;
     if(hasCourse) h+=opt(W.course,`📘 ${L('मेरा कोर्स','My course')} <small class="su-sub">${esc(L(q.hi,q.en))}</small>`,'data-course="1"');
@@ -2239,7 +2243,8 @@ function renderSetup(){
 }
 async function finishSetup(){
   const q=setupQual(W.qual); if(!q) return;
-  const exams=[...W.exams].filter(t=>examForState(t,W.state)&&(q.exams||[]).some(e=>e.target===t&&(e.status==='any'||W.status==='passed')));
+  const eligible=new Set(RailwayMaths.eligibleTargets(q,W.status).map(e=>e.target));
+  const exams=[...W.exams].filter(t=>eligible.has(t)&&examForState(t,W.state));
   DB.name=(W.name||'').trim().slice(0,40)||DB.name;
   DB.setup={v:1,qual:q.slug,status:W.status,stage:W.status==='passed'?null:W.stage,course:!!(W.course&&(q.course||[]).length),exams,...(W.state?{state:W.state}:{}),at:Date.now()};
   DB.level=q.level; DB.exam='setup:'+q.slug; DB.qlabel=setupLabel(DB.setup); delete DB.setupLater;
