@@ -385,6 +385,46 @@ body.lang-both .subtitle .en-part{display:block}
 .ed-own{position:absolute;top:6px;right:6px;display:flex;gap:4px;align-items:center}.ed-own i{font-style:normal}
 .ed-st{font-size:9.5px;font-weight:900;padding:1px 6px;border-radius:8px;border:1px solid currentColor}.ed-st.draft{color:var(--yellow)}.ed-st.published{color:var(--green)}
 .ed-pen{font-size:13px;padding:2px 4px;border-radius:6px;background:rgba(0,0,0,.35);cursor:pointer}
+/* GRADOVIA BOOK SHELF: subject-wise books with approved navy+gold covers (book-shelf.js) */
+.gb-shelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:4px 22px 14px}
+@media(min-width:700px){.gb-shelf{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.gb-bk{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:center;min-width:0}
+.gb-cv{display:flex}
+.gb-logo{width:44px;height:44px;border-radius:50%;object-fit:cover;border:1.5px solid #e8c766;margin-bottom:2px}
+.gb-meta{display:block;margin-top:7px;font-size:12px;font-weight:700;color:var(--muted)}
+.gb-bar{display:block;height:6px;border-radius:99px;background:var(--line2);overflow:hidden;margin-top:6px}
+.gb-bar i{display:block;height:100%;border-radius:99px}
+.gb-continue{display:block;width:calc(100% - 44px);margin:4px 22px 12px;text-align:left;cursor:pointer;font:inherit;color:var(--text);background:var(--card);border:1.5px solid var(--accent);border-radius:14px;padding:12px 14px}
+.gb-continue b{display:block;font-size:14.5px;margin:3px 0 2px}
+.gb-continue small{color:var(--muted);font-size:12px}
+.gb-cont-tag{font-size:11px;font-weight:900;letter-spacing:.08em;color:var(--accent)}
+.gb-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 22px 12px}
+.gb-act{text-align:left;font:inherit;color:var(--text);background:rgba(255,255,255,.04);border:1px solid var(--line2);border-radius:12px;padding:10px 12px;min-width:0}
+button.gb-act{cursor:pointer}
+.gb-act b{display:block;font-size:13px}
+.gb-act small{display:block;color:var(--muted);font-size:11.5px;margin-top:2px}
+.gb-listhead{display:flex;justify-content:space-between;align-items:center;padding:6px 22px 8px;font-size:14px}
+.gb-listhead button{background:none;border:0;color:var(--muted);font:inherit;cursor:pointer}
+.gb-chrow{display:block;width:calc(100% - 44px);margin:0 22px 7px;text-align:left;cursor:pointer;font:inherit;color:var(--text);background:rgba(255,255,255,.04);border:1px solid var(--line2);border-radius:10px;padding:11px 12px;box-sizing:border-box}
+.gb-chrow>span:first-child{display:flex;justify-content:space-between;gap:10px}
+.gb-chrow b{font-size:13.5px}
+.gb-chrow small{display:block;color:var(--muted);font-size:11.5px;margin-top:2px}
+.gb-chrow small.gb-done{color:var(--green);font-weight:800}
+.gb-chrow small.gb-weak{color:#f87171;font-weight:800}
+.gb-qn{color:var(--muted);font-size:12px;white-space:nowrap}
+.gb-empty{padding:10px 22px 14px;color:var(--muted);font-size:13px}
+.gb-bookhead{margin:0 22px 12px;border-radius:14px;padding:16px;color:#fff;text-align:center}
+.gb-bookhead .br{font-size:9px;letter-spacing:.22em;font-weight:800}
+.gb-booktitle{font-family:Georgia,"Noto Serif Devanagari",serif;font-size:22px;font-weight:800;margin:4px 0 2px}
+.gb-bookhead small{opacity:.92;font-size:12.5px}
+.gb-tools{display:flex;align-items:center;gap:10px;padding:0 22px 10px;flex-wrap:wrap}
+.gb-tools button{cursor:pointer;font:inherit;font-size:13px;font-weight:800;padding:10px 14px;border-radius:10px;border:1px solid var(--line2);background:rgba(255,255,255,.05);color:var(--text)}
+.gb-offmsg{font-size:12.5px;color:var(--muted)}
+.gb-search{padding:0 22px 10px}
+.gb-search input{width:100%;box-sizing:border-box;font:inherit;padding:11px 12px;border-radius:10px;border:1px solid var(--line2);background:rgba(255,255,255,.05);color:var(--text)}
+.gb-chips{display:flex;gap:7px;flex-wrap:wrap;align-items:center;padding:0 22px 12px}
+.gb-chips small{color:var(--muted);font-size:11.5px}
+.gb-openwhole{display:block;width:calc(100% - 44px);margin:0 22px 12px;cursor:pointer;font:inherit;font-weight:800;font-size:14px;padding:13px;border-radius:12px;border:0;background:var(--accent);color:#111}
 .ed-about{margin:0 22px 12px;font-size:12.5px;color:var(--text2);line-height:1.5}
 .ed-badge{position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);font-size:9px;font-weight:900;padding:1px 6px;border-radius:8px;background:rgba(10,10,18,.92);border:1px solid var(--line2);white-space:nowrap}
 .ed-styles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
@@ -684,6 +724,7 @@ body.lang-both .subtitle .en-part{display:block}
 </div>
 
 <script src="library/railway-maths/exam-shelves.js"></script>
+<script src="library/railway-maths/book-shelf.js"></script>
 <script>
 // ═══ HELPERS ═══
 const T = (hi, en) => `<span class="hi-part">${hi}</span><span class="en-part">${en}</span>`;
@@ -1000,17 +1041,29 @@ const LIB={sel:null};
 function railwayMathsBooks(book){
   return RailwayMaths.books(book, DB.setup, DB.exam, LIB.exam);
 }
+function gbCtx(){ return {L,esc,streak:()=>streakDays(),
+  open:(file,title)=>{ const host=BOOKS.find(x=>x.id===LIB.sel)||BOOKS.find(x=>x.owned); if(host) openRailwayBook(host.id,file,title); else window.open(RailwayMaths.root+encodeURIComponent(file),'_blank'); }}; }
 function railwayMathsPanel(book){
   const books=railwayMathsBooks(book);
   if(!books.length) return '';
   const sci=book?.subject?.slug==='general-science', school=books.some(b=>b.school);
-  const card=b=>`<a class="ed-card" data-railway-book="${esc(b.target)}" data-railway-file="${esc(b.file)}" data-railway-title="${esc(b.title)}" style="text-decoration:none;color:inherit" href="${RailwayMaths.root+encodeURIComponent(b.file)}"><span class="ed-e">📘</span><span class="ed-t"><b>${esc(b.title)}</b><small>${b.school&&b.chapters?`${b.chapters} ${L('अध्याय','chapters')} · `:''}${b.questions.toLocaleString('en-IN')} ${b.school&&b.kind!=='pyq'?'MCQ · '+L('किताब खोलें','Open book'):L('प्रश्न · किताब खोलें','questions · Open book')}</small></span></a>`;
-  // own exam's books first; books of other exams at the same level follow as practice
-  const group=(head,list)=>list.length?`<div class="lib-group" style="padding-left:22px;padding-right:22px">${head}</div><div class="ed-shelf railway-shelf">${list.map(card).join('')}</div>`:'';
-  if(school) return group(`📖 ${L('किताबें · बिहार बोर्ड कक्षा 10','Books · Bihar Board Class 10')}`,books.filter(b=>b.kind!=='pyq'))
-    +group(`📝 ${L('बोर्ड के पिछले वर्षों के प्रश्न (PYQ)','Board previous-year questions (PYQ)')}`,books.filter(b=>b.kind==='pyq'));
-  return group(`📖 ${sci?L('सामान्य विज्ञान · पिछले वर्षों के प्रश्न','General Science · Previous-Year Questions'):L('गणित · पिछले वर्षों के प्रश्न','Mathematics · Previous-Year Questions')}`,books.filter(b=>b.own))
-    +group(`🔁 ${L('अभ्यास · इसी स्तर की दूसरी परीक्षाओं के प्रश्न','Practice · Questions from other exams at this level')}`,books.filter(b=>!b.own));
+  // every group is shown as subject-wise books with covers (book-shelf.js), never as loose chapter cards
+  if(school) return GradoviaBooks.panel([
+    {head:`📖 ${L('किताबें · बिहार बोर्ड कक्षा 10','Books · Bihar Board Class 10')}`,entries:books.filter(b=>b.kind!=='pyq')},
+    {head:`📝 ${L('बोर्ड के पिछले वर्षों के प्रश्न (PYQ)','Board previous-year questions (PYQ)')}`,entries:books.filter(b=>b.kind==='pyq')}],gbCtx());
+  return GradoviaBooks.panel([
+    {head:`📖 ${sci?L('रेलवे विज्ञान · विषयवार किताबें','Railway Science · Subject-wise books'):L('गणित · पिछले वर्षों के प्रश्न','Mathematics · Previous-Year Questions')}`,entries:books.filter(b=>b.own)},
+    {head:`🔁 ${L('अभ्यास · इसी स्तर की दूसरी परीक्षाओं के प्रश्न','Practice · Questions from other exams at this level')}`,entries:books.filter(b=>!b.own)}],gbCtx());
+}
+/* Railway Science is discoverable for every non-school student, even when their
+   profile has no General Science subject shelf (e.g. Diploma): the subject-wise
+   science books are appended under the chosen subject instead of being hidden. */
+function scienceDiscoverPanel(selBook){
+  if(!DB.level||String(DB.level).startsWith('class_')) return '';
+  if(selBook&&selBook.subject&&selBook.subject.slug==='general-science') return '';
+  const entries=(RailwayMaths.catalog?RailwayMaths.catalog():[]).filter(b=>b.subject==='general-science');
+  if(!entries.length) return '';
+  return GradoviaBooks.panel([{head:`🔬 ${L('रेलवे विज्ञान PYQ · विषयवार किताबें','Railway Science PYQ · Subject-wise books')}`,entries}],gbCtx());
 }
 function chapterStatus(b,c){
   const r=DB.chapters[chKey(b.id,c.n)]||null;
@@ -1121,7 +1174,9 @@ function renderLibrary(){
       html=`<div class="sec-title"><h2>${bk.emoji} ${T(esc(bk.title.hi)+' · अध्याय',esc(bk.title.en)+' · Chapters')}</h2><div class="count-pill">${done}/${ready.length}${soon?` · 🔒 ${soon}`:''}</div></div>
         ${editionShelf(bk)}${modes}<div style="padding:0 22px">${bk.kind==='soon'?`<div class="empty-note" style="text-align:left;color:var(--text2);padding-left:0;padding-right:0">🔒 ${bk.lab==='lab'||bk.lab==='project'?L('यह प्रायोगिक / प्रोजेक्ट कार्य है: कॉलेज में किया जाता है।','This is practical / project work, done in college.'):L('इस विषय की किताब, नोट्स और सूत्र तैयार हो रहे हैं।','Book, notes and formulas for this subject are being prepared.')}</div>`:bk.chapters.map((ch,i)=>(ch.sec&&(!i||(bk.chapters[i-1].sec||{}).en!==ch.sec.en)?`<div class="lib-sec">${T(esc(ch.sec.hi),esc(ch.sec.en))}</div>`:'')+chapterRow(bk,ch)).join('')}</div>
         <div id="sylBox"></div>`; } }
-  list.innerHTML=(q?'':railwayMathsPanel(books.find(x=>x.id===LIB.sel)))+html;
+  const selBk=books.find(x=>x.id===LIB.sel);
+  list.innerHTML=(q?'':railwayMathsPanel(selBk))+html+(q?'':scienceDiscoverPanel(selBk));
+  GradoviaBooks.mount(list);
   { const bk=!q&&books.find(x=>x.id===LIB.sel); if(bk){ renderOutline(bk); wireEditions(bk); } }
   loadEditions(); loadPageBooks();
   list.querySelectorAll('[data-railway-file]').forEach(el=>el.addEventListener('click',ev=>{ if(ev.ctrlKey||ev.metaKey||ev.shiftKey) return; ev.preventDefault(); Sound.tap(); openRailwayBook(LIB.sel,el.dataset.railwayFile,el.dataset.railwayTitle); }));

@@ -1,0 +1,297 @@
+/* Gradovia book shelf — one generic mechanism for every catalog group (AMAN, 11 Dec 2026).
+   Chapter-files of one subject/exam group become ONE book: approved navy+gold cover
+   (Drive cover-rrb-je-v4-final design), chapter list in original sequence inside,
+   and a chapter opens straight on its chapter-header page (reader resume page 3,
+   skipping the per-chapter cover/index/quick-jump) without touching chapter files.
+   A book that is already a whole book stays a whole book.
+   Future catalog entries may carry {group, chapter, groupTitle:{hi,en}} and are
+   grouped by that automatically; otherwise the file-name patterns below apply.
+   Progress / wrong / star data is read from the reader's own localStorage keys;
+   nothing is invented — no data means 0% / empty. */
+const GradoviaBooks = (() => {
+  const ROOT = 'library/railway-maths/';
+  const LOGO = 'icons/icon-192.png'; // Gradovia Academy app logo, already in the repo
+  /* Real file sizes on 11 Dec 2026, for the offline-download label only. */
+  const SIZES = {"rrb-je-maths-complete-book.html": 6107388, "rrb-ntpc-graduate-maths-cbt1-complete-book.html": 3225481, "rrb-ntpc-undergraduate-maths-cbt1-complete-book.html": 2097544, "rrb-group-d-maths-cbt-complete-book.html": 3328744, "rrb-alp-maths-cbt1-complete-book.html": 1204491, "rrb-technician-maths-cbt-complete-book.html": 1207122, "rpf-si-maths-cbt-complete-book.html": 1060351, "rpf-constable-maths-cbt-complete-book.html": 1037496, "section-controller-maths-cbt-complete-book.html": 1682925, "paramedical-maths-cbt-complete-book.html": 558884, "ministerial-isolated-maths-cbt-complete-book.html": 587125, "rrb-science-phys-01-unit-measurement.html": 901078, "rrb-science-comp-06-data-representation-number-system.html": 262610, "rrb-science-comp-10-ms-office.html": 429096, "rrb-science-phys-02-mechanics.html": 3146646, "rrb-science-phys-03-gravitation.html": 853882, "rrb-science-phys-04-properties-of-matter.html": 501026, "rrb-science-phys-05-heat.html": 591205, "rrb-science-phys-06-wave.html": 425544, "rrb-science-phys-08-light.html": 1287641, "rrb-science-phys-09-electricity.html": 1634538, "rrb-science-phys-10-magnetism.html": 185348, "rrb-science-phys-11-electronics.html": 164835, "rrb-science-phys-12-modern-physics.html": 98138, "rrb-science-phys-13-nuclear-physics.html": 373789, "rrb-science-phys-14-invention.html": 276174, "rrb-science-phys-15-miscellaneous.html": 410212, "rrb-science-chem-01-chemistry-an-introduction.html": 1359337, "rrb-science-chem-02-atomic-structure.html": 917773, "rrb-science-chem-03-radioactivity-and-nuclear-energy.html": 158613, "rrb-science-chem-04-valency-chemical-bonding.html": 297728, "rrb-science-chem-05-oxidation-and-reduction.html": 163047, "rrb-science-chem-06-electrolysis-electro-chemical-series.html": 137108, "rrb-science-chem-07-acid-base-and-salt.html": 809320, "rrb-science-chem-11-fuel.html": 278683, "rrb-science-chem-12-alloy.html": 229661, "rrb-science-chem-13-ores-and-metallurgy.html": 199530, "rrb-science-bio-11-human-disease-symptoms-and-treatment.html": 1041380, "rrb-science-bio-12-plant-kingdom.html": 682223, "rrb-science-bio-13-plant-morphology.html": 288104, "rrb-science-bio-14-plant-physiology.html": 504419, "rrb-science-bio-15-reproduction-in-plants.html": 242114, "rrb-science-bio-16-economical-importance-of-animals-and-plants.html": 235204, "rrb-science-bio-17-genetic-engineering-and-biotechnology.html": 154297, "rrb-science-bio-18-major-biologist-inventions.html": 192255, "rrb-science-bio-19-miscellaneous.html": 481841, "rrb-science-comp-01-computer-introduction.html": 399650, "rrb-science-comp-03-input-output-devices.html": 544512, "rrb-science-comp-05-design-tools-and-programming-languages.html": 274205, "rrb-science-comp-08-data-transmission.html": 409143, "rrb-science-comp-12-abbreviation.html": 288920, "rrb-science-env-03-environmental-conservation-global-efforts.html": 327692, "rrb-science-env-06-ozone-layer.html": 242077, "rrb-science-env-10-environment-miscellaneous.html": 282098, "bseb10-l1-science-v1.1.html": 2719020, "bseb10-l1-maths-v1.0.html": 2207618, "bseb10-l1-sst-v1.0.html": 1447676, "bseb10-l1-hindi-v1.0.html": 1383513, "bseb10-l1-english-v1.0.html": 934141, "bseb10-l1-sanskrit-v1.0.html": 1193722, "bseb10-pyq-science-ch01-v1.1.html": 491442, "bseb10-pyq-science-ch03-v1.1.html": 609273, "bseb10-pyq-science-ch09-v1.1.html": 1079597, "bseb10-pyq-science-ch10-v1.1.html": 580151, "bseb10-pyq-science-ch11-v1.1.html": 744329, "bseb10-pyq-science-ch12-v1.1.html": 474367, "bseb10-pyq-science-ch13-v1.1.html": 412008};
+  const GROUPS = {
+    phys: { hi: 'भौतिकी', en: 'Physics', series: 'Railway Science PYQ', c1: '#1d4ed8', c2: '#0f2060', mark: '⚛️', examFilter: true },
+    chem: { hi: 'रसायन विज्ञान', en: 'Chemistry', series: 'Railway Science PYQ', c1: '#6d28d9', c2: '#2e1065', mark: '🧪', examFilter: true },
+    bio: { hi: 'जीव विज्ञान', en: 'Biology', series: 'Railway Science PYQ', c1: '#15803d', c2: '#052e16', mark: '🧬', examFilter: true },
+    comp: { hi: 'कंप्यूटर', en: 'Computer', series: 'Railway Science PYQ', c1: '#b45309', c2: '#451a03', mark: '💻', examFilter: true },
+    env: { hi: 'पर्यावरण', en: 'Environment', series: 'Railway Science PYQ', c1: '#0f766e', c2: '#042f2e', mark: '🌿', examFilter: true },
+    'bseb-pyq-science': { hi: 'विज्ञान PYQ', en: 'Science PYQ', series: 'BSEB कक्षा 10', c1: '#1d4ed8', c2: '#0f2060', mark: '🔬' },
+  };
+  const WHOLE_COLORS = [['#1d3a8f', '#0f2060'], ['#0b6e4f', '#06402e'], ['#b45309', '#7c2d12'], ['#6d28d9', '#3b1470'], ['#b91c1c', '#5f0d0d'], ['#0f766e', '#042f2e']];
+  /* Reader localStorage scopes for whole books whose file name does not carry them. */
+  const WHOLE_SCOPE = {
+    'bseb10-l1-science-v1.1.html': 'gradovia-bseb10-l1-science-v1.1',
+    'bseb10-l1-maths-v1.0.html': 'gradovia-bseb10-l1-mathematics-v1.0',
+    'bseb10-l1-sst-v1.0.html': 'gradovia-bseb10-l1-social-science-v1.0',
+    'bseb10-l1-hindi-v1.0.html': 'gradovia-bseb10-l1-hindi-v1.0',
+    'bseb10-l1-english-v1.0.html': 'gradovia-bseb10-l1-english-v1.0',
+    'bseb10-l1-sanskrit-v1.0.html': 'gradovia-bseb10-l1-sanskrit-v1.0',
+  };
+  const MATHS_PREFIX = {
+    'rrb-je-maths-complete-book.html': 'gradovia-je-', 'rrb-ntpc-graduate-maths-cbt1-complete-book.html': 'gradovia-ng-',
+    'rrb-ntpc-undergraduate-maths-cbt1-complete-book.html': 'gradovia-nu-', 'rrb-group-d-maths-cbt-complete-book.html': 'gradovia-gd-',
+    'rrb-alp-maths-cbt1-complete-book.html': 'gradovia-alp-', 'rrb-technician-maths-cbt-complete-book.html': 'gradovia-tech-',
+    'rpf-si-maths-cbt-complete-book.html': 'gradovia-rsi-', 'rpf-constable-maths-cbt-complete-book.html': 'gradovia-rco-',
+    'section-controller-maths-cbt-complete-book.html': 'gradovia-sc-', 'paramedical-maths-cbt-complete-book.html': 'gradovia-pm-',
+    'ministerial-isolated-maths-cbt-complete-book.html': 'gradovia-mi-',
+  };
+  const EXAM_CHIPS = [['ALL', 'सभी', 'All'], ['GROUPD', 'Group D', 'Group D'], ['NTPC', 'NTPC', 'NTPC'],
+    ['JE', 'RRB JE', 'RRB JE'], ['ALP', 'ALP', 'ALP'], ['RPF', 'RPF', 'RPF']];
+  let CTX = null;
+  const ROOTS = new WeakMap(), PENDING = {}; // root element -> {sections, state} so two shelves can live on one page
+
+  const ls = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+
+  function classify(e) {
+    if (e.group) return { key: e.group, no: e.chapter != null ? String(e.chapter) : '', whole: false };
+    let m = e.file.match(/^rrb-science-(phys|chem|bio|comp|env)-(\d+)-/);
+    if (m) return { key: m[1], no: m[2], whole: false };
+    m = e.file.match(/^bseb10-pyq-science-ch(\d+)-/);
+    if (m) return { key: 'bseb-pyq-science', no: m[1], whole: false };
+    m = e.file.match(/(?:^|[-_])ch(?:apter)?[-_]?(\d+)/i);
+    if (m && e.kind === 'pyq') return { key: (e.subject || 'book') + '-pyq', no: m[1], whole: false };
+    return { key: 'whole:' + e.file, no: '', whole: true };
+  }
+  function scopeOf(e, cl) {
+    if (WHOLE_SCOPE[e.file]) return WHOLE_SCOPE[e.file];
+    let m = e.file.match(/^rrb-science-((?:phys|chem|bio|comp|env)-\d+)-/);
+    if (m) return 'gradovia-railway-science-' + m[1] + '-v1-3';
+    m = e.file.match(/^bseb10-pyq-science-ch(\d+)-/);
+    if (m) return 'gradovia-bseb10-sci-' + m[1] + '-v1-1';
+    return null;
+  }
+  function chapterTitle(e, cl) {
+    if (cl.whole) return e.title;
+    const t = e.title.includes(':') ? e.title.slice(e.title.indexOf(':') + 1).trim() : e.title;
+    return t;
+  }
+  function stats(e, cl) {
+    const scope = scopeOf(e, cl);
+    let att = {}, stars = {};
+    if (scope) { att = ls('gradovia-att-' + scope, {}) || {}; stars = ls('gradovia-bookmarks-' + scope, {}) || {}; }
+    else if (MATHS_PREFIX[e.file]) { // whole Maths books keep bookmarks only, no attempts
+      const p = MATHS_PREFIX[e.file];
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k && k.startsWith(p + 'bookmarks-')) { const v = ls(k, {}); if (v && typeof v === 'object') Object.assign(stars, v); }
+      }
+    }
+    const vals = Object.entries(att);
+    const attempted = vals.length, good = vals.filter(([, v]) => v && v.good).length;
+    const wrongQs = vals.filter(([, v]) => v && !v.good).map(([k]) => +k.slice(1)).filter(Boolean).sort((a, b) => a - b);
+    const starQs = Object.keys(stars).map(k => +String(k).slice(1)).filter(Boolean).sort((a, b) => a - b);
+    return { scope, attempted, good, wrongQs, starQs,
+      pct: e.questions ? Math.min(100, Math.round(attempted / e.questions * 100)) : 0,
+      acc: attempted ? Math.round(good / attempted * 100) : null };
+  }
+  function buildGroups(entries) {
+    const seen = new Set(), groups = new Map();
+    entries.forEach(e => {
+      if (seen.has(e.file)) return; seen.add(e.file);
+      const cl = classify(e);
+      if (!groups.has(cl.key)) {
+        const meta = GROUPS[cl.key] || (e.groupTitle ? { hi: e.groupTitle.hi, en: e.groupTitle.en, series: e.series || '', mark: '📘' } : null);
+        const col = WHOLE_COLORS[groups.size % WHOLE_COLORS.length];
+        groups.set(cl.key, { key: cl.key, whole: cl.whole, meta, c1: (meta && meta.c1) || col[0], c2: (meta && meta.c2) || col[1], chapters: [] });
+      }
+      groups.get(cl.key).chapters.push({ e, cl, st: stats(e, cl) });
+    });
+    groups.forEach(g => {
+      g.chapters.sort((a, b) => (+a.cl.no || 0) - (+b.cl.no || 0));
+      g.questions = g.chapters.reduce((a, c) => a + (c.e.questions || 0), 0);
+      g.attempted = g.chapters.reduce((a, c) => a + c.st.attempted, 0);
+      g.pct = g.questions ? Math.min(100, Math.round(g.attempted / g.questions * 100)) : 0;
+      g.bytes = g.chapters.reduce((a, c) => a + (SIZES[c.e.file] || 0), 0);
+      g.title = g.whole ? g.chapters[0].e.title : (g.meta ? CTX.L(g.meta.hi, g.meta.en) : g.key);
+      g.series = g.whole ? '' : (g.meta && g.meta.series) || '';
+    });
+    const ORDER = ['phys', 'chem', 'bio', 'comp', 'env', 'bseb-pyq-science'];
+    return [...groups.values()].sort((a, b) => {
+      const ia = ORDER.indexOf(a.key), ib = ORDER.indexOf(b.key);
+      return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+    });
+  }
+  const mb = b => b >= 1048576 ? (b / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB';
+  const bar = (p, col) => `<span class="gb-bar"><i style="width:${p}%;background:${col}"></i></span>`;
+
+  function cover(g) {
+    const L = CTX.L, esc = CTX.esc;
+    const sub = g.whole ? (g.chapters[0].e.chapters ? g.chapters[0].e.chapters + ' ' + L('अध्याय', 'chapters') : L('पूरी किताब', 'Complete book'))
+      : g.chapters.length + ' ' + L('अध्याय', 'chapters');
+    return `<span class="xi-cv gb-cv" style="background:linear-gradient(160deg,${g.c1},${g.c2})"><span class="fr"></span>
+      <span class="in"><img class="gb-logo" src="${LOGO}" alt="" loading="lazy">
+      <span class="br">GRADOVIA ACADEMY</span><span class="ru"></span>
+      ${g.series ? `<span class="sj">${esc(g.series)}</span>` : ''}
+      <span class="tt">${esc(g.title)}</span>
+      <span class="ch">${sub} · ${g.questions.toLocaleString('en-IN')} ${L('प्रश्न', 'Q')}</span>
+      <span class="ft">${g.meta && g.meta.mark ? g.meta.mark + ' ' : ''}${L('हिंदी + English', 'Hindi + English')}</span></span></span>`;
+  }
+  function allChapters(SECTIONS) { return SECTIONS.flatMap(s => s.groups.flatMap(g => g.chapters.map(c => ({ ...c, g })))); }
+  function todayCount(totalAttempted) {
+    const key = 'gradovia-shelf-days', days = ls(key, {}) || {};
+    const today = new Date(); const k = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') + '-' + String(today.getDate()).padStart(2, '0');
+    if (days[k] == null) { // first sight today: baseline is the previous day's total, else today's total (0 done today, honestly)
+      const prev = Object.keys(days).filter(x => x < k).sort().pop();
+      days[k] = prev ? days[prev] : totalAttempted; lsSet(key, days);
+    }
+    return Math.max(0, totalAttempted - days[k]);
+  }
+  function shelfHtml(SECTIONS, state) {
+    const L = CTX.L, esc = CTX.esc, chs = allChapters(SECTIONS);
+    const totalAtt = chs.reduce((a, c) => a + c.st.attempted, 0);
+    const wrong = chs.reduce((a, c) => a + c.st.wrongQs.length, 0);
+    const star = chs.reduce((a, c) => a + c.st.starQs.length, 0);
+    const last = ls('gradovia-shelf-last', null);
+    const cont = (last && chs.find(c => c.e.file === last.file)) ||
+      chs.filter(c => c.st.attempted > 0 && c.st.pct < 100).sort((a, b) => b.st.pct - a.st.pct)[0] || chs[0];
+    const today = todayCount(totalAtt), streak = CTX.streak ? CTX.streak() : 0;
+    let h = '';
+    if (cont) h += `<button class="gb-continue" data-gb-open="${esc(cont.e.file)}">
+      <span class="gb-cont-tag">▶ ${L('जारी रखो', 'Continue')}</span>
+      <b>${esc(cont.g.title)}${cont.cl.whole ? '' : ' · ' + L('अध्याय', 'Ch') + ' ' + esc(cont.cl.no) + ' — ' + esc(chapterTitle(cont.e, cont.cl))}</b>
+      <small>${cont.st.pct}% ${L('पूरा', 'done')} · ${cont.e.questions.toLocaleString('en-IN')} ${L('प्रश्न', 'questions')}</small>${bar(cont.st.pct, cont.g.c1)}</button>`;
+    h += `<div class="gb-actions">
+      <div class="gb-act"><b>${L('आज का लक्ष्य', "Today's goal")}</b><small>${today}/20 ${L('सवाल', 'questions')}${streak ? ' · ' + streak + ' ' + L('दिन की streak', 'day streak') : ''}</small>${bar(Math.min(100, today / 20 * 100), '#e8c766')}</div>
+      <button class="gb-act" data-gb-list="wrong"><b>${L('मेरे गलत सवाल', 'My wrong questions')}</b><small>${wrong} ${L('सवाल — revision', 'questions — revision')}</small></button>
+      <button class="gb-act" data-gb-list="star"><b>${L('Star किए सवाल', 'Starred questions')}</b><small>${star} ${L('सवाल एक जगह', 'questions in one place')}</small></button>
+    </div>`;
+    if (state.list) {
+      const rows = chs.filter(c => (state.list === 'wrong' ? c.st.wrongQs : c.st.starQs).length);
+      h += `<div class="gb-listhead"><b>${state.list === 'wrong' ? L('मेरे गलत सवाल', 'My wrong questions') : L('Star किए सवाल', 'Starred questions')}</b>
+        <button data-gb-list="">✕</button></div>` +
+        (rows.length ? rows.map(c => { const qs = state.list === 'wrong' ? c.st.wrongQs : c.st.starQs;
+          return `<button class="gb-chrow" data-gb-open="${esc(c.e.file)}" data-gb-q="${qs[0]}">
+            <span><b>${esc(c.g.title)}${c.cl.whole ? '' : ' · ' + L('अध्याय', 'Ch') + ' ' + esc(c.cl.no)}</b><small>${esc(chapterTitle(c.e, c.cl))}</small></span>
+            <span class="gb-qn">${qs.length} ${L('सवाल', 'Q')} ›</span></button>`; }).join('')
+        : `<div class="gb-empty">${L('अभी कोई सवाल नहीं है। पढ़ना शुरू करो, यहाँ अपने आप जुड़ेंगे।', 'Nothing here yet. Start reading and they will collect here.')}</div>`);
+    }
+    SECTIONS.forEach(s => {
+      if (!s.groups.length) return;
+      h += `<div class="lib-group" style="padding-left:22px;padding-right:22px">${esc(s.head)}</div>
+        <div class="gb-shelf">${s.groups.map(g => `<button class="gb-bk" data-gb-book="${esc(g.key)}" aria-label="${esc(g.title)}">
+          ${cover(g)}<span class="gb-meta">${g.whole ? '' : g.chapters.length + ' ' + L('अध्याय', 'chapters') + ' · '}${g.questions.toLocaleString('en-IN')} ${L('प्रश्न', 'Q')}${g.attempted ? ' · ' + g.pct + '% ' + L('पूरा', 'done') : ''}</span>
+          ${g.attempted ? bar(g.pct, g.c1) : ''}</button>`).join('')}</div>`;
+    });
+    return h;
+  }
+  function bookHtml(g, state) {
+    const L = CTX.L, esc = CTX.esc;
+    const q = state.q.trim().toLowerCase();
+    const rows = g.chapters.filter(c => !q || chapterTitle(c.e, c.cl).toLowerCase().includes(q) || String(c.cl.no).includes(q));
+    let h = `<button class="xi-back" data-gb-book=""><span class="dot" style="background:linear-gradient(160deg,${g.c1},${g.c2})"></span>
+      <span>‹ ${esc(g.title)}<small>${L('सारी किताबें देखें', 'See all books')}</small></span></button>
+      <div class="gb-bookhead" style="background:linear-gradient(160deg,${g.c1},${g.c2})">
+        <img class="gb-logo" src="${LOGO}" alt=""><div class="br">GRADOVIA ACADEMY${g.series ? ' · ' + esc(g.series) : ''}</div>
+        <div class="gb-booktitle">${esc(g.title)}</div>
+        <small>${g.whole ? '' : g.chapters.length + ' ' + L('अध्याय', 'chapters') + ' · '}${g.questions.toLocaleString('en-IN')} ${L('प्रश्न', 'questions')}${g.attempted ? ' · ' + g.pct + '% ' + L('पूरा', 'done') : ''}</small>
+        ${g.attempted ? bar(g.pct, '#e8c766') : ''}</div>
+      <div class="gb-tools">
+        <button data-gb-offline="${esc(g.key)}">⬇ ${L('Offline download', 'Offline download')} · ~${mb(g.bytes)}</button>
+        <span class="gb-offmsg" data-gb-offmsg></span>
+      </div>`;
+    if (!g.whole) {
+      h += `<div class="gb-search"><input data-gb-search value="${esc(state.q)}" placeholder="${L('Chapter खोजो — जैसे Light, रोग, 08', 'Search chapter — e.g. Light, 08')}"></div>`;
+      if (g.meta && g.meta.examFilter) h += `<div class="gb-chips">${EXAM_CHIPS.map(([k, hi, en]) =>
+        `<button class="lib-chip${state.exam === k ? ' on' : ''}" data-gb-exam="${k}">${esc(L(hi, en))}</button>`).join('')}
+        ${state.exam !== 'ALL' ? `<small>${L('chapter खुलते ही उसी exam के सवाल लगेंगे', 'the chapter opens filtered to that exam')}</small>` : ''}</div>`;
+      h += `<div class="gb-listhead"><b>${L('अध्याय सूची', 'Chapters')}</b><span>${rows.length}/${g.chapters.length}</span></div>` +
+        (rows.length ? rows.map(c => `<button class="gb-chrow" data-gb-open="${esc(c.e.file)}">
+          <span><b>${esc(c.cl.no)}. ${esc(chapterTitle(c.e, c.cl))}</b>
+          ${c.st.pct >= 100 ? `<small class="gb-done">✓ ${L('पूरा', 'Done')}</small>`
+            : c.st.attempted && c.st.acc != null && c.st.attempted >= 5 && c.st.acc < 65 ? `<small class="gb-weak">${L('कमज़ोर', 'Weak')} · ${c.st.acc}% ${L('सही', 'correct')}</small>`
+            : c.st.attempted ? `<small>${c.st.pct}% ${L('पूरा', 'done')}${c.st.acc != null ? ' · ' + c.st.acc + '% ' + L('सही', 'correct') : ''}</small>` : ''}</span>
+          <span class="gb-qn">${c.e.questions.toLocaleString('en-IN')} ${L('प्रश्न', 'Q')} ›</span>
+          ${c.st.attempted && c.st.pct < 100 ? bar(c.st.pct, g.c1) : ''}</button>`).join('')
+        : `<div class="gb-empty">${L('इस नाम का chapter नहीं मिला।', 'No chapter by that name.')}</div>`);
+    } else {
+      const c = g.chapters[0];
+      h += `<button class="gb-openwhole" data-gb-open="${esc(c.e.file)}">📖 ${L('किताब खोलें', 'Open book')} · ${c.e.questions.toLocaleString('en-IN')} ${L('प्रश्न', 'questions')}</button>
+        ${c.st.starQs.length ? `<div class="gb-empty">⭐ ${c.st.starQs.length} ${L('star किए सवाल इस किताब में हैं', 'starred questions in this book')}</div>` : ''}`;
+    }
+    return h;
+  }
+  function render(root) {
+    const { sections, state } = ROOTS.get(root);
+    const g = sections.flatMap(s => s.groups).find(x => x.key === state.sel);
+    root.innerHTML = g ? bookHtml(g, state) : shelfHtml(sections, state);
+    wire(root);
+  }
+  function openChapter(root, file, gotoQ) {
+    const { sections, state } = ROOTS.get(root);
+    const c = allChapters(sections).find(x => x.e.file === file); if (!c) return;
+    if (!c.cl.whole && c.st.scope) { // skip per-chapter cover/index/quick-jump; never move a further resume back
+      const k = 'gradovia-resume-' + c.st.scope, cur = ls(k, 0);
+      if (!(typeof cur === 'number' && cur >= 3)) lsSet(k, 3);
+    }
+    lsSet('gradovia-shelf-last', { file, ts: Date.now() });
+    CTX.open(file, c.e.title);
+    const exam = c.g.meta && c.g.meta.examFilter ? state.exam : 'ALL';
+    if (exam !== 'ALL' || gotoQ) { // same-origin reader: apply its own filter / jump to the question
+      let tries = 0;
+      const tick = () => { const f = document.querySelector('#foundationContent iframe');
+        try { const w = f && f.contentWindow;
+          if (w && (w.setFilter || w.gotoQ)) { if (gotoQ && w.gotoQ) w.gotoQ(gotoQ); else if (exam !== 'ALL' && w.setFilter) w.setFilter(exam); return; }
+        } catch (e) { return; }
+        if (++tries < 40) setTimeout(tick, 250); };
+      setTimeout(tick, 300);
+    }
+  }
+  async function downloadBook(g, msg) {
+    let done = 0;
+    for (const c of g.chapters) {
+      msg.textContent = L0('Download हो रहा है', 'Downloading') + ' ' + (done + 1) + '/' + g.chapters.length + '…';
+      try { const r = await fetch(ROOT + encodeURIComponent(c.e.file)); if (r.ok) await r.blob(); } catch (e) { /* offline already: keep going */ }
+      done++;
+    }
+    msg.textContent = '✓ ' + L0('Offline तैयार है', 'Ready offline') + ' (~' + mb(g.bytes) + ')';
+  }
+  const L0 = (hi, en) => CTX.L(hi, en);
+  function wire(root) {
+    const { sections, state } = ROOTS.get(root);
+    root.querySelectorAll('[data-gb-book]').forEach(el => el.addEventListener('click', () => {
+      state.sel = el.dataset.gbBook || null; state.q = ''; state.list = null; render(root);
+      root.scrollIntoView && root.scrollIntoView({ block: 'start' });
+    }));
+    root.querySelectorAll('[data-gb-list]').forEach(el => el.addEventListener('click', () => {
+      state.list = el.dataset.gbList || null; render(root);
+    }));
+    root.querySelectorAll('[data-gb-open]').forEach(el => el.addEventListener('click', () =>
+      openChapter(root, el.dataset.gbOpen, el.dataset.gbQ ? +el.dataset.gbQ : null)));
+    root.querySelectorAll('[data-gb-exam]').forEach(el => el.addEventListener('click', () => {
+      state.exam = el.dataset.gbExam; render(root);
+    }));
+    const inp = root.querySelector('[data-gb-search]');
+    if (inp) inp.addEventListener('input', () => {
+      state.q = inp.value; const pos = inp.selectionStart; render(root);
+      const n = root.querySelector('[data-gb-search]'); if (n) { n.focus(); try { n.setSelectionRange(pos, pos); } catch (e) {} }
+    });
+    root.querySelectorAll('[data-gb-offline]').forEach(el => el.addEventListener('click', () => {
+      const g = sections.flatMap(s => s.groups).find(x => x.key === el.dataset.gbOffline);
+      const msg = root.querySelector('[data-gb-offmsg]');
+      if (g && msg) downloadBook(g, msg);
+    }));
+  }
+  return {
+    /* sections: [{head, entries}] — entries are catalog books for this shelf. */
+    panel(sections, ctx) {
+      CTX = ctx;
+      const built = sections.map(s => ({ head: s.head, groups: buildGroups(s.entries) })).filter(s => s.groups.length);
+      const id = 'gb' + Math.random().toString(36).slice(2, 9);
+      PENDING[id] = { sections: built, state: { sel: null, exam: 'ALL', q: '', list: null } };
+      return '<div data-gb-root="' + id + '"></div>';
+    },
+    mount(scopeEl) {
+      if (!scopeEl) return;
+      scopeEl.querySelectorAll('[data-gb-root]').forEach(root => {
+        const data = PENDING[root.dataset.gbRoot];
+        if (data) { ROOTS.set(root, data); delete PENDING[root.dataset.gbRoot]; render(root); }
+      });
+    },
+    _groups: buildGroups, _classify: classify,
+  };
+})();

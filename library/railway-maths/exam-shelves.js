@@ -90,5 +90,5 @@ const RailwayMaths = (() => {
       (legacyTarget === ntpc && [graduate, undergraduate].includes(t)))).map(book => ({ ...book, own: true }));
   }
 
-  return { root, load, configure, target, books };
+  return { root, load, configure, target, books, catalog: () => catalog.slice() };
 })();
