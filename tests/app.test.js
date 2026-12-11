@@ -242,6 +242,7 @@ const check = (name, v) => (v ? ok : bad).push(name);
     await school.click('.nav-item[data-view=library]');
     await school.waitForSelector('#appGrid [data-book]');
     if (grade === 9) {
+      check(`${entry}: no locked subject is automatically selected`, await school.locator('#appGrid .app-icon.sel.soon').count() === 0);
       await school.locator('#appGrid [data-book]').first().click();
       check(`${entry}: Class 9 subjects show a coming-soon state`, /जल्द आ रहा है/.test(await school.innerText('#chapterList')));
       check(`${entry}: Class 9 library excludes Class 10`, !/कक्षा 10|class 10/i.test(await school.innerText('#library-view')) &&
@@ -249,6 +250,29 @@ const check = (name, v) => (v ? ok : bad).push(name);
     } else {
       const subject = school.locator('#appGrid [data-book]').filter({ hasText: 'गणित' }).first();
       await subject.click();
+      if (entry === 'index.html') {
+        const toggle = school.locator('[data-c10-toggle]');
+        check('Class 10 starts with ready cards; coming-soon views are collapsed',
+          await school.locator('.c10-card:not(.c10-compact) .book-cover').count() > 0 &&
+          await school.locator('.c10-compact').count() === 0 && await toggle.getAttribute('aria-expanded') === 'false' &&
+          await school.evaluate(() => GradoviaClass10._views(RailwayMaths.catalog()).length === 140));
+        await toggle.click();
+        check('Class 10 toggle reveals the smaller coming-soon covers after the ready shelf',
+          await school.locator('.c10-compact .book-cover').count() > 0 &&
+          await school.evaluate(() => document.querySelector('.c10-grid').nextElementSibling.matches('[data-c10-toggle]')));
+        await toggle.click();
+        for (const width of [360, 393]) {
+          await school.setViewportSize({ width, height: 844 });
+          check(`Class 10 at ${width}px: shelf is under the subject row, filters scroll in one row`, await school.evaluate(() => {
+            const chips = document.querySelector('.c10-chips');
+            const cards = [...document.querySelectorAll('.c10-card:not(.c10-compact) .book-cover')];
+            return document.querySelector('.app-icon.sel').closest('.lib-subjects').nextElementSibling.id === 'chapterList' &&
+              chips.scrollWidth > chips.clientWidth && new Set([...chips.children].map(chip => chip.offsetTop)).size === 1 &&
+              new Set(cards.map(card => card.offsetWidth + 'x' + card.offsetHeight)).size === 1 &&
+              document.getElementById('library-view').scrollWidth <= innerWidth;
+          }));
+        }
+      }
       await school.locator('[data-c10-open=maths-champion-guide]').click();
       check(`${entry}: Class 10 opens its Bihar Board book`, await school.waitForSelector('iframe[src*="bseb10-l1-maths"]', { state: 'attached' }).then(Boolean));
     }
@@ -271,6 +295,12 @@ const check = (name, v) => (v ? ok : bad).push(name);
     check('Group D maths shelf offers only its exam and the same-level RPF Constable book',
       maths.some(key => key.includes('group-d')) && maths.some(key => key.includes('rpf-constable')) &&
       maths.every(key => /group-d|rpf-constable/.test(key)));
+    const mathsBook = page.locator('[data-gb-book*="rrb-group-d-maths"]').first();
+    check('Maths cards have covers and expose download details', await mathsBook.locator('.book-cover').isVisible() &&
+      await page.locator('[data-gb-detail*="rrb-group-d-maths"]').isVisible());
+    await mathsBook.click();
+    check('whole Maths book opens directly from its cover', await page.waitForSelector('iframe[src*="rrb-group-d-maths"][src*="exam=rrb-group-d"]').then(Boolean));
+    await page.click('#backToLib');
     await page.locator('#appGrid [data-book]').filter({ hasText: 'सामान्य विज्ञान' }).first().click();
     const physics = page.locator('[data-gb-book=phys]').first();
     const count = await page.evaluate(() => RailwayMaths.catalog().filter(book => book.file.startsWith('rrb-science-phys-'))
@@ -299,6 +329,11 @@ const check = (name, v) => (v ? ok : bad).push(name);
     await reader.click('[data-f=ALL]');
     await reader.evaluate(() => window.gotoQ(1));
     check('All chip restores the original exam mix', /NTPC/.test(await reader.locator('.ysrc').innerText()));
+    await page.reload();
+    await page.waitForFunction(() => SERVER_OK && BOOKS.length);
+    await page.click('.nav-item[data-view=library]');
+    check('the selected subject and chapter list survive a reload',
+      /सामान्य विज्ञान/.test(await page.locator('#appGrid .app-icon.sel').innerText()) && await chapter.isVisible());
     await page.evaluate(() => navigator.serviceWorker.register('sw.js'));
     await page.waitForFunction(() => navigator.serviceWorker.controller);
     await page.evaluate(f => fetch('library/railway-maths/' + f).then(response => response.text()), file);
