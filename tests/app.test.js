@@ -7,17 +7,44 @@ const srv = http.createServer((q, r) => {
   let f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0])); if (f.endsWith('/') || f.endsWith(path.sep)) f += 'index.html';
   fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' }); r.end(d); });
 });
-const ok = [], bad = [];
-const check = (name, v) => (v ? ok : bad).push(name);
+const ok = [];
+const check = (name, passed) => {
+  if (!passed) throw new Error(name);
+  ok.push(name);
+};
+let browser;
+let stage = 'launch';
+function checkpoint(name) {
+  stage = name;
+  console.log(`App flow: ${name}`);
+}
+function within(operation, ms, name) {
+  let timer;
+  const deadline = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`${name} timed out after ${ms} ms`)), ms);
+  });
+  return Promise.race([operation, deadline]).finally(() => clearTimeout(timer));
+}
+function closeServer() {
+  srv.close();
+  srv.closeAllConnections();
+}
+const watchdog = setTimeout(() => {
+  console.error(`App flow timed out after 5 minutes (${stage})`);
+  closeServer();
+  process.exit(1);
+}, 5 * 60_000);
 (async () => {
-  await new Promise(r => srv.listen(0, r)); const URL = 'http://127.0.0.1:' + srv.address().port + '/';
+  await new Promise((resolve, reject) => srv.once('error', reject).listen(0, '127.0.0.1', resolve)); const URL = 'http://127.0.0.1:' + srv.address().port + '/';
   fs.mkdirSync(SHOTS, { recursive: true });
-  const b = await chromium.launch(process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM } : {});
+  check('index and next ship the same application', fs.readFileSync(path.join(ROOT, 'index.html')).equals(fs.readFileSync(path.join(ROOT, 'next.html'))));
+  const b = browser = await chromium.launch(process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM } : {});
   const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
   const p = await ctx.newPage(); const errs = [], reqs = [];
   p.on('pageerror', e => errs.push(e.message)); p.on('request', q => reqs.push(q.url()));
-  await p.goto(URL); await p.waitForFunction(() => window.BOOKS === undefined ? false : true).catch(() => {});
-  await p.waitForTimeout(3500);
+  checkpoint('first-run setup and library');
+  await p.goto(URL);
+  await p.waitForSelector('#suNext');
 
   // First run: the level picker opens; nothing level-specific is shown before a choice
   // First run: the student setup opens (one course, many exams); the old level picker is still reachable
@@ -96,6 +123,7 @@ const check = (name, v) => (v ? ok : bad).push(name);
   check('only two interface languages', (await p.$$eval('.lang-opt', e => e.map(x => x.dataset.lang).join())) === 'hi,en');
   await p.screenshot({ path: path.join(SHOTS, 'v4-11-dashboard-english.png') });
 
+  checkpoint('cloud backup and reader features');
   // Cloud backup (server mocked: nothing is written to the real database during tests)
   const store = {}; let saved = null;
   await p.route('**/rest/v1/rpc/progress_save', async r => { const b = JSON.parse(r.request().postData()); saved = b; store[b.p_code.replace(/[^A-Z0-9]/gi, '').toUpperCase()] = b.p_data;
@@ -157,9 +185,10 @@ const check = (name, v) => (v ? ok : bad).push(name);
     check('approved robot book opens for students (notes from the book)', firstNote.length > 0 && txt.includes(firstNote));
     check('approved robot book: no page errors', berr.length === 0);
     await pb.close(); }
+  checkpoint('diploma setup and desktop library');
   // ---- Student setup: Diploma in Mechanical + SSC JE + RRB Group D -> grouped, filtered library ----
   { const c2 = await b.newContext({ viewport: { width: 390, height: 844 } }); const ps2 = await c2.newPage(); const serr2 = []; ps2.on('pageerror', e => serr2.push(e.message));
-    await ps2.goto(URL); await ps2.waitForTimeout(3500);
+    await ps2.goto(URL); await ps2.waitForSelector('#suNext');
     const nx = async () => { await ps2.click('#suNext'); await ps2.waitForTimeout(300); };
     await nx(); await nx(); await ps2.click('[data-cat=diploma]'); await nx(); await ps2.click('[data-qual=diploma-mechanical]'); await nx();
     await ps2.click('[data-stage="3"]'); await nx();
@@ -205,7 +234,215 @@ const check = (name, v) => (v ? ok : bad).push(name);
     check('general awareness / general science: one book each', await ps2.evaluate(() => ['general-awareness', 'general-science'].every(s => BOOKS.filter(b => !b.course && b.subject && b.subject.slug === s).length <= 1)));
     check('my course: no chapter in two semesters', await ps2.evaluate(() => { const seen = {}; return BOOKS.filter(b => b.course && b.kind === 'atoms').every(b => b.chapters.every(c => { const k = c.n; if (seen[k] && seen[k] !== b.stage) return false; seen[k] = b.stage; return true; })); }));
     await c2.close(); }
-  await b.close(); srv.close();
-  console.log('PASS', ok.length, ok.join(' | '));
-  if (bad.length) { console.log('FAIL', bad.length, bad.join(' | ')); if (errs.length) console.log('errors:', errs); process.exit(1); }
-})().catch(e => { console.error(e); process.exit(1); });
+  checkpoint('post and state eligibility');
+  // The setup configuration must keep genuine recruitment families and apply Bihar's rule in both the picker and restored profiles.
+  const targets = await p.evaluate(() => {
+    const get = (q, state) => RailwayMaths.eligibleTargets(setupQual(q), 'passed', state).map(e => e.target);
+    const restored = state => setupPlan({ qual: 'class-10', status: 'passed', course: false, state,
+      exams: ['police-constable', 'rrb-ntpc', 'rrb-group-d'] }).flatMap(shelf => shelf.tags.map(tag => tag.target));
+    return {
+      class10: get('class-10'), class10Pass: get('class-10-pass'), class12Bihar: get('class-12-pass', 'BR'),
+      bihar: get('class-10-pass', 'BR'), tamilNadu: get('class-10-pass', 'TN'),
+      iti: get('iti-mechanical'), copa: get('iti-copa'), mechanical: get('diploma-mechanical'),
+      civil: get('diploma-civil'), deled: get('diploma-deled'), dsssb: targetName(setupQual('diploma-deled'), 'dsssb').en,
+      dsssbFamily: SETUP_CFG.families.dsssb.en,
+      restoredBihar: restored('BR'), restoredTamilNadu: restored('TN'),
+    };
+  });
+  const matric = ['rrb-group-d', 'rpf-constable', 'ssc-gd', 'ssc-mts', 'agniveer-army'];
+  check('Class 10 keeps matriculation exams and the state police family, without higher railway variants',
+    [targets.class10, targets.class10Pass].every(goals => [...matric, 'police-constable'].every(t => goals.includes(t)) &&
+      ['rrb-alp', 'rrb-ntpc-undergraduate', 'rrb-ministerial-isolated'].every(t => !goals.includes(t))));
+  check('Bihar blocks Class 10-only constable goals, Tamil Nadu keeps them, and Bihar Class 12 stays eligible',
+    !targets.bihar.includes('police-constable') && targets.tamilNadu.includes('police-constable') &&
+    ['police-constable', 'rrb-ntpc-undergraduate'].every(t => targets.class12Bihar.includes(t)) &&
+    !targets.class12Bihar.includes('rrb-ntpc-graduate'));
+  check('restored Class 10 profiles apply their own state and keep Group D',
+    targets.restoredBihar.includes('rrb-group-d') && !targets.restoredBihar.includes('police-constable') &&
+    ['rrb-group-d', 'police-constable'].every(t => targets.restoredTamilNadu.includes(t)) &&
+    ![...targets.restoredBihar, ...targets.restoredTamilNadu].includes('rrb-ntpc-undergraduate'));
+  const postDependent = ['fci', 'state-ssc', 'state-uniformed', 'state-patwari', 'court-clerk',
+    'lic-assistant', 'deled-entrance', 'nchm-jee', 'rrb-ministerial-isolated'];
+  check('engineering diplomas offer the existing post-dependent goals again',
+    [targets.mechanical, targets.civil].every(goals => [...postDependent, 'aai-je'].every(t => goals.includes(t))));
+  check('Class 12 and D.El.Ed. keep the original DSSSB family and post-dependent goals',
+    [targets.class12Bihar, targets.deled].every(goals => [...postDependent, 'dsssb'].every(t => goals.includes(t))) &&
+    targets.dsssb === targets.dsssbFamily);
+  check('Class 10 pass retains the configured state SSC, FCI and state uniformed recruitment families',
+    ['state-ssc', 'fci', 'state-uniformed'].every(t => targets.class10Pass.includes(t)));
+  check('ALP goals stay available for matching ITI trades and engineering diploma branches',
+    [targets.iti, targets.mechanical].every(goals => goals.includes('rrb-alp')) &&
+    [targets.copa, targets.civil].every(goals => !goals.includes('rrb-alp')));
+
+  const statePicker = await b.newPage();
+  await statePicker.goto(URL);
+  await statePicker.click('#suNext');
+  await statePicker.click('#suNext');
+  await statePicker.click('[data-cat=school]');
+  await statePicker.click('#suNext');
+  await statePicker.click('[data-qual=class-10-pass]');
+  await statePicker.click('#suNext');
+  const constable = statePicker.locator('[data-exam=police-constable]');
+  await constable.click();
+  await statePicker.selectOption('#suState', 'BR');
+  check('choosing Bihar hides and clears the Class 10-pass police goal', await constable.count() === 0 &&
+    await statePicker.evaluate(() => !W.exams.has('police-constable')));
+  await statePicker.selectOption('#suState', 'TN');
+  check('choosing Tamil Nadu offers the police goal again with the recruitment notice guidance',
+    /तमिलनाडु/.test(await constable.innerText()) && /पात्रता पद और राज्य पर निर्भर है/.test(await statePicker.innerText('#setupBody')));
+  await statePicker.close();
+
+  checkpoint('Class 9 and Class 10 libraries');
+  // Both school courses use the same RPC level but only Class 10 has Bihar Board books.
+  for (const [entry, grade] of [['index.html', 9], ['index.html', 10], ['next.html', 9], ['next.html', 10]]) {
+    const school = await b.newPage({ viewport: { width: 393, height: 844 } });
+    await school.goto(URL + entry);
+    const next = () => school.click('#suNext');
+    await next(); await next(); await school.click('[data-cat=school]'); await next();
+    await school.click(`[data-qual=class-${grade}]`); await next();
+    if (grade === 10) await next();
+    await next(); await next();
+    await school.click('.nav-item[data-view=library]');
+    await school.waitForSelector('#appGrid [data-book]');
+    if (grade === 9) {
+      check(`${entry}: no locked subject is automatically selected`, await school.locator('#appGrid .app-icon.sel.soon').count() === 0);
+      await school.locator('#appGrid [data-book]').first().click();
+      check(`${entry}: Class 9 subjects show a coming-soon state`, /जल्द आ रहा है/.test(await school.innerText('#chapterList')));
+      check(`${entry}: Class 9 library excludes Class 10`, !/कक्षा 10|class 10/i.test(await school.innerText('#library-view')) &&
+        await school.evaluate(() => BOOKS.every(book => RailwayMaths.books(book, DB.setup).every(item => !item.classes?.includes(10)))));
+    } else {
+      const subject = school.locator('#appGrid [data-book]').filter({ hasText: 'गणित' }).first();
+      await subject.click();
+      if (entry === 'index.html') {
+        const toggle = school.locator('[data-c10-toggle]');
+        check('Class 10 starts with ready cards; coming-soon views are collapsed',
+          await school.locator('.c10-card:not(.c10-compact) .book-cover').count() > 0 &&
+          await school.locator('.c10-compact').count() === 0 && await toggle.getAttribute('aria-expanded') === 'false' &&
+          await school.evaluate(() => GradoviaClass10._views(RailwayMaths.catalog()).length === 140));
+        await toggle.click();
+        check('Class 10 toggle reveals the smaller coming-soon covers after the ready shelf',
+          await school.locator('.c10-compact .book-cover').count() > 0 &&
+          await school.evaluate(() => document.querySelector('.c10-grid').nextElementSibling.matches('[data-c10-toggle]')));
+        await toggle.click();
+        for (const width of [360, 393]) {
+          await school.setViewportSize({ width, height: 844 });
+          check(`Class 10 at ${width}px: shelf is under the subject row, filters scroll in one row`, await school.evaluate(() => {
+            const chips = document.querySelector('.c10-chips');
+            const cards = [...document.querySelectorAll('.c10-card:not(.c10-compact) .book-cover')];
+            return document.querySelector('.app-icon.sel').closest('.lib-subjects').nextElementSibling.id === 'chapterList' &&
+              chips.scrollWidth > chips.clientWidth && new Set([...chips.children].map(chip => chip.offsetTop)).size === 1 &&
+              new Set(cards.map(card => card.offsetWidth + 'x' + card.offsetHeight)).size === 1 &&
+              document.getElementById('library-view').scrollWidth <= innerWidth;
+          }));
+        }
+      }
+      await school.locator('[data-c10-open=maths-champion-guide]').click();
+      check(`${entry}: Class 10 opens its Bihar Board book`, await school.waitForSelector('iframe[src*="bseb10-l1-maths"]', { state: 'attached' }).then(Boolean));
+    }
+    await school.close();
+  }
+  checkpoint('Group D books and reader filters');
+  // Open actual Group D material from the library, including the mixed-exam science reader.
+  {
+    const gd = await b.newContext({ viewport: { width: 393, height: 844 } });
+    const page = await gd.newPage();
+    await page.addInitScript(() => {
+      if (!localStorage.getItem('diploma_boy_v4')) localStorage.setItem('diploma_boy_v4', JSON.stringify({
+        level: 'class_9_10', setup: { qual: 'class-10', status: 'passed', course: false, exams: ['rrb-group-d'] },
+      }));
+    });
+    await page.goto(URL);
+    await page.waitForFunction(() => SERVER_OK && BOOKS.some(book => book.subject?.slug === 'maths'));
+    await page.click('.nav-item[data-view=library]');
+    await page.locator('#appGrid [data-book]').filter({ hasText: 'गणित' }).first().click();
+    const maths = await page.locator('[data-gb-book^="whole:"]').evaluateAll(cards => cards.map(card => card.dataset.gbBook));
+    check('Group D maths shelf offers only its exam and the same-level RPF Constable book',
+      maths.some(key => key.includes('group-d')) && maths.some(key => key.includes('rpf-constable')) &&
+      maths.every(key => /group-d|rpf-constable/.test(key)));
+    const mathsBook = page.locator('[data-gb-book*="rrb-group-d-maths"]').first();
+    check('Maths cards have covers and expose download details', await mathsBook.locator('.book-cover').isVisible() &&
+      await page.locator('[data-gb-detail*="rrb-group-d-maths"]').isVisible());
+    await mathsBook.click();
+    check('whole Maths book opens directly from its cover', await page.waitForSelector('iframe[src*="rrb-group-d-maths"][src*="exam=rrb-group-d"]').then(Boolean));
+    await page.click('#backToLib');
+    await page.locator('#appGrid [data-book]').filter({ hasText: 'सामान्य विज्ञान' }).first().click();
+    const physics = page.locator('[data-gb-book=phys]').first();
+    const count = await page.evaluate(() => RailwayMaths.catalog().filter(book => book.file.startsWith('rrb-science-phys-'))
+      .reduce((sum, book) => sum + book.examCounts.matric, 0));
+    check('science cover shows the profile count', (await physics.innerText()).includes(`${count.toLocaleString('en-IN')} प्रश्न`));
+    await physics.click();
+    const file = 'rrb-science-phys-01-unit-measurement.html';
+    const entry = await page.evaluate(f => RailwayMaths.catalog().find(book => book.file === f), file);
+    const chapter = page.locator(`.gb-chrow[data-gb-open="${file}"]`).first();
+    check('science chapter row shows the same filtered count', (await chapter.innerText()).includes(`${entry.examCounts.matric} प्रश्न`));
+    await chapter.click();
+    const frameEl = await page.waitForSelector('iframe[src*="exam=rrb-group-d"]');
+    const reader = await frameEl.contentFrame();
+    await reader.waitForSelector('[data-f=PROFILE].on');
+    const first = await reader.evaluate(() => {
+      window.gotoQ(1);
+      return Array.from({ length: 50 }, () => {
+        const q = document.querySelector('.yqblk');
+        const result = [q.id, q.querySelector('.ysrc').innerText];
+        document.getElementById('bnext').click();
+        return result;
+      });
+    });
+    check('first 50 Group D reader questions are distinct and at the right level', new Set(first.map(x => x[0])).size === 50 &&
+      first.every(([, tag]) => /group[ –-]*d|rpf constable/i.test(tag) && !/(?:JE|SSE|NTPC)/i.test(tag)));
+    await reader.click('[data-f=ALL]');
+    await reader.evaluate(() => window.gotoQ(1));
+    check('All chip restores the original exam mix', /NTPC/.test(await reader.locator('.ysrc').innerText()));
+    await page.reload();
+    await page.waitForFunction(() => SERVER_OK && BOOKS.length);
+    await page.click('.nav-item[data-view=library]');
+    check('the selected subject and chapter list survive a reload',
+      /सामान्य विज्ञान/.test(await page.locator('#appGrid .app-icon.sel').innerText()) && await chapter.isVisible());
+    checkpoint('register offline service worker');
+    await within(page.evaluate(async () => { await navigator.serviceWorker.register('sw.js'); }),
+      15_000, 'Registering the service worker');
+    await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 15_000 });
+    check('service worker installs the db-v40 app shell with reader assets', await within(page.evaluate(async () =>
+      (await caches.keys()).includes('shell-db-v40-gradovia-link') && !!await caches.match('library/railway-maths/reader-exams.js')),
+    15_000, 'Reading the offline app shell'));
+    checkpoint('download and cache a science chapter');
+    await within(page.evaluate(async f => {
+      const book = 'library/railway-maths/' + f;
+      const response = await fetch(book, { signal: AbortSignal.timeout(10_000) });
+      if (!response.ok) throw new Error(`Chapter download returned HTTP ${response.status}`);
+      await response.arrayBuffer();
+      while (!(await caches.match(book))) await new Promise(resolve => setTimeout(resolve, 100));
+    }, file), 15_000, 'Caching the science chapter');
+    await gd.setOffline(true);
+    await page.goto(URL + 'library/railway-maths/' + file + '?exam=rrb-group-d', { waitUntil: 'domcontentloaded' });
+    check('downloaded science book opens with the same filter offline', await page.waitForSelector('[data-f=PROFILE].on').then(Boolean));
+    await gd.close();
+  }
+  checkpoint('standalone Quick Jump');
+  // Check the real Quick Jump contents in the standalone reader, including a repeated-source question.
+  {
+    const reader = await b.newPage({ viewport: { width: 393, height: 844 } });
+    await reader.goto(URL + 'library/railway-maths/rrb-science-chem-03-radioactivity-and-nuclear-energy.html');
+    await reader.evaluate(() => window.jumpTo(1));
+    check('student contents omit the internal research note', !/शोध चल रहा|Research on/.test(await reader.locator('#pg').innerText()));
+    await reader.evaluate(() => window.jumpTo(2));
+    const labels = await reader.locator('#jumpch option').allTextContents();
+    check('Quick Jump uses one actual chapter count with complete punctuation',
+      labels.length === 1 && labels[0] === 'Chem-03 — Radioactivity and Nuclear Energy (15)');
+    await reader.locator('#jumpnum').fill('14');
+    await reader.evaluate(() => window.jumpGo());
+    const message = await reader.locator('#jumpmsg').innerText();
+    check('a repeated-source question points to the existing chapter and number in simple Hindi',
+      message.includes('Chem-02 अध्याय में है (प्रश्न 1946)') && !/v1\.3|removed|verified/i.test(message));
+    await reader.close();
+  }
+  checkpoint('close browser and server');
+})().finally(async () => {
+  closeServer();
+  try {
+    if (browser) await within(browser.close(), 5_000, 'Closing the browser');
+  } finally {
+    clearTimeout(watchdog);
+  }
+}).then(() => console.log('PASS', ok.length, ok.join(' | ')))
+  .catch(error => { console.error(`App flow failed (${stage})`, error); process.exit(1); });

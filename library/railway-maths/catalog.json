@@ -81,7 +81,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 60,
+      "intermediate": 7,
+      "higher": 28,
+      "GROUPD": 58,
+      "NTPC": 38,
+      "JE": 26,
+      "ALP": 8,
+      "RPF": 1
+    }
   },
   {
     "title": "Railway Science PYQ — Comp-06: डेटा निरूपण और संख्या पद्धति / Data Representation and Numerical System",
@@ -99,7 +109,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 0,
+      "intermediate": 0,
+      "higher": 22,
+      "GROUPD": 0,
+      "NTPC": 9,
+      "JE": 19,
+      "ALP": 0,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Comp-10: एम.एस. ऑफिस / M.S. Office",
@@ -117,7 +137,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 0,
+      "intermediate": 0,
+      "higher": 17,
+      "GROUPD": 0,
+      "NTPC": 41,
+      "JE": 15,
+      "ALP": 0,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Phys-02: यांत्रिकी / Mechanics",
@@ -135,7 +165,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 379,
+      "intermediate": 68,
+      "higher": 12,
+      "GROUPD": 379,
+      "NTPC": 23,
+      "JE": 10,
+      "ALP": 68,
+      "RPF": 1
+    }
   },
   {
     "title": "Railway Science PYQ — Phys-03: गुरुत्वाकर्षण / Gravitation",
@@ -153,7 +193,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 79,
+      "intermediate": 12,
+      "higher": 8,
+      "GROUPD": 79,
+      "NTPC": 18,
+      "JE": 8,
+      "ALP": 12,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Phys-04: पदार्थ के गुण / Properties of Matter",
@@ -171,7 +221,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 33,
+      "intermediate": 3,
+      "higher": 15,
+      "GROUPD": 33,
+      "NTPC": 15,
+      "JE": 10,
+      "ALP": 3,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Phys-05: ऊष्मा / Heat",
@@ -189,7 +249,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 19,
+      "intermediate": 10,
+      "higher": 22,
+      "GROUPD": 19,
+      "NTPC": 30,
+      "JE": 17,
+      "ALP": 10,
+      "RPF": 1
+    }
   },
   {
     "title": "Railway Science PYQ — Phys-06: तरंग / Wave",
@@ -207,7 +277,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 34,
+      "intermediate": 2,
+      "higher": 4,
+      "GROUPD": 34,
+      "NTPC": 16,
+      "JE": 4,
+      "ALP": 2,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Phys-08: प्रकाश / Light",
@@ -225,7 +305,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 85,
+      "intermediate": 22,
+      "higher": 24,
+      "GROUPD": 85,
+      "NTPC": 52,
+      "JE": 21,
+      "ALP": 22,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Phys-09: विद्युत / Electricity",
@@ -243,7 +333,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 145,
+      "intermediate": 32,
+      "higher": 38,
+      "GROUPD": 145,
+      "NTPC": 24,
+      "JE": 37,
+      "ALP": 32,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Phys-10: चुंबकत्व / Magnetism",
@@ -261,7 +361,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 5,
+      "intermediate": 1,
+      "higher": 5,
+      "GROUPD": 5,
+      "NTPC": 7,
+      "JE": 4,
+      "ALP": 1,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Phys-11: इलेक्ट्रॉनिक्स / Electronics",
@@ -279,7 +389,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 3,
+      "intermediate": 0,
+      "higher": 7,
+      "GROUPD": 3,
+      "NTPC": 4,
+      "JE": 4,
+      "ALP": 0,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Phys-12: आधुनिक भौतिकी / Modern Physics",
@@ -297,7 +417,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 1,
+      "intermediate": 0,
+      "higher": 0,
+      "GROUPD": 1,
+      "NTPC": 5,
+      "JE": 0,
+      "ALP": 0,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Phys-13: नाभिकीय भौतिकी / Nuclear Physics",
@@ -315,7 +445,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 3,
+      "intermediate": 1,
+      "higher": 2,
+      "GROUPD": 3,
+      "NTPC": 40,
+      "JE": 1,
+      "ALP": 1,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Phys-14: आविष्कार / Invention",
@@ -333,7 +473,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 3,
+      "intermediate": 1,
+      "higher": 0,
+      "GROUPD": 3,
+      "NTPC": 29,
+      "JE": 0,
+      "ALP": 1,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Phys-15: विविध / Miscellaneous",
@@ -351,7 +501,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 15,
+      "intermediate": 2,
+      "higher": 3,
+      "GROUPD": 15,
+      "NTPC": 34,
+      "JE": 3,
+      "ALP": 2,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Chem-01: रसायन विज्ञान : एक परिचय / Chemistry : An Introduction",
@@ -369,7 +529,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 126,
+      "intermediate": 17,
+      "higher": 23,
+      "GROUPD": 126,
+      "NTPC": 35,
+      "JE": 20,
+      "ALP": 17,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Chem-02: परमाणु संरचना / Atomic Structure",
@@ -387,7 +557,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 59,
+      "intermediate": 15,
+      "higher": 35,
+      "GROUPD": 59,
+      "NTPC": 25,
+      "JE": 31,
+      "ALP": 15,
+      "RPF": 1
+    }
   },
   {
     "title": "Railway Science PYQ — Chem-03: रेडियोधर्मिता और परमाणु ऊर्जा / Radioactivity and Nuclear Energy",
@@ -405,7 +585,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 2,
+      "intermediate": 1,
+      "higher": 2,
+      "GROUPD": 2,
+      "NTPC": 10,
+      "JE": 1,
+      "ALP": 1,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Chem-04: संयोजकता / रासायनिक बंधन / Valency/Chemical Bonding",
@@ -423,7 +613,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 22,
+      "intermediate": 4,
+      "higher": 7,
+      "GROUPD": 22,
+      "NTPC": 4,
+      "JE": 5,
+      "ALP": 4,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Chem-05: ऑक्सीकरण और अपचयन / Oxidation and Reduction",
@@ -441,7 +641,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 8,
+      "intermediate": 3,
+      "higher": 1,
+      "GROUPD": 8,
+      "NTPC": 3,
+      "JE": 1,
+      "ALP": 3,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Chem-06: विद्युत अपघटन और विद्युत रासायनिक श्रेणी / Electrolysis & Electro Chemical Series",
@@ -459,7 +669,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 4,
+      "intermediate": 3,
+      "higher": 2,
+      "GROUPD": 4,
+      "NTPC": 2,
+      "JE": 2,
+      "ALP": 3,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Chem-07: अम्ल, क्षार और लवण / Acid, Base and Salt",
@@ -477,7 +697,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 63,
+      "intermediate": 22,
+      "higher": 13,
+      "GROUPD": 63,
+      "NTPC": 15,
+      "JE": 13,
+      "ALP": 22,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Chem-11: ईंधन / Fuel",
@@ -495,7 +725,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 9,
+      "intermediate": 0,
+      "higher": 6,
+      "GROUPD": 9,
+      "NTPC": 20,
+      "JE": 6,
+      "ALP": 0,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Chem-12: मिश्रधातु / Alloy",
@@ -513,7 +753,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 14,
+      "intermediate": 0,
+      "higher": 5,
+      "GROUPD": 14,
+      "NTPC": 8,
+      "JE": 5,
+      "ALP": 0,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Chem-13: अयस्क और धातुकर्म / Ores and Metallurgy",
@@ -531,7 +781,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 11,
+      "intermediate": 1,
+      "higher": 4,
+      "GROUPD": 11,
+      "NTPC": 6,
+      "JE": 4,
+      "ALP": 1,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Bio-11: मानव रोग, लक्षण और उपचार / Human Disease, Symptoms and Treatment",
@@ -549,7 +809,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 11,
+      "intermediate": 2,
+      "higher": 47,
+      "GROUPD": 11,
+      "NTPC": 96,
+      "JE": 43,
+      "ALP": 2,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Bio-12: पादप जगत / Plant Kingdom",
@@ -567,7 +837,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 55,
+      "intermediate": 9,
+      "higher": 12,
+      "GROUPD": 55,
+      "NTPC": 29,
+      "JE": 12,
+      "ALP": 9,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Bio-13: पादप आकारिकी / Plant Morphology",
@@ -585,7 +865,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 20,
+      "intermediate": 6,
+      "higher": 5,
+      "GROUPD": 20,
+      "NTPC": 6,
+      "JE": 4,
+      "ALP": 7,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Bio-14: पादप शरीर क्रिया विज्ञान / Plant Physiology",
@@ -603,7 +893,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 22,
+      "intermediate": 6,
+      "higher": 11,
+      "GROUPD": 22,
+      "NTPC": 28,
+      "JE": 11,
+      "ALP": 6,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Bio-15: पौधों में जनन / Reproduction in Plants",
@@ -621,7 +921,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 18,
+      "intermediate": 7,
+      "higher": 0,
+      "GROUPD": 18,
+      "NTPC": 5,
+      "JE": 0,
+      "ALP": 7,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Bio-16: जंतुओं और पौधों का आर्थिक महत्त्व / Economical Importance of Animals and Plants",
@@ -639,7 +949,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 2,
+      "intermediate": 0,
+      "higher": 11,
+      "GROUPD": 2,
+      "NTPC": 15,
+      "JE": 10,
+      "ALP": 0,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Bio-17: आनुवंशिक अभियांत्रिकी और जैव प्रौद्योगिकी / Genetic Engineering and Biotechnology",
@@ -657,7 +977,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 2,
+      "intermediate": 1,
+      "higher": 0,
+      "GROUPD": 2,
+      "NTPC": 11,
+      "JE": 0,
+      "ALP": 1,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Bio-18: प्रमुख जीवविज्ञानी/आविष्कार / Major Biologist/Inventions",
@@ -675,7 +1005,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 1,
+      "intermediate": 0,
+      "higher": 3,
+      "GROUPD": 0,
+      "NTPC": 17,
+      "JE": 3,
+      "ALP": 0,
+      "RPF": 1
+    }
   },
   {
     "title": "Railway Science PYQ — Bio-19: विविध / Miscellaneous",
@@ -693,7 +1033,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 15,
+      "intermediate": 2,
+      "higher": 12,
+      "GROUPD": 15,
+      "NTPC": 36,
+      "JE": 10,
+      "ALP": 2,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Comp-01: कंप्यूटर: परिचय / Computer : Introduction",
@@ -711,7 +1061,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 1,
+      "intermediate": 0,
+      "higher": 9,
+      "GROUPD": 1,
+      "NTPC": 43,
+      "JE": 5,
+      "ALP": 0,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Comp-03: इनपुट/आउटपुट डिवाइस / Input/Output Devices",
@@ -729,7 +1089,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 0,
+      "intermediate": 1,
+      "higher": 11,
+      "GROUPD": 0,
+      "NTPC": 60,
+      "JE": 9,
+      "ALP": 1,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Comp-05: डिज़ाइन उपकरण और प्रोग्रामिंग भाषाएँ / Design Tools and Programming Languages",
@@ -747,7 +1117,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 0,
+      "intermediate": 0,
+      "higher": 4,
+      "GROUPD": 0,
+      "NTPC": 26,
+      "JE": 3,
+      "ALP": 0,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Comp-08: डेटा संचरण / Data Transmission",
@@ -765,7 +1145,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 0,
+      "intermediate": 0,
+      "higher": 9,
+      "GROUPD": 0,
+      "NTPC": 44,
+      "JE": 7,
+      "ALP": 0,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Comp-12: संक्षिप्त रूप / Abbreviation",
@@ -783,7 +1173,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 0,
+      "intermediate": 0,
+      "higher": 2,
+      "GROUPD": 0,
+      "NTPC": 32,
+      "JE": 1,
+      "ALP": 0,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Env-03: पर्यावरण संरक्षण: वैश्विक प्रयास / Environmental Conservation : Global Efforts",
@@ -801,7 +1201,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 2,
+      "intermediate": 0,
+      "higher": 6,
+      "GROUPD": 2,
+      "NTPC": 29,
+      "JE": 6,
+      "ALP": 0,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Env-06: ओज़ोन परत / Ozone Layer",
@@ -819,7 +1229,17 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 0,
+      "intermediate": 1,
+      "higher": 11,
+      "GROUPD": 0,
+      "NTPC": 15,
+      "JE": 9,
+      "ALP": 1,
+      "RPF": 0
+    }
   },
   {
     "title": "Railway Science PYQ — Env-10: पर्यावरण विविध / Environment Miscellaneous",
@@ -837,13 +1257,24 @@
       "rpf-si",
       "rpf-constable",
       "rrb-paramedical"
-    ]
+    ],
+    "examCounts": {
+      "matric": 6,
+      "intermediate": 0,
+      "higher": 9,
+      "GROUPD": 6,
+      "NTPC": 15,
+      "JE": 9,
+      "ALP": 0,
+      "RPF": 0
+    }
   },
   {
     "title": "बिहार बोर्ड कक्षा 10 — विज्ञान / Science (Level 1)",
     "questions": 485,
     "chapters": 16,
     "file": "bseb10-l1-science-v1.1.html",
+    "classes": [10],
     "school": true,
     "kind": "book",
     "levels": [
@@ -859,6 +1290,7 @@
     "questions": 495,
     "chapters": 15,
     "file": "bseb10-l1-maths-v1.0.html",
+    "classes": [10],
     "school": true,
     "kind": "book",
     "levels": [
@@ -874,6 +1306,7 @@
     "questions": 202,
     "chapters": 32,
     "file": "bseb10-l1-sst-v1.0.html",
+    "classes": [10],
     "school": true,
     "kind": "book",
     "levels": [
@@ -890,6 +1323,7 @@
     "questions": 164,
     "chapters": 41,
     "file": "bseb10-l1-hindi-v1.0.html",
+    "classes": [10],
     "school": true,
     "kind": "book",
     "levels": [
@@ -905,6 +1339,7 @@
     "questions": 133,
     "chapters": 30,
     "file": "bseb10-l1-english-v1.0.html",
+    "classes": [10],
     "school": true,
     "kind": "book",
     "levels": [
@@ -920,6 +1355,7 @@
     "questions": 182,
     "chapters": 30,
     "file": "bseb10-l1-sanskrit-v1.0.html",
+    "classes": [10],
     "school": true,
     "kind": "book",
     "levels": [
@@ -936,6 +1372,7 @@
     "questions": 960,
     "chapters": 32,
     "file": "bseb10-practice-sst-v1.0.html",
+    "classes": [10],
     "school": true,
     "kind": "practice",
     "levels": [
@@ -952,6 +1389,7 @@
     "questions": 1230,
     "chapters": 41,
     "file": "bseb10-practice-hindi-v1.0.html",
+    "classes": [10],
     "school": true,
     "kind": "practice",
     "levels": [
@@ -967,6 +1405,7 @@
     "questions": 900,
     "chapters": 30,
     "file": "bseb10-practice-english-v1.0.html",
+    "classes": [10],
     "school": true,
     "kind": "practice",
     "levels": [
@@ -982,6 +1421,7 @@
     "questions": 450,
     "chapters": 15,
     "file": "bseb10-practice-maths-v1.0.html",
+    "classes": [10],
     "school": true,
     "kind": "practice",
     "levels": [
@@ -997,6 +1437,7 @@
     "questions": 480,
     "chapters": 16,
     "file": "bseb10-practice-science-v1.0.html",
+    "classes": [10],
     "school": true,
     "kind": "practice",
     "levels": [
@@ -1011,6 +1452,7 @@
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 01 Chemical Reactions and Equations",
     "questions": 52,
     "file": "bseb10-pyq-science-ch01-v1.1.html",
+    "classes": [10],
     "school": true,
     "kind": "pyq",
     "levels": [
@@ -1025,6 +1467,7 @@
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 03 Metals and Non-metals",
     "questions": 73,
     "file": "bseb10-pyq-science-ch03-v1.1.html",
+    "classes": [10],
     "school": true,
     "kind": "pyq",
     "levels": [
@@ -1039,6 +1482,7 @@
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 09 Light — Reflection and Refraction",
     "questions": 123,
     "file": "bseb10-pyq-science-ch09-v1.1.html",
+    "classes": [10],
     "school": true,
     "kind": "pyq",
     "levels": [
@@ -1053,6 +1497,7 @@
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 10 Human Eye and the Colourful World",
     "questions": 60,
     "file": "bseb10-pyq-science-ch10-v1.1.html",
+    "classes": [10],
     "school": true,
     "kind": "pyq",
     "levels": [
@@ -1067,6 +1512,7 @@
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 11 Electricity",
     "questions": 91,
     "file": "bseb10-pyq-science-ch11-v1.1.html",
+    "classes": [10],
     "school": true,
     "kind": "pyq",
     "levels": [
@@ -1081,6 +1527,7 @@
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 12 Magnetic Effects of Electric Current",
     "questions": 45,
     "file": "bseb10-pyq-science-ch12-v1.1.html",
+    "classes": [10],
     "school": true,
     "kind": "pyq",
     "levels": [
@@ -1095,6 +1542,7 @@
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 13 Our Environment",
     "questions": 43,
     "file": "bseb10-pyq-science-ch13-v1.1.html",
+    "classes": [10],
     "school": true,
     "kind": "pyq",
     "levels": [

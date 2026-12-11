@@ -1,11 +1,11 @@
-/* Gradovia Academy service worker — db-v39.
+/* Gradovia Academy service worker — db-v40.
    App shell + Supabase content: stale-while-revalidate.
    First open after a level is picked downloads that level once (see
    warmOfflinePack() in index.html / next.html); later opens show the
    phone's saved copy instantly, even offline, and refresh in the
    background when the net is there. POSTs are never cached.
    Bump VERSION on every release so old caches are dropped. */
-const VERSION = 'db-v39';
+const VERSION = 'db-v40';
 const SHELL = 'shell-' + VERSION + '-gradovia-link', DATA = 'data-' + VERSION;
 const SHELL_FILES = ['./', './index.html', './next.html', './book.html', './level-book.html', './edition.html', './solve.html', './manifest.webmanifest', './privacy.html', './terms.html', './delete-data.html',
   './icons/icon-32.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png', './icons/apple-touch-icon.png',
@@ -22,6 +22,7 @@ async function cacheAppShell() {
     ...SHELL_FILES,
     RAILWAY_MATHS + 'catalog.json',
     RAILWAY_MATHS + 'exam-shelves.js',
+    RAILWAY_MATHS + 'reader-exams.js',
     RAILWAY_MATHS + 'book-shelf.js',
   ]);
 }
@@ -36,11 +37,11 @@ self.addEventListener('activate', e => {
     .then(() => self.clients.claim()));
 });
 
-async function staleWhileRevalidate(req, cacheName, fallbackUrl) {
+async function staleWhileRevalidate(req, cacheName, fallbackUrl, cacheKey = req) {
   const cache = await caches.open(cacheName);
-  const cached = await cache.match(req, { ignoreVary: true });
+  const cached = await cache.match(cacheKey, { ignoreVary: true });
   const network = fetch(req).then(res => {
-    if (res && res.ok) cache.put(req, res.clone());
+    if (res && res.ok) cache.put(cacheKey, res.clone());
     return res;
   }).catch(() => null);
   if (cached) { network.catch(() => {}); return cached; }
@@ -64,7 +65,9 @@ self.addEventListener('fetch', e => {
     return;
   }
   if (url.origin === self.location.origin) {
-    e.respondWith(staleWhileRevalidate(req, SHELL, req.mode === 'navigate' ? './index.html' : null));
+    // Exam query parameters only change client-side filtering. A downloaded book serves every exam.
+    const bookKey = /\/library\/railway-maths\/[^/]+\.html$/.test(url.pathname) ? url.origin + url.pathname : req;
+    e.respondWith(staleWhileRevalidate(req, SHELL, req.mode === 'navigate' ? './index.html' : null, bookKey));
     return;
   }
   if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {

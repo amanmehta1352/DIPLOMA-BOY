@@ -191,6 +191,7 @@ body.dark .gcv-name{color:#93c5fd}
 #pg td,#pg th{overflow-wrap:anywhere}
 .pid::before,.pid::after{width:28px}
 </style>
+<script src="reader-exams.js"></script>
 </head>
 <body class="hi">
 <div id="app">
@@ -435,7 +436,7 @@ window.jumpGo=function(){
   if(!n){msg.textContent='प्रश्न संख्या डालो। / Enter a question number.';msg.className='jmsg bad';return}
   var exl=EXLMAP[code]||[];
   var drp=(typeof DROPPEDMAP!=='undefined'&&DROPPEDMAP[code])?DROPPEDMAP[code][n]||DROPPEDMAP[code][n.toUpperCase()]:null;
-  if(drp!=null){if(typeof drp==='string'){var kp=drp.split(':');msg.textContent='Book Q'+n+' ('+code+') v1.3 में हटाया गया — उसी परीक्षा/शिफ्ट का दोहरा प्रश्न है; पहली प्रति '+kp[0]+' अध्याय में है (Book Q'+kp[1]+')। / Book Q'+n+' was removed in v1.3 — it duplicates a question from the same exam/shift; the first copy is in chapter '+kp[0]+' (Book Q'+kp[1]+').';}else if(drp>0){msg.textContent='Book Q'+n+' ('+code+') v1.3 में हटाया गया — उसी परीक्षा/शिफ्ट का दोहरा प्रश्न है; पहली प्रति '+qlabel(drp)+' देखें। / Book Q'+n+' was removed in v1.3 — it duplicates a question from the same exam/shift; see the first copy '+qlabel(drp)+'.';}else{msg.textContent='Book Q'+n+' ('+code+') v1.3 में हटाया गया — इसके विकल्पों में कोई सही उत्तर नहीं है। / Book Q'+n+' was removed in v1.3 — none of its options is correct.';}msg.className='jmsg bad';return}
+  if(drp!=null){if(typeof drp==='string'){var kp=drp.split(':');msg.textContent='यह सवाल '+kp[0]+' अध्याय में है (प्रश्न '+kp[1]+')। / See chapter '+kp[0]+' (question '+kp[1]+').';}else if(drp>0){msg.textContent='Book Q'+n+' ('+code+') v1.3 में हटाया गया — उसी परीक्षा/शिफ्ट का दोहरा प्रश्न है; पहली प्रति '+qlabel(drp)+' देखें। / Book Q'+n+' was removed in v1.3 — it duplicates a question from the same exam/shift; see the first copy '+qlabel(drp)+'.';}else{msg.textContent='Book Q'+n+' ('+code+') v1.3 में हटाया गया — इसके विकल्पों में कोई सही उत्तर नहीं है। / Book Q'+n+' was removed in v1.3 — none of its options is correct.';}msg.className='jmsg bad';return}
   if(exl.indexOf(n)>=0||exl.indexOf(n.toUpperCase())>=0){msg.textContent='Book Q'+n+' ('+code+') इस प्रश्न को स्रोत में सत्यापित नहीं किया जा सका — शामिल नहीं है। / Book Q'+n+' could not be verified in the source — not included.';msg.className='jmsg bad';return}
   var map=CHQMAP[code]||{},g=map[n]!=null?map[n]:map[n.toUpperCase()];
   if(g!=null){gotoQ(g);return}
@@ -581,6 +582,7 @@ document.addEventListener('keydown',function(e){
 applyFs();applyDark();
 document.body.classList.remove('hi','en','both');
 document.body.classList.add(S.lang==='hi'?'hi':S.lang==='en'?'en':'both');
+draw=RailwayExamFilter.science({pages:PAGES,questionPages:QPAGE,questionsAt:QP,solutionsAt:SP,meta:GIDMETA,lists:EXAM_LIST,labels:FLT_LABEL,chapters:CHLIST,state:S,strip,contents:CH_PAGE,draw});
 draw();
 })();</script>
 </body>

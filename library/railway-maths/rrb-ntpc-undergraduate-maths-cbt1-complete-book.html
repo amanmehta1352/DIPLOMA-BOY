@@ -936,6 +936,8 @@ body.both .yidxline .e,body.both .yidxbar .e{display:inline;font-size:1em;font-s
 .cov .wrap{flex:1;display:flex;flex-direction:column}
 .cov .sheet{flex:1;display:flex;flex-direction:column;justify-content:space-between}
 </style>
+<style>/* long chapter titles get their own line on phones */
+@media(max-width:700px){#top{flex-wrap:wrap !important;justify-content:center}#top #crumb{flex:1 0 100% !important;white-space:normal !important;overflow:visible !important;text-align:center;line-height:1.35;padding:2px 0}}</style>
 </head>
 <body class="hi">
 <div id="app">
@@ -1571,5 +1573,7 @@ body.both #pg:has(.yqblk) .yact .e{display:none}
 #pg:has(.yqblk)>.pid{flex:none;margin:.45em auto 0;padding:0;
   font-size:.68em;letter-spacing:.28em}
 #pg:has(.yqblk)>.pid::before,#pg:has(.yqblk)>.pid::after{width:3.2em}
-</style></body>
+</style><script src="reader-exams.js"></script>
+<script>RailwayExamFilter.maths("rrb-ntpc-undergraduate");</script>
+</body>
 </html>
