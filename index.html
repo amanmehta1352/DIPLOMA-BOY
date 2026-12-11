@@ -1041,6 +1041,8 @@ const LIB={sel:null};
 function railwayMathsBooks(book){
   return RailwayMaths.books(book, DB.setup, DB.exam, LIB.exam);
 }
+/* how many books the shelf really shows (chapter files of one subject are one book) */
+function shelfBookCount(b){ return new Set(railwayMathsBooks(b).map(e=>GradoviaBooks._classify(e).key)).size; }
 function gbCtx(){ return {L,esc,streak:()=>streakDays(),
   open:(file,title)=>{ const host=BOOKS.find(x=>x.id===LIB.sel)||BOOKS.find(x=>x.owned); if(host) openRailwayBook(host.id,file,title); else window.open(RailwayMaths.root+encodeURIComponent(file),'_blank'); }}; }
 function railwayMathsPanel(book){
@@ -1121,11 +1123,11 @@ function renderLibrary(){
   const stq=DB.setup&&DB.setup.qual?setupQual(DB.setup.qual):null, stages=[...new Set(books.filter(b=>b.course).map(b=>b.stage))];
   if(!stages.includes(LIB.stage)) LIB.stage=stages.includes(String((DB.setup||{}).stage))?String(DB.setup.stage):stages[0];
   const shown=(LIB.exam?books.filter(b=>(b.forTags||[]).some(t=>t.en===LIB.exam)):books).filter(b=>!b.course||b.stage===LIB.stage);
-  if(!LIB.sel||!shown.some(b=>b.id===LIB.sel)) LIB.sel=(shown.find(b=>b.kind!=='soon')||shown[0]||{}).id;   // open a book that has chapters, not a locked one
+  if(!LIB.sel||!shown.some(b=>b.id===LIB.sel)) LIB.sel=(shown.find(b=>b.kind!=='soon')||shown.find(b=>railwayMathsBooks(b).length||edsOf(b).length||pgOf(b))||shown[0]||{}).id;   // open a book that has chapters, not a locked one
   const isTech=b=>!!(b.subject&&TECH_SUBJECTS.includes(b.subject.slug));
   const icon=b=>{ const pyqs=railwayMathsBooks(b).length, ne=edsOf(b).length, pgb=pgOf(b), ready=pgb?pgb.chapters.length:b.chapters.filter(avail).length, soon=b.kind==='soon'&&!pyqs&&!ne&&!pgb;
     return `<div class="app-icon${b.id===LIB.sel?' sel':''}${soon?' soon':''}" data-book="${esc(b.id)}" role="button" tabindex="0">
-      <div class="visual-wrap"><div class="visual" style="background:linear-gradient(135deg,${b.color},#2563eb)">${b.kind==='soon'&&pyqs&&b.emoji==='🔒'?(SUBJ_EMOJI[b.subject&&b.subject.slug]||'📘'):b.emoji}</div><div class="badge">${soon?'':pgb?'📖'+ready:b.kind==='soon'?'📚'+(ne+pyqs):ready}</div>${ne?`<div class="ed-badge" title="${L('किताबें','books')}">📚${ne+1}</div>`:''}</div>
+      <div class="visual-wrap"><div class="visual" style="background:linear-gradient(135deg,${b.color},#2563eb)">${b.kind==='soon'&&pyqs&&b.emoji==='🔒'?(SUBJ_EMOJI[b.subject&&b.subject.slug]||'📘'):b.emoji}</div><div class="badge">${soon?'':pgb?'📖'+ready:b.kind==='soon'?'📚'+(ne+shelfBookCount(b)):ready}</div>${ne?`<div class="ed-badge" title="${L('किताबें','books')}">📚${ne+1}</div>`:''}</div>
       <span class="label">${T(esc(b.title.hi),esc(b.title.en))}</span>
     </div>`; };
   let gridHtml='';

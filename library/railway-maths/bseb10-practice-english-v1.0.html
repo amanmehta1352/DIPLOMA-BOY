@@ -217,10 +217,19 @@ body.dark .gcv-name{color:#93c5fd}
 .yopt .h,.yopt .e,.yq .h,.yq .e{display:block}body.hi .yopt .e,body.en .yopt .h,body.hi .yq .e,body.en .yq .h{display:none}
 body.both .yopt .e,body.both .yq .e{color:var(--mut);font-size:.92em;font-style:italic}
 </style>
+<style id="gv-fix1211">
+#top{flex-wrap:wrap !important}
+#top .sp{flex:1 0 100% !important;white-space:normal !important;overflow:visible !important;text-align:center;line-height:1.35;padding:3px 0}
+#top .nfbtn{flex:1 1 0}
+#jumpch{max-width:100% !important;width:100%;min-width:0}
+#pg table{max-width:100%}
+#pg td,#pg th{overflow-wrap:anywhere}
+.pid::before,.pid::after{width:28px}
+</style>
 </head>
 <body class="hi">
 <div id="app">
-<div id="top"><span class="sp" id="crumb">GRADOVIA ACADEMY</span><button class="nfbtn" id="nfch" type="button" aria-label="अध्याय / Chapter"><span class="ic">▤</span><span class="lb">अध्याय</span></button><button class="nfbtn" id="nfty" type="button" aria-label="टाइप / Type"><span class="ic">▦</span><span class="lb">टाइप</span></button><button class="nfbtn" id="nflg" type="button" aria-label="भाषा / Language"><span class="ic">हिं</span><span class="lb">हिं</span></button><button class="nfbtn" id="bset" type="button" aria-label="अक्षर और रंग / Text and theme"><span class="ic">Aa</span><span class="lb">Aa</span></button><button class="nfbtn" id="nfrf" type="button" aria-label="रफ / Rough"><span class="ic">✎</span><span class="lb">रफ</span></button><button class="nfbtn" id="nfst" type="button" aria-label="तारा / Bookmark"><span class="ic">★</span><span class="lb">तारा</span></button></div>
+<div id="top"><span class="sp" id="crumb">GRADOVIA ACADEMY</span><button class="nfbtn" id="nfch" type="button" aria-label="अध्याय / Chapter"><span class="ic">▤</span><span class="lb">अध्याय</span></button><button class="nfbtn" id="nfty" type="button" aria-label="टाइप / Type"><span class="ic">▦</span><span class="lb">टाइप</span></button><button class="nfbtn" id="nflg" type="button" aria-label="भाषा / Language"><span class="ic">हिं</span><span class="lb">भाषा</span></button><button class="nfbtn" id="bset" type="button" aria-label="अक्षर और रंग / Text and theme"><span class="ic">Aa</span><span class="lb">अक्षर</span></button><button class="nfbtn" id="nfrf" type="button" aria-label="रफ / Rough"><span class="ic">✎</span><span class="lb">रफ</span></button><button class="nfbtn" id="nfst" type="button" aria-label="तारा / Bookmark"><span class="ic">★</span><span class="lb">तारा</span></button></div>
 <div id="bar"><i></i></div>
 <main id="pg" tabindex="-1"></main>
 <div id="nav"><button class="ib" id="bprev" type="button" aria-label="पिछला पन्ना / Previous page">‹</button><button class="ib" id="btoc" type="button">सूची</button><span class="mid" id="pind"></span><button class="ib on" id="bnext" type="button" aria-label="अगला पन्ना / Next page">›</button></div>
@@ -366,7 +375,7 @@ function openTypeSheet(){sheet('<h3>'+esc(L('कहाँ जाना है?',
  '<button type="button" class="ib" onclick="listSheet(\'star\')">'+esc(L('Star किए सवाल','Starred questions'))+'</button></div>')}
 function applyLang(){document.body.classList.remove('hi','en','both');document.body.classList.add(S.lang);
  document.querySelector('#nflg .ic').textContent=S.lang==='hi'?'हिं':S.lang==='en'?'EN':'हिं+EN';
- document.querySelector('#nflg .lb').textContent=S.lang==='hi'?'हिं':S.lang==='en'?'EN':'दोनों';sset('gradovia-lang-'+scope,S.lang)}
+ document.querySelector('#nflg .lb').textContent=S.lang==='hi'?'भाषा':S.lang==='en'?'EN':'दोनों';sset('gradovia-lang-'+scope,S.lang)}
 function openLangSheet(){sheet('<h3>भाषा / Language</h3><div class="sheetrow">'+
  [['hi','हिंदी'],['en','English'],['both','हिंदी + English']].map(function(x){
  return '<button type="button" class="ib'+(S.lang===x[0]?' on':'')+'" onclick="setLang(\''+x[0]+'\')">'+x[1]+'</button>'}).join('')+'</div>')}
