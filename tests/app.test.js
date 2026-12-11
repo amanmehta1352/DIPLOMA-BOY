@@ -7,18 +7,44 @@ const srv = http.createServer((q, r) => {
   let f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0])); if (f.endsWith('/') || f.endsWith(path.sep)) f += 'index.html';
   fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' }); r.end(d); });
 });
-const ok = [], bad = [];
-const check = (name, v) => (v ? ok : bad).push(name);
+const ok = [];
+const check = (name, passed) => {
+  if (!passed) throw new Error(name);
+  ok.push(name);
+};
+let browser;
+let stage = 'launch';
+function checkpoint(name) {
+  stage = name;
+  console.log(`App flow: ${name}`);
+}
+function within(operation, ms, name) {
+  let timer;
+  const deadline = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`${name} timed out after ${ms} ms`)), ms);
+  });
+  return Promise.race([operation, deadline]).finally(() => clearTimeout(timer));
+}
+function closeServer() {
+  srv.close();
+  srv.closeAllConnections();
+}
+const watchdog = setTimeout(() => {
+  console.error(`App flow timed out after 5 minutes (${stage})`);
+  closeServer();
+  process.exit(1);
+}, 5 * 60_000);
 (async () => {
-  await new Promise(r => srv.listen(0, r)); const URL = 'http://127.0.0.1:' + srv.address().port + '/';
+  await new Promise((resolve, reject) => srv.once('error', reject).listen(0, '127.0.0.1', resolve)); const URL = 'http://127.0.0.1:' + srv.address().port + '/';
   fs.mkdirSync(SHOTS, { recursive: true });
   check('index and next ship the same application', fs.readFileSync(path.join(ROOT, 'index.html')).equals(fs.readFileSync(path.join(ROOT, 'next.html'))));
-  const b = await chromium.launch(process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM } : {});
+  const b = browser = await chromium.launch(process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM } : {});
   const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
   const p = await ctx.newPage(); const errs = [], reqs = [];
   p.on('pageerror', e => errs.push(e.message)); p.on('request', q => reqs.push(q.url()));
-  await p.goto(URL); await p.waitForFunction(() => window.BOOKS === undefined ? false : true).catch(() => {});
-  await p.waitForTimeout(3500);
+  checkpoint('first-run setup and library');
+  await p.goto(URL);
+  await p.waitForSelector('#suNext');
 
   // First run: the level picker opens; nothing level-specific is shown before a choice
   // First run: the student setup opens (one course, many exams); the old level picker is still reachable
@@ -97,6 +123,7 @@ const check = (name, v) => (v ? ok : bad).push(name);
   check('only two interface languages', (await p.$$eval('.lang-opt', e => e.map(x => x.dataset.lang).join())) === 'hi,en');
   await p.screenshot({ path: path.join(SHOTS, 'v4-11-dashboard-english.png') });
 
+  checkpoint('cloud backup and reader features');
   // Cloud backup (server mocked: nothing is written to the real database during tests)
   const store = {}; let saved = null;
   await p.route('**/rest/v1/rpc/progress_save', async r => { const b = JSON.parse(r.request().postData()); saved = b; store[b.p_code.replace(/[^A-Z0-9]/gi, '').toUpperCase()] = b.p_data;
@@ -158,9 +185,10 @@ const check = (name, v) => (v ? ok : bad).push(name);
     check('approved robot book opens for students (notes from the book)', firstNote.length > 0 && txt.includes(firstNote));
     check('approved robot book: no page errors', berr.length === 0);
     await pb.close(); }
+  checkpoint('diploma setup and desktop library');
   // ---- Student setup: Diploma in Mechanical + SSC JE + RRB Group D -> grouped, filtered library ----
   { const c2 = await b.newContext({ viewport: { width: 390, height: 844 } }); const ps2 = await c2.newPage(); const serr2 = []; ps2.on('pageerror', e => serr2.push(e.message));
-    await ps2.goto(URL); await ps2.waitForTimeout(3500);
+    await ps2.goto(URL); await ps2.waitForSelector('#suNext');
     const nx = async () => { await ps2.click('#suNext'); await ps2.waitForTimeout(300); };
     await nx(); await nx(); await ps2.click('[data-cat=diploma]'); await nx(); await ps2.click('[data-qual=diploma-mechanical]'); await nx();
     await ps2.click('[data-stage="3"]'); await nx();
@@ -206,31 +234,65 @@ const check = (name, v) => (v ? ok : bad).push(name);
     check('general awareness / general science: one book each', await ps2.evaluate(() => ['general-awareness', 'general-science'].every(s => BOOKS.filter(b => !b.course && b.subject && b.subject.slug === s).length <= 1)));
     check('my course: no chapter in two semesters', await ps2.evaluate(() => { const seen = {}; return BOOKS.filter(b => b.course && b.kind === 'atoms').every(b => b.chapters.every(c => { const k = c.n; if (seen[k] && seen[k] !== b.stage) return false; seen[k] = b.stage; return true; })); }));
     await c2.close(); }
-  // Check the published setup configuration and a restored profile with obsolete goals.
+  checkpoint('post and state eligibility');
+  // The setup configuration must keep genuine recruitment families and apply Bihar's rule in both the picker and restored profiles.
   const targets = await p.evaluate(() => {
-    const get = q => RailwayMaths.eligibleTargets(setupQual(q), 'passed').map(e => e.target);
+    const get = (q, state) => RailwayMaths.eligibleTargets(setupQual(q), 'passed', state).map(e => e.target);
+    const restored = state => setupPlan({ qual: 'class-10', status: 'passed', course: false, state,
+      exams: ['police-constable', 'rrb-ntpc', 'rrb-group-d'] }).flatMap(shelf => shelf.tags.map(tag => tag.target));
     return {
-      class10: get('class-10'), class10Pass: get('class-10-pass'), class12: get('class-12-pass'),
-      iti: get('iti-mechanical'), copa: get('iti-copa'), diploma: get('diploma-mechanical'), civil: get('diploma-civil'),
-      army: targetName(setupQual('class-10'), 'agniveer-army').en,
-      restored: setupPlan({ qual: 'class-10', status: 'passed', course: false,
-        exams: ['police-constable', 'rrb-ntpc', 'rrb-group-d'] }).flatMap(shelf => shelf.tags.map(tag => tag.target)),
+      class10: get('class-10'), class10Pass: get('class-10-pass'), class12Bihar: get('class-12-pass', 'BR'),
+      bihar: get('class-10-pass', 'BR'), tamilNadu: get('class-10-pass', 'TN'),
+      iti: get('iti-mechanical'), copa: get('iti-copa'), mechanical: get('diploma-mechanical'),
+      civil: get('diploma-civil'), deled: get('diploma-deled'), dsssb: targetName(setupQual('diploma-deled'), 'dsssb').en,
+      dsssbFamily: SETUP_CFG.families.dsssb.en,
+      restoredBihar: restored('BR'), restoredTamilNadu: restored('TN'),
     };
   });
-  const tenOnly = ['rrb-group-d', 'rpf-constable', 'ssc-gd', 'ssc-mts', 'agniveer-army'];
-  check('Class 10 pass: matriculation targets remain and higher-qualification targets are omitted',
-    [targets.class10, targets.class10Pass].every(goals => tenOnly.every(t => goals.includes(t)) &&
-      ['police-constable', 'rrb-alp', 'rrb-ntpc-undergraduate', 'rrb-ministerial-isolated'].every(t => !goals.includes(t))) &&
-    targets.army === 'Army Agniveer (General Duty)');
-  check('Class 12 keeps Bihar Police eligibility and only the NTPC undergraduate variant',
-    ['police-constable', 'rrb-ntpc-undergraduate'].every(t => targets.class12.includes(t)) &&
-    ['rrb-ntpc-graduate', 'rrb-alp', 'rrb-ministerial-isolated'].every(t => !targets.class12.includes(t)));
-  check('ITI and diploma ALP goals require eligible trades or branches',
-    [targets.iti, targets.diploma].every(goals => goals.includes('rrb-alp')) &&
-    [targets.copa, targets.civil].every(goals => !goals.includes('rrb-alp') && !goals.includes('rrb-ministerial-isolated')));
-  check('restored Class 10 profile only builds shelves for eligible exams',
-    targets.restored.length > 0 && targets.restored.every(t => t === 'rrb-group-d'));
+  const matric = ['rrb-group-d', 'rpf-constable', 'ssc-gd', 'ssc-mts', 'agniveer-army'];
+  check('Class 10 keeps matriculation exams and the state police family, without higher railway variants',
+    [targets.class10, targets.class10Pass].every(goals => [...matric, 'police-constable'].every(t => goals.includes(t)) &&
+      ['rrb-alp', 'rrb-ntpc-undergraduate', 'rrb-ministerial-isolated'].every(t => !goals.includes(t))));
+  check('Bihar blocks Class 10-only constable goals, Tamil Nadu keeps them, and Bihar Class 12 stays eligible',
+    !targets.bihar.includes('police-constable') && targets.tamilNadu.includes('police-constable') &&
+    ['police-constable', 'rrb-ntpc-undergraduate'].every(t => targets.class12Bihar.includes(t)) &&
+    !targets.class12Bihar.includes('rrb-ntpc-graduate'));
+  check('restored Class 10 profiles apply their own state and keep Group D',
+    targets.restoredBihar.includes('rrb-group-d') && !targets.restoredBihar.includes('police-constable') &&
+    ['rrb-group-d', 'police-constable'].every(t => targets.restoredTamilNadu.includes(t)) &&
+    ![...targets.restoredBihar, ...targets.restoredTamilNadu].includes('rrb-ntpc-undergraduate'));
+  const postDependent = ['fci', 'state-ssc', 'state-uniformed', 'state-patwari', 'court-clerk',
+    'lic-assistant', 'deled-entrance', 'nchm-jee', 'rrb-ministerial-isolated'];
+  check('engineering diplomas offer the existing post-dependent goals again',
+    [targets.mechanical, targets.civil].every(goals => [...postDependent, 'aai-je'].every(t => goals.includes(t))));
+  check('Class 12 and D.El.Ed. keep the original DSSSB family and post-dependent goals',
+    [targets.class12Bihar, targets.deled].every(goals => [...postDependent, 'dsssb'].every(t => goals.includes(t))) &&
+    targets.dsssb === targets.dsssbFamily);
+  check('Class 10 pass retains the configured state SSC, FCI and state uniformed recruitment families',
+    ['state-ssc', 'fci', 'state-uniformed'].every(t => targets.class10Pass.includes(t)));
+  check('ALP goals stay available for matching ITI trades and engineering diploma branches',
+    [targets.iti, targets.mechanical].every(goals => goals.includes('rrb-alp')) &&
+    [targets.copa, targets.civil].every(goals => !goals.includes('rrb-alp')));
 
+  const statePicker = await b.newPage();
+  await statePicker.goto(URL);
+  await statePicker.click('#suNext');
+  await statePicker.click('#suNext');
+  await statePicker.click('[data-cat=school]');
+  await statePicker.click('#suNext');
+  await statePicker.click('[data-qual=class-10-pass]');
+  await statePicker.click('#suNext');
+  const constable = statePicker.locator('[data-exam=police-constable]');
+  await constable.click();
+  await statePicker.selectOption('#suState', 'BR');
+  check('choosing Bihar hides and clears the Class 10-pass police goal', await constable.count() === 0 &&
+    await statePicker.evaluate(() => !W.exams.has('police-constable')));
+  await statePicker.selectOption('#suState', 'TN');
+  check('choosing Tamil Nadu offers the police goal again with the recruitment notice guidance',
+    /तमिलनाडु/.test(await constable.innerText()) && /पात्रता पद और राज्य पर निर्भर है/.test(await statePicker.innerText('#setupBody')));
+  await statePicker.close();
+
+  checkpoint('Class 9 and Class 10 libraries');
   // Both school courses use the same RPC level but only Class 10 has Bihar Board books.
   for (const [entry, grade] of [['index.html', 9], ['index.html', 10], ['next.html', 9], ['next.html', 10]]) {
     const school = await b.newPage({ viewport: { width: 393, height: 844 } });
@@ -279,6 +341,7 @@ const check = (name, v) => (v ? ok : bad).push(name);
     }
     await school.close();
   }
+  checkpoint('Group D books and reader filters');
   // Open actual Group D material from the library, including the mixed-exam science reader.
   {
     const gd = await b.newContext({ viewport: { width: 393, height: 844 } });
@@ -335,17 +398,27 @@ const check = (name, v) => (v ? ok : bad).push(name);
     await page.click('.nav-item[data-view=library]');
     check('the selected subject and chapter list survive a reload',
       /सामान्य विज्ञान/.test(await page.locator('#appGrid .app-icon.sel').innerText()) && await chapter.isVisible());
-    await page.evaluate(() => navigator.serviceWorker.register('sw.js'));
-    await page.waitForFunction(() => navigator.serviceWorker.controller);
-    check('service worker installs the db-v40 app shell with reader assets', await page.evaluate(async () =>
-      (await caches.keys()).includes('shell-db-v40-gradovia-link') && !!await caches.match('library/railway-maths/reader-exams.js')));
-    await page.evaluate(f => fetch('library/railway-maths/' + f).then(response => response.text()), file);
-    await page.waitForFunction(async f => !!await caches.match('library/railway-maths/' + f), file);
+    checkpoint('register offline service worker');
+    await within(page.evaluate(async () => { await navigator.serviceWorker.register('sw.js'); }),
+      15_000, 'Registering the service worker');
+    await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 15_000 });
+    check('service worker installs the db-v40 app shell with reader assets', await within(page.evaluate(async () =>
+      (await caches.keys()).includes('shell-db-v40-gradovia-link') && !!await caches.match('library/railway-maths/reader-exams.js')),
+    15_000, 'Reading the offline app shell'));
+    checkpoint('download and cache a science chapter');
+    await within(page.evaluate(async f => {
+      const book = 'library/railway-maths/' + f;
+      const response = await fetch(book, { signal: AbortSignal.timeout(10_000) });
+      if (!response.ok) throw new Error(`Chapter download returned HTTP ${response.status}`);
+      await response.arrayBuffer();
+      while (!(await caches.match(book))) await new Promise(resolve => setTimeout(resolve, 100));
+    }, file), 15_000, 'Caching the science chapter');
     await gd.setOffline(true);
-    await page.goto(URL + 'library/railway-maths/' + file + '?exam=rrb-group-d');
+    await page.goto(URL + 'library/railway-maths/' + file + '?exam=rrb-group-d', { waitUntil: 'domcontentloaded' });
     check('downloaded science book opens with the same filter offline', await page.waitForSelector('[data-f=PROFILE].on').then(Boolean));
     await gd.close();
   }
+  checkpoint('standalone Quick Jump');
   // Check the real Quick Jump contents in the standalone reader, including a repeated-source question.
   {
     const reader = await b.newPage({ viewport: { width: 393, height: 844 } });
@@ -363,7 +436,13 @@ const check = (name, v) => (v ? ok : bad).push(name);
       message.includes('Chem-02 अध्याय में है (प्रश्न 1946)') && !/v1\.3|removed|verified/i.test(message));
     await reader.close();
   }
-  await b.close(); srv.close();
-  console.log('PASS', ok.length, ok.join(' | '));
-  if (bad.length) { console.log('FAIL', bad.length, bad.join(' | ')); if (errs.length) console.log('errors:', errs); process.exit(1); }
-})().catch(e => { console.error(e); process.exit(1); });
+  checkpoint('close browser and server');
+})().finally(async () => {
+  closeServer();
+  try {
+    if (browser) await within(browser.close(), 5_000, 'Closing the browser');
+  } finally {
+    clearTimeout(watchdog);
+  }
+}).then(() => console.log('PASS', ok.length, ok.join(' | ')))
+  .catch(error => { console.error(`App flow failed (${stage})`, error); process.exit(1); });

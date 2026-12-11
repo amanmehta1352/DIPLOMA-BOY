@@ -5,12 +5,10 @@ const RailwayMaths = (() => {
   const undergraduate = 'rrb-ntpc-undergraduate';
   const graduateQualification = qual => ['graduation', 'postgrad'].includes(qual?.cat);
   const class12Qualification = qual => /^class-(?:12-pass|11-12-)/.test(qual?.slug || '');
+  const class10Qualification = qual => ['class-10', 'class-10-pass'].includes(qual?.slug);
   const auditedQualification = qual => class12Qualification(qual) ||
-    ['class-10', 'class-10-pass'].includes(qual?.slug) || ['iti', 'diploma'].includes(qual?.cat);
-  const combinedTargets = new Set(['fci', 'state-ssc', 'state-uniformed', 'state-patwari', 'court-clerk',
-    'lic-assistant', 'aai-je', 'rrb-ministerial-isolated']);
-  const class12Targets = new Set(['police-constable', 'dsssb', 'deled-entrance', 'nchm-jee',
-    'ssc-chsl', 'ssc-steno', 'rrb-ntpc-undergraduate']);
+    class10Qualification(qual) || ['iti', 'diploma'].includes(qual?.cat);
+  const class12Targets = new Set(['ssc-chsl', 'ssc-steno', undergraduate]);
   const technicianQualifications = new Set(['iti-mechanical', 'iti-electrical']);
   const alpQualifications = new Set([...technicianQualifications, 'diploma-mechanical', 'diploma-electrical',
     'diploma-electronics', 'diploma-automobile']);
@@ -20,7 +18,6 @@ const RailwayMaths = (() => {
     'esic-epfo': ['ईएसआईसी एमटीएस', 'ESIC MTS'],
     'capf-head-constable': ['सीएपीएफ़ कांस्टेबल (ट्रेड्समैन)', 'CAPF Constable (Tradesman)'],
     'coast-guard': ['भारतीय तटरक्षक नाविक (घरेलू शाखा)', 'Indian Coast Guard Navik (Domestic Branch)'],
-    'dsssb': ['डीएसएसएसबी जूनियर असिस्टेंट / एलडीसी', 'DSSSB Junior Assistant / LDC'],
     'rrb-technician': ['आरआरबी टेक्नीशियन ग्रेड 3', 'RRB Technician Grade III'],
   };
   let catalog = [];
@@ -45,9 +42,10 @@ const RailwayMaths = (() => {
     }
 
     const section = 'rrb-section-controller';
-    config.families[section] ||= {
-      hi: 'आरआरबी सेक्शन कंट्रोलर', en: 'RRB Section Controller', cat: 'railway', level: 'govt_basic', subjects: ['maths'],
-    };
+    const ministerial = 'rrb-ministerial-isolated';
+    const preparation = (hi, en) => ({ hi, en, cat: 'railway', level: 'govt_basic', subjects: ['maths'] });
+    config.families[section] ||= preparation('आरआरबी सेक्शन कंट्रोलर', 'RRB Section Controller');
+    config.families[ministerial] ||= preparation('आरआरबी मिनिस्टीरियल व आइसोलेटेड', 'RRB Ministerial & Isolated');
 
     for (const qual of config.quals) {
       const goals = qual.exams || [];
@@ -59,6 +57,10 @@ const RailwayMaths = (() => {
           .map(target => ({ ...goal, target, hi: config.families[target].hi, en: config.families[target].en }));
       });
       if (graduateQualification(qual) && !existing.has(section)) expanded.push({ target: section, status: 'passed' });
+      if ((graduateQualification(qual) || ['iti', 'diploma'].includes(qual.cat) ||
+           goals.some(goal => goal.target === ntpc)) && !existing.has(ministerial)) {
+        expanded.push({ target: ministerial, status: 'any' });
+      }
       qual.exams = auditedQualification(qual) ? expanded.flatMap(goal => eligibleGoal(goal, qual)) : expanded;
     }
     families = config.families;
@@ -67,7 +69,7 @@ const RailwayMaths = (() => {
 
   function eligibleGoal(goal, qual) {
     const id = goal.target;
-    if (combinedTargets.has(id) || (class12Targets.has(id) && !class12Qualification(qual))) return [];
+    if (class12Targets.has(id) && class10Qualification(qual)) return [];
     if (id === 'rrb-alp' && !alpQualifications.has(qual.slug)) return [];
     if (id === 'rrb-technician' && !technicianQualifications.has(qual.slug)) return [];
     if ([graduate, 'rrb-section-controller'].includes(id)) return [];
@@ -75,8 +77,11 @@ const RailwayMaths = (() => {
     return [names ? { ...goal, hi: names[0], en: names[1] } : goal];
   }
 
-  function eligibleTargets(qual, status) {
-    return (qual?.exams || []).filter(goal => goal.status === 'any' || status === 'passed');
+  function eligibleTargets(qual, status, state) {
+    // CSBC Advt. 01/2025 §4(iii) requires 10+2 or a recognized equivalent for Bihar constables.
+    const biharMatricOnly = state === 'BR' && class10Qualification(qual);
+    return (qual?.exams || []).filter(goal => (goal.status === 'any' || status === 'passed') &&
+      !(biharMatricOnly && goal.target === 'police-constable'));
   }
 
   function target(id, qual) {
