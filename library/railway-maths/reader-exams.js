@@ -30,7 +30,28 @@ const RailwayExamFilter = (() => {
     if (filter) query.set('filter', filter);
     return encodeURIComponent(file) + (query.size ? '?' + query : '');
   }
+  function labelJumpOptions(container, chapters) {
+    container.querySelectorAll('#jumpch option').forEach(option => {
+      const chapter = chapters.find(ch => ch.code === option.value);
+      if (chapter) option.textContent = `${chapter.code} — ${chapter.title} (${chapter.n})`;
+    });
+  }
+  function cleanChapterNavigation(pages, contents, chapters) {
+    const template = document.createElement('template');
+    const jumpPage = pages.find(page => page.html.includes('id="jumpch"'));
+    if (jumpPage) {
+      template.innerHTML = jumpPage.html;
+      labelJumpOptions(template.content, chapters);
+      jumpPage.html = template.innerHTML;
+    }
+    template.innerHTML = pages[contents].html;
+    template.content.querySelectorAll('.kbd-note').forEach(note => {
+      if (note.textContent.includes('शोध चल रहा है')) note.remove();
+    });
+    pages[contents].html = template.innerHTML;
+  }
   function science({ pages, questionPages, questionsAt, solutionsAt, meta, lists, labels, chapters, state, strip, contents, draw }) {
+    cleanChapterNavigation(pages, contents, chapters);
     const params = new URLSearchParams(location.search);
     const profile = level(params.get('exam'));
     const explicit = params.get('filter');
@@ -94,10 +115,7 @@ const RailwayExamFilter = (() => {
         else if (cell?.textContent.trim() === String(total) && /कुल|\bTotal\b/.test(row.textContent)) cell.textContent = allowed.length;
       });
       pg.querySelectorAll('#ykeygrid [data-q]').forEach(el => { el.hidden = !allowedSet.has(+el.dataset.q); });
-      pg.querySelectorAll('#jumpch option').forEach(option => {
-        const chapter = chapters.find(ch => ch.code === option.value);
-        if (chapter) option.textContent = `${chapter.code} — ${chapter.title} (${chapter.n})`;
-      });
+      labelJumpOptions(pg, chapters);
       if (!allowed.length) {
         const note = document.createElement('p');
         note.textContent = state.lang === 'en' ? 'No questions for this filter. Select All to see the full chapter.' : 'इस स्तर के सवाल नहीं हैं। पूरे अध्याय के लिए सभी चुनें।';

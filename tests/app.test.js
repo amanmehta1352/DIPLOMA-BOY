@@ -343,6 +343,23 @@ const check = (name, v) => (v ? ok : bad).push(name);
     check('downloaded science book opens with the same filter offline', await page.waitForSelector('[data-f=PROFILE].on').then(Boolean));
     await gd.close();
   }
+  // Check the real Quick Jump contents in the standalone reader, including a repeated-source question.
+  {
+    const reader = await b.newPage({ viewport: { width: 393, height: 844 } });
+    await reader.goto(URL + 'library/railway-maths/rrb-science-chem-03-radioactivity-and-nuclear-energy.html');
+    await reader.evaluate(() => window.jumpTo(1));
+    check('student contents omit the internal research note', !/शोध चल रहा|Research on/.test(await reader.locator('#pg').innerText()));
+    await reader.evaluate(() => window.jumpTo(2));
+    const labels = await reader.locator('#jumpch option').allTextContents();
+    check('Quick Jump uses one actual chapter count with complete punctuation',
+      labels.length === 1 && labels[0] === 'Chem-03 — Radioactivity and Nuclear Energy (15)');
+    await reader.locator('#jumpnum').fill('14');
+    await reader.evaluate(() => window.jumpGo());
+    const message = await reader.locator('#jumpmsg').innerText();
+    check('a repeated-source question points to the existing chapter and number in simple Hindi',
+      message.includes('Chem-02 अध्याय में है (प्रश्न 1946)') && !/v1\.3|removed|verified/i.test(message));
+    await reader.close();
+  }
   await b.close(); srv.close();
   console.log('PASS', ok.length, ok.join(' | '));
   if (bad.length) { console.log('FAIL', bad.length, bad.join(' | ')); if (errs.length) console.log('errors:', errs); process.exit(1); }
