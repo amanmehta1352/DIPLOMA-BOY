@@ -449,7 +449,7 @@ const GradoviaClass10 = (() => {
         `<button class="gb-chrow" data-c10-chapter="${esc(c.file)}" data-c10-title="${esc(c.title)}"><span><b>${esc(c.title)}</b></span><span class="gb-qn">${(c.questions || 0).toLocaleString('en-IN')} ${L('प्रश्न', 'Q')} ›</span></button>`).join('');
       h += `</div>`;
     }
-    if (ready.length) h += `<div class="c10-grid">${cards(ready)}</div>`;
+    if (ready.length) h += `<div class="c10-note">ℹ️ ${L('अभी सभी series में एक जैसी सामग्री है — चारों series वही किताब खोलती हैं।', 'All series have the same content for now — all four open the same book.')}</div><div class="c10-grid">${cards(ready)}</div>`;
     if (soon.length) h += `<button class="c10-toggle" data-c10-toggle aria-expanded="${state.showSoon}">
       ${L('जल्द आने वाली किताबें', 'Coming soon')} (${soon.length})</button>${state.showSoon ? `<div class="c10-grid">${cards(soon)}</div>` : ''}`;
     const scroll = root.querySelector('.c10-chips')?.scrollLeft ?? state.scroll;
