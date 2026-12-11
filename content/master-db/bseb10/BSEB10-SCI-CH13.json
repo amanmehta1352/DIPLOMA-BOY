@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH13",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Because gravity changes",
+          "hi": "गुरुत्व बदलने से"
+        },
+        {
+          "en": "Because of sound",
+          "hi": "ध्वनि के कारण"
+        },
+        {
+          "en": "Because temperature rises",
+          "hi": "ताप बढ़ने से"
+        },
+        {
+          "en": "Because of magnetic field",
+          "hi": "चुंबकीय क्षेत्र के कारण"
+        }
+      ],
+      "q": {
+        "en": "Why does a compass needle turn near a bar magnet?",
+        "hi": "दंड चुंबक के निकट कंपास की सुई क्यों घूमती है?"
+      },
+      "solution": {
+        "en": "The magnetic needle aligns with the field.",
+        "hi": "कंपास की चुंबकीय सुई क्षेत्र की दिशा में संरेखित होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.field",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "North to south",
+          "hi": "उत्तर से दक्षिण"
+        },
+        {
+          "en": "South to north",
+          "hi": "दक्षिण से उत्तर"
+        },
+        {
+          "en": "Always east to west",
+          "hi": "पूर्व से पश्चिम अनिवार्यतः"
+        },
+        {
+          "en": "No direction",
+          "hi": "कोई दिशा नहीं"
+        }
+      ],
+      "q": {
+        "en": "What is the field-line direction outside a magnet?",
+        "hi": "चुंबक के बाहर क्षेत्र रेखा की दिशा क्या होती है?"
+      },
+      "solution": {
+        "en": "External field lines leave the north pole and enter the south pole.",
+        "hi": "बाहरी क्षेत्र रेखाएँ उत्तर ध्रुव से निकलती और दक्षिण में प्रवेश करती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.field",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Where light is brighter",
+          "hi": "जहाँ प्रकाश अधिक है"
+        },
+        {
+          "en": "Where the field is stronger",
+          "hi": "जहाँ क्षेत्र अधिक प्रबल है"
+        },
+        {
+          "en": "Where temperature is lower",
+          "hi": "जहाँ ताप कम है"
+        },
+        {
+          "en": "Where the field is always zero",
+          "hi": "जहाँ क्षेत्र हमेशा शून्य है"
+        }
+      ],
+      "q": {
+        "en": "Where are magnetic field lines drawn closer together?",
+        "hi": "किस क्षेत्र में चुंबकीय क्षेत्र रेखाएँ अधिक सघन बनती हैं?"
+      },
+      "solution": {
+        "en": "Greater line density represents a stronger field.",
+        "hi": "रेखाओं की अधिक सघनता प्रबल क्षेत्र दर्शाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.field",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Current would reverse",
+          "hi": "धारा उलट जाएगी"
+        },
+        {
+          "en": "The field would have two directions",
+          "hi": "क्षेत्र की दो दिशाएँ होंगी"
+        },
+        {
+          "en": "Field must double",
+          "hi": "क्षेत्र अनिवार्यतः दोगुना होगा"
+        },
+        {
+          "en": "Poles would vanish",
+          "hi": "ध्रुव गायब हो जाएँगे"
+        }
+      ],
+      "q": {
+        "en": "What inconsistency would occur if field lines crossed at a point?",
+        "hi": "क्षेत्र रेखाएँ एक बिंदु पर एक-दूसरे को काटें तो क्या असंगति होगी?"
+      },
+      "solution": {
+        "en": "A field has a unique direction at a point.",
+        "hi": "किसी बिंदु पर क्षेत्र की एक निश्चित दिशा होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.field",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "An electric cell",
+          "hi": "विद्युत सेल"
+        },
+        {
+          "en": "A south pole only",
+          "hi": "केवल दक्षिणी ध्रुव"
+        },
+        {
+          "en": "A magnet with two poles",
+          "hi": "दो ध्रुवों वाला चुंबक"
+        },
+        {
+          "en": "A north pole only",
+          "hi": "केवल उत्तरी ध्रुव"
+        }
+      ],
+      "q": {
+        "en": "If a bar magnet is split into two pieces, what is each piece generally?",
+        "hi": "एक दंड चुंबक को दो हिस्सों में बाँटने पर हर टुकड़ा सामान्यतः क्या होगा?"
+      },
+      "solution": {
+        "en": "Each piece retains north and south poles.",
+        "hi": "टूटे टुकड़ों में भी उत्तर और दक्षिण ध्रुव होते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.field",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Triangles",
+          "hi": "त्रिभुज"
+        },
+        {
+          "en": "Parallel straight lines",
+          "hi": "समानांतर सीधी रेखाएँ"
+        },
+        {
+          "en": "Squares",
+          "hi": "वर्ग"
+        },
+        {
+          "en": "Concentric circles",
+          "hi": "समकेंद्रीय वृत्त"
+        }
+      ],
+      "q": {
+        "en": "What shape do magnetic field lines form around a straight current-carrying wire?",
+        "hi": "सीधे धारावाही तार के आसपास क्षेत्र रेखाओं का आकार कैसा है?"
+      },
+      "solution": {
+        "en": "The field circles the wire.",
+        "hi": "तार के चारों ओर वृत्ताकार क्षेत्र बनता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.wire",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Necessarily becomes zero",
+          "hi": "शून्य अनिवार्यतः"
+        },
+        {
+          "en": "Reverses",
+          "hi": "उलट जाती है"
+        },
+        {
+          "en": "Remains unchanged",
+          "hi": "समान रहती है"
+        },
+        {
+          "en": "Always remains undefined",
+          "hi": "अनिश्चित ही रहती है"
+        }
+      ],
+      "q": {
+        "en": "What happens to field direction when current in a wire is reversed?",
+        "hi": "तार में धारा की दिशा उलटने पर उसके चुंबकीय क्षेत्र की दिशा?"
+      },
+      "solution": {
+        "en": "The right-hand thumb rule gives the reversed field direction.",
+        "hi": "दाहिने हाथ के अंगूठा नियम से क्षेत्र की दिशा उलटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.wire",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Necessarily doubled",
+          "hi": "अनिवार्यतः दोगुना"
+        },
+        {
+          "en": "Stronger",
+          "hi": "प्रबल"
+        },
+        {
+          "en": "Weaker",
+          "hi": "कमजोर"
+        },
+        {
+          "en": "Always identical",
+          "hi": "सदैव समान"
+        }
+      ],
+      "q": {
+        "en": "For a fixed current, how does the field change farther from a straight wire?",
+        "hi": "सीधे तार से दूरी बढ़ाने पर समान धारा में क्षेत्र सामान्यतः कैसा होगा?"
+      },
+      "solution": {
+        "en": "Field strength decreases with distance from the wire.",
+        "hi": "तार से दूर क्षेत्र की प्रबलता घटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.wire",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Decreases",
+          "hi": "घटेगी"
+        },
+        {
+          "en": "Always zero",
+          "hi": "सदैव शून्य"
+        },
+        {
+          "en": "Increases",
+          "hi": "बढ़ेगी"
+        },
+        {
+          "en": "Does not change",
+          "hi": "नहीं बदलेगी"
+        }
+      ],
+      "q": {
+        "en": "At the same distance from a wire, what happens to field strength if current increases?",
+        "hi": "समान दूरी पर तार की धारा बढ़ाने से क्षेत्र की प्रबलता क्या होगी?"
+      },
+      "solution": {
+        "en": "Field strength increases with current.",
+        "hi": "क्षेत्र की प्रबलता धारा बढ़ने से बढ़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.wire",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only produce heat",
+          "hi": "केवल ऊष्मा बनाते हैं"
+        },
+        {
+          "en": "Always cancel",
+          "hi": "सदैव रद्द होते हैं"
+        },
+        {
+          "en": "Stop current",
+          "hi": "धारा रोकते हैं"
+        },
+        {
+          "en": "Add in the same direction",
+          "hi": "एक ही दिशा में जुड़ते हैं"
+        }
+      ],
+      "q": {
+        "en": "How do magnetic effects of turns combine at the centre of a circular coil?",
+        "hi": "वृत्ताकार कुंडली के केंद्र पर फेरों के चुंबकीय प्रभाव किस प्रकार जुड़ते हैं?"
+      },
+      "solution": {
+        "en": "Fields from turns carrying current in the same sense add.",
+        "hi": "समान दिशा में धारा वाले फेरों के क्षेत्र जुड़ते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.coil",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Poles cannot form",
+          "hi": "ध्रुव नहीं बनेंगे"
+        },
+        {
+          "en": "Current becomes AC",
+          "hi": "धारा का प्रकार AC हो जाएगा"
+        },
+        {
+          "en": "Field always becomes zero",
+          "hi": "क्षेत्र हमेशा शून्य होगा"
+        },
+        {
+          "en": "Field can increase",
+          "hi": "क्षेत्र बढ़ सकता है"
+        }
+      ],
+      "q": {
+        "en": "What is the effect of adding turns to a coil at the same current?",
+        "hi": "एक कुंडली में समान धारा पर फेरों की संख्या बढ़ाने का प्रभाव?"
+      },
+      "solution": {
+        "en": "Fields from turns reinforce each other.",
+        "hi": "फेरों के क्षेत्र एक-दूसरे को मजबूत करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.coil",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Necessarily irregular",
+          "hi": "अनियमित अनिवार्यतः"
+        },
+        {
+          "en": "Only circular",
+          "hi": "केवल वृत्ताकार"
+        },
+        {
+          "en": "Zero everywhere",
+          "hi": "हर बिंदु पर शून्य"
+        },
+        {
+          "en": "Uniform",
+          "hi": "एकसमान"
+        }
+      ],
+      "q": {
+        "en": "What is the field inside a long current-carrying solenoid approximately like?",
+        "hi": "लंबी धारावाही परिनालिका का अंदरूनी क्षेत्र लगभग कैसा होता है?"
+      },
+      "solution": {
+        "en": "Inside, lines are nearly parallel and equally spaced.",
+        "hi": "भीतर क्षेत्र रेखाएँ लगभग समानांतर और समान दूरी पर होती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.solenoid",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Electromagnet",
+          "hi": "विद्युत चुंबक"
+        },
+        {
+          "en": "Voltmeter glass",
+          "hi": "वोल्टमीटर का काँच"
+        },
+        {
+          "en": "Concave lens",
+          "hi": "अवतल लेंस"
+        },
+        {
+          "en": "Prism",
+          "hi": "प्रिज्म"
+        }
+      ],
+      "q": {
+        "en": "What can be made by inserting a soft iron core in a solenoid?",
+        "hi": "परिनालिका में नरम लोहे का क्रोड रखने से क्या बनाया जा सकता है?"
+      },
+      "solution": {
+        "en": "A current-carrying solenoid magnetises the iron core.",
+        "hi": "धारावाही परिनालिका लोहे को चुंबकित करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.solenoid",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Always 1 N",
+          "hi": "हमेशा 1 N"
+        },
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "Infinite",
+          "hi": "अनंत"
+        },
+        {
+          "en": "Maximum",
+          "hi": "अधिकतम"
+        }
+      ],
+      "q": {
+        "en": "What is the magnetic force on a current-carrying conductor parallel to the field?",
+        "hi": "चुंबकीय क्षेत्र के समानांतर धारावाही चालक पर बल कितना है?"
+      },
+      "solution": {
+        "en": "Magnetic force is zero for parallel orientation.",
+        "hi": "समानांतर दिशा में चुंबकीय बल शून्य होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.force",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Maximum",
+          "hi": "अधिकतम"
+        },
+        {
+          "en": "Negative magnitude",
+          "hi": "ऋणात्मक परिमाण"
+        },
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "Necessarily half",
+          "hi": "आधा अनिवार्यतः"
+        }
+      ],
+      "q": {
+        "en": "For a current-carrying conductor at 90° to the field, how large is the force for fixed current and field?",
+        "hi": "धारावाही चालक और क्षेत्र में 90° का कोण होने पर बल कैसा है?"
+      },
+      "solution": {
+        "en": "Force is greatest when conductor is perpendicular to field.",
+        "hi": "लंबवत दिशा में चुंबकीय बल अधिकतम होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.force",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Reverses",
+          "hi": "उलटती है"
+        },
+        {
+          "en": "Remains unchanged",
+          "hi": "समान रहती है"
+        },
+        {
+          "en": "Always upwards",
+          "hi": "हमेशा ऊपर रहती है"
+        },
+        {
+          "en": "Becomes infinite",
+          "hi": "अनंत होती है"
+        }
+      ],
+      "q": {
+        "en": "Reverse the current while keeping field unchanged. What happens to force direction?",
+        "hi": "धारा की दिशा उलटें लेकिन चुंबकीय क्षेत्र समान रखें तो बल की दिशा?"
+      },
+      "solution": {
+        "en": "Force direction depends on both current and field.",
+        "hi": "बल की दिशा धारा व क्षेत्र दोनों पर निर्भर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.force",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Resistance",
+          "hi": "प्रतिरोध"
+        },
+        {
+          "en": "Current",
+          "hi": "धारा"
+        },
+        {
+          "en": "Magnetic field",
+          "hi": "चुंबकीय क्षेत्र"
+        },
+        {
+          "en": "Force",
+          "hi": "बल"
+        }
+      ],
+      "q": {
+        "en": "In Fleming's left-hand rule, what does the forefinger indicate?",
+        "hi": "फ्लेमिंग वामहस्त नियम में तर्जनी किसकी दिशा बताती है?"
+      },
+      "solution": {
+        "en": "Forefinger indicates field; middle finger indicates current.",
+        "hi": "तर्जनी क्षेत्र और मध्यमा धारा दर्शाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.fleming",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Potential difference",
+          "hi": "विभवांतर"
+        },
+        {
+          "en": "Electric current",
+          "hi": "विद्युत धारा"
+        },
+        {
+          "en": "Magnetic field",
+          "hi": "चुंबकीय क्षेत्र"
+        },
+        {
+          "en": "Force on conductor",
+          "hi": "चालक पर बल"
+        }
+      ],
+      "q": {
+        "en": "In the left-hand rule, what does the thumb indicate?",
+        "hi": "वामहस्त नियम में अंगूठा किसकी दिशा बताता है?"
+      },
+      "solution": {
+        "en": "The thumb indicates force or motion.",
+        "hi": "अंगूठा बल या गति की दिशा दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.fleming",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Electrical to mechanical",
+          "hi": "विद्युत से यांत्रिक"
+        },
+        {
+          "en": "Sound to chemical",
+          "hi": "ध्वनि से रासायनिक"
+        },
+        {
+          "en": "Mechanical to electrical",
+          "hi": "यांत्रिक से विद्युत"
+        },
+        {
+          "en": "Chemical to light",
+          "hi": "रासायनिक से प्रकाश"
+        }
+      ],
+      "q": {
+        "en": "What is the principal energy conversion in an electric fan motor?",
+        "hi": "पंखे की विद्युत मोटर में मुख्य ऊर्जा रूपांतरण क्या है?"
+      },
+      "solution": {
+        "en": "A motor uses electrical energy to produce rotation.",
+        "hi": "मोटर विद्युत ऊर्जा से घूर्णन करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.motor",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Remove the magnet",
+          "hi": "चुंबक को हटाना"
+        },
+        {
+          "en": "Reverse coil current every half turn",
+          "hi": "हर आधे चक्कर पर कुंडली की धारा उलटना"
+        },
+        {
+          "en": "Stop source current completely",
+          "hi": "स्रोत की धारा पूरी तरह रोकना"
+        },
+        {
+          "en": "Necessarily increase friction",
+          "hi": "घर्षण अनिवार्यतः बढ़ाना"
+        }
+      ],
+      "q": {
+        "en": "What does the split ring in a simple DC motor help accomplish?",
+        "hi": "सरल DC मोटर का विभक्त वलय किस कार्य में सहायक है?"
+      },
+      "solution": {
+        "en": "Current reversal maintains the direction of rotational torque.",
+        "hi": "धारा उलटने से घूर्णन बलाघूर्ण की दिशा बनी रहती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.motor",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "Continuously maximum",
+          "hi": "लगातार अधिकतम"
+        },
+        {
+          "en": "Always AC",
+          "hi": "हमेशा AC"
+        },
+        {
+          "en": "Infinite",
+          "hi": "अनंत"
+        }
+      ],
+      "q": {
+        "en": "A magnet is stationary near a coil with no other change. What is the induced current?",
+        "hi": "कुंडली के पास चुंबक स्थिर रहे और कोई अन्य बदलाव न हो तो प्रेरित धारा?"
+      },
+      "solution": {
+        "en": "Induction requires changing magnetic flux.",
+        "hi": "प्रेरण के लिए चुंबकीय फ्लक्स में बदलाव आवश्यक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.induction",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gravity ceases",
+          "hi": "गुरुत्व समाप्त"
+        },
+        {
+          "en": "Resistivity necessarily zero",
+          "hi": "प्रतिरोधकता अनिवार्यतः शून्य"
+        },
+        {
+          "en": "Light dispersion",
+          "hi": "प्रकाश का वर्ण-विक्षेपण"
+        },
+        {
+          "en": "Induced electric current",
+          "hi": "प्रेरित विद्युत धारा"
+        }
+      ],
+      "q": {
+        "en": "What can occur when a magnet is rapidly pulled away from a closed coil?",
+        "hi": "चुंबक को बंद कुंडली से जल्दी दूर खींचने पर कौन-सी घटना संभव है?"
+      },
+      "solution": {
+        "en": "Changing magnetic flux through the coil induces current.",
+        "hi": "कुंडली से जुड़े चुंबकीय फ्लक्स में बदलाव धारा प्रेरित करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.induction",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Direction always unchanged",
+          "hi": "दिशा सदैव समान"
+        },
+        {
+          "en": "Resistance vanishes",
+          "hi": "प्रतिरोध समाप्त"
+        },
+        {
+          "en": "Direction reverses",
+          "hi": "दिशा उलटती है"
+        },
+        {
+          "en": "Induction becomes impossible",
+          "hi": "प्रेरण असंभव"
+        }
+      ],
+      "q": {
+        "en": "What happens to induced current when the direction of a magnet's motion is reversed under otherwise identical conditions?",
+        "hi": "चुंबक की समान गति की दिशा उलटने पर प्रेरित धारा का क्या होता है?"
+      },
+      "solution": {
+        "en": "Reversing flux change reverses induced current.",
+        "hi": "फ्लक्स परिवर्तन की दिशा बदलने से प्रेरित धारा उलटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.induction",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Light to sound",
+          "hi": "प्रकाश से ध्वनि"
+        },
+        {
+          "en": "Mechanical to electrical",
+          "hi": "यांत्रिक से विद्युत"
+        },
+        {
+          "en": "Electrical to mechanical",
+          "hi": "विद्युत से यांत्रिक"
+        },
+        {
+          "en": "Electrical to chemical",
+          "hi": "विद्युत से रासायनिक"
+        }
+      ],
+      "q": {
+        "en": "What energy conversion occurs in a generator driven by a water turbine?",
+        "hi": "जल टरबाइन से चलने वाला जनित्र कौन-सा रूपांतरण करता है?"
+      },
+      "solution": {
+        "en": "A generator uses rotation to produce electricity by induction.",
+        "hi": "जनित्र घूर्णन से विद्युत प्रेरण द्वारा ऊर्जा उत्पन्न करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.generator",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Slip rings and brushes",
+          "hi": "सर्पी वलय और ब्रश"
+        },
+        {
+          "en": "Fuse only",
+          "hi": "केवल फ्यूज"
+        },
+        {
+          "en": "Glass slab",
+          "hi": "काँच की पट्टी"
+        },
+        {
+          "en": "Resistor only",
+          "hi": "केवल प्रतिरोधक"
+        }
+      ],
+      "q": {
+        "en": "What arrangement connects the rotating coil to an external circuit in a simple AC generator?",
+        "hi": "सरल AC जनित्र में कौन-सी व्यवस्था घूमती कुंडली को बाहरी परिपथ से जोड़ती है?"
+      },
+      "solution": {
+        "en": "Slip rings and brushes maintain contact during rotation.",
+        "hi": "सर्पी वलय और ब्रश घूर्णन के साथ संपर्क बनाए रखते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.generator",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Direct current",
+          "hi": "दिष्ट धारा"
+        },
+        {
+          "en": "Sound wave",
+          "hi": "ध्वनि तरंग"
+        },
+        {
+          "en": "Alternating current",
+          "hi": "प्रत्यावर्ती धारा"
+        },
+        {
+          "en": "Magnetic current",
+          "hi": "चुंबकीय धारा"
+        }
+      ],
+      "q": {
+        "en": "What type of current is normally supplied by a battery with fixed polarity?",
+        "hi": "बैटरी से स्थिर ध्रुवता पर मिलने वाली धारा सामान्यतः कौन-सी है?"
+      },
+      "solution": {
+        "en": "A battery normally supplies current in one direction.",
+        "hi": "बैटरी सामान्यतः एक ही दिशा में धारा देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.ac_dc",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "0.2 s",
+          "hi": "0.2 s"
+        },
+        {
+          "en": "0.02 s",
+          "hi": "0.02 s"
+        },
+        {
+          "en": "50 s",
+          "hi": "50 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        }
+      ],
+      "q": {
+        "en": "What is the duration of one full cycle of 50 Hz AC?",
+        "hi": "50 Hz प्रत्यावर्ती धारा में एक पूरा चक्र कितने समय का है?"
+      },
+      "solution": {
+        "en": "Period T=1/f=1/50 s.",
+        "hi": "आवर्तकाल T=1/f=1/50 s।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.ac_dc",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Double power use",
+          "hi": "शक्ति खपत दोगुनी करना"
+        },
+        {
+          "en": "Remove fuse",
+          "hi": "फ्यूज हटाना"
+        },
+        {
+          "en": "Provide a safe fault-current path",
+          "hi": "दोष धारा को सुरक्षित मार्ग देना"
+        },
+        {
+          "en": "Raise voltage",
+          "hi": "वोल्टेज बढ़ाना"
+        }
+      ],
+      "q": {
+        "en": "Why is a metal appliance casing connected to an earth wire?",
+        "hi": "घरेलू उपकरण में धातु आवरण को अर्थ तार से जोड़ने का उद्देश्य?"
+      },
+      "solution": {
+        "en": "Earthing reduces shock risk during a fault.",
+        "hi": "अर्थिंग दोष की दशा में आघात का जोखिम घटाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.safety",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Biomagnification",
+          "hi": "जैव आवर्धन"
+        },
+        {
+          "en": "Overloading",
+          "hi": "अतिभारण"
+        },
+        {
+          "en": "Accommodation",
+          "hi": "समंजन"
+        },
+        {
+          "en": "Dispersion",
+          "hi": "वर्ण-विक्षेपण"
+        }
+      ],
+      "q": {
+        "en": "What may result from connecting too many high-power appliances to one circuit?",
+        "hi": "एक ही परिपथ पर बहुत अधिक शक्तिशाली उपकरण लगाने से कौन-सी समस्या हो सकती है?"
+      },
+      "solution": {
+        "en": "Total current may exceed the circuit's safe rating.",
+        "hi": "कुल धारा परिपथ की सुरक्षित सीमा से अधिक हो सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.safety",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH13-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Voltage necessarily doubles",
+          "hi": "विभवांतर अनिवार्यतः दोगुना"
+        },
+        {
+          "en": "Current keeps increasing",
+          "hi": "धारा बढ़ती ही रहती है"
+        },
+        {
+          "en": "Circuit opens",
+          "hi": "परिपथ टूटता है"
+        },
+        {
+          "en": "All devices change from parallel to series",
+          "hi": "सभी उपकरण समानांतर से श्रेणी में बदलते हैं"
+        }
+      ],
+      "q": {
+        "en": "What happens in a circuit when a fuse melts?",
+        "hi": "फ्यूज पिघलने पर परिपथ में क्या होता है?"
+      },
+      "solution": {
+        "en": "A fuse breaks the path when current becomes unsafe.",
+        "hi": "फ्यूज असुरक्षित धारा होने पर पथ तोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH13.safety",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Magnetic Effects of Electric Current",
+    "hi": "विद्युत धारा के चुंबकीय प्रभाव"
+  },
+  "version": "1.0"
+}

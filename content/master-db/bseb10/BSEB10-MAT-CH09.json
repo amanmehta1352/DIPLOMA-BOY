@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH09",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "34 m",
+          "hi": "34 m"
+        },
+        {
+          "en": "29 m",
+          "hi": "29 m"
+        },
+        {
+          "en": "26 m",
+          "hi": "26 m"
+        },
+        {
+          "en": "58 m",
+          "hi": "58 m"
+        }
+      ],
+      "q": {
+        "en": "From ground level 29 m from a pole on level ground, its top has elevation 45°. Find the height.",
+        "hi": "समतल भूमि पर एक खंभे के पाद से 29 मीटर दूर जमीन के स्तर से शीर्ष का उन्नयन 45° है। ऊँचाई कितनी है?"
+      },
+      "solution": {
+        "en": "tan45° = h/29 = 1. Hence h = 29 m.",
+        "hi": "tan45° = h/29 = 1। इसलिए h = 29 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.elevation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "17√3 m",
+          "hi": "17√3 m"
+        },
+        {
+          "en": "34 m",
+          "hi": "34 m"
+        },
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        },
+        {
+          "en": "51 m",
+          "hi": "51 m"
+        }
+      ],
+      "q": {
+        "en": "A tower is 17√3 m away and its elevation from ground level is 30°. Find its height.",
+        "hi": "जमीन के स्तर से 17√3 मी दूर स्थित मीनार के शीर्ष का उन्नयन 30° है। ऊँचाई?"
+      },
+      "solution": {
+        "en": "h = d tan30° = 17√3 × 1/√3 = 17 m.",
+        "hi": "h = d tan30° = 17√3 × 1/√3 = 17 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.elevation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "68√3 m",
+          "hi": "68√3 m"
+        },
+        {
+          "en": "102 m",
+          "hi": "102 m"
+        },
+        {
+          "en": "34√3 m",
+          "hi": "34√3 m"
+        },
+        {
+          "en": "34 m",
+          "hi": "34 m"
+        }
+      ],
+      "q": {
+        "en": "Walking 68 m directly towards a tower changes its elevation from 30° to 60° at ground level. Find its height.",
+        "hi": "एक मीनार की ओर उसी सीधी रेखा पर 68 मी चलने से उन्नयन 30° से 60° हो जाता है। जमीन के स्तर से मीनार की ऊँचाई?"
+      },
+      "solution": {
+        "en": "Let near distance be x. h=x√3=(x+68)/√3. Thus 3x=x+68, x=34. h=34√3 m.",
+        "hi": "निकट दूरी x मानें। h=x√3=(x+68)/√3। अतः 3x=x+68, x=34। h=34√3 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.two_observations",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "32 m",
+          "hi": "32 m"
+        },
+        {
+          "en": "36 m",
+          "hi": "36 m"
+        },
+        {
+          "en": "38 m",
+          "hi": "38 m"
+        },
+        {
+          "en": "34 m",
+          "hi": "34 m"
+        }
+      ],
+      "q": {
+        "en": "A person’s eye is 2 m above level ground. The top of a pole 34 m away has elevation 45°. Find the pole height.",
+        "hi": "एक व्यक्ति की आँख जमीन से 2 मी ऊपर है। वह 34 मी दूर एक खंभे का शीर्ष 45° पर देखता है। खंभे की ऊँचाई?"
+      },
+      "solution": {
+        "en": "Vertical rise = 34 tan45° = 34 m. Total height = 34+2 = 36 m.",
+        "hi": "आँख से ऊर्ध्व अंतर = 34 tan45° = 34 मी। कुल ऊँचाई = 34+2 = 36 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.observer_height",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "26 m",
+          "hi": "26 m"
+        },
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        },
+        {
+          "en": "13√3 m",
+          "hi": "13√3 m"
+        },
+        {
+          "en": "39 m",
+          "hi": "39 m"
+        }
+      ],
+      "q": {
+        "en": "A tower is 13√3 m away and its elevation from ground level is 30°. Find its height.",
+        "hi": "जमीन के स्तर से 13√3 मी दूर स्थित मीनार के शीर्ष का उन्नयन 30° है। ऊँचाई?"
+      },
+      "solution": {
+        "en": "h = d tan30° = 13√3 × 1/√3 = 13 m.",
+        "hi": "h = d tan30° = 13√3 × 1/√3 = 13 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.elevation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "29√3 m",
+          "hi": "29√3 m"
+        },
+        {
+          "en": "87 m",
+          "hi": "87 m"
+        },
+        {
+          "en": "29 m",
+          "hi": "29 m"
+        },
+        {
+          "en": "58 m",
+          "hi": "58 m"
+        }
+      ],
+      "q": {
+        "en": "A tower is 29√3 m away and its elevation from ground level is 30°. Find its height.",
+        "hi": "जमीन के स्तर से 29√3 मी दूर स्थित मीनार के शीर्ष का उन्नयन 30° है। ऊँचाई?"
+      },
+      "solution": {
+        "en": "h = d tan30° = 29√3 × 1/√3 = 29 m.",
+        "hi": "h = d tan30° = 29√3 × 1/√3 = 29 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.elevation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        },
+        {
+          "en": "23 m",
+          "hi": "23 m"
+        },
+        {
+          "en": "46 m",
+          "hi": "46 m"
+        },
+        {
+          "en": "28 m",
+          "hi": "28 m"
+        }
+      ],
+      "q": {
+        "en": "From ground level 23 m from a pole on level ground, its top has elevation 45°. Find the height.",
+        "hi": "समतल भूमि पर एक खंभे के पाद से 23 मीटर दूर जमीन के स्तर से शीर्ष का उन्नयन 45° है। ऊँचाई कितनी है?"
+      },
+      "solution": {
+        "en": "tan45° = h/23 = 1. Hence h = 23 m.",
+        "hi": "tan45° = h/23 = 1। इसलिए h = 23 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.elevation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "27 m",
+          "hi": "27 m"
+        },
+        {
+          "en": "23 m",
+          "hi": "23 m"
+        },
+        {
+          "en": "25 m",
+          "hi": "25 m"
+        },
+        {
+          "en": "21 m",
+          "hi": "21 m"
+        }
+      ],
+      "q": {
+        "en": "A person’s eye is 2 m above level ground. The top of a pole 23 m away has elevation 45°. Find the pole height.",
+        "hi": "एक व्यक्ति की आँख जमीन से 2 मी ऊपर है। वह 23 मी दूर एक खंभे का शीर्ष 45° पर देखता है। खंभे की ऊँचाई?"
+      },
+      "solution": {
+        "en": "Vertical rise = 23 tan45° = 23 m. Total height = 23+2 = 25 m.",
+        "hi": "आँख से ऊर्ध्व अंतर = 23 tan45° = 23 मी। कुल ऊँचाई = 23+2 = 25 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.observer_height",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "23 m",
+          "hi": "23 m"
+        },
+        {
+          "en": "23√3 m",
+          "hi": "23√3 m"
+        },
+        {
+          "en": "46√3 m",
+          "hi": "46√3 m"
+        },
+        {
+          "en": "69 m",
+          "hi": "69 m"
+        }
+      ],
+      "q": {
+        "en": "Walking 46 m directly towards a tower changes its elevation from 30° to 60° at ground level. Find its height.",
+        "hi": "एक मीनार की ओर उसी सीधी रेखा पर 46 मी चलने से उन्नयन 30° से 60° हो जाता है। जमीन के स्तर से मीनार की ऊँचाई?"
+      },
+      "solution": {
+        "en": "Let near distance be x. h=x√3=(x+46)/√3. Thus 3x=x+46, x=23. h=23√3 m.",
+        "hi": "निकट दूरी x मानें। h=x√3=(x+46)/√3। अतः 3x=x+46, x=23। h=23√3 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.two_observations",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "39 m",
+          "hi": "39 m"
+        },
+        {
+          "en": "26√3 m",
+          "hi": "26√3 m"
+        },
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        },
+        {
+          "en": "13√3 m",
+          "hi": "13√3 m"
+        }
+      ],
+      "q": {
+        "en": "Walking 26 m directly towards a tower changes its elevation from 30° to 60° at ground level. Find its height.",
+        "hi": "एक मीनार की ओर उसी सीधी रेखा पर 26 मी चलने से उन्नयन 30° से 60° हो जाता है। जमीन के स्तर से मीनार की ऊँचाई?"
+      },
+      "solution": {
+        "en": "Let near distance be x. h=x√3=(x+26)/√3. Thus 3x=x+26, x=13. h=13√3 m.",
+        "hi": "निकट दूरी x मानें। h=x√3=(x+26)/√3। अतः 3x=x+26, x=13। h=13√3 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.two_observations",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        },
+        {
+          "en": "21 m",
+          "hi": "21 m"
+        },
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        },
+        {
+          "en": "19 m",
+          "hi": "19 m"
+        }
+      ],
+      "q": {
+        "en": "A person’s eye is 2 m above level ground. The top of a pole 17 m away has elevation 45°. Find the pole height.",
+        "hi": "एक व्यक्ति की आँख जमीन से 2 मी ऊपर है। वह 17 मी दूर एक खंभे का शीर्ष 45° पर देखता है। खंभे की ऊँचाई?"
+      },
+      "solution": {
+        "en": "Vertical rise = 17 tan45° = 17 m. Total height = 17+2 = 19 m.",
+        "hi": "आँख से ऊर्ध्व अंतर = 17 tan45° = 17 मी। कुल ऊँचाई = 17+2 = 19 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.observer_height",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "102 m",
+          "hi": "102 m"
+        },
+        {
+          "en": "68 m",
+          "hi": "68 m"
+        },
+        {
+          "en": "34√3 m",
+          "hi": "34√3 m"
+        },
+        {
+          "en": "34 m",
+          "hi": "34 m"
+        }
+      ],
+      "q": {
+        "en": "A tower is 34√3 m away and its elevation from ground level is 30°. Find its height.",
+        "hi": "जमीन के स्तर से 34√3 मी दूर स्थित मीनार के शीर्ष का उन्नयन 30° है। ऊँचाई?"
+      },
+      "solution": {
+        "en": "h = d tan30° = 34√3 × 1/√3 = 34 m.",
+        "hi": "h = d tan30° = 34√3 × 1/√3 = 34 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.elevation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "0°",
+          "hi": "0°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ],
+      "q": {
+        "en": "An object is at eye level at a positive horizontal distance. What is the elevation angle?",
+        "hi": "एक वस्तु आँख के ठीक समान स्तर पर है और क्षैतिज दूरी धनात्मक है। उन्नयन कोण कितना है?"
+      },
+      "solution": {
+        "en": "Vertical rise is 0, tanθ=0/d=0, so θ=0°.",
+        "hi": "ऊर्ध्व अंतर 0 है, tanθ=0/d=0, इसलिए θ=0°।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.line_of_sight",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "tan",
+          "hi": "tan"
+        },
+        {
+          "en": "sec",
+          "hi": "sec"
+        },
+        {
+          "en": "sin",
+          "hi": "sin"
+        },
+        {
+          "en": "cos",
+          "hi": "cos"
+        }
+      ],
+      "q": {
+        "en": "Which ratio directly relates vertical rise and horizontal distance?",
+        "hi": "ऊर्ध्व अंतर और क्षैतिज दूरी दोनों ज्ञात हों तो कोण के लिए कौन-सा अनुपात सीधे उपयोगी है?"
+      },
+      "solution": {
+        "en": "tanθ = opposite/adjacent.",
+        "hi": "tanθ = लंब/आधार।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.line_of_sight",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Greater",
+          "hi": "अधिक"
+        },
+        {
+          "en": "Always equal",
+          "hi": "हमेशा समान"
+        },
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "Smaller",
+          "hi": "कम"
+        }
+      ],
+      "q": {
+        "en": "For equal-height objects on level ground, what is the elevation of the nearer top from ground level?",
+        "hi": "समतल जमीन पर समान ऊँचाई की दो वस्तुओं में निकट वस्तु के शीर्ष का उन्नयन कैसा होगा (आँख जमीन स्तर पर)?"
+      },
+      "solution": {
+        "en": "tanθ=h/d; for fixed h, a smaller d gives a larger tanθ and θ.",
+        "hi": "tanθ=h/d; समान h के लिए छोटी d से tanθ और θ बढ़ते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.line_of_sight",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "38 m",
+          "hi": "38 m"
+        },
+        {
+          "en": "32 m",
+          "hi": "32 m"
+        },
+        {
+          "en": "34 m",
+          "hi": "34 m"
+        },
+        {
+          "en": "68 m",
+          "hi": "68 m"
+        }
+      ],
+      "q": {
+        "en": "From a roof 34 m high, a mark on level ground has depression 45°. Find its distance from the foot.",
+        "hi": "34 मी ऊँची छत से समतल जमीन पर एक निशान का अवनमन 45° है। निशान भवन के पाद से कितनी दूर है?"
+      },
+      "solution": {
+        "en": "Depression equals the corresponding elevation. tan45° = 34/d = 1, so d = 34 m.",
+        "hi": "अवनमन = संबंधित उन्नयन। tan45° = 34/d = 1, इसलिए d = 34 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.depression",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "68 m",
+          "hi": "68 m"
+        },
+        {
+          "en": "34 m",
+          "hi": "34 m"
+        },
+        {
+          "en": "39 m",
+          "hi": "39 m"
+        },
+        {
+          "en": "31 m",
+          "hi": "31 m"
+        }
+      ],
+      "q": {
+        "en": "From ground level 34 m from a pole on level ground, its top has elevation 45°. Find the height.",
+        "hi": "समतल भूमि पर एक खंभे के पाद से 34 मीटर दूर जमीन के स्तर से शीर्ष का उन्नयन 45° है। ऊँचाई कितनी है?"
+      },
+      "solution": {
+        "en": "tan45° = h/34 = 1. Hence h = 34 m.",
+        "hi": "tan45° = h/34 = 1। इसलिए h = 34 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.elevation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "14 m",
+          "hi": "14 m"
+        },
+        {
+          "en": "22 m",
+          "hi": "22 m"
+        },
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        },
+        {
+          "en": "34 m",
+          "hi": "34 m"
+        }
+      ],
+      "q": {
+        "en": "From ground level 17 m from a pole on level ground, its top has elevation 45°. Find the height.",
+        "hi": "समतल भूमि पर एक खंभे के पाद से 17 मीटर दूर जमीन के स्तर से शीर्ष का उन्नयन 45° है। ऊँचाई कितनी है?"
+      },
+      "solution": {
+        "en": "tan45° = h/17 = 1. Hence h = 17 m.",
+        "hi": "tan45° = h/17 = 1। इसलिए h = 17 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.elevation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "26 m",
+          "hi": "26 m"
+        },
+        {
+          "en": "18 m",
+          "hi": "18 m"
+        },
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        }
+      ],
+      "q": {
+        "en": "From ground level 13 m from a pole on level ground, its top has elevation 45°. Find the height.",
+        "hi": "समतल भूमि पर एक खंभे के पाद से 13 मीटर दूर जमीन के स्तर से शीर्ष का उन्नयन 45° है। ऊँचाई कितनी है?"
+      },
+      "solution": {
+        "en": "tan45° = h/13 = 1. Hence h = 13 m.",
+        "hi": "tan45° = h/13 = 1। इसलिए h = 13 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.elevation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "23√3 m",
+          "hi": "23√3 m"
+        },
+        {
+          "en": "46 m",
+          "hi": "46 m"
+        },
+        {
+          "en": "69 m",
+          "hi": "69 m"
+        },
+        {
+          "en": "23 m",
+          "hi": "23 m"
+        }
+      ],
+      "q": {
+        "en": "A tower is 23√3 m away and its elevation from ground level is 30°. Find its height.",
+        "hi": "जमीन के स्तर से 23√3 मी दूर स्थित मीनार के शीर्ष का उन्नयन 30° है। ऊँचाई?"
+      },
+      "solution": {
+        "en": "h = d tan30° = 23√3 × 1/√3 = 23 m.",
+        "hi": "h = d tan30° = 23√3 × 1/√3 = 23 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.elevation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "29 m",
+          "hi": "29 m"
+        },
+        {
+          "en": "27 m",
+          "hi": "27 m"
+        },
+        {
+          "en": "33 m",
+          "hi": "33 m"
+        },
+        {
+          "en": "31 m",
+          "hi": "31 m"
+        }
+      ],
+      "q": {
+        "en": "A person’s eye is 2 m above level ground. The top of a pole 29 m away has elevation 45°. Find the pole height.",
+        "hi": "एक व्यक्ति की आँख जमीन से 2 मी ऊपर है। वह 29 मी दूर एक खंभे का शीर्ष 45° पर देखता है। खंभे की ऊँचाई?"
+      },
+      "solution": {
+        "en": "Vertical rise = 29 tan45° = 29 m. Total height = 29+2 = 31 m.",
+        "hi": "आँख से ऊर्ध्व अंतर = 29 tan45° = 29 मी। कुल ऊँचाई = 29+2 = 31 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.observer_height",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        },
+        {
+          "en": "34 m",
+          "hi": "34 m"
+        },
+        {
+          "en": "21 m",
+          "hi": "21 m"
+        },
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        }
+      ],
+      "q": {
+        "en": "From a roof 17 m high, a mark on level ground has depression 45°. Find its distance from the foot.",
+        "hi": "17 मी ऊँची छत से समतल जमीन पर एक निशान का अवनमन 45° है। निशान भवन के पाद से कितनी दूर है?"
+      },
+      "solution": {
+        "en": "Depression equals the corresponding elevation. tan45° = 17/d = 1, so d = 17 m.",
+        "hi": "अवनमन = संबंधित उन्नयन। tan45° = 17/d = 1, इसलिए d = 17 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.depression",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Line of sight",
+          "hi": "दृष्टि रेखा"
+        },
+        {
+          "en": "Tangent",
+          "hi": "स्पर्शरेखा"
+        },
+        {
+          "en": "Vertical line",
+          "hi": "ऊर्ध्व रेखा"
+        },
+        {
+          "en": "Chord",
+          "hi": "जीवा"
+        }
+      ],
+      "q": {
+        "en": "What is the straight line from the eye to the object called?",
+        "hi": "आँख से वस्तु तक की सीधी रेखा क्या कहलाती है?"
+      },
+      "solution": {
+        "en": "The line joining the eye and viewed point is the line of sight.",
+        "hi": "आँख और देखे जाने वाले बिंदु को जोड़ने वाली रेखा दृष्टि रेखा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.line_of_sight",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vertical line",
+          "hi": "ऊर्ध्व रेखा"
+        },
+        {
+          "en": "Observer’s horizontal",
+          "hi": "प्रेक्षक की क्षैतिज रेखा"
+        },
+        {
+          "en": "Ground slope",
+          "hi": "भूमि का ढाल"
+        },
+        {
+          "en": "Object’s vertical",
+          "hi": "वस्तु की ऊर्ध्व रेखा"
+        }
+      ],
+      "q": {
+        "en": "From which line is the angle of depression measured?",
+        "hi": "अवनमन कोण किससे मापा जाता है?"
+      },
+      "solution": {
+        "en": "Depression is measured downward from the horizontal to the line of sight.",
+        "hi": "क्षैतिज से नीचे दृष्टि रेखा तक का कोण अवनमन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.line_of_sight",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "21 m",
+          "hi": "21 m"
+        },
+        {
+          "en": "23 m",
+          "hi": "23 m"
+        },
+        {
+          "en": "46 m",
+          "hi": "46 m"
+        },
+        {
+          "en": "27 m",
+          "hi": "27 m"
+        }
+      ],
+      "q": {
+        "en": "From a roof 23 m high, a mark on level ground has depression 45°. Find its distance from the foot.",
+        "hi": "23 मी ऊँची छत से समतल जमीन पर एक निशान का अवनमन 45° है। निशान भवन के पाद से कितनी दूर है?"
+      },
+      "solution": {
+        "en": "Depression equals the corresponding elevation. tan45° = 23/d = 1, so d = 23 m.",
+        "hi": "अवनमन = संबंधित उन्नयन। tan45° = 23/d = 1, इसलिए d = 23 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.depression",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "17√3 m",
+          "hi": "17√3 m"
+        },
+        {
+          "en": "34√3 m",
+          "hi": "34√3 m"
+        },
+        {
+          "en": "51 m",
+          "hi": "51 m"
+        },
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        }
+      ],
+      "q": {
+        "en": "Walking 34 m directly towards a tower changes its elevation from 30° to 60° at ground level. Find its height.",
+        "hi": "एक मीनार की ओर उसी सीधी रेखा पर 34 मी चलने से उन्नयन 30° से 60° हो जाता है। जमीन के स्तर से मीनार की ऊँचाई?"
+      },
+      "solution": {
+        "en": "Let near distance be x. h=x√3=(x+34)/√3. Thus 3x=x+34, x=17. h=17√3 m.",
+        "hi": "निकट दूरी x मानें। h=x√3=(x+34)/√3। अतः 3x=x+34, x=17। h=17√3 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.two_observations",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        },
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        },
+        {
+          "en": "11 m",
+          "hi": "11 m"
+        },
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        }
+      ],
+      "q": {
+        "en": "A person’s eye is 2 m above level ground. The top of a pole 13 m away has elevation 45°. Find the pole height.",
+        "hi": "एक व्यक्ति की आँख जमीन से 2 मी ऊपर है। वह 13 मी दूर एक खंभे का शीर्ष 45° पर देखता है। खंभे की ऊँचाई?"
+      },
+      "solution": {
+        "en": "Vertical rise = 13 tan45° = 13 m. Total height = 13+2 = 15 m.",
+        "hi": "आँख से ऊर्ध्व अंतर = 13 tan45° = 13 मी। कुल ऊँचाई = 13+2 = 15 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.observer_height",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "29 m",
+          "hi": "29 m"
+        },
+        {
+          "en": "33 m",
+          "hi": "33 m"
+        },
+        {
+          "en": "27 m",
+          "hi": "27 m"
+        },
+        {
+          "en": "58 m",
+          "hi": "58 m"
+        }
+      ],
+      "q": {
+        "en": "From a roof 29 m high, a mark on level ground has depression 45°. Find its distance from the foot.",
+        "hi": "29 मी ऊँची छत से समतल जमीन पर एक निशान का अवनमन 45° है। निशान भवन के पाद से कितनी दूर है?"
+      },
+      "solution": {
+        "en": "Depression equals the corresponding elevation. tan45° = 29/d = 1, so d = 29 m.",
+        "hi": "अवनमन = संबंधित उन्नयन। tan45° = 29/d = 1, इसलिए d = 29 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.depression",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "11 m",
+          "hi": "11 m"
+        },
+        {
+          "en": "26 m",
+          "hi": "26 m"
+        },
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        },
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        }
+      ],
+      "q": {
+        "en": "From a roof 13 m high, a mark on level ground has depression 45°. Find its distance from the foot.",
+        "hi": "13 मी ऊँची छत से समतल जमीन पर एक निशान का अवनमन 45° है। निशान भवन के पाद से कितनी दूर है?"
+      },
+      "solution": {
+        "en": "Depression equals the corresponding elevation. tan45° = 13/d = 1, so d = 13 m.",
+        "hi": "अवनमन = संबंधित उन्नयन। tan45° = 13/d = 1, इसलिए d = 13 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.depression",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH09-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "29√3 m",
+          "hi": "29√3 m"
+        },
+        {
+          "en": "87 m",
+          "hi": "87 m"
+        },
+        {
+          "en": "29 m",
+          "hi": "29 m"
+        },
+        {
+          "en": "58√3 m",
+          "hi": "58√3 m"
+        }
+      ],
+      "q": {
+        "en": "Walking 58 m directly towards a tower changes its elevation from 30° to 60° at ground level. Find its height.",
+        "hi": "एक मीनार की ओर उसी सीधी रेखा पर 58 मी चलने से उन्नयन 30° से 60° हो जाता है। जमीन के स्तर से मीनार की ऊँचाई?"
+      },
+      "solution": {
+        "en": "Let near distance be x. h=x√3=(x+58)/√3. Thus 3x=x+58, x=29. h=29√3 m.",
+        "hi": "निकट दूरी x मानें। h=x√3=(x+58)/√3। अतः 3x=x+58, x=29। h=29√3 मी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH09.two_observations",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Some Applications of Trigonometry",
+    "hi": "त्रिकोणमिति के कुछ अनुप्रयोग"
+  },
+  "version": "1.0"
+}

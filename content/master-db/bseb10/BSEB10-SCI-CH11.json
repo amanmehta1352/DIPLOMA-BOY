@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH11",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Iris",
+          "hi": "परितारिका"
+        },
+        {
+          "en": "Cornea",
+          "hi": "कॉर्निया"
+        },
+        {
+          "en": "Optic nerve",
+          "hi": "दृष्टि तंत्रिका"
+        },
+        {
+          "en": "Retina",
+          "hi": "रेटिना"
+        }
+      ],
+      "q": {
+        "en": "Where does most refraction occur as light enters the eye?",
+        "hi": "नेत्र में प्रवेश करते ही प्रकाश का अधिकतर अपवर्तन किस भाग पर होता है?"
+      },
+      "solution": {
+        "en": "The curved corneal surface provides most refraction.",
+        "hi": "कॉर्निया की वक्र सतह अधिकांश अपवर्तन करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.eye",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pupil constricts",
+          "hi": "पुतली सिकुड़ती है"
+        },
+        {
+          "en": "Cornea becomes opaque",
+          "hi": "कॉर्निया अपारदर्शी होता है"
+        },
+        {
+          "en": "Retina moves out",
+          "hi": "रेटिना बाहर निकलती है"
+        },
+        {
+          "en": "Pupil dilates",
+          "hi": "पुतली फैलती है"
+        }
+      ],
+      "q": {
+        "en": "What happens to reduce light entering the eye in bright conditions?",
+        "hi": "तेज रोशनी में आँख में प्रवेश करने वाले प्रकाश को कम करने के लिए क्या होता है?"
+      },
+      "solution": {
+        "en": "The iris reduces pupil size.",
+        "hi": "परितारिका पुतली को छोटा करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.eye",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Iris",
+          "hi": "परितारिका"
+        },
+        {
+          "en": "Optic nerve",
+          "hi": "दृष्टि तंत्रिका"
+        },
+        {
+          "en": "Cornea",
+          "hi": "कॉर्निया"
+        },
+        {
+          "en": "Retina",
+          "hi": "रेटिना"
+        }
+      ],
+      "q": {
+        "en": "Which coloured part of the eye regulates pupil size?",
+        "hi": "आँख का रंगीन भाग पुतली के आकार को नियंत्रित करता है। वह क्या है?"
+      },
+      "solution": {
+        "en": "The iris regulates pupil size.",
+        "hi": "परितारिका पुतली का आकार नियंत्रित करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.eye",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Iris",
+          "hi": "परितारिका"
+        },
+        {
+          "en": "Eyelid",
+          "hi": "पलक"
+        },
+        {
+          "en": "Photoreceptor cells",
+          "hi": "प्रकाशग्राही कोशिकाएँ"
+        },
+        {
+          "en": "Ciliary muscles",
+          "hi": "पक्ष्माभी पेशियाँ"
+        }
+      ],
+      "q": {
+        "en": "If an image fails to form on the retina, which structure cannot receive it properly?",
+        "hi": "रेटिना पर प्रतिबिंब न बनने पर प्रकाश संवेदना किस भाग में ठीक से नहीं होगी?"
+      },
+      "solution": {
+        "en": "Retinal photoreceptors convert light into signals.",
+        "hi": "रेटिना की प्रकाशग्राही कोशिकाएँ प्रकाश को संकेत में बदलती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.eye",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Eye lens",
+          "hi": "नेत्र लेंस"
+        },
+        {
+          "en": "Cornea",
+          "hi": "कॉर्निया"
+        },
+        {
+          "en": "Pupil",
+          "hi": "पुतली"
+        },
+        {
+          "en": "Optic nerve",
+          "hi": "दृष्टि तंत्रिका"
+        }
+      ],
+      "q": {
+        "en": "Which pathway transmits visual signals from eye to brain?",
+        "hi": "नेत्र से मस्तिष्क तक दृश्य संकेत किस मार्ग से जाते हैं?"
+      },
+      "solution": {
+        "en": "The optic nerve carries signals to the brain.",
+        "hi": "दृष्टि तंत्रिका संकेत मस्तिष्क तक पहुँचाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.eye",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Real and inverted",
+          "hi": "वास्तविक और उलटा"
+        },
+        {
+          "en": "Real and upright",
+          "hi": "वास्तविक और सीधा"
+        },
+        {
+          "en": "Virtual and inverted",
+          "hi": "आभासी और उलटा"
+        },
+        {
+          "en": "Virtual and upright",
+          "hi": "आभासी और सीधा"
+        }
+      ],
+      "q": {
+        "en": "What is the optical image on a normal retina like?",
+        "hi": "सामान्य आँख में रेटिना पर बनने वाला प्रकाशीय प्रतिबिंब कैसा होता है?"
+      },
+      "solution": {
+        "en": "The converging eye system forms a real inverted image.",
+        "hi": "नेत्र की अभिसारी प्रणाली वास्तविक उलटा प्रतिबिंब बनाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.eye",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Increases",
+          "hi": "बढ़ती है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य होती है"
+        },
+        {
+          "en": "Becomes negative",
+          "hi": "ऋणात्मक होती है"
+        },
+        {
+          "en": "Decreases",
+          "hi": "घटती है"
+        }
+      ],
+      "q": {
+        "en": "When shifting gaze from far away to a nearby book, how does eye-lens power change?",
+        "hi": "दूर से पास की पुस्तक देखने पर नेत्र लेंस की क्षमता कैसी होती है?"
+      },
+      "solution": {
+        "en": "Near objects require greater converging power.",
+        "hi": "पास की वस्तु के लिए लेंस अधिक अभिसारी होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.accommodation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Decreases",
+          "hi": "घटती है"
+        },
+        {
+          "en": "Becomes negative",
+          "hi": "ऋणात्मक होती है"
+        },
+        {
+          "en": "Increases",
+          "hi": "बढ़ती है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य होती है"
+        }
+      ],
+      "q": {
+        "en": "When viewing a distant rather than near object, what happens to normal eye-lens focal length?",
+        "hi": "दूर की वस्तु देखते समय सामान्य नेत्र लेंस की फोकस दूरी पास की अपेक्षा कैसी होती है?"
+      },
+      "solution": {
+        "en": "The lens becomes thinner for distant vision, increasing focal length.",
+        "hi": "दूर देखने में लेंस पतला होकर फोकस दूरी बढ़ाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.accommodation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Retinal cells",
+          "hi": "रेटिना की कोशिकाएँ"
+        },
+        {
+          "en": "Ciliary muscles",
+          "hi": "पक्ष्माभी पेशियाँ"
+        },
+        {
+          "en": "Eyelids",
+          "hi": "पलकें"
+        },
+        {
+          "en": "Optic nerve",
+          "hi": "दृष्टि तंत्रिका"
+        }
+      ],
+      "q": {
+        "en": "What helps change the curvature of the eye lens?",
+        "hi": "नेत्र लेंस की वक्रता बदलने में कौन सहायता करता है?"
+      },
+      "solution": {
+        "en": "Ciliary muscles help alter lens shape.",
+        "hi": "पक्ष्माभी पेशियाँ लेंस की आकृति बदलने में मदद करती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.accommodation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "25 m",
+          "hi": "25 m"
+        },
+        {
+          "en": "25 cm",
+          "hi": "25 cm"
+        },
+        {
+          "en": "5 cm",
+          "hi": "5 cm"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        }
+      ],
+      "q": {
+        "en": "What is the textbook near point of a normal adult eye?",
+        "hi": "एक सामान्य वयस्क के स्पष्ट दृष्टि के निकट बिंदु का पाठ्यपुस्तकीय मान क्या है?"
+      },
+      "solution": {
+        "en": "The standard near point is about 25 cm.",
+        "hi": "सामान्य निकट बिंदु लगभग 25 cm माना जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.vision",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dispersion only",
+          "hi": "केवल वर्ण-विक्षेपण"
+        },
+        {
+          "en": "Tyndall effect",
+          "hi": "टिंडल प्रभाव"
+        },
+        {
+          "en": "Hypermetropia",
+          "hi": "दूर दृष्टिदोष"
+        },
+        {
+          "en": "Myopia",
+          "hi": "निकट दृष्टिदोष"
+        }
+      ],
+      "q": {
+        "en": "A student reads a nearby book but sees a distant board blurred. Likely defect?",
+        "hi": "छात्र पास की पुस्तक पढ़ता है लेकिन दूर का बोर्ड धुँधला दिखता है। संभावित दृष्टिदोष?"
+      },
+      "solution": {
+        "en": "Myopia causes blurred distant vision.",
+        "hi": "निकट दृष्टिदोष में दूर की वस्तु अस्पष्ट दिखती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.myopia",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Behind retina",
+          "hi": "रेटिना के पीछे"
+        },
+        {
+          "en": "In front of retina",
+          "hi": "रेटिना के आगे"
+        },
+        {
+          "en": "Outside pupil",
+          "hi": "पुतली के बाहर"
+        },
+        {
+          "en": "At end of optic nerve",
+          "hi": "दृष्टि तंत्रिका के अंत पर"
+        }
+      ],
+      "q": {
+        "en": "Where does a distant object's image form in myopia?",
+        "hi": "निकट दृष्टिदोष में दूर की वस्तु का प्रतिबिंब कहाँ बनता है?"
+      },
+      "solution": {
+        "en": "Excess convergence or an elongated eyeball shifts focus forward.",
+        "hi": "अधिक अभिसरण या लंबा नेत्रगोलक फोकस आगे कर देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.myopia",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Scattering",
+          "hi": "प्रकीर्णन"
+        },
+        {
+          "en": "Myopia",
+          "hi": "निकट दृष्टिदोष"
+        },
+        {
+          "en": "Dispersion",
+          "hi": "वर्ण-विक्षेपण"
+        },
+        {
+          "en": "Hypermetropia",
+          "hi": "दूर दृष्टिदोष"
+        }
+      ],
+      "q": {
+        "en": "Spectacles have power −2 D. Which defect do they normally correct?",
+        "hi": "चश्मे की क्षमता −2 D है। यह सामान्यतः किस दृष्टिदोष का सुधार करता है?"
+      },
+      "solution": {
+        "en": "A negative-power concave lens corrects myopia.",
+        "hi": "ऋणात्मक क्षमता वाला अवतल लेंस निकट दृष्टिदोष ठीक करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.myopia",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Hypermetropia",
+          "hi": "दूर दृष्टिदोष"
+        },
+        {
+          "en": "Myopia",
+          "hi": "निकट दृष्टिदोष"
+        },
+        {
+          "en": "Scattering only",
+          "hi": "केवल प्रकीर्णन"
+        },
+        {
+          "en": "Complete colour blindness",
+          "hi": "पूर्ण वर्णांधता"
+        }
+      ],
+      "q": {
+        "en": "Distant objects are clear but a book at normal reading distance is blurred. Likely refractive defect?",
+        "hi": "दूर की वस्तु स्पष्ट लेकिन सामान्य दूरी की पुस्तक अस्पष्ट हो तो संभावित दोष क्या है?"
+      },
+      "solution": {
+        "en": "Hypermetropia makes focusing on nearby objects difficult.",
+        "hi": "दूर दृष्टिदोष में पास की वस्तु पर फोकस कठिन होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.hypermetropia",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Behind",
+          "hi": "पीछे"
+        },
+        {
+          "en": "Outside cornea",
+          "hi": "कॉर्निया से बाहर"
+        },
+        {
+          "en": "In front",
+          "hi": "आगे"
+        },
+        {
+          "en": "Exactly on retina",
+          "hi": "ठीक रेटिना पर"
+        }
+      ],
+      "q": {
+        "en": "In hypermetropia, where would the near-object focus lie relative to retina?",
+        "hi": "दूर दृष्टिदोष में निकट वस्तु का फोकस रेटिना के सापेक्ष कहाँ होगा?"
+      },
+      "solution": {
+        "en": "Insufficient convergence places focus behind the retina.",
+        "hi": "अपर्याप्त अभिसरण के कारण फोकस पीछे होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.hypermetropia",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Plane glass",
+          "hi": "समतल काँच"
+        },
+        {
+          "en": "Concave",
+          "hi": "अवतल"
+        },
+        {
+          "en": "Opaque strip",
+          "hi": "अपारदर्शी पट्टी"
+        },
+        {
+          "en": "Convex",
+          "hi": "उत्तल"
+        }
+      ],
+      "q": {
+        "en": "Which lens brings a near-object focus forward in hypermetropia?",
+        "hi": "पास की वस्तु का फोकस आगे लाने के लिए किस लेंस का प्रयोग होता है?"
+      },
+      "solution": {
+        "en": "A convex lens increases convergence.",
+        "hi": "उत्तल लेंस अभिसरण बढ़ाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.hypermetropia",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dispersion",
+          "hi": "वर्ण-विक्षेपण"
+        },
+        {
+          "en": "Presbyopia",
+          "hi": "जरा-दृष्टिदोष"
+        },
+        {
+          "en": "Scattering",
+          "hi": "प्रकीर्णन"
+        },
+        {
+          "en": "Atmospheric refraction",
+          "hi": "वायुमंडलीय अपवर्तन"
+        }
+      ],
+      "q": {
+        "en": "Age-related loss of lens flexibility causing difficulty with near vision is associated with what?",
+        "hi": "आयु बढ़ने पर नेत्र लेंस का लचीलापन कम होने से निकट दृष्टि में कठिनाई किससे संबंधित है?"
+      },
+      "solution": {
+        "en": "Accommodation declines with age.",
+        "hi": "आयु के साथ समंजन क्षमता घटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.presbyopia",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "All colours are absorbed",
+          "hi": "सभी रंग अवशोषित होते हैं"
+        },
+        {
+          "en": "All colours bend equally",
+          "hi": "सभी रंग समान मुड़ते हैं"
+        },
+        {
+          "en": "Colours refract by different amounts",
+          "hi": "रंगों का अपवर्तन अलग-अलग होता है"
+        },
+        {
+          "en": "The prism creates colours",
+          "hi": "प्रिज्म रंग बनाता है"
+        }
+      ],
+      "q": {
+        "en": "Why does white light split into colours through a prism?",
+        "hi": "श्वेत प्रकाश प्रिज्म से गुजरकर रंगों में अलग क्यों होता है?"
+      },
+      "solution": {
+        "en": "Different wavelengths have different refractive indices.",
+        "hi": "अलग तरंगदैर्घ्य के अपवर्तनांक अलग होते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.prism",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        },
+        {
+          "en": "Violet",
+          "hi": "बैंगनी"
+        },
+        {
+          "en": "Red",
+          "hi": "लाल"
+        },
+        {
+          "en": "Both equally",
+          "hi": "दोनों समान"
+        }
+      ],
+      "q": {
+        "en": "In an ordinary glass prism, which deviates more, red or violet?",
+        "hi": "सामान्य काँच प्रिज्म में लाल और बैंगनी में किसका विचलन अधिक है?"
+      },
+      "solution": {
+        "en": "In normal dispersion, violet refracts more.",
+        "hi": "सामान्य वर्ण-विक्षेपण में बैंगनी का अपवर्तन अधिक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.prism",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "No light",
+          "hi": "कोई प्रकाश नहीं"
+        },
+        {
+          "en": "Only blue",
+          "hi": "केवल नीला"
+        },
+        {
+          "en": "White light",
+          "hi": "श्वेत प्रकाश"
+        },
+        {
+          "en": "Only red",
+          "hi": "केवल लाल"
+        }
+      ],
+      "q": {
+        "en": "What can be obtained by recombining dispersed colours with a suitable second prism?",
+        "hi": "प्रिज्म से अलग हुए रंगों को उपयुक्त दूसरे प्रिज्म से पुनः जोड़ने पर क्या मिल सकता है?"
+      },
+      "solution": {
+        "en": "White light is a mixture of visible colours.",
+        "hi": "श्वेत प्रकाश विभिन्न दृश्य रंगों का मिश्रण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.prism",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sound sources",
+          "hi": "ध्वनि स्रोत"
+        },
+        {
+          "en": "Electrical resistors",
+          "hi": "विद्युत प्रतिरोधक"
+        },
+        {
+          "en": "Opaque screens",
+          "hi": "अपारदर्शी पर्दे"
+        },
+        {
+          "en": "Like tiny optical prisms",
+          "hi": "छोटे प्रकाशीय प्रिज्म जैसे"
+        }
+      ],
+      "q": {
+        "en": "What do raindrops act like in rainbow formation?",
+        "hi": "वर्षा के बाद जल की बूँदें इंद्रधनुष बनाने में किसकी तरह कार्य करती हैं?"
+      },
+      "solution": {
+        "en": "Drops refract, disperse and internally reflect light.",
+        "hi": "बूँदों में अपवर्तन, वर्ण-विक्षेपण और आंतरिक परावर्तन होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.rainbow",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "The star extinguishing every moment",
+          "hi": "तारे का हर क्षण बुझना"
+        },
+        {
+          "en": "Moon's shadow alone",
+          "hi": "चंद्रमा की छाया मात्र"
+        },
+        {
+          "en": "Changes in air's refractive index",
+          "hi": "वायु के अपवर्तनांक में बदलाव"
+        },
+        {
+          "en": "Eye colour",
+          "hi": "नेत्र का रंग"
+        }
+      ],
+      "q": {
+        "en": "What causes continuous small changes in a star's apparent position?",
+        "hi": "तारे की आभासी स्थिति में लगातार छोटे बदलाव किसके कारण होते हैं?"
+      },
+      "solution": {
+        "en": "Changing refraction in air layers alters the light path.",
+        "hi": "अलग वायु परतों का बदलता अपवर्तन प्रकाश पथ बदलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.atmosphere",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "They are inside the atmosphere",
+          "hi": "वे वातावरण के भीतर हैं"
+        },
+        {
+          "en": "Their light never refracts",
+          "hi": "उनका प्रकाश अपवर्तित नहीं होता"
+        },
+        {
+          "en": "They send no light",
+          "hi": "वे प्रकाश नहीं भेजते"
+        },
+        {
+          "en": "Effects from many points of the extended source average out",
+          "hi": "विस्तृत स्रोत के अनेक बिंदुओं का प्रभाव औसत हो जाता है"
+        }
+      ],
+      "q": {
+        "en": "Why do planets generally not twinkle as noticeably as stars?",
+        "hi": "ग्रह सामान्यतः तारों की तरह स्पष्ट टिमटिमाते क्यों नहीं हैं?"
+      },
+      "solution": {
+        "en": "A planet's apparent disc is larger than a point source.",
+        "hi": "ग्रह का दृश्य चक्र बिंदु-स्रोत से बड़ा होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.atmosphere",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Electromagnetic induction",
+          "hi": "विद्युत प्रेरण"
+        },
+        {
+          "en": "Magnetic force",
+          "hi": "चुंबकीय बल"
+        },
+        {
+          "en": "Atmospheric refraction",
+          "hi": "वायुमंडलीय अपवर्तन"
+        },
+        {
+          "en": "Sound reflection",
+          "hi": "ध्वनि परावर्तन"
+        }
+      ],
+      "q": {
+        "en": "The Sun can appear visible while actually below the horizon. Why?",
+        "hi": "सूर्य वास्तव में क्षितिज के नीचे होते हुए भी दिख सकता है। इसका कारण?"
+      },
+      "solution": {
+        "en": "Bending in air raises the Sun's apparent position.",
+        "hi": "वायु में प्रकाश का मुड़ना सूर्य की आभासी स्थिति ऊपर दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.atmosphere",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "A blue Sun",
+          "hi": "नीला सूर्य"
+        },
+        {
+          "en": "Stronger scattering of shorter wavelengths",
+          "hi": "कम तरंगदैर्घ्य का अधिक प्रकीर्णन"
+        },
+        {
+          "en": "Cloud absorption alone",
+          "hi": "केवल बादलों का अवशोषण"
+        },
+        {
+          "en": "Mandatory ocean reflection",
+          "hi": "महासागर का अनिवार्य परावर्तन"
+        }
+      ],
+      "q": {
+        "en": "Which process accounts for a clear daytime blue sky?",
+        "hi": "स्वच्छ दिन में आकाश का नीला रंग किस प्रक्रिया से संबंधित है?"
+      },
+      "solution": {
+        "en": "Air molecules scatter shorter wavelengths more strongly.",
+        "hi": "वायु अणु छोटी तरंगदैर्घ्य को अधिक प्रकीर्णित करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.scattering",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Shorter wavelengths are scattered away more",
+          "hi": "छोटी तरंगदैर्घ्य अधिक बिखर जाती हैं"
+        },
+        {
+          "en": "The Sun instantly cools to zero",
+          "hi": "सूर्य का ताप तत्काल शून्य होता है"
+        },
+        {
+          "en": "Light loses every colour",
+          "hi": "प्रकाश का कोई रंग नहीं रहता"
+        },
+        {
+          "en": "Red scatters most",
+          "hi": "लाल प्रकाश सबसे अधिक बिखरता है"
+        }
+      ],
+      "q": {
+        "en": "Why can sunlight look reddish after a long atmospheric path?",
+        "hi": "लंबे वायुमंडलीय मार्ग के बाद सूर्य का प्रकाश लालिमा लिए क्यों दिख सकता है?"
+      },
+      "solution": {
+        "en": "More red light remains after the long path.",
+        "hi": "लंबे पथ पर लाल घटक अपेक्षाकृत अधिक बचता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.scattering",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Green",
+          "hi": "हरा"
+        },
+        {
+          "en": "Yellow",
+          "hi": "पीला"
+        },
+        {
+          "en": "Blue",
+          "hi": "नीला"
+        },
+        {
+          "en": "Black",
+          "hi": "काला"
+        }
+      ],
+      "q": {
+        "en": "How does the sky appear in space without a scattering atmosphere?",
+        "hi": "अंतरिक्ष में जहाँ प्रकीर्णन करने वाला वातावरण नहीं है, आकाश कैसा दिखाई देता है?"
+      },
+      "solution": {
+        "en": "Without an atmosphere sunlight is not scattered across the sky.",
+        "hi": "वायुमंडल के अभाव में सूर्य का प्रकाश आकाश में नहीं बिखरता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.scattering",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Tyndall effect",
+          "hi": "टिंडल प्रभाव"
+        },
+        {
+          "en": "Ohm's law",
+          "hi": "ओम का नियम"
+        },
+        {
+          "en": "Lens power",
+          "hi": "लेंस क्षमता"
+        },
+        {
+          "en": "Electromagnetic induction",
+          "hi": "विद्युत प्रेरण"
+        }
+      ],
+      "q": {
+        "en": "A light beam becomes visible in a dusty room. What does this illustrate?",
+        "hi": "धूल भरे कमरे में खिड़की से आने वाली प्रकाश की किरण का पथ दिखना किसका उदाहरण है?"
+      },
+      "solution": {
+        "en": "Dust particles scatter light.",
+        "hi": "धूल कण प्रकाश को प्रकीर्णित करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.scattering",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Zero wavelength",
+          "hi": "शून्य तरंगदैर्घ्य"
+        },
+        {
+          "en": "No light emission",
+          "hi": "कोई प्रकाश उत्सर्जन नहीं"
+        },
+        {
+          "en": "Relatively low scattering",
+          "hi": "अपेक्षाकृत कम प्रकीर्णन"
+        },
+        {
+          "en": "Maximum scattering",
+          "hi": "सर्वाधिक प्रकीर्णन"
+        }
+      ],
+      "q": {
+        "en": "Which property helps red signals remain visible over long distances?",
+        "hi": "लाल संकेत दूर से अधिक आसानी से देखे जाने में कौन-सा गुण सहायक है?"
+      },
+      "solution": {
+        "en": "Longer red wavelengths undergo less scattering.",
+        "hi": "लाल प्रकाश की लंबी तरंगदैर्घ्य से उसका प्रकीर्णन कम होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.scattering",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH11-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "−25 cm",
+          "hi": "−25 cm"
+        },
+        {
+          "en": "+4 cm",
+          "hi": "+4 cm"
+        },
+        {
+          "en": "−4 cm",
+          "hi": "−4 cm"
+        },
+        {
+          "en": "+25 cm",
+          "hi": "+25 cm"
+        }
+      ],
+      "q": {
+        "en": "A corrective lens has power +4 D. What is its focal length?",
+        "hi": "सुधारक लेंस की क्षमता +4 D है। फोकस दूरी क्या है?"
+      },
+      "solution": {
+        "en": "f=1/P=0.25 m.",
+        "hi": "f=1/P=0.25 m।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH11.power",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Human Eye and the Colourful World",
+    "hi": "मानव नेत्र तथा रंगबिरंगा संसार"
+  },
+  "version": "1.0"
+}

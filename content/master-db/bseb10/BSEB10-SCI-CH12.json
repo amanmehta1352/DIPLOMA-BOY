@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH12",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "6 A",
+          "hi": "6 A"
+        },
+        {
+          "en": "12 A",
+          "hi": "12 A"
+        },
+        {
+          "en": "3 A",
+          "hi": "3 A"
+        },
+        {
+          "en": "108 A",
+          "hi": "108 A"
+        }
+      ],
+      "q": {
+        "en": "A charge of 18 C passes through a wire in 6 s. Find current.",
+        "hi": "किसी तार से 18 C आवेश 6 s में गुजरता है। धारा कितनी है?"
+      },
+      "solution": {
+        "en": "I=Q/t=18/6=3 A.",
+        "hi": "I=Q/t=18/6=3 A।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.current",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "0.0125 C",
+          "hi": "0.0125 C"
+        },
+        {
+          "en": "40 C",
+          "hi": "40 C"
+        },
+        {
+          "en": "80 C",
+          "hi": "80 C"
+        },
+        {
+          "en": "20 C",
+          "hi": "20 C"
+        }
+      ],
+      "q": {
+        "en": "A 0.5 A current flows for 40 s. Find charge transferred.",
+        "hi": "0.5 A धारा 40 s तक बहती है। कितना आवेश गुजरता है?"
+      },
+      "solution": {
+        "en": "Q=It=0.5×40=20 C.",
+        "hi": "Q=It=0.5×40=20 C।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.current",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "0.33 s",
+          "hi": "0.33 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "48 s",
+          "hi": "48 s"
+        }
+      ],
+      "q": {
+        "en": "How long does a current of 4 A take to transfer 12 C?",
+        "hi": "12 C आवेश 4 A धारा से कितने समय में गुजरेगा?"
+      },
+      "solution": {
+        "en": "t=Q/I=12/4=3 s.",
+        "hi": "t=Q/I=12/4=3 s।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.current",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        },
+        {
+          "en": "7 V",
+          "hi": "7 V"
+        },
+        {
+          "en": "175 V",
+          "hi": "175 V"
+        }
+      ],
+      "q": {
+        "en": "Moving 5 C requires 35 J of work. Find potential difference.",
+        "hi": "5 C आवेश को ले जाने में 35 J कार्य हो तो विभवांतर क्या है?"
+      },
+      "solution": {
+        "en": "V=W/Q=35/5=7 V.",
+        "hi": "V=W/Q=35/5=7 V।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.voltage",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "27 J",
+          "hi": "27 J"
+        },
+        {
+          "en": "3 J",
+          "hi": "3 J"
+        },
+        {
+          "en": "6 J",
+          "hi": "6 J"
+        },
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        }
+      ],
+      "q": {
+        "en": "How much work is done moving 3 C across 9 V?",
+        "hi": "9 V विभवांतर पर 3 C आवेश को ले जाने में कितना कार्य होगा?"
+      },
+      "solution": {
+        "en": "W=VQ=9×3=27 J.",
+        "hi": "W=VQ=9×3=27 J।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.voltage",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Disconnected from circuit",
+          "hi": "परिपथ से अलग"
+        },
+        {
+          "en": "In series with bulb",
+          "hi": "बल्ब के श्रेणीक्रम में"
+        },
+        {
+          "en": "In parallel with bulb",
+          "hi": "बल्ब के समानांतर"
+        },
+        {
+          "en": "Only replacing switch",
+          "hi": "केवल स्विच की जगह"
+        }
+      ],
+      "q": {
+        "en": "How should a voltmeter be connected to measure voltage across a bulb?",
+        "hi": "बल्ब के सिरों का विभवांतर नापने के लिए वोल्टमीटर कैसे जोड़ेंगे?"
+      },
+      "solution": {
+        "en": "A voltmeter measures potential difference between two terminals.",
+        "hi": "वोल्टमीटर दो सिरों के बीच विभवांतर मापता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.measurement",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Outside circuit",
+          "hi": "परिपथ के बाहर"
+        },
+        {
+          "en": "In parallel with resistor",
+          "hi": "प्रतिरोधक के समानांतर"
+        },
+        {
+          "en": "In series with resistor",
+          "hi": "प्रतिरोधक के श्रेणीक्रम में"
+        },
+        {
+          "en": "Only with voltmeter",
+          "hi": "केवल वोल्टमीटर से"
+        }
+      ],
+      "q": {
+        "en": "How should an ammeter be connected to measure current through a resistor?",
+        "hi": "प्रतिरोधक से गुजरती धारा मापने के लिए अमीटर कैसे लगाएँगे?"
+      },
+      "solution": {
+        "en": "The same current must pass through ammeter and resistor.",
+        "hi": "अमीटर से वही धारा गुजरे जो प्रतिरोधक से गुजरती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.measurement",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "12 A",
+          "hi": "12 A"
+        },
+        {
+          "en": "4 A",
+          "hi": "4 A"
+        },
+        {
+          "en": "160 A",
+          "hi": "160 A"
+        },
+        {
+          "en": "2.5 A",
+          "hi": "2.5 A"
+        }
+      ],
+      "q": {
+        "en": "At constant temperature, a wire of 8 Ω has 20 V across it. Find current.",
+        "hi": "स्थिर तापमान पर 8 Ω तार के सिरों पर 20 V है। धारा क्या है?"
+      },
+      "solution": {
+        "en": "I=V/R=20/8=2.5 A.",
+        "hi": "I=V/R=20/8=2.5 A।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.ohm",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "6 V",
+          "hi": "6 V"
+        },
+        {
+          "en": "15.4 V",
+          "hi": "15.4 V"
+        },
+        {
+          "en": "0.4 V",
+          "hi": "0.4 V"
+        },
+        {
+          "en": "37.5 V",
+          "hi": "37.5 V"
+        }
+      ],
+      "q": {
+        "en": "A current of 0.4 A flows through 15 Ω. Find voltage.",
+        "hi": "0.4 A धारा 15 Ω प्रतिरोध से बहती है। विभवांतर?"
+      },
+      "solution": {
+        "en": "V=IR=0.4×15=6 V.",
+        "hi": "V=IR=0.4×15=6 V।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.ohm",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "10.8 Ω",
+          "hi": "10.8 Ω"
+        },
+        {
+          "en": "30 Ω",
+          "hi": "30 Ω"
+        },
+        {
+          "en": "18.6 Ω",
+          "hi": "18.6 Ω"
+        },
+        {
+          "en": "3 Ω",
+          "hi": "3 Ω"
+        }
+      ],
+      "q": {
+        "en": "At 18 V the current is 0.6 A. Find resistance.",
+        "hi": "18 V पर धारा 0.6 A हो तो प्रतिरोध कितना है?"
+      },
+      "solution": {
+        "en": "R=V/I=18/0.6=30 Ω.",
+        "hi": "R=V/I=18/0.6=30 Ω।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.ohm",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "One-third",
+          "hi": "एक तिहाई"
+        },
+        {
+          "en": "Unchanged",
+          "hi": "अपरिवर्तित"
+        },
+        {
+          "en": "Triples",
+          "hi": "तीन गुनी"
+        },
+        {
+          "en": "Ninefold",
+          "hi": "नौ गुनी"
+        }
+      ],
+      "q": {
+        "en": "At fixed resistance, voltage is tripled. What happens to current?",
+        "hi": "स्थिर प्रतिरोध पर विभवांतर तीन गुना करने से धारा कैसी होगी?"
+      },
+      "solution": {
+        "en": "Ohm's law gives I∝V.",
+        "hi": "ओम के नियम के अनुसार I∝V।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.ohm",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दोगुना"
+        },
+        {
+          "en": "Quadruples",
+          "hi": "चार गुना"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा"
+        }
+      ],
+      "q": {
+        "en": "A wire of the same material and area is doubled in length. What happens to resistance?",
+        "hi": "एक ही पदार्थ और क्षेत्रफल के तार की लंबाई दोगुनी हो तो प्रतिरोध?"
+      },
+      "solution": {
+        "en": "R=ρL/A makes R proportional to length.",
+        "hi": "R=ρL/A में R लंबाई के समानुपाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.resistance",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Unchanged",
+          "hi": "समान"
+        },
+        {
+          "en": "One-third",
+          "hi": "एक तिहाई"
+        },
+        {
+          "en": "Threefold",
+          "hi": "तीन गुना"
+        },
+        {
+          "en": "Ninefold",
+          "hi": "नौ गुना"
+        }
+      ],
+      "q": {
+        "en": "With length and material unchanged, cross-sectional area triples. What happens to R?",
+        "hi": "लंबाई व पदार्थ समान रखते हुए तार का अनुप्रस्थ क्षेत्रफल तीन गुना किया जाए तो R?"
+      },
+      "solution": {
+        "en": "R is inversely proportional to area.",
+        "hi": "R क्षेत्रफल के व्युत्क्रमानुपाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.resistance",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ω·m",
+          "hi": "Ω·m"
+        },
+        {
+          "en": "Ω/m",
+          "hi": "Ω/m"
+        },
+        {
+          "en": "V/m",
+          "hi": "V/m"
+        },
+        {
+          "en": "A·m",
+          "hi": "A·m"
+        }
+      ],
+      "q": {
+        "en": "In ρ=RA/L, what is the SI unit of ρ?",
+        "hi": "ρ=RA/L में ρ का SI मात्रक कौन-सा है?"
+      },
+      "solution": {
+        "en": "Ω×m²/m=Ω·m.",
+        "hi": "Ω×m²/m=Ω·m।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.resistivity",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Both always equal",
+          "hi": "दोनों हमेशा समान"
+        },
+        {
+          "en": "The one with nonzero current",
+          "hi": "जिसकी धारा शून्य न हो"
+        },
+        {
+          "en": "The lower-resistivity wire",
+          "hi": "कम प्रतिरोधकता वाला"
+        },
+        {
+          "en": "The higher-resistivity wire",
+          "hi": "अधिक प्रतिरोधकता वाला"
+        }
+      ],
+      "q": {
+        "en": "Two wires have equal length and area but different resistivities. Which has higher resistance?",
+        "hi": "दो समान लंबाई व क्षेत्रफल वाले तारों की प्रतिरोधकता अलग है। किसका प्रतिरोध अधिक होगा?"
+      },
+      "solution": {
+        "en": "R=ρL/A, so higher ρ means higher R.",
+        "hi": "R=ρL/A, अतः अधिक ρ से अधिक R।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.resistivity",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        },
+        {
+          "en": "231 Ω",
+          "hi": "231 Ω"
+        },
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "21 Ω",
+          "hi": "21 Ω"
+        }
+      ],
+      "q": {
+        "en": "Find total resistance of 3 Ω, 7 Ω and 11 Ω in series.",
+        "hi": "3 Ω, 7 Ω और 11 Ω श्रेणीक्रम में हों तो कुल प्रतिरोध?"
+      },
+      "solution": {
+        "en": "R=3+7+11=21 Ω.",
+        "hi": "R=3+7+11=21 Ω।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.series",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "6 A",
+          "hi": "6 A"
+        },
+        {
+          "en": "3 A",
+          "hi": "3 A"
+        },
+        {
+          "en": "2 A",
+          "hi": "2 A"
+        },
+        {
+          "en": "15 A",
+          "hi": "15 A"
+        }
+      ],
+      "q": {
+        "en": "5 Ω and 10 Ω are in series across 30 V. Find current.",
+        "hi": "5 Ω और 10 Ω श्रेणीक्रम में 30 V से जुड़े हैं। धारा?"
+      },
+      "solution": {
+        "en": "R=15 Ω and I=30/15=2 A.",
+        "hi": "R=15 Ω और I=30/15=2 A।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.series",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "7 V",
+          "hi": "7 V"
+        },
+        {
+          "en": "11 V",
+          "hi": "11 V"
+        },
+        {
+          "en": "18 V",
+          "hi": "18 V"
+        },
+        {
+          "en": "4.5 V",
+          "hi": "4.5 V"
+        }
+      ],
+      "q": {
+        "en": "A series circuit carries 2 A through 9 Ω. Find voltage across it.",
+        "hi": "श्रेणीक्रम में 2 A धारा 9 Ω से बहती है। उसके सिरों पर V?"
+      },
+      "solution": {
+        "en": "V=IR=18 V.",
+        "hi": "V=IR=18 V।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.series",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "3 Ω",
+          "hi": "3 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "18 Ω",
+          "hi": "18 Ω"
+        }
+      ],
+      "q": {
+        "en": "Find equivalent resistance of 6 Ω and 3 Ω in parallel.",
+        "hi": "6 Ω और 3 Ω समानांतर हों तो तुल्य प्रतिरोध?"
+      },
+      "solution": {
+        "en": "1/R=1/6+1/3=1/2.",
+        "hi": "1/R=1/6+1/3=1/2।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.parallel",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "36 Ω",
+          "hi": "36 Ω"
+        }
+      ],
+      "q": {
+        "en": "Find equivalent resistance of three 12 Ω resistors in parallel.",
+        "hi": "तीन 12 Ω प्रतिरोध समानांतर हों तो तुल्य प्रतिरोध?"
+      },
+      "solution": {
+        "en": "For equal resistors, R=12/3=4 Ω.",
+        "hi": "समान प्रतिरोधों के लिए R=12/3=4 Ω।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.parallel",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "2 A",
+          "hi": "2 A"
+        },
+        {
+          "en": "10 A",
+          "hi": "10 A"
+        },
+        {
+          "en": "3 A",
+          "hi": "3 A"
+        },
+        {
+          "en": "5 A",
+          "hi": "5 A"
+        }
+      ],
+      "q": {
+        "en": "Find total current through parallel 4 Ω and 6 Ω branches across 12 V.",
+        "hi": "12 V पर समानांतर 4 Ω और 6 Ω शाखाओं में कुल धारा?"
+      },
+      "solution": {
+        "en": "I=12/4+12/6=3+2=5 A.",
+        "hi": "I=12/4+12/6=3+2=5 A।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.parallel",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Current must be zero",
+          "hi": "धारा अनिवार्यतः शून्य"
+        },
+        {
+          "en": "Current can still flow",
+          "hi": "धारा बह सकती है"
+        },
+        {
+          "en": "Voltage always doubles",
+          "hi": "विभवांतर हमेशा दोगुना"
+        },
+        {
+          "en": "Resistance becomes zero",
+          "hi": "प्रतिरोध शून्य"
+        }
+      ],
+      "q": {
+        "en": "One branch of a parallel circuit breaks. What happens to another intact branch across the same source?",
+        "hi": "समानांतर परिपथ में एक शाखा टूट जाए तो दूसरी जुड़ी शाखा पर क्या होता है?"
+      },
+      "solution": {
+        "en": "Separate branches provide independent complete paths.",
+        "hi": "अलग शाखाएँ स्वतंत्र पूर्ण पथ देती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.parallel",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "200 J",
+          "hi": "200 J"
+        },
+        {
+          "en": "50 J",
+          "hi": "50 J"
+        },
+        {
+          "en": "100 J",
+          "hi": "100 J"
+        },
+        {
+          "en": "20 J",
+          "hi": "20 J"
+        }
+      ],
+      "q": {
+        "en": "Find heat produced by 2 A through 5 Ω for 10 s.",
+        "hi": "2 A धारा 5 Ω में 10 s बहे तो उत्पन्न ऊष्मा?"
+      },
+      "solution": {
+        "en": "H=I²Rt=4×5×10=200 J.",
+        "hi": "H=I²Rt=4×5×10=200 J।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.heating",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Halves",
+          "hi": "आधी"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दोगुनी"
+        },
+        {
+          "en": "Unchanged",
+          "hi": "समान"
+        },
+        {
+          "en": "Quadruples",
+          "hi": "चार गुनी"
+        }
+      ],
+      "q": {
+        "en": "Current through a fixed resistor doubles for the same time. What happens to heat?",
+        "hi": "एक प्रतिरोधक में धारा दोगुनी हो और समय समान रहे तो ऊष्मा?"
+      },
+      "solution": {
+        "en": "H∝I²; 2²=4.",
+        "hi": "H∝I²; 2²=4।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.heating",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "24.75 W",
+          "hi": "24.75 W"
+        },
+        {
+          "en": "0.75 W",
+          "hi": "0.75 W"
+        },
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        }
+      ],
+      "q": {
+        "en": "A 24 V device draws 0.75 A. Find power.",
+        "hi": "24 V उपकरण 0.75 A लेता है। शक्ति?"
+      },
+      "solution": {
+        "en": "P=VI=24×0.75=18 W.",
+        "hi": "P=VI=24×0.75=18 W।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.power",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "11 W",
+          "hi": "11 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "24 W",
+          "hi": "24 W"
+        },
+        {
+          "en": "72 W",
+          "hi": "72 W"
+        }
+      ],
+      "q": {
+        "en": "Find power when 3 A flows through 8 Ω.",
+        "hi": "3 A धारा 8 Ω प्रतिरोध से गुजरे तो शक्ति?"
+      },
+      "solution": {
+        "en": "P=I²R=9×8=72 W.",
+        "hi": "P=I²R=9×8=72 W।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.power",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "1.33 W",
+          "hi": "1.33 W"
+        },
+        {
+          "en": "3 W",
+          "hi": "3 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "108 W",
+          "hi": "108 W"
+        }
+      ],
+      "q": {
+        "en": "Find power of a 9 Ω resistor at 12 V.",
+        "hi": "12 V पर 9 Ω प्रतिरोधक की शक्ति?"
+      },
+      "solution": {
+        "en": "P=V²/R=144/9=16 W.",
+        "hi": "P=V²/R=144/9=16 W।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.power",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "0.4 kWh",
+          "hi": "0.4 kWh"
+        },
+        {
+          "en": "4 kWh",
+          "hi": "4 kWh"
+        },
+        {
+          "en": "0.08 kWh",
+          "hi": "0.08 kWh"
+        },
+        {
+          "en": "400 kWh",
+          "hi": "400 kWh"
+        }
+      ],
+      "q": {
+        "en": "An 80 W bulb operates for 5 hours. Find energy consumed.",
+        "hi": "80 W बल्ब 5 घंटे चलता है। ऊर्जा कितनी?"
+      },
+      "solution": {
+        "en": "E=0.08 kW×5 h=0.4 kWh.",
+        "hi": "E=0.08 kW×5 h=0.4 kWh।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.energy",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "2.5×10⁶ J",
+          "hi": "2.5×10⁶ J"
+        },
+        {
+          "en": "9×10⁶ J",
+          "hi": "9×10⁶ J"
+        },
+        {
+          "en": "9×10³ J",
+          "hi": "9×10³ J"
+        },
+        {
+          "en": "3.6×10⁶ J",
+          "hi": "3.6×10⁶ J"
+        }
+      ],
+      "q": {
+        "en": "Convert 2.5 kWh to joules.",
+        "hi": "2.5 kWh ऊर्जा कितने जूल है?"
+      },
+      "solution": {
+        "en": "1 kWh=3.6×10⁶ J; multiply by 2.5.",
+        "hi": "1 kWh=3.6×10⁶ J; गुणा 2.5।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.energy",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH12-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "6 kWh",
+          "hi": "6 kWh"
+        },
+        {
+          "en": "0.1 kWh",
+          "hi": "0.1 kWh"
+        },
+        {
+          "en": "0.6 kWh",
+          "hi": "0.6 kWh"
+        },
+        {
+          "en": "0.01 kWh",
+          "hi": "0.01 kWh"
+        }
+      ],
+      "q": {
+        "en": "A 500 W appliance runs for 12 minutes. Find energy consumed.",
+        "hi": "500 W उपकरण 12 मिनट चलता है। ऊर्जा कितनी है?"
+      },
+      "solution": {
+        "en": "12 min=0.2 h; 0.5×0.2=0.1 kWh.",
+        "hi": "12 मिनट=0.2 h; 0.5×0.2=0.1 kWh।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH12.energy",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Electricity",
+    "hi": "विद्युत"
+  },
+  "version": "1.0"
+}

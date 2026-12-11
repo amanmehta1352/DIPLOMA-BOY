@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH07",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "IV",
+          "hi": "चतुर्थ"
+        },
+        {
+          "en": "II",
+          "hi": "द्वितीय"
+        },
+        {
+          "en": "III",
+          "hi": "तृतीय"
+        },
+        {
+          "en": "I",
+          "hi": "प्रथम"
+        }
+      ],
+      "q": {
+        "en": "In which quadrant does (8, -6) lie?",
+        "hi": "बिंदु (8, -6) किस चतुर्थांश में है?"
+      },
+      "solution": {
+        "en": "x=8>0 and y=-6<0; hence quadrant IV.",
+        "hi": "x=8>0 और y=-6<0; अतः चतुर्थ चतुर्थांश।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.quadrant",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ],
+      "q": {
+        "en": "What is the distance from (−14, 7) to the y-axis?",
+        "hi": "बिंदु (−14, 7) की y-अक्ष से दूरी कितनी है?"
+      },
+      "solution": {
+        "en": "Perpendicular distance to the y-axis is the absolute x-coordinate.\n|−14|=14",
+        "hi": "y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\n|−14|=14"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.axis-distance",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ],
+      "q": {
+        "en": "If A(5, 7) and B(k, 15) have midpoint (8, 11), find k.",
+        "hi": "यदि A(5, 7) तथा B(k, 15) का मध्यबिंदु (8, 11) है, तो k कितना है?"
+      },
+      "solution": {
+        "en": "Use the x-coordinate of the midpoint to form an equation.\n(5+k)/2=8\nk=2×8−5=11",
+        "hi": "मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\n(5+k)/2=8\nk=2×8−5=11"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.missing-coordinate",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "III",
+          "hi": "तृतीय"
+        },
+        {
+          "en": "I",
+          "hi": "प्रथम"
+        },
+        {
+          "en": "IV",
+          "hi": "चतुर्थ"
+        },
+        {
+          "en": "II",
+          "hi": "द्वितीय"
+        }
+      ],
+      "q": {
+        "en": "In which quadrant does (9, -7) lie?",
+        "hi": "बिंदु (9, -7) किस चतुर्थांश में है?"
+      },
+      "solution": {
+        "en": "x=9>0 and y=-7<0; hence quadrant IV.",
+        "hi": "x=9>0 और y=-7<0; अतः चतुर्थ चतुर्थांश।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.quadrant",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ],
+      "q": {
+        "en": "What is the distance from (−13, 6) to the y-axis?",
+        "hi": "बिंदु (−13, 6) की y-अक्ष से दूरी कितनी है?"
+      },
+      "solution": {
+        "en": "Perpendicular distance to the y-axis is the absolute x-coordinate.\n|−13|=13",
+        "hi": "y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\n|−13|=13"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.axis-distance",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "(10, 16)",
+          "hi": "(10, 16)"
+        },
+        {
+          "en": "(10, 15)",
+          "hi": "(10, 15)"
+        },
+        {
+          "en": "(11, 15)",
+          "hi": "(11, 15)"
+        },
+        {
+          "en": "(9, 15)",
+          "hi": "(9, 15)"
+        }
+      ],
+      "q": {
+        "en": "Find the midpoint of (6, 9) and (14, 21).",
+        "hi": "(6, 9) और (14, 21) का मध्यबिंदु क्या है?"
+      },
+      "solution": {
+        "en": "Average the two x-coordinates and the two y-coordinates separately.\nM=((6+14)/2, (9+21)/2)=(10, 15)",
+        "hi": "दोनों निर्देशांकों का अलग-अलग औसत लें।\nM=((6+14)/2, (9+21)/2)=(10, 15)"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.midpoint",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ],
+      "q": {
+        "en": "What is the distance from (−10, 3) to the y-axis?",
+        "hi": "बिंदु (−10, 3) की y-अक्ष से दूरी कितनी है?"
+      },
+      "solution": {
+        "en": "Perpendicular distance to the y-axis is the absolute x-coordinate.\n|−10|=10",
+        "hi": "y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\n|−10|=10"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.axis-distance",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ],
+      "q": {
+        "en": "Find the distance between (8, 11) and (26, 35).",
+        "hi": "बिंदुओं (8, 11) और (26, 35) के बीच की दूरी क्या है?"
+      },
+      "solution": {
+        "en": "Apply the distance formula.\nd=√[(26−8)²+(35−11)²]=√(324+576)=30",
+        "hi": "दूरी सूत्र लगाएँ।\nd=√[(26−8)²+(35−11)²]=√(324+576)=30"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.distance",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "II",
+          "hi": "द्वितीय"
+        },
+        {
+          "en": "IV",
+          "hi": "चतुर्थ"
+        },
+        {
+          "en": "I",
+          "hi": "प्रथम"
+        },
+        {
+          "en": "III",
+          "hi": "तृतीय"
+        }
+      ],
+      "q": {
+        "en": "In which quadrant does (10, -8) lie?",
+        "hi": "बिंदु (10, -8) किस चतुर्थांश में है?"
+      },
+      "solution": {
+        "en": "x=10>0 and y=-8<0; hence quadrant IV.",
+        "hi": "x=10>0 और y=-8<0; अतः चतुर्थ चतुर्थांश।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.quadrant",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "(12, 18)",
+          "hi": "(12, 18)"
+        },
+        {
+          "en": "(9, 14)",
+          "hi": "(9, 14)"
+        },
+        {
+          "en": "(9, 15)",
+          "hi": "(9, 15)"
+        },
+        {
+          "en": "(8, 14)",
+          "hi": "(8, 14)"
+        }
+      ],
+      "q": {
+        "en": "P divides A(3, 6) to B(18, 26) internally in the ratio AP:PB=2:3. Find P.",
+        "hi": "P, A(3, 6) से B(18, 26) को आंतरिक रूप से AP:PB=2:3 में बाँटता है। P क्या है?"
+      },
+      "solution": {
+        "en": "Substitute m=2,n=3 into the internal section formula.\nP=((2×18+3×3)/5, (2×26+3×6)/5)=(9, 14)",
+        "hi": "आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nP=((2×18+3×3)/5, (2×26+3×6)/5)=(9, 14)"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.section-formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "(8, 14)",
+          "hi": "(8, 14)"
+        },
+        {
+          "en": "(7, 13)",
+          "hi": "(7, 13)"
+        },
+        {
+          "en": "(8, 13)",
+          "hi": "(8, 13)"
+        },
+        {
+          "en": "(11, 17)",
+          "hi": "(11, 17)"
+        }
+      ],
+      "q": {
+        "en": "P divides A(2, 5) to B(17, 25) internally in the ratio AP:PB=2:3. Find P.",
+        "hi": "P, A(2, 5) से B(17, 25) को आंतरिक रूप से AP:PB=2:3 में बाँटता है। P क्या है?"
+      },
+      "solution": {
+        "en": "Substitute m=2,n=3 into the internal section formula.\nP=((2×17+3×2)/5, (2×25+3×5)/5)=(8, 13)",
+        "hi": "आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nP=((2×17+3×2)/5, (2×25+3×5)/5)=(8, 13)"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.section-formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ],
+      "q": {
+        "en": "What is the distance from (−11, 4) to the y-axis?",
+        "hi": "बिंदु (−11, 4) की y-अक्ष से दूरी कितनी है?"
+      },
+      "solution": {
+        "en": "Perpendicular distance to the y-axis is the absolute x-coordinate.\n|−11|=11",
+        "hi": "y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\n|−11|=11"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.axis-distance",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ],
+      "q": {
+        "en": "Find the distance between (5, 8) and (14, 20).",
+        "hi": "बिंदुओं (5, 8) और (14, 20) के बीच की दूरी क्या है?"
+      },
+      "solution": {
+        "en": "Apply the distance formula.\nd=√[(14−5)²+(20−8)²]=√(81+144)=15",
+        "hi": "दूरी सूत्र लगाएँ।\nd=√[(14−5)²+(20−8)²]=√(81+144)=15"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.distance",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ],
+      "q": {
+        "en": "If A(6, 8) and B(k, 16) have midpoint (9, 12), find k.",
+        "hi": "यदि A(6, 8) तथा B(k, 16) का मध्यबिंदु (9, 12) है, तो k कितना है?"
+      },
+      "solution": {
+        "en": "Use the x-coordinate of the midpoint to form an equation.\n(6+k)/2=9\nk=2×9−6=12",
+        "hi": "मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\n(6+k)/2=9\nk=2×9−6=12"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.missing-coordinate",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ],
+      "q": {
+        "en": "Find the distance between (7, 10) and (22, 30).",
+        "hi": "बिंदुओं (7, 10) और (22, 30) के बीच की दूरी क्या है?"
+      },
+      "solution": {
+        "en": "Apply the distance formula.\nd=√[(22−7)²+(30−10)²]=√(225+400)=25",
+        "hi": "दूरी सूत्र लगाएँ।\nd=√[(22−7)²+(30−10)²]=√(225+400)=25"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.distance",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "(10, 16)",
+          "hi": "(10, 16)"
+        },
+        {
+          "en": "(9, 15)",
+          "hi": "(9, 15)"
+        },
+        {
+          "en": "(13, 19)",
+          "hi": "(13, 19)"
+        },
+        {
+          "en": "(10, 15)",
+          "hi": "(10, 15)"
+        }
+      ],
+      "q": {
+        "en": "P divides A(4, 7) to B(19, 27) internally in the ratio AP:PB=2:3. Find P.",
+        "hi": "P, A(4, 7) से B(19, 27) को आंतरिक रूप से AP:PB=2:3 में बाँटता है। P क्या है?"
+      },
+      "solution": {
+        "en": "Substitute m=2,n=3 into the internal section formula.\nP=((2×19+3×4)/5, (2×27+3×7)/5)=(10, 15)",
+        "hi": "आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nP=((2×19+3×4)/5, (2×27+3×7)/5)=(10, 15)"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.section-formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ],
+      "q": {
+        "en": "If A(4, 6) and B(k, 14) have midpoint (7, 10), find k.",
+        "hi": "यदि A(4, 6) तथा B(k, 14) का मध्यबिंदु (7, 10) है, तो k कितना है?"
+      },
+      "solution": {
+        "en": "Use the x-coordinate of the midpoint to form an equation.\n(4+k)/2=7\nk=2×7−4=10",
+        "hi": "मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\n(4+k)/2=7\nk=2×7−4=10"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.missing-coordinate",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ],
+      "q": {
+        "en": "Find the distance between (6, 9) and (18, 25).",
+        "hi": "बिंदुओं (6, 9) और (18, 25) के बीच की दूरी क्या है?"
+      },
+      "solution": {
+        "en": "Apply the distance formula.\nd=√[(18−6)²+(25−9)²]=√(144+256)=20",
+        "hi": "दूरी सूत्र लगाएँ।\nd=√[(18−6)²+(25−9)²]=√(144+256)=20"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.distance",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ],
+      "q": {
+        "en": "If A(8, 10) and B(k, 18) have midpoint (11, 14), find k.",
+        "hi": "यदि A(8, 10) तथा B(k, 18) का मध्यबिंदु (11, 14) है, तो k कितना है?"
+      },
+      "solution": {
+        "en": "Use the x-coordinate of the midpoint to form an equation.\n(8+k)/2=11\nk=2×11−8=14",
+        "hi": "मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\n(8+k)/2=11\nk=2×11−8=14"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.missing-coordinate",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "(7, 13)",
+          "hi": "(7, 13)"
+        },
+        {
+          "en": "(8, 14)",
+          "hi": "(8, 14)"
+        },
+        {
+          "en": "(9, 13)",
+          "hi": "(9, 13)"
+        },
+        {
+          "en": "(8, 13)",
+          "hi": "(8, 13)"
+        }
+      ],
+      "q": {
+        "en": "Find the midpoint of (4, 7) and (12, 19).",
+        "hi": "(4, 7) और (12, 19) का मध्यबिंदु क्या है?"
+      },
+      "solution": {
+        "en": "Average the two x-coordinates and the two y-coordinates separately.\nM=((4+12)/2, (7+19)/2)=(8, 13)",
+        "hi": "दोनों निर्देशांकों का अलग-अलग औसत लें।\nM=((4+12)/2, (7+19)/2)=(8, 13)"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.midpoint",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "(7, 13)",
+          "hi": "(7, 13)"
+        },
+        {
+          "en": "(10, 16)",
+          "hi": "(10, 16)"
+        },
+        {
+          "en": "(7, 12)",
+          "hi": "(7, 12)"
+        },
+        {
+          "en": "(6, 12)",
+          "hi": "(6, 12)"
+        }
+      ],
+      "q": {
+        "en": "P divides A(1, 4) to B(16, 24) internally in the ratio AP:PB=2:3. Find P.",
+        "hi": "P, A(1, 4) से B(16, 24) को आंतरिक रूप से AP:PB=2:3 में बाँटता है। P क्या है?"
+      },
+      "solution": {
+        "en": "Substitute m=2,n=3 into the internal section formula.\nP=((2×16+3×1)/5, (2×24+3×4)/5)=(7, 12)",
+        "hi": "आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nP=((2×16+3×1)/5, (2×24+3×4)/5)=(7, 12)"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.section-formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ],
+      "q": {
+        "en": "What is the distance from (−12, 5) to the y-axis?",
+        "hi": "बिंदु (−12, 5) की y-अक्ष से दूरी कितनी है?"
+      },
+      "solution": {
+        "en": "Perpendicular distance to the y-axis is the absolute x-coordinate.\n|−12|=12",
+        "hi": "y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\n|−12|=12"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.axis-distance",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "(5, 11)",
+          "hi": "(5, 11)"
+        },
+        {
+          "en": "(6, 11)",
+          "hi": "(6, 11)"
+        },
+        {
+          "en": "(6, 12)",
+          "hi": "(6, 12)"
+        },
+        {
+          "en": "(7, 11)",
+          "hi": "(7, 11)"
+        }
+      ],
+      "q": {
+        "en": "Find the midpoint of (2, 5) and (10, 17).",
+        "hi": "(2, 5) और (10, 17) का मध्यबिंदु क्या है?"
+      },
+      "solution": {
+        "en": "Average the two x-coordinates and the two y-coordinates separately.\nM=((2+10)/2, (5+17)/2)=(6, 11)",
+        "hi": "दोनों निर्देशांकों का अलग-अलग औसत लें।\nM=((2+10)/2, (5+17)/2)=(6, 11)"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.midpoint",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ],
+      "q": {
+        "en": "If A(7, 9) and B(k, 17) have midpoint (10, 13), find k.",
+        "hi": "यदि A(7, 9) तथा B(k, 17) का मध्यबिंदु (10, 13) है, तो k कितना है?"
+      },
+      "solution": {
+        "en": "Use the x-coordinate of the midpoint to form an equation.\n(7+k)/2=10\nk=2×10−7=13",
+        "hi": "मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\n(7+k)/2=10\nk=2×10−7=13"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.missing-coordinate",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "(9, 14)",
+          "hi": "(9, 14)"
+        },
+        {
+          "en": "(8, 14)",
+          "hi": "(8, 14)"
+        },
+        {
+          "en": "(10, 14)",
+          "hi": "(10, 14)"
+        },
+        {
+          "en": "(9, 15)",
+          "hi": "(9, 15)"
+        }
+      ],
+      "q": {
+        "en": "Find the midpoint of (5, 8) and (13, 20).",
+        "hi": "(5, 8) और (13, 20) का मध्यबिंदु क्या है?"
+      },
+      "solution": {
+        "en": "Average the two x-coordinates and the two y-coordinates separately.\nM=((5+13)/2, (8+20)/2)=(9, 14)",
+        "hi": "दोनों निर्देशांकों का अलग-अलग औसत लें।\nM=((5+13)/2, (8+20)/2)=(9, 14)"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.midpoint",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "(14, 20)",
+          "hi": "(14, 20)"
+        },
+        {
+          "en": "(11, 17)",
+          "hi": "(11, 17)"
+        },
+        {
+          "en": "(10, 16)",
+          "hi": "(10, 16)"
+        },
+        {
+          "en": "(11, 16)",
+          "hi": "(11, 16)"
+        }
+      ],
+      "q": {
+        "en": "P divides A(5, 8) to B(20, 28) internally in the ratio AP:PB=2:3. Find P.",
+        "hi": "P, A(5, 8) से B(20, 28) को आंतरिक रूप से AP:PB=2:3 में बाँटता है। P क्या है?"
+      },
+      "solution": {
+        "en": "Substitute m=2,n=3 into the internal section formula.\nP=((2×20+3×5)/5, (2×28+3×8)/5)=(11, 16)",
+        "hi": "आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nP=((2×20+3×5)/5, (2×28+3×8)/5)=(11, 16)"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.section-formula",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "III",
+          "hi": "तृतीय"
+        },
+        {
+          "en": "I",
+          "hi": "प्रथम"
+        },
+        {
+          "en": "IV",
+          "hi": "चतुर्थ"
+        },
+        {
+          "en": "II",
+          "hi": "द्वितीय"
+        }
+      ],
+      "q": {
+        "en": "In which quadrant does (7, -5) lie?",
+        "hi": "बिंदु (7, -5) किस चतुर्थांश में है?"
+      },
+      "solution": {
+        "en": "x=7>0 and y=-5<0; hence quadrant IV.",
+        "hi": "x=7>0 और y=-5<0; अतः चतुर्थ चतुर्थांश।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.quadrant",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "(8, 12)",
+          "hi": "(8, 12)"
+        },
+        {
+          "en": "(6, 12)",
+          "hi": "(6, 12)"
+        },
+        {
+          "en": "(7, 12)",
+          "hi": "(7, 12)"
+        },
+        {
+          "en": "(7, 13)",
+          "hi": "(7, 13)"
+        }
+      ],
+      "q": {
+        "en": "Find the midpoint of (3, 6) and (11, 18).",
+        "hi": "(3, 6) और (11, 18) का मध्यबिंदु क्या है?"
+      },
+      "solution": {
+        "en": "Average the two x-coordinates and the two y-coordinates separately.\nM=((3+11)/2, (6+18)/2)=(7, 12)",
+        "hi": "दोनों निर्देशांकों का अलग-अलग औसत लें।\nM=((3+11)/2, (6+18)/2)=(7, 12)"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.midpoint",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ],
+      "q": {
+        "en": "Find the distance between (4, 7) and (10, 15).",
+        "hi": "बिंदुओं (4, 7) और (10, 15) के बीच की दूरी क्या है?"
+      },
+      "solution": {
+        "en": "Apply the distance formula.\nd=√[(10−4)²+(15−7)²]=√(36+64)=10",
+        "hi": "दूरी सूत्र लगाएँ।\nd=√[(10−4)²+(15−7)²]=√(36+64)=10"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.distance",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH07-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "II",
+          "hi": "द्वितीय"
+        },
+        {
+          "en": "IV",
+          "hi": "चतुर्थ"
+        },
+        {
+          "en": "I",
+          "hi": "प्रथम"
+        },
+        {
+          "en": "III",
+          "hi": "तृतीय"
+        }
+      ],
+      "q": {
+        "en": "In which quadrant does (6, -4) lie?",
+        "hi": "बिंदु (6, -4) किस चतुर्थांश में है?"
+      },
+      "solution": {
+        "en": "x=6>0 and y=-4<0; hence quadrant IV.",
+        "hi": "x=6>0 और y=-4<0; अतः चतुर्थ चतुर्थांश।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH07.quadrant",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Coordinate Geometry",
+    "hi": "निर्देशांक ज्यामिति"
+  },
+  "version": "1.0"
+}

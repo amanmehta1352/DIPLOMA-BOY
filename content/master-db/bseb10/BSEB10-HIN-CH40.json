@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH40",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Question",
+          "hi": "प्रश्न"
+        },
+        {
+          "en": "Information",
+          "hi": "जानकारी"
+        },
+        {
+          "en": "Decision",
+          "hi": "निर्णय"
+        },
+        {
+          "en": "Suggestion",
+          "hi": "सुझाव"
+        }
+      ],
+      "q": {
+        "en": "Which dialogue function does “What will you make for the exhibition?” illustrate?",
+        "hi": "संवाद में ‘तुम प्रदर्शनी में क्या बनाओगे?’ किस भूमिका का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “What will you make for the exhibition?” is Question.",
+        "hi": "‘तुम प्रदर्शनी में क्या बनाओगे?’ का सही उत्तर प्रश्न है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.dialogue_role",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Information",
+          "hi": "जानकारी"
+        },
+        {
+          "en": "Question",
+          "hi": "प्रश्न"
+        },
+        {
+          "en": "Closing",
+          "hi": "समापन"
+        },
+        {
+          "en": "Decision",
+          "hi": "निर्णय"
+        }
+      ],
+      "q": {
+        "en": "Which dialogue function does “When should I return the book?” illustrate?",
+        "hi": "संवाद में ‘किताब कब लौटानी है?’ किस भूमिका का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “When should I return the book?” is Question.",
+        "hi": "‘किताब कब लौटानी है?’ का सही उत्तर प्रश्न है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.dialogue_role",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Question",
+          "hi": "प्रश्न"
+        },
+        {
+          "en": "Decision",
+          "hi": "निर्णय"
+        },
+        {
+          "en": "Suggestion",
+          "hi": "सुझाव"
+        },
+        {
+          "en": "Information",
+          "hi": "जानकारी"
+        }
+      ],
+      "q": {
+        "en": "Which dialogue function does “I suggest that we make a list first.” illustrate?",
+        "hi": "संवाद में ‘मेरा सुझाव है कि हम पहले सूची बनाएँ।’ किस भूमिका का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “I suggest that we make a list first.” is Suggestion.",
+        "hi": "‘मेरा सुझाव है कि हम पहले सूची बनाएँ।’ का सही उत्तर सुझाव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.dialogue_role",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Decision",
+          "hi": "निर्णय"
+        },
+        {
+          "en": "Information",
+          "hi": "जानकारी"
+        },
+        {
+          "en": "Question",
+          "hi": "प्रश्न"
+        },
+        {
+          "en": "Suggestion",
+          "hi": "सुझाव"
+        }
+      ],
+      "q": {
+        "en": "Which dialogue function does “Write down the difficult words first.” illustrate?",
+        "hi": "संवाद में ‘तुम पहले कठिन शब्द लिख लो।’ किस भूमिका का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Write down the difficult words first.” is Suggestion.",
+        "hi": "‘तुम पहले कठिन शब्द लिख लो।’ का सही उत्तर सुझाव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.dialogue_role",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Information",
+          "hi": "जानकारी"
+        },
+        {
+          "en": "Suggestion",
+          "hi": "सुझाव"
+        },
+        {
+          "en": "Closing",
+          "hi": "समापन"
+        },
+        {
+          "en": "Question",
+          "hi": "प्रश्न"
+        }
+      ],
+      "q": {
+        "en": "Which dialogue function does “I borrowed that book yesterday.” illustrate?",
+        "hi": "संवाद में ‘मैंने वह किताब कल ली थी।’ किस भूमिका का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “I borrowed that book yesterday.” is Information.",
+        "hi": "‘मैंने वह किताब कल ली थी।’ का सही उत्तर जानकारी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.dialogue_role",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Suggestion",
+          "hi": "सुझाव"
+        },
+        {
+          "en": "Closing",
+          "hi": "समापन"
+        },
+        {
+          "en": "Decision",
+          "hi": "निर्णय"
+        },
+        {
+          "en": "Information",
+          "hi": "जानकारी"
+        }
+      ],
+      "q": {
+        "en": "Which dialogue function does “The library closes at four.” illustrate?",
+        "hi": "संवाद में ‘पुस्तकालय चार बजे बंद होता है।’ किस भूमिका का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “The library closes at four.” is Information.",
+        "hi": "‘पुस्तकालय चार बजे बंद होता है।’ का सही उत्तर जानकारी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.dialogue_role",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Closing",
+          "hi": "समापन"
+        },
+        {
+          "en": "Information",
+          "hi": "जानकारी"
+        },
+        {
+          "en": "Decision",
+          "hi": "निर्णय"
+        },
+        {
+          "en": "Question",
+          "hi": "प्रश्न"
+        }
+      ],
+      "q": {
+        "en": "Which dialogue function does “Okay, we will work together tomorrow.” illustrate?",
+        "hi": "संवाद में ‘ठीक है, हम कल मिलकर काम करेंगे।’ किस भूमिका का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Okay, we will work together tomorrow.” is Decision.",
+        "hi": "‘ठीक है, हम कल मिलकर काम करेंगे।’ का सही उत्तर निर्णय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.dialogue_role",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Suggestion",
+          "hi": "सुझाव"
+        },
+        {
+          "en": "Decision",
+          "hi": "निर्णय"
+        },
+        {
+          "en": "Question",
+          "hi": "प्रश्न"
+        },
+        {
+          "en": "Closing",
+          "hi": "समापन"
+        }
+      ],
+      "q": {
+        "en": "Which dialogue function does “We will both submit the model on Friday.” illustrate?",
+        "hi": "संवाद में ‘हम दोनों शुक्रवार को मॉडल जमा करेंगे।’ किस भूमिका का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “We will both submit the model on Friday.” is Decision.",
+        "hi": "‘हम दोनों शुक्रवार को मॉडल जमा करेंगे।’ का सही उत्तर निर्णय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.dialogue_role",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Information",
+          "hi": "जानकारी"
+        },
+        {
+          "en": "Closing",
+          "hi": "समापन"
+        },
+        {
+          "en": "Question",
+          "hi": "प्रश्न"
+        },
+        {
+          "en": "Suggestion",
+          "hi": "सुझाव"
+        }
+      ],
+      "q": {
+        "en": "Which dialogue function does “Thank you for your help; see you later.” illustrate?",
+        "hi": "संवाद में ‘तुम्हारी मदद के लिए धन्यवाद, फिर मिलेंगे।’ किस भूमिका का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Thank you for your help; see you later.” is Closing.",
+        "hi": "‘तुम्हारी मदद के लिए धन्यवाद, फिर मिलेंगे।’ का सही उत्तर समापन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.dialogue_role",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Remove all names",
+          "hi": "सभी नाम हटा दें"
+        },
+        {
+          "en": "Give only a paragraph title",
+          "hi": "सिर्फ अनुच्छेद का शीर्षक दें"
+        },
+        {
+          "en": "Write only the date",
+          "hi": "केवल तारीख लिखें"
+        },
+        {
+          "en": "Write the character's name before each turn",
+          "hi": "हर बारी से पहले पात्र का नाम लिखें"
+        }
+      ],
+      "q": {
+        "en": "How should the speaker be identified in a dialogue?",
+        "hi": "संवाद में वक्ता की पहचान कैसे स्पष्ट करें?"
+      },
+      "solution": {
+        "en": "Names tell readers who is speaking.",
+        "hi": "नाम से पाठक जानता है कौन बोल रहा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.format",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "Only in the final sentence",
+          "hi": "केवल अंतिम वाक्य में"
+        },
+        {
+          "en": "Whenever the speaker changes",
+          "hi": "हर बार वक्ता बदलने पर"
+        },
+        {
+          "en": "Only in the title",
+          "hi": "केवल शीर्षक में"
+        }
+      ],
+      "q": {
+        "en": "When should a new speaker's turn begin on a new line?",
+        "hi": "दूसरे पात्र की बारी कब नई पंक्ति में लिखनी चाहिए?"
+      },
+      "solution": {
+        "en": "A new line makes the change of speaker clear.",
+        "hi": "नई पंक्ति बारी बदलने को स्पष्ट करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.format",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "The river is deep.",
+          "hi": "नदी गहरी है।"
+        },
+        {
+          "en": "I do not need your name.",
+          "hi": "मुझे तुम्हारा नाम नहीं चाहिए।"
+        },
+        {
+          "en": "I saw the colour green.",
+          "hi": "मैंने हरा रंग देखा।"
+        },
+        {
+          "en": "I will finish it by Friday.",
+          "hi": "मैं इसे शुक्रवार तक पूरा कर लूँगा।"
+        }
+      ],
+      "q": {
+        "en": "Which is a natural reply to “When will your project be finished?”?",
+        "hi": "‘तुम्हारी परियोजना कब पूरी होगी?’ का स्वाभाविक उत्तर कौन-सा है?"
+      },
+      "solution": {
+        "en": "The reply answers the question about time.",
+        "hi": "उत्तर पूछे गए समय की जानकारी देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.response",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "You should not ask anything.",
+          "hi": "तुम्हें कुछ पूछना ही नहीं चाहिए।"
+        },
+        {
+          "en": "The moon is round today.",
+          "hi": "आज चाँद गोल है।"
+        },
+        {
+          "en": "Let us solve an example together.",
+          "hi": "चलो, एक उदाहरण साथ हल करते हैं।"
+        },
+        {
+          "en": "I bought shoes.",
+          "hi": "मैंने जूते खरीदे।"
+        }
+      ],
+      "q": {
+        "en": "What is a suitable response to “I am struggling with maths”?",
+        "hi": "‘मुझे गणित में दिक्कत है।’ पर मित्र का उपयुक्त जवाब क्या है?"
+      },
+      "solution": {
+        "en": "The response offers relevant help.",
+        "hi": "जवाब समस्या से जुड़ा सहायक सुझाव देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.response",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Unrelated events",
+          "hi": "असंबंधित घटनाएँ"
+        },
+        {
+          "en": "Only page size",
+          "hi": "केवल पन्ने का आकार"
+        },
+        {
+          "en": "How many prefixes there will be",
+          "hi": "कितने उपसर्ग होंगे"
+        },
+        {
+          "en": "Characters, situation and their goals",
+          "hi": "पात्र, परिस्थिति और उनका उद्देश्य"
+        }
+      ],
+      "q": {
+        "en": "What is helpful to decide before writing dialogue?",
+        "hi": "संवाद लिखने से पहले क्या तय करना उपयोगी है?"
+      },
+      "solution": {
+        "en": "Choosing characters and context keeps dialogue purposeful.",
+        "hi": "पात्र और प्रसंग तय करने से बातचीत उद्देश्यपूर्ण रहती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.planning",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Alternating questions and replies",
+          "hi": "बारी-बारी प्रश्न और जवाब"
+        },
+        {
+          "en": "One speaker's continuous long speech",
+          "hi": "एक पात्र का लगातार लंबा भाषण"
+        },
+        {
+          "en": "Relevant suggestions",
+          "hi": "संदर्भानुकूल सुझाव"
+        },
+        {
+          "en": "Clear ending",
+          "hi": "स्पष्ट समापन"
+        }
+      ],
+      "q": {
+        "en": "Which practice weakens dialogue?",
+        "hi": "कौन-सा व्यवहार संवाद को कमजोर करता है?"
+      },
+      "solution": {
+        "en": "A lengthy monologue reduces the exchange of ideas.",
+        "hi": "लंबे एकतरफा कथन से विचारों का आदान-प्रदान घटता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.coherence",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Natural, simple conversation",
+          "hi": "स्वाभाविक और सरल बोलचाल"
+        },
+        {
+          "en": "Meaningless words",
+          "hi": "अर्थहीन शब्द"
+        },
+        {
+          "en": "Only poetic lines",
+          "hi": "केवल कविता की पंक्तियाँ"
+        },
+        {
+          "en": "Needlessly difficult bureaucratic language",
+          "hi": "अकारण कठिन सरकारी भाषा"
+        }
+      ],
+      "q": {
+        "en": "What language suits an ordinary conversation between students?",
+        "hi": "दो छात्रों की सामान्य बातचीत में किस भाषा का प्रयोग करें?"
+      },
+      "solution": {
+        "en": "Language fitting the situation sounds believable.",
+        "hi": "पात्र की परिस्थिति के अनुकूल भाषा विश्वसनीय लगती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.style",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Situation, question-response, decision",
+          "hi": "स्थिति, प्रश्न-प्रतिक्रिया, निर्णय"
+        },
+        {
+          "en": "Only a long statement",
+          "hi": "केवल एक लंबा वक्तव्य"
+        },
+        {
+          "en": "Decision, remove title, change topic",
+          "hi": "निर्णय, शीर्षक हटाना, विषय बदलना"
+        },
+        {
+          "en": "Ending, unrelated speech, names",
+          "hi": "समापन, असंबंधित भाषण, नाम"
+        }
+      ],
+      "q": {
+        "en": "Which sequence works well in dialogue?",
+        "hi": "संवाद के लिए कौन-सा क्रम उचित है?"
+      },
+      "solution": {
+        "en": "Dialogue establishes the situation and develops toward an outcome.",
+        "hi": "संवाद पहले स्थिति स्पष्ट करके बातचीत को निष्कर्ष तक ले जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.sequence",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Speaker",
+          "hi": "वक्ता"
+        },
+        {
+          "en": "Title",
+          "hi": "शीर्षक"
+        },
+        {
+          "en": "Listener only",
+          "hi": "श्रोता मात्र"
+        },
+        {
+          "en": "Sender only",
+          "hi": "प्रेषक मात्र"
+        }
+      ],
+      "q": {
+        "en": "What is the person speaking in a dialogue called?",
+        "hi": "संवाद में बोलने वाले को क्या कहते हैं?"
+      },
+      "solution": {
+        "en": "The speaker delivers an utterance.",
+        "hi": "वक्ता किसी बारी का कथन बोलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.role",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Punctuation mark",
+          "hi": "विराम-चिह्न"
+        },
+        {
+          "en": "Introduction",
+          "hi": "भूमिका"
+        },
+        {
+          "en": "Prefix",
+          "hi": "उपसर्ग"
+        },
+        {
+          "en": "Listener",
+          "hi": "श्रोता"
+        }
+      ],
+      "q": {
+        "en": "What is the person receiving an utterance in that turn?",
+        "hi": "जिस पात्र तक कही गई बात पहुँचती है, वह उस बारी में क्या है?"
+      },
+      "solution": {
+        "en": "The listener hears the utterance and may respond.",
+        "hi": "श्रोता कथन सुनता और प्रतिक्रिया दे सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.role",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Student and librarian",
+          "hi": "छात्र और पुस्तकालय प्रभारी"
+        },
+        {
+          "en": "Fish and cloud",
+          "hi": "मछली और बादल"
+        },
+        {
+          "en": "Two unrelated planets",
+          "hi": "दो असंबंधित ग्रह"
+        },
+        {
+          "en": "A list without characters",
+          "hi": "बिना पात्र की सूची"
+        }
+      ],
+      "q": {
+        "en": "Which characters suit a dialogue about finding a library book?",
+        "hi": "पुस्तकालय में किताब खोजने के विषय में कौन-से पात्र उपयुक्त हैं?"
+      },
+      "solution": {
+        "en": "The student can ask and the librarian can guide.",
+        "hi": "छात्र प्रश्न पूछ सकता है और प्रभारी मार्गदर्शन दे सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.context",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "The clouds are beautiful today.",
+          "hi": "आज बादल सुंदर हैं।"
+        },
+        {
+          "en": "There is salt in the kitchen.",
+          "hi": "रसोई में नमक है।"
+        },
+        {
+          "en": "Yes, return it within seven days.",
+          "hi": "हाँ, इसे सात दिन में लौटाना होगा।"
+        },
+        {
+          "en": "The car is blue.",
+          "hi": "गाड़ी नीली है।"
+        }
+      ],
+      "q": {
+        "en": "Which reply is relevant to “May I take this book home?”?",
+        "hi": "‘क्या मैं यह पुस्तक घर ले जा सकता हूँ?’ पर कौन-सा उत्तर विषयानुकूल है?"
+      },
+      "solution": {
+        "en": "The response states permission and its condition.",
+        "hi": "जवाब अनुमति और शर्त स्पष्ट करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.response",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Change the subject.",
+          "hi": "विषय बदल दो।"
+        },
+        {
+          "en": "Throw away the book.",
+          "hi": "किताब फेंक दो।"
+        },
+        {
+          "en": "Open more messages.",
+          "hi": "और अधिक संदेश खोलो।"
+        },
+        {
+          "en": "Turn off unnecessary notifications while studying.",
+          "hi": "पढ़ते समय अनावश्यक सूचनाएँ बंद कर दो।"
+        }
+      ],
+      "q": {
+        "en": "Which practical suggestion responds to distraction from a phone during study?",
+        "hi": "‘पढ़ाई में मोबाइल से ध्यान भटकता है।’ पर व्यावहारिक सुझाव कौन-सा है?"
+      },
+      "solution": {
+        "en": "Disabling notifications may reduce interruptions.",
+        "hi": "सूचनाएँ बंद करने से बाधा कम हो सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.response",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Shall we build a model to collect rainwater?",
+          "hi": "क्या हम बारिश का पानी जमा करने का मॉडल बनाएँ?"
+        },
+        {
+          "en": "I bought shoes.",
+          "hi": "मैंने जूते खरीदे।"
+        },
+        {
+          "en": "Who is the newspaper editor?",
+          "hi": "अखबार का संपादक कौन है?"
+        },
+        {
+          "en": "See you, conversation over.",
+          "hi": "फिर मिलेंगे, बातचीत समाप्त।"
+        }
+      ],
+      "q": {
+        "en": "Which opening line fits a rainwater harvesting project dialogue?",
+        "hi": "वर्षाजल संग्रह की परियोजना पर आरंभिक पंक्ति कौन-सी हो सकती है?"
+      },
+      "solution": {
+        "en": "The first line introduces the topic and purpose.",
+        "hi": "पहली पंक्ति विषय और चर्चा का उद्देश्य बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.opening",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "What was the topic?",
+          "hi": "कौन-सा विषय था?"
+        },
+        {
+          "en": "Okay, tomorrow we will both bring materials.",
+          "hi": "ठीक है, कल दोनों सामग्री लेकर आएँगे।"
+        },
+        {
+          "en": "We never spoke.",
+          "hi": "हमने कोई बात ही नहीं की।"
+        },
+        {
+          "en": "Now let us start an unrelated story.",
+          "hi": "अब एक असंबंधित कहानी शुरू करते हैं।"
+        }
+      ],
+      "q": {
+        "en": "What is a suitable ending to a dialogue about students' preparation?",
+        "hi": "दो छात्रों की तैयारी पर संवाद का अच्छा अंत क्या है?"
+      },
+      "solution": {
+        "en": "This ending establishes the next action.",
+        "hi": "यह समापन आगे की कार्ययोजना तय करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.closing",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "The tree is tall.",
+          "hi": "पेड़ बहुत ऊँचा है।"
+        },
+        {
+          "en": "Do not worry; we can look for it together.",
+          "hi": "चिंता मत करो, हम उसे साथ खोजते हैं।"
+        },
+        {
+          "en": "I will not listen to you.",
+          "hi": "मैं तुम्हारी बात नहीं सुनूँगा।"
+        },
+        {
+          "en": "Good, now stop studying.",
+          "hi": "अच्छा हुआ, अब मत पढ़ो।"
+        }
+      ],
+      "q": {
+        "en": "Which response shows empathy to “I lost my book”?",
+        "hi": "‘मेरी किताब खो गई है’ पर सहानुभूतिपूर्ण प्रतिक्रिया क्या है?"
+      },
+      "solution": {
+        "en": "It acknowledges the problem and offers help.",
+        "hi": "प्रतिक्रिया समस्या को समझकर मदद देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.reaction",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Practice only",
+          "hi": "केवल अभ्यास"
+        },
+        {
+          "en": "An unrelated list without names",
+          "hi": "नाम के बिना असंबंधित सूची"
+        },
+        {
+          "en": "Reena today we will practise with no separation",
+          "hi": "रीना आज हम अभ्यास करेंगे बिना अलगाव"
+        },
+        {
+          "en": "Reena — Today we will practise.",
+          "hi": "रीना — आज हम अभ्यास करेंगे।"
+        }
+      ],
+      "q": {
+        "en": "Which format clearly separates a speaker's name from their speech?",
+        "hi": "पात्र के नाम के बाद कथन अलग दिखाने के लिए कौन-सा रूप उचित है?"
+      },
+      "solution": {
+        "en": "The dash separates the speaker's name and utterance.",
+        "hi": "डैश नाम और कथन को अलग करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.format",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Simply remove the character's name",
+          "hi": "उसका नाम ही हटाएँ"
+        },
+        {
+          "en": "Give the character a turn to ask, respond or suggest",
+          "hi": "उसे प्रश्न, उत्तर या सुझाव देने की बारी दें"
+        },
+        {
+          "en": "Erase all dialogue",
+          "hi": "सभी संवाद मिटाएँ"
+        },
+        {
+          "en": "Add an even longer monologue",
+          "hi": "और लंबा एकतरफा भाषण जोड़ें"
+        }
+      ],
+      "q": {
+        "en": "What should be improved if one character never responds?",
+        "hi": "यदि संवाद में एक पात्र बिल्कुल प्रतिक्रिया नहीं देता, क्या सुधार करें?"
+      },
+      "solution": {
+        "en": "Giving both turns creates a genuine exchange.",
+        "hi": "बारी मिलने से वास्तविक बातचीत बनती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.editing",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Complete the conversation around that length",
+          "hi": "लगभग उसी सीमा में बातचीत पूरी करना"
+        },
+        {
+          "en": "Add 500 unrelated words",
+          "hi": "500 असंबंधित शब्द जोड़ना"
+        },
+        {
+          "en": "Write just one word",
+          "hi": "सिर्फ एक शब्द लिखना"
+        },
+        {
+          "en": "Ignore the instructions",
+          "hi": "निर्देश की उपेक्षा करना"
+        }
+      ],
+      "q": {
+        "en": "If about 100 words are requested, what is appropriate?",
+        "hi": "यदि संवाद के लिए लगभग 100 शब्द माँगे गए हों, क्या करना उचित है?"
+      },
+      "solution": {
+        "en": "Choose necessary turns within the specified length.",
+        "hi": "शब्द-सीमा के अनुसार आवश्यक पंक्तियाँ चुननी चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.wordlimit",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vowel sign",
+          "hi": "अक्षर की मात्रा"
+        },
+        {
+          "en": "Sentence prefix",
+          "hi": "वाक्य का उपसर्ग"
+        },
+        {
+          "en": "The situation of the conversation",
+          "hi": "बातचीत की परिस्थिति"
+        },
+        {
+          "en": "Only word count",
+          "hi": "सिर्फ शब्द-संख्या"
+        }
+      ],
+      "q": {
+        "en": "What does prasang mean in dialogue writing?",
+        "hi": "‘प्रसंग’ का संवाद-लेखन में अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Context identifies the situation in which the conversation occurs.",
+        "hi": "प्रसंग बताता है कि बात किस स्थिति में हो रही है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.context",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH40-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Remove all responses",
+          "hi": "सभी प्रतिक्रियाएँ हटा दें"
+        },
+        {
+          "en": "Keep one silent while the other speaks",
+          "hi": "एक को चुप रखकर दूसरे को बोलने दें"
+        },
+        {
+          "en": "Let both present reasons and responses",
+          "hi": "दोनों को कारण और प्रतिक्रिया रखने का अवसर दें"
+        },
+        {
+          "en": "Change the topic",
+          "hi": "विषय बदल दें"
+        }
+      ],
+      "q": {
+        "en": "How can dialogue show two different viewpoints?",
+        "hi": "दो पात्रों के अलग मत दिखाने का उचित तरीका क्या है?"
+      },
+      "solution": {
+        "en": "Reasons and responses make disagreement meaningful.",
+        "hi": "कारण और प्रतिक्रिया से मतभेद अर्थपूर्ण बनता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH40.coherence",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Dialogue Writing",
+    "hi": "संवाद-लेखन"
+  },
+  "version": "1.0"
+}

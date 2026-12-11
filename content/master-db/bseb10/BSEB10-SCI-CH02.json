@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH02",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Baking soda solution",
+          "hi": "खाने के सोडे का विलयन"
+        },
+        {
+          "en": "Limewater",
+          "hi": "चूने का पानी"
+        },
+        {
+          "en": "Lemon juice",
+          "hi": "नींबू का रस"
+        },
+        {
+          "en": "Soap solution",
+          "hi": "साबुन विलयन"
+        }
+      ],
+      "q": {
+        "en": "A sample turns blue litmus red. Which household liquid could it be?",
+        "hi": "एक नमूना नीले लिटमस को लाल करता है। वह कौन-सा घरेलू द्रव हो सकता है?"
+      },
+      "solution": {
+        "en": "Lemon juice contains citric acid.",
+        "hi": "नींबू के रस में सिट्रिक अम्ल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.indicators",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Neutral",
+          "hi": "उदासीन"
+        },
+        {
+          "en": "Basic",
+          "hi": "क्षारीय"
+        },
+        {
+          "en": "Always pure water",
+          "hi": "सदैव शुद्ध जल"
+        },
+        {
+          "en": "Acidic",
+          "hi": "अम्लीय"
+        }
+      ],
+      "q": {
+        "en": "A turmeric stain turns reddish brown when rubbed with a cleaning liquid. What is the likely nature of the liquid?",
+        "hi": "सफाई के द्रव से हल्दी का दाग लाल-भूरा हो जाता है। द्रव की संभावित प्रकृति क्या है?"
+      },
+      "solution": {
+        "en": "Turmeric changes to reddish brown in a base.",
+        "hi": "हल्दी क्षारक में लाल-भूरी हो जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.indicators",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Methyl orange",
+          "hi": "मेथिल ऑरेंज"
+        },
+        {
+          "en": "Common salt",
+          "hi": "साधारण नमक"
+        },
+        {
+          "en": "Phenolphthalein",
+          "hi": "फीनॉल्फ्थेलिन"
+        },
+        {
+          "en": "Litmus",
+          "hi": "लिटमस"
+        }
+      ],
+      "q": {
+        "en": "Which indicator is obtained from lichens?",
+        "hi": "कौन-सा सूचक लाइकेन से प्राप्त होता है?"
+      },
+      "solution": {
+        "en": "Litmus is a natural dye extracted from lichens.",
+        "hi": "लिटमस लाइकेन से प्राप्त प्राकृतिक रंजक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.indicators",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dilute NaOH",
+          "hi": "तनु NaOH"
+        },
+        {
+          "en": "Neutral NaCl",
+          "hi": "उदासीन NaCl"
+        },
+        {
+          "en": "Dilute HCl",
+          "hi": "तनु HCl"
+        },
+        {
+          "en": "Distilled water",
+          "hi": "आसुत जल"
+        }
+      ],
+      "q": {
+        "en": "A colourless phenolphthalein sample becomes pink after adding a solution. Which solution could have been added?",
+        "hi": "रंगहीन फीनॉल्फ्थेलिन किसी विलयन को मिलाने पर गुलाबी होता है। कौन-सा विलयन मिलाया गया होगा?"
+      },
+      "solution": {
+        "en": "Phenolphthalein turns pink in alkaline conditions.",
+        "hi": "फीनॉल्फ्थेलिन क्षारीय दशा में गुलाबी होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.indicators",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mg(NO₃)₂",
+          "hi": "Mg(NO₃)₂"
+        },
+        {
+          "en": "MgCl₂",
+          "hi": "MgCl₂"
+        },
+        {
+          "en": "MgCO₃",
+          "hi": "MgCO₃"
+        },
+        {
+          "en": "MgSO₄",
+          "hi": "MgSO₄"
+        }
+      ],
+      "q": {
+        "en": "Which salt forms when magnesium reacts with dilute sulfuric acid?",
+        "hi": "मैग्नीशियम तनु सल्फ्यूरिक अम्ल से अभिक्रिया करे तो कौन-सा लवण बनता है?"
+      },
+      "solution": {
+        "en": "Mg + H₂SO₄ → MgSO₄ + H₂.",
+        "hi": "Mg + H₂SO₄ → MgSO₄ + H₂।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.metal_reaction",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Hydrogen",
+          "hi": "हाइड्रोजन"
+        },
+        {
+          "en": "Nitrogen",
+          "hi": "नाइट्रोजन"
+        },
+        {
+          "en": "Carbon dioxide",
+          "hi": "कार्बन डाइऑक्साइड"
+        },
+        {
+          "en": "Chlorine",
+          "hi": "क्लोरीन"
+        }
+      ],
+      "q": {
+        "en": "A gas released by Mg and dilute HCl burns with a pop. What is it?",
+        "hi": "Mg और तनु HCl से निकली गैस जलने पर पॉप ध्वनि देती है। यह क्या है?"
+      },
+      "solution": {
+        "en": "Hydrogen produces a characteristic pop on ignition.",
+        "hi": "हाइड्रोजन जलने पर विशेष पॉप ध्वनि देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.metal_reaction",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "NaCl",
+          "hi": "NaCl"
+        },
+        {
+          "en": "CaO",
+          "hi": "CaO"
+        },
+        {
+          "en": "CaCl₂",
+          "hi": "CaCl₂"
+        },
+        {
+          "en": "CaSO₄",
+          "hi": "CaSO₄"
+        }
+      ],
+      "q": {
+        "en": "What is the salt product of CaCO₃ + 2HCl → ?",
+        "hi": "CaCO₃ + 2HCl की अभिक्रिया में लवण उत्पाद क्या है?"
+      },
+      "solution": {
+        "en": "The other products are water and CO₂.",
+        "hi": "अन्य उत्पाद जल और CO₂ हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.carbonate",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "HCl",
+          "hi": "HCl"
+        },
+        {
+          "en": "CaCO₃",
+          "hi": "CaCO₃"
+        },
+        {
+          "en": "NaOH",
+          "hi": "NaOH"
+        },
+        {
+          "en": "CaCl₂",
+          "hi": "CaCl₂"
+        }
+      ],
+      "q": {
+        "en": "Which compound is responsible for initial cloudiness when CO₂ enters limewater?",
+        "hi": "CO₂ चूने के पानी में प्रवाहित करने पर आरंभिक धुंधलापन किस यौगिक से आता है?"
+      },
+      "solution": {
+        "en": "Insoluble calcium carbonate forms.",
+        "hi": "अविलेय कैल्शियम कार्बोनेट बनता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.carbonate",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "NaHCO₃",
+          "hi": "NaHCO₃"
+        },
+        {
+          "en": "NaCl",
+          "hi": "NaCl"
+        },
+        {
+          "en": "Cu",
+          "hi": "Cu"
+        },
+        {
+          "en": "KNO₃",
+          "hi": "KNO₃"
+        }
+      ],
+      "q": {
+        "en": "Which reactant gives CO₂ with dilute HCl?",
+        "hi": "कौन-सा अभिकारक तनु HCl के साथ CO₂ देता है?"
+      },
+      "solution": {
+        "en": "Bicarbonate reacts with acid to release CO₂.",
+        "hi": "बाइकार्बोनेट अम्ल के साथ CO₂ देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.carbonate",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "H₂O",
+          "hi": "H₂O"
+        },
+        {
+          "en": "KNO₃",
+          "hi": "KNO₃"
+        },
+        {
+          "en": "KOH",
+          "hi": "KOH"
+        },
+        {
+          "en": "HNO₃",
+          "hi": "HNO₃"
+        }
+      ],
+      "q": {
+        "en": "What is the salt in KOH + HNO₃ → KNO₃ + H₂O?",
+        "hi": "KOH + HNO₃ → KNO₃ + H₂O में लवण क्या है?"
+      },
+      "solution": {
+        "en": "Potassium nitrate forms from acid-base neutralisation.",
+        "hi": "अम्ल-क्षारक उदासीनीकरण से पोटैशियम नाइट्रेट बनता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.neutralization",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "SO₂",
+          "hi": "SO₂"
+        },
+        {
+          "en": "NO₂",
+          "hi": "NO₂"
+        },
+        {
+          "en": "MgO",
+          "hi": "MgO"
+        },
+        {
+          "en": "CO₂",
+          "hi": "CO₂"
+        }
+      ],
+      "q": {
+        "en": "Which oxide neutralises hydrochloric acid to give magnesium chloride?",
+        "hi": "कौन-सा ऑक्साइड हाइड्रोक्लोरिक अम्ल को उदासीन करके मैग्नीशियम क्लोराइड देता है?"
+      },
+      "solution": {
+        "en": "MgO is a basic metal oxide.",
+        "hi": "MgO क्षारीय धातु ऑक्साइड है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.neutralization",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Na₂O",
+          "hi": "Na₂O"
+        },
+        {
+          "en": "MgO",
+          "hi": "MgO"
+        },
+        {
+          "en": "CaO",
+          "hi": "CaO"
+        },
+        {
+          "en": "CO₂",
+          "hi": "CO₂"
+        }
+      ],
+      "q": {
+        "en": "Which oxide forms carbonic acid on dissolving in water?",
+        "hi": "कौन-सा ऑक्साइड जल में घुलकर कार्बोनिक अम्ल बनाता है?"
+      },
+      "solution": {
+        "en": "CO₂ reacts with water to form H₂CO₃.",
+        "hi": "CO₂ जल से H₂CO₃ बनाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.neutralization",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "HCl is always basic",
+          "hi": "HCl सदैव क्षारीय है"
+        },
+        {
+          "en": "Water is needed for hydronium formation",
+          "hi": "हाइड्रोनियम बनने के लिए जल चाहिए"
+        },
+        {
+          "en": "Litmus is a metal",
+          "hi": "लिटमस धातु है"
+        },
+        {
+          "en": "HCl contains no hydrogen",
+          "hi": "HCl में हाइड्रोजन नहीं है"
+        }
+      ],
+      "q": {
+        "en": "Why does dry HCl gas not turn dry blue litmus red?",
+        "hi": "शुष्क HCl गैस शुष्क नीले लिटमस को लाल क्यों नहीं करती?"
+      },
+      "solution": {
+        "en": "Acidity of HCl is expressed through ions in water.",
+        "hi": "HCl की अम्लीयता जल में आयन बनने से प्रकट होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.ions",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "H₂",
+          "hi": "H₂"
+        },
+        {
+          "en": "O₂",
+          "hi": "O₂"
+        },
+        {
+          "en": "OH⁻",
+          "hi": "OH⁻"
+        },
+        {
+          "en": "H₃O⁺",
+          "hi": "H₃O⁺"
+        }
+      ],
+      "q": {
+        "en": "Which particle forms when H⁺ combines with H₂O?",
+        "hi": "H⁺ के H₂O से जुड़ने पर कौन-सा कण बनता है?"
+      },
+      "solution": {
+        "en": "A proton attaches to a water molecule.",
+        "hi": "प्रोटॉन जल के अणु से जुड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.ions",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "It contains mobile ions",
+          "hi": "इसमें गतिशील आयन होते हैं"
+        },
+        {
+          "en": "Water becomes a metal",
+          "hi": "जल धातु बनता है"
+        },
+        {
+          "en": "It contains free copper",
+          "hi": "इसमें मुक्त ताँबा होता है"
+        },
+        {
+          "en": "It has no charged particles",
+          "hi": "इसमें आवेशित कण नहीं होते"
+        }
+      ],
+      "q": {
+        "en": "Why does an aqueous acid conduct electricity?",
+        "hi": "जलीय अम्ल विद्युत चालन क्यों करता है?"
+      },
+      "solution": {
+        "en": "Mobile ions carry charge in solution.",
+        "hi": "गतिशील आयन विलयन में आवेश ले जाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.ions",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Taste the acid",
+          "hi": "अम्ल चखें"
+        },
+        {
+          "en": "Slowly add acid to water with stirring",
+          "hi": "हिलाते हुए धीरे-धीरे अम्ल को जल में मिलाएँ"
+        },
+        {
+          "en": "Pour water quickly into acid",
+          "hi": "अम्ल में तेजी से जल डालें"
+        },
+        {
+          "en": "Heat the acid first",
+          "hi": "पहले अम्ल गरम करें"
+        }
+      ],
+      "q": {
+        "en": "Which method is safe when diluting concentrated acid in a supervised laboratory?",
+        "hi": "प्रयोगशाला में सांद्र अम्ल को तनु करने की सुरक्षित विधि कौन-सी है?"
+      },
+      "solution": {
+        "en": "Dilution releases heat; adding acid slowly to water reduces splashing risk.",
+        "hi": "तनुकरण में ऊष्मा निकलती है; धीरे अम्ल मिलाने से छींटों का जोखिम घटता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.dilution",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "pH 12",
+          "hi": "pH 12"
+        },
+        {
+          "en": "pH 2",
+          "hi": "pH 2"
+        },
+        {
+          "en": "pH 7",
+          "hi": "pH 7"
+        },
+        {
+          "en": "pH 4",
+          "hi": "pH 4"
+        }
+      ],
+      "q": {
+        "en": "At 25°C, which sample has the highest hydrogen ion concentration?",
+        "hi": "25°C पर किस नमूने में हाइड्रोजन आयन सांद्रता सर्वाधिक है?"
+      },
+      "solution": {
+        "en": "Lower pH corresponds to higher hydrogen ion concentration.",
+        "hi": "कम pH अधिक हाइड्रोजन आयन सांद्रता दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.ph",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "It becomes strongly alkaline",
+          "hi": "प्रबल क्षारीय हो जाती है"
+        },
+        {
+          "en": "It stays unchanged",
+          "hi": "अपरिवर्तित रहती है"
+        },
+        {
+          "en": "It decreases",
+          "hi": "घटती है"
+        },
+        {
+          "en": "It increases",
+          "hi": "बढ़ती है"
+        }
+      ],
+      "q": {
+        "en": "At 25°C, a liquid changes from pH 4 to pH 6. What happens to its acidity?",
+        "hi": "25°C पर द्रव का pH 4 से 6 हो जाता है। उसकी अम्लीयता का क्या होता है?"
+      },
+      "solution": {
+        "en": "Increasing pH below 7 means decreasing acidity.",
+        "hi": "7 से नीचे pH बढ़ने का अर्थ अम्लीयता घटना है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.ph",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "13.0",
+          "hi": "13.0"
+        },
+        {
+          "en": "6.9",
+          "hi": "6.9"
+        },
+        {
+          "en": "11.0",
+          "hi": "11.0"
+        }
+      ],
+      "q": {
+        "en": "Which pH is closest to neutrality at 25°C?",
+        "hi": "25°C पर कौन-सा pH उदासीनता के सबसे निकट है?"
+      },
+      "solution": {
+        "en": "Neutral pH is 7 at 25°C.",
+        "hi": "25°C पर उदासीन pH 7 है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.ph",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "They form stomach acid",
+          "hi": "वे आमाशय का अम्ल बनाते हैं"
+        },
+        {
+          "en": "They neutralise excess stomach acid",
+          "hi": "वे आमाशय के अतिरिक्त अम्ल को उदासीन करते हैं"
+        },
+        {
+          "en": "They increase acidity",
+          "hi": "वे अम्लीयता बढ़ाते हैं"
+        },
+        {
+          "en": "They remove all water",
+          "hi": "वे पूरा जल हटा देते हैं"
+        }
+      ],
+      "q": {
+        "en": "Why are antacids generally mild bases?",
+        "hi": "प्रतिअम्ल सामान्यतः दुर्बल क्षारक क्यों होते हैं?"
+      },
+      "solution": {
+        "en": "A mild base helps neutralise excess gastric acid.",
+        "hi": "दुर्बल क्षारक अतिरिक्त जठर अम्ल को उदासीन करने में सहायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.ph",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Acid dissolves its minerals",
+          "hi": "अम्ल उसके खनिज घोलता है"
+        },
+        {
+          "en": "Acid adds enamel",
+          "hi": "अम्ल इनेमल जोड़ता है"
+        },
+        {
+          "en": "Acid makes enamel magnetic",
+          "hi": "अम्ल इनेमल चुंबकीय बनाता है"
+        },
+        {
+          "en": "Acid creates iron",
+          "hi": "अम्ल लोहा बनाता है"
+        }
+      ],
+      "q": {
+        "en": "Why can acidic conditions in the mouth harm tooth enamel?",
+        "hi": "मुख की अम्लीय दशा दाँत के इनेमल को क्यों नुकसान पहुँचा सकती है?"
+      },
+      "solution": {
+        "en": "Low pH promotes enamel demineralisation.",
+        "hi": "कम pH इनेमल के विखनिजीकरण को बढ़ाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.ph",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "KCl and CaCl₂",
+          "hi": "KCl और CaCl₂"
+        },
+        {
+          "en": "MgSO₄ and KNO₃",
+          "hi": "MgSO₄ और KNO₃"
+        },
+        {
+          "en": "CaCO₃ and CuSO₄",
+          "hi": "CaCO₃ और CuSO₄"
+        },
+        {
+          "en": "NaCl and Na₂SO₄",
+          "hi": "NaCl और Na₂SO₄"
+        }
+      ],
+      "q": {
+        "en": "Which pair belongs to the sodium salt family?",
+        "hi": "कौन-सा युग्म सोडियम लवण परिवार का है?"
+      },
+      "solution": {
+        "en": "Both salts contain the sodium ion.",
+        "hi": "दोनों लवणों में सोडियम आयन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.salts",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "HCl and KOH",
+          "hi": "HCl और KOH"
+        },
+        {
+          "en": "H₂SO₄ and NaOH",
+          "hi": "H₂SO₄ और NaOH"
+        },
+        {
+          "en": "HNO₃ and KOH",
+          "hi": "HNO₃ और KOH"
+        },
+        {
+          "en": "HCl and Mg(OH)₂",
+          "hi": "HCl और Mg(OH)₂"
+        }
+      ],
+      "q": {
+        "en": "Which acid-base pair can produce potassium chloride?",
+        "hi": "कौन-सा अम्ल-क्षारक युग्म पोटैशियम क्लोराइड बना सकता है?"
+      },
+      "solution": {
+        "en": "KOH + HCl → KCl + H₂O.",
+        "hi": "KOH + HCl → KCl + H₂O।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.salts",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Hydrogen",
+          "hi": "हाइड्रोजन"
+        },
+        {
+          "en": "Nitrogen",
+          "hi": "नाइट्रोजन"
+        },
+        {
+          "en": "Chlorine",
+          "hi": "क्लोरीन"
+        },
+        {
+          "en": "Carbon dioxide",
+          "hi": "कार्बन डाइऑक्साइड"
+        }
+      ],
+      "q": {
+        "en": "Which gas is released at the anode in the chlor-alkali process?",
+        "hi": "क्लोर-क्षार प्रक्रिया में ऐनोड पर कौन-सी गैस निकलती है?"
+      },
+      "solution": {
+        "en": "Chloride ions are oxidised to Cl₂ at the anode.",
+        "hi": "ऐनोड पर क्लोराइड आयनों का उपचयन होकर Cl₂ बनती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.salts",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Chlorine",
+          "hi": "क्लोरीन"
+        },
+        {
+          "en": "Sulfur dioxide",
+          "hi": "सल्फर डाइऑक्साइड"
+        },
+        {
+          "en": "Hydrogen",
+          "hi": "हाइड्रोजन"
+        },
+        {
+          "en": "Carbon monoxide",
+          "hi": "कार्बन मोनोऑक्साइड"
+        }
+      ],
+      "q": {
+        "en": "Which gas is released at the cathode during electrolysis of brine?",
+        "hi": "नमक के जलीय विलयन के विद्युत अपघटन में कैथोड पर कौन-सी गैस निकलती है?"
+      },
+      "solution": {
+        "en": "Water is reduced to hydrogen at the cathode.",
+        "hi": "कैथोड पर जल का अपचयन होकर हाइड्रोजन बनती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.salts",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "It releases iron",
+          "hi": "यह लोहा छोड़ता है"
+        },
+        {
+          "en": "It produces chlorine",
+          "hi": "यह क्लोरीन बनाता है"
+        },
+        {
+          "en": "It absorbs all gas",
+          "hi": "यह सारी गैस सोखता है"
+        },
+        {
+          "en": "It releases CO₂",
+          "hi": "यह CO₂ छोड़ता है"
+        }
+      ],
+      "q": {
+        "en": "Why does baking soda help dough rise when heated?",
+        "hi": "खाने का सोडा गर्म करने पर आटे को फूलने में क्यों मदद करता है?"
+      },
+      "solution": {
+        "en": "Carbon dioxide bubbles expand the dough.",
+        "hi": "कार्बन डाइऑक्साइड के बुलबुले आटे को फैलाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.useful_salts",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Na₂CO₃·10H₂O",
+          "hi": "Na₂CO₃·10H₂O"
+        },
+        {
+          "en": "CaSO₄·2H₂O",
+          "hi": "CaSO₄·2H₂O"
+        },
+        {
+          "en": "NaCl·2H₂O",
+          "hi": "NaCl·2H₂O"
+        },
+        {
+          "en": "NaHCO₃",
+          "hi": "NaHCO₃"
+        }
+      ],
+      "q": {
+        "en": "Which compound remains after anhydrous sodium carbonate takes up ten water molecules per formula unit?",
+        "hi": "निर्जल सोडियम कार्बोनेट प्रति सूत्र इकाई दस जल अणु ग्रहण करे तो कौन-सा यौगिक बनता है?"
+      },
+      "solution": {
+        "en": "The decahydrate is washing soda.",
+        "hi": "दशजलयोजित लवण धोने का सोडा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.useful_salts",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "It releases nitrogen",
+          "hi": "यह नाइट्रोजन छोड़ता है"
+        },
+        {
+          "en": "It changes into copper",
+          "hi": "यह ताँबा बन जाता है"
+        },
+        {
+          "en": "It sets into gypsum",
+          "hi": "यह जिप्सम बनकर कठोर होता है"
+        },
+        {
+          "en": "It forms sodium chloride",
+          "hi": "यह सोडियम क्लोराइड बनाता है"
+        }
+      ],
+      "q": {
+        "en": "What happens to plaster of Paris after mixing with the required water?",
+        "hi": "प्लास्टर ऑफ पेरिस में आवश्यक जल मिलाने पर क्या होता है?"
+      },
+      "solution": {
+        "en": "Hydration converts plaster into gypsum.",
+        "hi": "जलयोजन से प्लास्टर जिप्सम बनता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.useful_salts",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "NaCl",
+          "hi": "NaCl"
+        },
+        {
+          "en": "CaSO₄·2H₂O",
+          "hi": "CaSO₄·2H₂O"
+        },
+        {
+          "en": "Na₂CO₃·10H₂O",
+          "hi": "Na₂CO₃·10H₂O"
+        },
+        {
+          "en": "CuSO₄·5H₂O",
+          "hi": "CuSO₄·5H₂O"
+        }
+      ],
+      "q": {
+        "en": "Which hydrate loses water and becomes white anhydrous CuSO₄ on heating?",
+        "hi": "कौन-सा जलयोजित लवण गर्म करने पर जल खोकर सफेद निर्जल CuSO₄ बनता है?"
+      },
+      "solution": {
+        "en": "Copper sulfate pentahydrate loses its water of crystallisation.",
+        "hi": "कॉपर सल्फेट पंचजलयोजित लवण क्रिस्टलन जल खोता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.useful_salts",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH02-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Copper metal",
+          "hi": "ताँबा धातु"
+        },
+        {
+          "en": "Dry slaked lime",
+          "hi": "शुष्क बुझा चूना"
+        },
+        {
+          "en": "Gypsum",
+          "hi": "जिप्सम"
+        },
+        {
+          "en": "Sodium chloride crystals",
+          "hi": "सोडियम क्लोराइड क्रिस्टल"
+        }
+      ],
+      "q": {
+        "en": "Which reagent is used with chlorine to prepare bleaching powder in the school-level process?",
+        "hi": "विद्यालयी विधि में क्लोरीन के साथ विरंजक चूर्ण बनाने हेतु कौन-सा अभिकारक लेते हैं?"
+      },
+      "solution": {
+        "en": "Chlorine reacts with dry Ca(OH)₂ to form bleaching powder.",
+        "hi": "क्लोरीन शुष्क Ca(OH)₂ से अभिक्रिया करके विरंजक चूर्ण बनाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH02.useful_salts",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Acids, Bases and Salts",
+    "hi": "अम्ल, क्षारक एवं लवण"
+  },
+  "version": "1.0"
+}

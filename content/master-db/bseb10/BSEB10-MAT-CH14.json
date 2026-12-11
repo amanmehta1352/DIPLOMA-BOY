@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH14",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ],
+      "q": {
+        "en": "For grouped data, N=40; median class lower limit=10, preceding cumulative frequency=14, class frequency=12, width=10. Find the median.",
+        "hi": "वर्गीकृत आँकड़ों में N=40, माध्यक वर्ग की निम्न सीमा 10, उससे पहले संचयी बारंबारता 14, उसकी बारंबारता 12 और चौड़ाई 10 है। माध्यक?"
+      },
+      "solution": {
+        "en": "Median=l+[(N/2−cf)/f]h=10+[(20−14)/12]×10=15.",
+        "hi": "Median=l+[(N/2−cf)/f]h=10+[(20−14)/12]×10=15।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.median",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        }
+      ],
+      "q": {
+        "en": "Three continuous classes have equal width 12, middle-class lower limit 40, and frequencies 3, 11, 7 respectively. Find the mode.",
+        "hi": "समान चौड़ाई के तीन सतत वर्गों में मध्य वर्ग की निम्न सीमा 40, चौड़ाई 12 और क्रमशः बारंबारताएँ 3, 11, 7 हैं। बहुलक?"
+      },
+      "solution": {
+        "en": "The middle class is modal. Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=40+(11−3)×12/(22−3−7)=48.",
+        "hi": "मध्य वर्ग बहुलक वर्ग है। Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=40+(11−3)×12/(22−3−7)=48।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.mode",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "59",
+          "hi": "59"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        },
+        {
+          "en": "61",
+          "hi": "61"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        }
+      ],
+      "q": {
+        "en": "Class marks are [45, 55, 65] with respective frequencies [2, 4, 4]. Find the mean.",
+        "hi": "वर्ग चिह्न [45, 55, 65] तथा बारंबारताएँ क्रमशः [2, 4, 4] हैं। माध्य?"
+      },
+      "solution": {
+        "en": "Σfx=2×45+4×55+4×65=570. Σf=10. Mean=570/10=57.",
+        "hi": "Σfx=2×45+4×55+4×65=570। Σf=10। माध्य=570/10=57।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.direct_mean",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "71",
+          "hi": "71"
+        }
+      ],
+      "q": {
+        "en": "Class marks are [55, 65, 75] with respective frequencies [2, 4, 4]. Find the mean.",
+        "hi": "वर्ग चिह्न [55, 65, 75] तथा बारंबारताएँ क्रमशः [2, 4, 4] हैं। माध्य?"
+      },
+      "solution": {
+        "en": "Σfx=2×55+4×65+4×75=670. Σf=10. Mean=670/10=67.",
+        "hi": "Σfx=2×55+4×65+4×75=670। Σf=10। माध्य=670/10=67।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.direct_mean",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ],
+      "q": {
+        "en": "Find the class mark of interval 40–48.",
+        "hi": "वर्ग अंतराल 40–48 का वर्ग चिह्न?"
+      },
+      "solution": {
+        "en": "x=(lower+upper limit)/2=(40+48)/2=44.",
+        "hi": "x=(निम्न+उच्च सीमा)/2=(40+48)/2=44।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.class_mark",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ],
+      "q": {
+        "en": "For grouped data, N=40; median class lower limit=30, preceding cumulative frequency=14, class frequency=12, width=10. Find the median.",
+        "hi": "वर्गीकृत आँकड़ों में N=40, माध्यक वर्ग की निम्न सीमा 30, उससे पहले संचयी बारंबारता 14, उसकी बारंबारता 12 और चौड़ाई 10 है। माध्यक?"
+      },
+      "solution": {
+        "en": "Median=l+[(N/2−cf)/f]h=30+[(20−14)/12]×10=35.",
+        "hi": "Median=l+[(N/2−cf)/f]h=30+[(20−14)/12]×10=35।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.median",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ],
+      "q": {
+        "en": "For grouped data, N=40; median class lower limit=40, preceding cumulative frequency=14, class frequency=12, width=10. Find the median.",
+        "hi": "वर्गीकृत आँकड़ों में N=40, माध्यक वर्ग की निम्न सीमा 40, उससे पहले संचयी बारंबारता 14, उसकी बारंबारता 12 और चौड़ाई 10 है। माध्यक?"
+      },
+      "solution": {
+        "en": "Median=l+[(N/2−cf)/f]h=40+[(20−14)/12]×10=45.",
+        "hi": "Median=l+[(N/2−cf)/f]h=40+[(20−14)/12]×10=45।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.median",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ],
+      "q": {
+        "en": "Assumed mean is 24, Σfd=120 and Σf=40. Find the actual mean.",
+        "hi": "कल्पित माध्य 24, Σfd=120 और Σf=40 हैं। वास्तविक माध्य?"
+      },
+      "solution": {
+        "en": "x̄=a+Σfd/Σf=24+120/40=27.",
+        "hi": "x̄=a+Σfd/Σf=24+120/40=27।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.assumed_mean",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ],
+      "q": {
+        "en": "Find the class mark of interval 30–38.",
+        "hi": "वर्ग अंतराल 30–38 का वर्ग चिह्न?"
+      },
+      "solution": {
+        "en": "x=(lower+upper limit)/2=(30+38)/2=34.",
+        "hi": "x=(निम्न+उच्च सीमा)/2=(30+38)/2=34।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.class_mark",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ],
+      "q": {
+        "en": "Assumed mean is 25, Σfd=150 and Σf=50. Find the actual mean.",
+        "hi": "कल्पित माध्य 25, Σfd=150 और Σf=50 हैं। वास्तविक माध्य?"
+      },
+      "solution": {
+        "en": "x̄=a+Σfd/Σf=25+150/50=28.",
+        "hi": "x̄=a+Σfd/Σf=25+150/50=28।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.assumed_mean",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ],
+      "q": {
+        "en": "Three continuous classes have equal width 12, middle-class lower limit 10, and frequencies 3, 11, 7 respectively. Find the mode.",
+        "hi": "समान चौड़ाई के तीन सतत वर्गों में मध्य वर्ग की निम्न सीमा 10, चौड़ाई 12 और क्रमशः बारंबारताएँ 3, 11, 7 हैं। बहुलक?"
+      },
+      "solution": {
+        "en": "The middle class is modal. Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=10+(11−3)×12/(22−3−7)=18.",
+        "hi": "मध्य वर्ग बहुलक वर्ग है। Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=10+(11−3)×12/(22−3−7)=18।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.mode",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ],
+      "q": {
+        "en": "Assumed mean is 21, Σfd=30 and Σf=10. Find the actual mean.",
+        "hi": "कल्पित माध्य 21, Σfd=30 और Σf=10 हैं। वास्तविक माध्य?"
+      },
+      "solution": {
+        "en": "x̄=a+Σfd/Σf=21+30/10=24.",
+        "hi": "x̄=a+Σfd/Σf=21+30/10=24।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.assumed_mean",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ],
+      "q": {
+        "en": "Assumed mean is 22, Σfd=60 and Σf=20. Find the actual mean.",
+        "hi": "कल्पित माध्य 22, Σfd=60 और Σf=20 हैं। वास्तविक माध्य?"
+      },
+      "solution": {
+        "en": "x̄=a+Σfd/Σf=22+60/20=25.",
+        "hi": "x̄=a+Σfd/Σf=22+60/20=25।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.assumed_mean",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "20–30",
+          "hi": "20–30"
+        },
+        {
+          "en": "10–20",
+          "hi": "10–20"
+        },
+        {
+          "en": "0–10",
+          "hi": "0–10"
+        },
+        {
+          "en": "30–40",
+          "hi": "30–40"
+        }
+      ],
+      "q": {
+        "en": "Classes 0–10, 10–20, 20–30, 30–40 have frequencies 4, 5, 13, 8. Find the median class.",
+        "hi": "वर्ग 0–10, 10–20, 20–30, 30–40 की बारंबारताएँ 4, 5, 13, 8 हैं। माध्यक वर्ग?"
+      },
+      "solution": {
+        "en": "N=30, N/2=15. Cumulative frequencies are 4,9,22,30; 22 is the first exceeding 15, so 20–30.",
+        "hi": "N=30, N/2=15। संचयी बारंबारताएँ 4,9,22,30; 15 पहली बार 22 से कम है। वर्ग 20–30।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.median_class",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ],
+      "q": {
+        "en": "Using step deviation, a=32, h=5, Σfu=4, Σf=20. Find the mean.",
+        "hi": "पग-विचलन विधि में a=32, h=5, Σfu=4, Σf=20 है। माध्य?"
+      },
+      "solution": {
+        "en": "x̄=a+hΣfu/Σf=32+5×4/20=33.",
+        "hi": "x̄=a+hΣfu/Σf=32+5×4/20=33।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.step_deviation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ],
+      "q": {
+        "en": "Three continuous classes have equal width 12, middle-class lower limit 30, and frequencies 3, 11, 7 respectively. Find the mode.",
+        "hi": "समान चौड़ाई के तीन सतत वर्गों में मध्य वर्ग की निम्न सीमा 30, चौड़ाई 12 और क्रमशः बारंबारताएँ 3, 11, 7 हैं। बहुलक?"
+      },
+      "solution": {
+        "en": "The middle class is modal. Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=30+(11−3)×12/(22−3−7)=38.",
+        "hi": "मध्य वर्ग बहुलक वर्ग है। Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=30+(11−3)×12/(22−3−7)=38।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.mode",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ],
+      "q": {
+        "en": "Class marks are [15, 25, 35] with respective frequencies [2, 4, 4]. Find the mean.",
+        "hi": "वर्ग चिह्न [15, 25, 35] तथा बारंबारताएँ क्रमशः [2, 4, 4] हैं। माध्य?"
+      },
+      "solution": {
+        "en": "Σfx=2×15+4×25+4×35=270. Σf=10. Mean=270/10=27.",
+        "hi": "Σfx=2×15+4×25+4×35=270। Σf=10। माध्य=270/10=27।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.direct_mean",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ],
+      "q": {
+        "en": "Four successive classes have frequencies [3, 7, 12, 4]. Find the cumulative frequency through the third class.",
+        "hi": "चार क्रमिक वर्गों की बारंबारताएँ [3, 7, 12, 4] हैं। तीसरे वर्ग तक संचयी बारंबारता?"
+      },
+      "solution": {
+        "en": "Sum of first three frequencies=3+7+12=22.",
+        "hi": "पहले तीन वर्गों का योग=3+7+12=22।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.cumulative_frequency",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        }
+      ],
+      "q": {
+        "en": "Class marks are [35, 45, 55] with respective frequencies [2, 4, 4]. Find the mean.",
+        "hi": "वर्ग चिह्न [35, 45, 55] तथा बारंबारताएँ क्रमशः [2, 4, 4] हैं। माध्य?"
+      },
+      "solution": {
+        "en": "Σfx=2×35+4×45+4×55=470. Σf=10. Mean=470/10=47.",
+        "hi": "Σfx=2×35+4×45+4×55=470। Σf=10। माध्य=470/10=47।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.direct_mean",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ],
+      "q": {
+        "en": "Four successive classes have frequencies [5, 8, 9, 6]. Find the cumulative frequency through the third class.",
+        "hi": "चार क्रमिक वर्गों की बारंबारताएँ [5, 8, 9, 6] हैं। तीसरे वर्ग तक संचयी बारंबारता?"
+      },
+      "solution": {
+        "en": "Sum of first three frequencies=5+8+9=22.",
+        "hi": "पहले तीन वर्गों का योग=5+8+9=22।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.cumulative_frequency",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "58",
+          "hi": "58"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        }
+      ],
+      "q": {
+        "en": "Find the class mark of interval 50–58.",
+        "hi": "वर्ग अंतराल 50–58 का वर्ग चिह्न?"
+      },
+      "solution": {
+        "en": "x=(lower+upper limit)/2=(50+58)/2=54.",
+        "hi": "x=(निम्न+उच्च सीमा)/2=(50+58)/2=54।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.class_mark",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ],
+      "q": {
+        "en": "Mean is 24 and median is 27. Estimate the mode using the empirical relation.",
+        "hi": "माध्य 24 और माध्यक 27 है। अनुभवजन्य संबंध से बहुलक का अनुमान?"
+      },
+      "solution": {
+        "en": "Mode≈3×median−2×mean=81−48=33.",
+        "hi": "बहुलक≈3×माध्यक−2×माध्य=81−48=33।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.empirical_relation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ],
+      "q": {
+        "en": "For grouped data, N=40; median class lower limit=20, preceding cumulative frequency=14, class frequency=12, width=10. Find the median.",
+        "hi": "वर्गीकृत आँकड़ों में N=40, माध्यक वर्ग की निम्न सीमा 20, उससे पहले संचयी बारंबारता 14, उसकी बारंबारता 12 और चौड़ाई 10 है। माध्यक?"
+      },
+      "solution": {
+        "en": "Median=l+[(N/2−cf)/f]h=20+[(20−14)/12]×10=25.",
+        "hi": "Median=l+[(N/2−cf)/f]h=20+[(20−14)/12]×10=25।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.median",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ],
+      "q": {
+        "en": "Find the class mark of interval 20–28.",
+        "hi": "वर्ग अंतराल 20–28 का वर्ग चिह्न?"
+      },
+      "solution": {
+        "en": "x=(lower+upper limit)/2=(20+28)/2=24.",
+        "hi": "x=(निम्न+उच्च सीमा)/2=(20+28)/2=24।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.class_mark",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ],
+      "q": {
+        "en": "For grouped data, N=40; median class lower limit=50, preceding cumulative frequency=14, class frequency=12, width=10. Find the median.",
+        "hi": "वर्गीकृत आँकड़ों में N=40, माध्यक वर्ग की निम्न सीमा 50, उससे पहले संचयी बारंबारता 14, उसकी बारंबारता 12 और चौड़ाई 10 है। माध्यक?"
+      },
+      "solution": {
+        "en": "Median=l+[(N/2−cf)/f]h=50+[(20−14)/12]×10=55.",
+        "hi": "Median=l+[(N/2−cf)/f]h=50+[(20−14)/12]×10=55।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.median",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ],
+      "q": {
+        "en": "Three continuous classes have equal width 12, middle-class lower limit 20, and frequencies 3, 11, 7 respectively. Find the mode.",
+        "hi": "समान चौड़ाई के तीन सतत वर्गों में मध्य वर्ग की निम्न सीमा 20, चौड़ाई 12 और क्रमशः बारंबारताएँ 3, 11, 7 हैं। बहुलक?"
+      },
+      "solution": {
+        "en": "The middle class is modal. Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=20+(11−3)×12/(22−3−7)=28.",
+        "hi": "मध्य वर्ग बहुलक वर्ग है। Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=20+(11−3)×12/(22−3−7)=28।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.mode",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ],
+      "q": {
+        "en": "Using step deviation, a=31, h=5, Σfu=2, Σf=10. Find the mean.",
+        "hi": "पग-विचलन विधि में a=31, h=5, Σfu=2, Σf=10 है। माध्य?"
+      },
+      "solution": {
+        "en": "x̄=a+hΣfu/Σf=31+5×2/10=32.",
+        "hi": "x̄=a+hΣfu/Σf=31+5×2/10=32।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.step_deviation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ],
+      "q": {
+        "en": "Using step deviation, a=35, h=5, Σfu=10, Σf=50. Find the mean.",
+        "hi": "पग-विचलन विधि में a=35, h=5, Σfu=10, Σf=50 है। माध्य?"
+      },
+      "solution": {
+        "en": "x̄=a+hΣfu/Σf=35+5×10/50=36.",
+        "hi": "x̄=a+hΣfu/Σf=35+5×10/50=36।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.step_deviation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ],
+      "q": {
+        "en": "Using step deviation, a=33, h=5, Σfu=6, Σf=30. Find the mean.",
+        "hi": "पग-विचलन विधि में a=33, h=5, Σfu=6, Σf=30 है। माध्य?"
+      },
+      "solution": {
+        "en": "x̄=a+hΣfu/Σf=33+5×6/30=34.",
+        "hi": "x̄=a+hΣfu/Σf=33+5×6/30=34।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.step_deviation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH14-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "20–30",
+          "hi": "20–30"
+        },
+        {
+          "en": "0–10",
+          "hi": "0–10"
+        },
+        {
+          "en": "30–40",
+          "hi": "30–40"
+        },
+        {
+          "en": "10–20",
+          "hi": "10–20"
+        }
+      ],
+      "q": {
+        "en": "Classes 0–10, 10–20, 20–30, 30–40 have frequencies 3, 12, 9, 4 respectively. Which is the modal class?",
+        "hi": "वर्ग 0–10, 10–20, 20–30, 30–40 की बारंबारताएँ क्रमशः 3, 12, 9, 4 हैं। बहुलक वर्ग कौन-सा है?"
+      },
+      "solution": {
+        "en": "The greatest frequency is 12, belonging to 10–20.",
+        "hi": "सबसे बड़ी बारंबारता 12 है, जो 10–20 की है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH14.modal_class",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Statistics",
+    "hi": "सांख्यिकी"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH09",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Extinction",
+          "hi": "विलुप्ति"
+        },
+        {
+          "en": "Absence of segregation",
+          "hi": "पृथक्करण का अभाव"
+        },
+        {
+          "en": "Fossilisation",
+          "hi": "जीवाश्मीकरण"
+        },
+        {
+          "en": "Variation",
+          "hi": "विविधता"
+        }
+      ],
+      "q": {
+        "en": "What does a difference in leaf size among offspring of one plant illustrate?",
+        "hi": "एक ही पौधे की संततियों में पत्तियों का आकार अलग मिले तो यह किसका उदाहरण है?"
+      },
+      "solution": {
+        "en": "Differences among offspring are variation.",
+        "hi": "संततियों के बीच अंतर विविधता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.variation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Normal respiration",
+          "hi": "सामान्य श्वसन"
+        },
+        {
+          "en": "Change during DNA copying",
+          "hi": "DNA प्रतिलिपि में परिवर्तन"
+        },
+        {
+          "en": "Dehydration",
+          "hi": "शरीर का निर्जलीकरण"
+        },
+        {
+          "en": "Food digestion alone",
+          "hi": "केवल भोजन का पाचन"
+        }
+      ],
+      "q": {
+        "en": "Which process can generate new genetic variation?",
+        "hi": "नई आनुवंशिक विविधता किस प्रक्रिया से उत्पन्न हो सकती है?"
+      },
+      "solution": {
+        "en": "DNA sequence changes can generate genetic variation.",
+        "hi": "DNA अनुक्रम में परिवर्तन आनुवंशिक विविधता का स्रोत हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.variation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "DNA",
+          "hi": "DNA"
+        },
+        {
+          "en": "Water",
+          "hi": "जल"
+        },
+        {
+          "en": "Starch",
+          "hi": "स्टार्च"
+        },
+        {
+          "en": "Fat",
+          "hi": "वसा"
+        }
+      ],
+      "q": {
+        "en": "Which principal molecule carries inherited information from parent to offspring?",
+        "hi": "जनक से संतान तक आनुवंशिक सूचना पहुँचाने वाला प्रमुख अणु कौन है?"
+      },
+      "solution": {
+        "en": "DNA stores hereditary information.",
+        "hi": "DNA में आनुवंशिक सूचना संचित रहती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.heredity",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Fossils",
+          "hi": "जीवाश्म"
+        },
+        {
+          "en": "Tissues",
+          "hi": "ऊतक"
+        },
+        {
+          "en": "Organs",
+          "hi": "अंग"
+        },
+        {
+          "en": "Alleles",
+          "hi": "एलील"
+        }
+      ],
+      "q": {
+        "en": "What are T and t of a pea height gene?",
+        "hi": "मटर के T और t एक ही जीन के क्या हैं?"
+      },
+      "solution": {
+        "en": "Alternative forms of a gene are alleles.",
+        "hi": "एक जीन के वैकल्पिक रूप एलील हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.alleles",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Genotype",
+          "hi": "जीन प्रारूप"
+        },
+        {
+          "en": "Phenotype",
+          "hi": "प्रकट लक्षण"
+        },
+        {
+          "en": "Trophic level",
+          "hi": "पोषी स्तर"
+        },
+        {
+          "en": "Habitat",
+          "hi": "आवास"
+        }
+      ],
+      "q": {
+        "en": "A tall pea has the genetic combination Tt. What does Tt represent?",
+        "hi": "लंबे मटर का आनुवंशिक संयोजन Tt है। Tt किसे दर्शाता है?"
+      },
+      "solution": {
+        "en": "Tt describes the allele combination, not visible height.",
+        "hi": "Tt एलीलों का संयोजन है, न कि दिखाई देने वाली लंबाई।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.genotype",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Environmental influence",
+          "hi": "पर्यावरण का प्रभाव"
+        },
+        {
+          "en": "Fossil formation",
+          "hi": "जीवाश्म बनना"
+        },
+        {
+          "en": "Immediate speciation",
+          "hi": "जाति का तत्काल उद्भव"
+        },
+        {
+          "en": "Definite absence of chromosomes",
+          "hi": "गुणसूत्रों का निश्चित अभाव"
+        }
+      ],
+      "q": {
+        "en": "If plants have identical genes but different light availability, what can explain growth differences?",
+        "hi": "यदि पौधे के जीन समान हों लेकिन प्रकाश की उपलब्धता अलग हो, तो वृद्धि में अंतर किससे समझा जा सकता है?"
+      },
+      "solution": {
+        "en": "Environment can influence phenotype.",
+        "hi": "प्रकट लक्षणों पर वातावरण भी प्रभाव डालता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.phenotype",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Genetic seed colour",
+          "hi": "आनुवंशिक बीज रंग"
+        },
+        {
+          "en": "Inherited blood group",
+          "hi": "वंशागत रक्त समूह"
+        },
+        {
+          "en": "Genetic flower colour",
+          "hi": "आनुवंशिक पुष्प रंग"
+        },
+        {
+          "en": "Strong arms developed by exercise",
+          "hi": "अभ्यास से विकसित मजबूत भुजाएँ"
+        }
+      ],
+      "q": {
+        "en": "Which trait is not normally expected to be inherited in the same form?",
+        "hi": "किस लक्षण का संतति में उसी रूप में वंशागत होना सामान्यतः अपेक्षित नहीं है?"
+      },
+      "solution": {
+        "en": "Exercise does not necessarily alter germ-cell DNA.",
+        "hi": "व्यायाम जनन कोशिकाओं के DNA में आवश्यक परिवर्तन नहीं करता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.acquired",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      ],
+      "q": {
+        "en": "With complete dominance, what fraction of Tt × tt offspring are expected to be tall?",
+        "hi": "पूर्ण प्रभाविता में Tt पौधे को tt से संकरित करने पर लंबे पौधों का अपेक्षित अंश क्या है?"
+      },
+      "solution": {
+        "en": "Tt and tt are equally likely; only Tt is tall.",
+        "hi": "Tt और tt समान संभावना से बनते हैं; केवल Tt लंबा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.monohybrid",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "0%",
+          "hi": "0%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        }
+      ],
+      "q": {
+        "en": "What is the probability of dwarf offspring from TT × Tt?",
+        "hi": "TT × Tt संकरण में बौनी संतति की संभावना कितनी है?"
+      },
+      "solution": {
+        "en": "Every offspring receives T from the TT parent.",
+        "hi": "हर संतति को TT जनक से T मिलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.monohybrid",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        }
+      ],
+      "q": {
+        "en": "How many tt plants are expected among 80 Tt × Tt offspring?",
+        "hi": "Tt × Tt में 80 संततियों में कितने tt पौधे अपेक्षित हैं?"
+      },
+      "solution": {
+        "en": "The expected probability of tt is 1/4; 80/4=20.",
+        "hi": "tt की अपेक्षित संभावना 1/4 है; 80/4=20।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.monohybrid",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "q": {
+        "en": "How many height alleles does one normal gamete of a Tt parent carry?",
+        "hi": "Tt जनक से बनने वाले किसी एक सामान्य युग्मक में ऊँचाई के कितने एलील होंगे?"
+      },
+      "solution": {
+        "en": "Alleles segregate during gamete formation.",
+        "hi": "युग्मक बनने में एलील अलग होते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.segregation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Tt",
+          "hi": "Tt"
+        },
+        {
+          "en": "TtT",
+          "hi": "TtT"
+        },
+        {
+          "en": "tt",
+          "hi": "tt"
+        },
+        {
+          "en": "TT",
+          "hi": "TT"
+        }
+      ],
+      "q": {
+        "en": "If both dwarf pea parents are tt, what genotype will their offspring have?",
+        "hi": "यदि दो बौने मटर पौधों का जीन प्रारूप tt है, तो उनकी संतति का जीन प्रारूप क्या होगा?"
+      },
+      "solution": {
+        "en": "Both parents can contribute only t.",
+        "hi": "दोनों जनक केवल t एलील दे सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.monohybrid",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "100%",
+          "hi": "100%"
+        },
+        {
+          "en": "0%",
+          "hi": "0%"
+        }
+      ],
+      "q": {
+        "en": "What is the expected probability of heterozygous offspring in Tt × Tt?",
+        "hi": "Tt × Tt में विषमयुग्मजी संतति की अपेक्षित संभावना क्या है?"
+      },
+      "solution": {
+        "en": "Two of the four possible combinations are Tt.",
+        "hi": "चार संभावित संयोजनों में दो Tt हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.monohybrid",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Two T alleles",
+          "hi": "दो T एलील"
+        },
+        {
+          "en": "At least one T",
+          "hi": "कम से कम एक T"
+        },
+        {
+          "en": "Two t alleles",
+          "hi": "दो t एलील"
+        },
+        {
+          "en": "One T and one t",
+          "hi": "केवल एक T और एक t"
+        }
+      ],
+      "q": {
+        "en": "Under complete dominance, what is required for a dwarf pea plant?",
+        "hi": "पूर्ण प्रभाविता में बौना पौधा मिलने के लिए कौन-सी शर्त जरूरी है?"
+      },
+      "solution": {
+        "en": "The recessive trait appears in tt.",
+        "hi": "अप्रभावी लक्षण tt में दिखाई देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.monohybrid",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "tt never forms",
+          "hi": "tt कभी बनता ही नहीं"
+        },
+        {
+          "en": "The T allele disappeared",
+          "hi": "T एलील समाप्त हो गया"
+        },
+        {
+          "en": "Chance variation is possible in a small sample",
+          "hi": "छोटे समूह में संयोग संभव है"
+        },
+        {
+          "en": "Segregation is impossible",
+          "hi": "पृथक्करण असंभव है"
+        }
+      ],
+      "q": {
+        "en": "If all four actual Tt × Tt offspring are tall, what conclusion is appropriate?",
+        "hi": "Tt × Tt की चार वास्तविक संततियों में चारों लंबे हों तो क्या निष्कर्ष उचित है?"
+      },
+      "solution": {
+        "en": "Expected ratios need not occur exactly in small samples.",
+        "hi": "सैद्धांतिक अनुपात हर छोटे समूह में ठीक नहीं मिलता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.probability",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        }
+      ],
+      "q": {
+        "en": "How many pairs of autosomes are in a typical human somatic cell?",
+        "hi": "सामान्य मानव शरीर कोशिका में अलैंगिक गुणसूत्रों के कितने जोड़े होते हैं?"
+      },
+      "solution": {
+        "en": "One of the 23 pairs is the sex-chromosome pair.",
+        "hi": "23 जोड़ों में एक जोड़ा लैंगिक गुणसूत्रों का है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.chromosome",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "XX",
+          "hi": "XX"
+        },
+        {
+          "en": "XY",
+          "hi": "XY"
+        },
+        {
+          "en": "Y only",
+          "hi": "केवल Y"
+        },
+        {
+          "en": "YY",
+          "hi": "YY"
+        }
+      ],
+      "q": {
+        "en": "In the typical XX/XY model, what forms when a Y-bearing sperm fertilises an X-bearing egg?",
+        "hi": "सामान्य XX/XY मॉडल में Y-युक्त शुक्राणु और X-युक्त अंडाणु के मिलने से क्या बनेगा?"
+      },
+      "solution": {
+        "en": "The sex chromosomes from the two gametes form XY.",
+        "hi": "दो युग्मकों के लैंगिक गुणसूत्र मिलकर XY बनाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.sex_determination",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Both obligatorily",
+          "hi": "दोनों साथ अनिवार्यतः"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        },
+        {
+          "en": "X or Y",
+          "hi": "X या Y"
+        },
+        {
+          "en": "Y only",
+          "hi": "केवल Y"
+        }
+      ],
+      "q": {
+        "en": "In the typical XX/XY model, which sex chromosome can sperm contribute?",
+        "hi": "सामान्य XX/XY मॉडल में X या Y में से कौन-सा गुणसूत्र शुक्राणु दे सकता है?"
+      },
+      "solution": {
+        "en": "A typical sperm carries either X or Y.",
+        "hi": "सामान्य शुक्राणु X या Y में से एक ले जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.sex_determination",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Genetic material from two parents combines",
+          "hi": "दो जनकों की आनुवंशिक सामग्री मिलती है"
+        },
+        {
+          "en": "Offspring receive no genes",
+          "hi": "संतति को कोई जीन नहीं मिलता"
+        },
+        {
+          "en": "DNA is completely destroyed",
+          "hi": "DNA पूरी तरह नष्ट होता है"
+        },
+        {
+          "en": "All gametes are always identical",
+          "hi": "सभी युग्मक सदैव समान होते हैं"
+        }
+      ],
+      "q": {
+        "en": "Why can sexual reproduction produce different genetic combinations in offspring?",
+        "hi": "लैंगिक जनन से संतति में अलग आनुवंशिक संयोजन क्यों बन सकते हैं?"
+      },
+      "solution": {
+        "en": "Fusion of different gametes allows new combinations.",
+        "hi": "अलग युग्मकों के मिलने से नए संयोजन संभव हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.variation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Artificial pollination",
+          "hi": "कृत्रिम परागण"
+        },
+        {
+          "en": "Fossilisation",
+          "hi": "जीवाश्मीकरण"
+        },
+        {
+          "en": "Natural selection",
+          "hi": "प्राकृतिक चयन"
+        },
+        {
+          "en": "Decomposition",
+          "hi": "अपघटन"
+        }
+      ],
+      "q": {
+        "en": "If drought-tolerant plants leave more offspring during drought, which process is illustrated?",
+        "hi": "सूखे में कम पानी पर जीवित रहने वाले पौधे अधिक संतति छोड़ें तो कौन-सी प्रक्रिया समझ आती है?"
+      },
+      "solution": {
+        "en": "Organisms with favourable heritable variations may reproduce more successfully.",
+        "hi": "अनुकूल वंशागत विविधता वाले जीव अधिक सफलतापूर्वक जनन कर सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.selection",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only body count",
+          "hi": "केवल शरीर की गिनती"
+        },
+        {
+          "en": "Current environment",
+          "hi": "वर्तमान पर्यावरण"
+        },
+        {
+          "en": "Only birth date",
+          "hi": "केवल जन्म की तारीख"
+        },
+        {
+          "en": "Only the organism's name",
+          "hi": "केवल जीव का नाम"
+        }
+      ],
+      "q": {
+        "en": "What can determine whether a variation is advantageous?",
+        "hi": "किसी विविधता का लाभ किस पर निर्भर कर सकता है?"
+      },
+      "solution": {
+        "en": "The same variation may have different effects in different environments.",
+        "hi": "एक ही विविधता अलग वातावरण में अलग प्रभाव डाल सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.selection",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Biological evolution",
+          "hi": "जैव विकास"
+        },
+        {
+          "en": "Digestion",
+          "hi": "पाचन"
+        },
+        {
+          "en": "Excretion",
+          "hi": "उत्सर्जन"
+        },
+        {
+          "en": "Osmosis",
+          "hi": "परासरण"
+        }
+      ],
+      "q": {
+        "en": "What is a change in inherited trait frequencies over generations called?",
+        "hi": "पीढ़ियों में किसी जनसंख्या के वंशागत लक्षणों की आवृत्ति बदलना क्या कहलाता है?"
+      },
+      "solution": {
+        "en": "Evolution is generational genetic change in populations.",
+        "hi": "जैव विकास जनसंख्या में पीढ़ीगत आनुवंशिक बदलाव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.evolution",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Guaranteed increase in gene flow",
+          "hi": "जीन प्रवाह अनिवार्यतः बढ़ना"
+        },
+        {
+          "en": "Geographical isolation",
+          "hi": "भौगोलिक पृथक्करण"
+        },
+        {
+          "en": "Complete genetic identity",
+          "hi": "पूर्ण आनुवंशिक समानता"
+        },
+        {
+          "en": "Immediate fertilisation",
+          "hi": "तत्काल निषेचन"
+        }
+      ],
+      "q": {
+        "en": "A mountain forms between two populations. Which factor may increase?",
+        "hi": "दो जनसमूहों के बीच पर्वत बनने से कौन-सा कारक बढ़ सकता है?"
+      },
+      "solution": {
+        "en": "A physical barrier can reduce contact between populations.",
+        "hi": "भौतिक अवरोध समूहों का संपर्क कम कर सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.speciation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "A single day of weather change",
+          "hi": "केवल एक दिन का मौसम परिवर्तन"
+        },
+        {
+          "en": "Long-term reproductive isolation",
+          "hi": "लंबे समय तक जनन पृथक्करण"
+        },
+        {
+          "en": "Absence of all variation",
+          "hi": "सभी विविधताओं का अभाव"
+        },
+        {
+          "en": "Always unrestricted interbreeding",
+          "hi": "सदैव मुक्त संकरण"
+        }
+      ],
+      "q": {
+        "en": "Which condition may contribute to formation of a new species?",
+        "hi": "नई प्रजाति बनने की दिशा में कौन-सी स्थिति सहायक हो सकती है?"
+      },
+      "solution": {
+        "en": "Reproductive isolation can allow genetic differences to accumulate.",
+        "hi": "जनन पृथक्करण से समूहों के आनुवंशिक अंतर बढ़ सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.speciation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gamete",
+          "hi": "युग्मक"
+        },
+        {
+          "en": "Allele",
+          "hi": "एलील"
+        },
+        {
+          "en": "Hormone",
+          "hi": "हार्मोन"
+        },
+        {
+          "en": "Fossil",
+          "hi": "जीवाश्म"
+        }
+      ],
+      "q": {
+        "en": "An ancient organism's impression preserved in rock is an example of what?",
+        "hi": "चट्टान में संरक्षित प्राचीन जीव का छाप किसका उदाहरण है?"
+      },
+      "solution": {
+        "en": "Preserved remains or impressions of ancient organisms are fossils.",
+        "hi": "प्राचीन जीवों के अवशेष या छाप जीवाश्म कहलाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.fossils",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Always newer",
+          "hi": "हमेशा नया"
+        },
+        {
+          "en": "Exactly the same age",
+          "hi": "ठीक समान आयु का"
+        },
+        {
+          "en": "Not a fossil",
+          "hi": "जीवाश्म नहीं"
+        },
+        {
+          "en": "Older than one in an upper layer",
+          "hi": "ऊपरी परत से पुराना"
+        }
+      ],
+      "q": {
+        "en": "In undisturbed sedimentary strata, a fossil in a lower layer is generally what?",
+        "hi": "अविचलित अवसादी चट्टानों की नीचे की परत में जीवाश्म सामान्यतः कैसा होगा?"
+      },
+      "solution": {
+        "en": "Older undisturbed sedimentary layers generally lie below younger ones.",
+        "hi": "अविचलित परतों में पुरानी परतें सामान्यतः नीचे रहती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.fossils",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Acquired muscle growth",
+          "hi": "अर्जित पेशी वृद्धि"
+        },
+        {
+          "en": "Analogy only",
+          "hi": "समरूपता मात्र"
+        },
+        {
+          "en": "Asexual reproduction",
+          "hi": "अलैंगिक जनन"
+        },
+        {
+          "en": "Homology",
+          "hi": "समजातता"
+        }
+      ],
+      "q": {
+        "en": "Human arms and whale forelimbs have similar underlying bone plans. What does this indicate?",
+        "hi": "मनुष्य की भुजा और व्हेल के अग्रपाद की मूल अस्थि योजना समान है। यह क्या दर्शाती है?"
+      },
+      "solution": {
+        "en": "Similar underlying structure indicates common ancestry.",
+        "hi": "समान मूल संरचना साझा पूर्वज का संकेत देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.homology",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gametes",
+          "hi": "जनन कोशिकाएँ"
+        },
+        {
+          "en": "Vestigial organs",
+          "hi": "अवशेषी अंग"
+        },
+        {
+          "en": "Analogous organs",
+          "hi": "समरूप अंग"
+        },
+        {
+          "en": "Homologous organs",
+          "hi": "समजात अंग"
+        }
+      ],
+      "q": {
+        "en": "Butterfly and bird wings both enable flight but differ in basic structure. What are they?",
+        "hi": "तितली और पक्षी के पंख उड़ान का समान कार्य करते हैं लेकिन मूल संरचना भिन्न है। ये कैसे अंग हैं?"
+      },
+      "solution": {
+        "en": "Similar function with different underlying structure indicates analogy.",
+        "hi": "समान कार्य और भिन्न मूल संरचना समरूपता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.analogy",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Neither has DNA",
+          "hi": "दोनों में DNA नहीं है"
+        },
+        {
+          "en": "Both have identical ages",
+          "hi": "दोनों की आयु समान होना"
+        },
+        {
+          "en": "One always evolved directly from the other",
+          "hi": "एक हमेशा दूसरी से बनी है"
+        },
+        {
+          "en": "Possible common ancestry",
+          "hi": "साझा पूर्वज की संभावना"
+        }
+      ],
+      "q": {
+        "en": "What is the most reasonable evolutionary interpretation of similar basic structures in two living species?",
+        "hi": "दो वर्तमान प्रजातियों में समान मूल संरचना होने का सबसे उचित विकासीय अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Homologous structures provide evidence of shared ancestry.",
+        "hi": "समजात संरचनाएँ साझा वंश के प्रमाण देती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.evolution",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH09-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Necessarily lethal",
+          "hi": "अनिवार्यतः घातक"
+        },
+        {
+          "en": "Necessarily advantageous",
+          "hi": "अनिवार्यतः लाभकारी"
+        },
+        {
+          "en": "Approximately neutral",
+          "hi": "लगभग तटस्थ"
+        },
+        {
+          "en": "Fossil",
+          "hi": "जीवाश्म"
+        }
+      ],
+      "q": {
+        "en": "If a genetic variation neither helps nor harms reproduction, how may it be described?",
+        "hi": "यदि कोई आनुवंशिक भिन्नता जीव के जनन पर न लाभ दे न हानि, तो उसे क्या कहा जा सकता है?"
+      },
+      "solution": {
+        "en": "Not all variations are beneficial or harmful.",
+        "hi": "सभी विविधताएँ लाभकारी या हानिकारक नहीं होतीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH09.selection",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Heredity and Evolution",
+    "hi": "आनुवंशिकता एवं जैव विकास"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH10",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "40°",
+          "hi": "40°"
+        },
+        {
+          "en": "140°",
+          "hi": "140°"
+        },
+        {
+          "en": "130°",
+          "hi": "130°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ],
+      "q": {
+        "en": "PA and PB are tangents to circle O. If ∠AOB=40°, find ∠APB.",
+        "hi": "PA और PB वृत्त O की स्पर्शरेखाएँ हैं। ∠AOB=40° है। ∠APB कितना है?"
+      },
+      "solution": {
+        "en": "∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−40°=140°.",
+        "hi": "∠OAP=∠OBP=90°। चतुर्भुज के कोणों का योग 360° है। ∠APB=180°−40°=140°।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.angle_between_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "Two",
+          "hi": "दो"
+        },
+        {
+          "en": "One",
+          "hi": "एक"
+        },
+        {
+          "en": "Three",
+          "hi": "तीन"
+        }
+      ],
+      "q": {
+        "en": "At how many points does a tangent meet a circle?",
+        "hi": "स्पर्शरेखा और वृत्त का कितने बिंदुओं पर प्रतिच्छेद होता है?"
+      },
+      "solution": {
+        "en": "By definition a tangent has one common point.",
+        "hi": "स्पर्शरेखा की परिभाषा में एक साझा बिंदु होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.tangent",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "10 cm",
+          "hi": "10 cm"
+        },
+        {
+          "en": "11 cm",
+          "hi": "11 cm"
+        },
+        {
+          "en": "22 cm",
+          "hi": "22 cm"
+        }
+      ],
+      "q": {
+        "en": "A circle has radius 11 cm. Find the perpendicular distance from its centre to a tangent.",
+        "hi": "एक वृत्त की त्रिज्या 11 सेमी है। केंद्र से स्पर्शरेखा की लंबवत दूरी कितनी है?"
+      },
+      "solution": {
+        "en": "The radius to the point of contact is perpendicular to the tangent. Distance = radius = 11 cm.",
+        "hi": "स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है। दूरी = त्रिज्या = 11 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.radius_perpendicular",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "56 cm",
+          "hi": "56 cm"
+        },
+        {
+          "en": "28 cm",
+          "hi": "28 cm"
+        },
+        {
+          "en": "20 cm",
+          "hi": "20 cm"
+        },
+        {
+          "en": "32 cm",
+          "hi": "32 cm"
+        }
+      ],
+      "q": {
+        "en": "PA and PB are tangents from external point P. If PA+PB=56 cm, find PB.",
+        "hi": "बाह्य बिंदु P से PA और PB स्पर्शरेखाएँ हैं। PA+PB=56 सेमी है। PB?"
+      },
+      "solution": {
+        "en": "Tangents from P are equal. 2PB=56, so PB=28 cm.",
+        "hi": "एक ही बाह्य बिंदु से PA=PB। 2PB=56 ⇒ PB=28 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.equal_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Tangent",
+          "hi": "स्पर्शरेखा"
+        },
+        {
+          "en": "Secant",
+          "hi": "छेदक"
+        },
+        {
+          "en": "Centre",
+          "hi": "केंद्र"
+        },
+        {
+          "en": "Radius",
+          "hi": "त्रिज्या"
+        }
+      ],
+      "q": {
+        "en": "A line meeting a circle at two distinct points is called?",
+        "hi": "दो अलग बिंदुओं पर वृत्त को काटने वाली रेखा?"
+      },
+      "solution": {
+        "en": "A secant intersects at two distinct points.",
+        "hi": "दो प्रतिच्छेद बिंदु होने पर रेखा छेदक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.secant",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "36 cm",
+          "hi": "36 cm"
+        },
+        {
+          "en": "39 cm",
+          "hi": "39 cm"
+        },
+        {
+          "en": "24 cm",
+          "hi": "24 cm"
+        },
+        {
+          "en": "54 cm",
+          "hi": "54 cm"
+        }
+      ],
+      "q": {
+        "en": "A circle has centre O, radius 15 cm and external point P with OP=39 cm. Find tangent PT.",
+        "hi": "केंद्र O वाले वृत्त की त्रिज्या 15 सेमी और बाह्य बिंदु P के लिए OP=39 सेमी है। स्पर्शरेखा PT की लंबाई?"
+      },
+      "solution": {
+        "en": "OT⊥PT. PT²=OP²−OT²=(39)²−(15)²=1296. PT=36 cm.",
+        "hi": "OT⊥PT। PT²=OP²−OT²=(39)²−(15)²=1296। PT=36 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.tangent_length",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "26 cm",
+          "hi": "26 cm"
+        },
+        {
+          "en": "13 cm",
+          "hi": "13 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        }
+      ],
+      "q": {
+        "en": "A circle has radius 13 cm. Find the perpendicular distance from its centre to a tangent.",
+        "hi": "एक वृत्त की त्रिज्या 13 सेमी है। केंद्र से स्पर्शरेखा की लंबवत दूरी कितनी है?"
+      },
+      "solution": {
+        "en": "The radius to the point of contact is perpendicular to the tangent. Distance = radius = 13 cm.",
+        "hi": "स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है। दूरी = त्रिज्या = 13 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.radius_perpendicular",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "64 cm",
+          "hi": "64 cm"
+        },
+        {
+          "en": "144 cm",
+          "hi": "144 cm"
+        },
+        {
+          "en": "104 cm",
+          "hi": "104 cm"
+        },
+        {
+          "en": "96 cm",
+          "hi": "96 cm"
+        }
+      ],
+      "q": {
+        "en": "A circle has centre O, radius 40 cm and external point P with OP=104 cm. Find tangent PT.",
+        "hi": "केंद्र O वाले वृत्त की त्रिज्या 40 सेमी और बाह्य बिंदु P के लिए OP=104 सेमी है। स्पर्शरेखा PT की लंबाई?"
+      },
+      "solution": {
+        "en": "OT⊥PT. PT²=OP²−OT²=(104)²−(40)²=9216. PT=96 cm.",
+        "hi": "OT⊥PT। PT²=OP²−OT²=(104)²−(40)²=9216। PT=96 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.tangent_length",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "52 cm",
+          "hi": "52 cm"
+        },
+        {
+          "en": "32 cm",
+          "hi": "32 cm"
+        },
+        {
+          "en": "72 cm",
+          "hi": "72 cm"
+        },
+        {
+          "en": "48 cm",
+          "hi": "48 cm"
+        }
+      ],
+      "q": {
+        "en": "A circle has centre O, radius 20 cm and external point P with OP=52 cm. Find tangent PT.",
+        "hi": "केंद्र O वाले वृत्त की त्रिज्या 20 सेमी और बाह्य बिंदु P के लिए OP=52 सेमी है। स्पर्शरेखा PT की लंबाई?"
+      },
+      "solution": {
+        "en": "OT⊥PT. PT²=OP²−OT²=(52)²−(20)²=2304. PT=48 cm.",
+        "hi": "OT⊥PT। PT²=OP²−OT²=(52)²−(20)²=2304। PT=48 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.tangent_length",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "24 cm",
+          "hi": "24 cm"
+        },
+        {
+          "en": "26 cm",
+          "hi": "26 cm"
+        },
+        {
+          "en": "36 cm",
+          "hi": "36 cm"
+        },
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        }
+      ],
+      "q": {
+        "en": "A circle has centre O, radius 10 cm and external point P with OP=26 cm. Find tangent PT.",
+        "hi": "केंद्र O वाले वृत्त की त्रिज्या 10 सेमी और बाह्य बिंदु P के लिए OP=26 सेमी है। स्पर्शरेखा PT की लंबाई?"
+      },
+      "solution": {
+        "en": "OT⊥PT. PT²=OP²−OT²=(26)²−(10)²=576. PT=24 cm.",
+        "hi": "OT⊥PT। PT²=OP²−OT²=(26)²−(10)²=576। PT=24 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.tangent_length",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "48 cm",
+          "hi": "48 cm"
+        },
+        {
+          "en": "78 cm",
+          "hi": "78 cm"
+        },
+        {
+          "en": "108 cm",
+          "hi": "108 cm"
+        },
+        {
+          "en": "72 cm",
+          "hi": "72 cm"
+        }
+      ],
+      "q": {
+        "en": "A circle has centre O, radius 30 cm and external point P with OP=78 cm. Find tangent PT.",
+        "hi": "केंद्र O वाले वृत्त की त्रिज्या 30 सेमी और बाह्य बिंदु P के लिए OP=78 सेमी है। स्पर्शरेखा PT की लंबाई?"
+      },
+      "solution": {
+        "en": "OT⊥PT. PT²=OP²−OT²=(78)²−(30)²=5184. PT=72 cm.",
+        "hi": "OT⊥PT। PT²=OP²−OT²=(78)²−(30)²=5184। PT=72 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.tangent_length",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "q": {
+        "en": "A circle has radius 13 cm and P lies 12 cm from its centre. How many tangents can be drawn from P?",
+        "hi": "त्रिज्या 13 सेमी वाले वृत्त के केंद्र से P की दूरी 12 सेमी है। P से कितनी स्पर्शरेखाएँ खींची जा सकती हैं?"
+      },
+      "solution": {
+        "en": "OP=12 < r=13. P is inside the circle; hence 0 tangents.",
+        "hi": "OP=12 < r=13। P अंदर है; अतः 0 स्पर्शरेखाएँ।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.number_of_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "17 cm",
+          "hi": "17 cm"
+        },
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "34 cm",
+          "hi": "34 cm"
+        },
+        {
+          "en": "18 cm",
+          "hi": "18 cm"
+        }
+      ],
+      "q": {
+        "en": "A circle has radius 17 cm. Find the perpendicular distance from its centre to a tangent.",
+        "hi": "एक वृत्त की त्रिज्या 17 सेमी है। केंद्र से स्पर्शरेखा की लंबवत दूरी कितनी है?"
+      },
+      "solution": {
+        "en": "The radius to the point of contact is perpendicular to the tangent. Distance = radius = 17 cm.",
+        "hi": "स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है। दूरी = त्रिज्या = 17 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.radius_perpendicular",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "q": {
+        "en": "A circle has radius 11 cm and P lies 10 cm from its centre. How many tangents can be drawn from P?",
+        "hi": "त्रिज्या 11 सेमी वाले वृत्त के केंद्र से P की दूरी 10 सेमी है। P से कितनी स्पर्शरेखाएँ खींची जा सकती हैं?"
+      },
+      "solution": {
+        "en": "OP=10 < r=11. P is inside the circle; hence 0 tangents.",
+        "hi": "OP=10 < r=11। P अंदर है; अतः 0 स्पर्शरेखाएँ।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.number_of_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "q": {
+        "en": "A circle has radius 8 cm and P lies 7 cm from its centre. How many tangents can be drawn from P?",
+        "hi": "त्रिज्या 8 सेमी वाले वृत्त के केंद्र से P की दूरी 7 सेमी है। P से कितनी स्पर्शरेखाएँ खींची जा सकती हैं?"
+      },
+      "solution": {
+        "en": "OP=7 < r=8. P is inside the circle; hence 0 tangents.",
+        "hi": "OP=7 < r=8। P अंदर है; अतः 0 स्पर्शरेखाएँ।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.number_of_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "30 cm",
+          "hi": "30 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        }
+      ],
+      "q": {
+        "en": "A circle has radius 15 cm. Find the perpendicular distance from its centre to a tangent.",
+        "hi": "एक वृत्त की त्रिज्या 15 सेमी है। केंद्र से स्पर्शरेखा की लंबवत दूरी कितनी है?"
+      },
+      "solution": {
+        "en": "The radius to the point of contact is perpendicular to the tangent. Distance = radius = 15 cm.",
+        "hi": "स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है। दूरी = त्रिज्या = 15 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.radius_perpendicular",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "30 cm",
+          "hi": "30 cm"
+        },
+        {
+          "en": "42 cm",
+          "hi": "42 cm"
+        },
+        {
+          "en": "48 cm",
+          "hi": "48 cm"
+        },
+        {
+          "en": "84 cm",
+          "hi": "84 cm"
+        }
+      ],
+      "q": {
+        "en": "PA and PB are tangents from external point P. If PA+PB=84 cm, find PB.",
+        "hi": "बाह्य बिंदु P से PA और PB स्पर्शरेखाएँ हैं। PA+PB=84 सेमी है। PB?"
+      },
+      "solution": {
+        "en": "Tangents from P are equal. 2PB=84, so PB=42 cm.",
+        "hi": "एक ही बाह्य बिंदु से PA=PB। 2PB=84 ⇒ PB=42 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.equal_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "11 cm",
+          "hi": "11 cm"
+        },
+        {
+          "en": "24 cm",
+          "hi": "24 cm"
+        },
+        {
+          "en": "13 cm",
+          "hi": "13 cm"
+        }
+      ],
+      "q": {
+        "en": "A circle has radius 12 cm. Find the perpendicular distance from its centre to a tangent.",
+        "hi": "एक वृत्त की त्रिज्या 12 सेमी है। केंद्र से स्पर्शरेखा की लंबवत दूरी कितनी है?"
+      },
+      "solution": {
+        "en": "The radius to the point of contact is perpendicular to the tangent. Distance = radius = 12 cm.",
+        "hi": "स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है। दूरी = त्रिज्या = 12 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.radius_perpendicular",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "21 cm",
+          "hi": "21 cm"
+        },
+        {
+          "en": "24 cm",
+          "hi": "24 cm"
+        },
+        {
+          "en": "42 cm",
+          "hi": "42 cm"
+        },
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        }
+      ],
+      "q": {
+        "en": "PA and PB are tangents from external point P. If PA+PB=42 cm, find PB.",
+        "hi": "बाह्य बिंदु P से PA और PB स्पर्शरेखाएँ हैं। PA+PB=42 सेमी है। PB?"
+      },
+      "solution": {
+        "en": "Tangents from P are equal. 2PB=42, so PB=21 cm.",
+        "hi": "एक ही बाह्य बिंदु से PA=PB। 2PB=42 ⇒ PB=21 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.equal_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "q": {
+        "en": "If OP>r, how many tangents can be drawn from P?",
+        "hi": "यदि OP>r हो, तो P से वृत्त की कितनी स्पर्शरेखाएँ हैं?"
+      },
+      "solution": {
+        "en": "P is outside the circle; two tangents can be drawn.",
+        "hi": "P वृत्त के बाहर है। बाह्य बिंदु से दो स्पर्शरेखाएँ संभव हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.number_of_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ],
+      "q": {
+        "en": "A circle has radius 7 cm and P lies 6 cm from its centre. How many tangents can be drawn from P?",
+        "hi": "त्रिज्या 7 सेमी वाले वृत्त के केंद्र से P की दूरी 6 सेमी है। P से कितनी स्पर्शरेखाएँ खींची जा सकती हैं?"
+      },
+      "solution": {
+        "en": "OP=6 < r=7. P is inside the circle; hence 0 tangents.",
+        "hi": "OP=6 < r=7। P अंदर है; अतः 0 स्पर्शरेखाएँ।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.number_of_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "110°",
+          "hi": "110°"
+        },
+        {
+          "en": "120°",
+          "hi": "120°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        }
+      ],
+      "q": {
+        "en": "PA and PB are tangents to circle O. If ∠AOB=60°, find ∠APB.",
+        "hi": "PA और PB वृत्त O की स्पर्शरेखाएँ हैं। ∠AOB=60° है। ∠APB कितना है?"
+      },
+      "solution": {
+        "en": "∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−60°=120°.",
+        "hi": "∠OAP=∠OBP=90°। चतुर्भुज के कोणों का योग 360° है। ∠APB=180°−60°=120°।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.angle_between_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "35°",
+          "hi": "35°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "135°",
+          "hi": "135°"
+        },
+        {
+          "en": "145°",
+          "hi": "145°"
+        }
+      ],
+      "q": {
+        "en": "PA and PB are tangents to circle O. If ∠AOB=35°, find ∠APB.",
+        "hi": "PA और PB वृत्त O की स्पर्शरेखाएँ हैं। ∠AOB=35° है। ∠APB कितना है?"
+      },
+      "solution": {
+        "en": "∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−35°=145°.",
+        "hi": "∠OAP=∠OBP=90°। चतुर्भुज के कोणों का योग 360° है। ∠APB=180°−35°=145°।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.angle_between_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "One side only",
+          "hi": "केवल एक भुजा"
+        },
+        {
+          "en": "AAA",
+          "hi": "AAA"
+        },
+        {
+          "en": "SSA",
+          "hi": "SSA"
+        },
+        {
+          "en": "RHS",
+          "hi": "RHS"
+        }
+      ],
+      "q": {
+        "en": "Which congruence criterion proves OAP and OBP congruent in the equal-tangent theorem?",
+        "hi": "PA और PB की समानता के प्रमाण में समकोण त्रिभुज OAP और OBP के लिए कौन-सी सर्वांगसमता कसौटी उपयोगी है?"
+      },
+      "solution": {
+        "en": "Both are right triangles, OP is the common hypotenuse and OA=OB. Hence RHS.",
+        "hi": "दोनों समकोण, OP साझा कर्ण और OA=OB। इसलिए RHS।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.congruence",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "130°",
+          "hi": "130°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "50°",
+          "hi": "50°"
+        },
+        {
+          "en": "120°",
+          "hi": "120°"
+        }
+      ],
+      "q": {
+        "en": "PA and PB are tangents to circle O. If ∠AOB=50°, find ∠APB.",
+        "hi": "PA और PB वृत्त O की स्पर्शरेखाएँ हैं। ∠AOB=50° है। ∠APB कितना है?"
+      },
+      "solution": {
+        "en": "∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−50°=130°.",
+        "hi": "∠OAP=∠OBP=90°। चतुर्भुज के कोणों का योग 360° है। ∠APB=180°−50°=130°।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.angle_between_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ],
+      "q": {
+        "en": "A circle has radius 9 cm and P lies 8 cm from its centre. How many tangents can be drawn from P?",
+        "hi": "त्रिज्या 9 सेमी वाले वृत्त के केंद्र से P की दूरी 8 सेमी है। P से कितनी स्पर्शरेखाएँ खींची जा सकती हैं?"
+      },
+      "solution": {
+        "en": "OP=8 < r=9. P is inside the circle; hence 0 tangents.",
+        "hi": "OP=8 < r=9। P अंदर है; अतः 0 स्पर्शरेखाएँ।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.number_of_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ],
+      "q": {
+        "en": "If OP=r, how many tangents to the circle pass through P?",
+        "hi": "यदि OP=r हो, तो P से वृत्त की कितनी स्पर्शरेखाएँ हैं?"
+      },
+      "solution": {
+        "en": "P is on the circle. Exactly one tangent is perpendicular to the radius there.",
+        "hi": "P वृत्त पर है। उस बिंदु पर त्रिज्या के लंब केवल एक स्पर्शरेखा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.number_of_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "150°",
+          "hi": "150°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "140°",
+          "hi": "140°"
+        }
+      ],
+      "q": {
+        "en": "PA and PB are tangents to circle O. If ∠AOB=30°, find ∠APB.",
+        "hi": "PA और PB वृत्त O की स्पर्शरेखाएँ हैं। ∠AOB=30° है। ∠APB कितना है?"
+      },
+      "solution": {
+        "en": "∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−30°=150°.",
+        "hi": "∠OAP=∠OBP=90°। चतुर्भुज के कोणों का योग 360° है। ∠APB=180°−30°=150°।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.angle_between_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "40 cm",
+          "hi": "40 cm"
+        },
+        {
+          "en": "112 cm",
+          "hi": "112 cm"
+        },
+        {
+          "en": "56 cm",
+          "hi": "56 cm"
+        },
+        {
+          "en": "64 cm",
+          "hi": "64 cm"
+        }
+      ],
+      "q": {
+        "en": "PA and PB are tangents from external point P. If PA+PB=112 cm, find PB.",
+        "hi": "बाह्य बिंदु P से PA और PB स्पर्शरेखाएँ हैं। PA+PB=112 सेमी है। PB?"
+      },
+      "solution": {
+        "en": "Tangents from P are equal. 2PB=112, so PB=56 cm.",
+        "hi": "एक ही बाह्य बिंदु से PA=PB। 2PB=112 ⇒ PB=56 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.equal_tangents",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH10-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "10 cm",
+          "hi": "10 cm"
+        },
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "28 cm",
+          "hi": "28 cm"
+        }
+      ],
+      "q": {
+        "en": "PA and PB are tangents from external point P. If PA+PB=28 cm, find PB.",
+        "hi": "बाह्य बिंदु P से PA और PB स्पर्शरेखाएँ हैं। PA+PB=28 सेमी है। PB?"
+      },
+      "solution": {
+        "en": "Tangents from P are equal. 2PB=28, so PB=14 cm.",
+        "hi": "एक ही बाह्य बिंदु से PA=PB। 2PB=28 ⇒ PB=14 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH10.equal_tangents",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Circles",
+    "hi": "वृत्त"
+  },
+  "version": "1.0"
+}

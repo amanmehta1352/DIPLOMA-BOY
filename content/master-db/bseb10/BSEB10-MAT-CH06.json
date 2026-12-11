@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH06",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "165",
+          "hi": "165"
+        },
+        {
+          "en": "175",
+          "hi": "175"
+        },
+        {
+          "en": "170",
+          "hi": "170"
+        },
+        {
+          "en": "171",
+          "hi": "171"
+        }
+      ],
+      "q": {
+        "en": "A triangle has sides 8, 12, 14 cm. A similar triangle has corresponding sides 5 times as long. Find its perimeter (cm).",
+        "hi": "एक त्रिभुज की भुजाएँ 8, 12, 14 cm हैं। समरूप दूसरे त्रिभुज की संगत भुजाएँ 5 गुनी हैं। उसका परिमाप (cm) क्या है?"
+      },
+      "solution": {
+        "en": "Perimeters scale by the same factor as sides.\nP₁=8+12+14=34\nP₂=5×34=170",
+        "hi": "परिमाप भी भुजा अनुपात में बदलता है।\nP₁=8+12+14=34\nP₂=5×34=170"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.perimeter",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "87",
+          "hi": "87"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ],
+      "q": {
+        "en": "A triangle has sides 6, 10, 12 cm. A similar triangle has corresponding sides 3 times as long. Find its perimeter (cm).",
+        "hi": "एक त्रिभुज की भुजाएँ 6, 10, 12 cm हैं। समरूप दूसरे त्रिभुज की संगत भुजाएँ 3 गुनी हैं। उसका परिमाप (cm) क्या है?"
+      },
+      "solution": {
+        "en": "Perimeters scale by the same factor as sides.\nP₁=6+10+12=28\nP₂=3×28=84",
+        "hi": "परिमाप भी भुजा अनुपात में बदलता है।\nP₁=6+10+12=28\nP₂=3×28=84"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.perimeter",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "124",
+          "hi": "124"
+        }
+      ],
+      "q": {
+        "en": "A triangle has sides 7, 11, 13 cm. A similar triangle has corresponding sides 4 times as long. Find its perimeter (cm).",
+        "hi": "एक त्रिभुज की भुजाएँ 7, 11, 13 cm हैं। समरूप दूसरे त्रिभुज की संगत भुजाएँ 4 गुनी हैं। उसका परिमाप (cm) क्या है?"
+      },
+      "solution": {
+        "en": "Perimeters scale by the same factor as sides.\nP₁=7+11+13=31\nP₂=4×31=124",
+        "hi": "परिमाप भी भुजा अनुपात में बदलता है।\nP₁=7+11+13=31\nP₂=4×31=124"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.perimeter",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ],
+      "q": {
+        "en": "In ΔABC, D and E lie on AB and AC, and DE∥BC. If AD=5, DB=8, AE=10, find EC.",
+        "hi": "ΔABC में D, E क्रमशः AB, AC पर हैं और DE∥BC। AD=5, DB=8, AE=10 हो तो EC कितना है?"
+      },
+      "solution": {
+        "en": "Apply the Basic Proportionality Theorem.\nAD/DB=AE/EC\n5/8=10/EC\nEC=10×8/5=16",
+        "hi": "आधारभूत समानुपातिकता प्रमेय लगाएँ।\nAD/DB=AE/EC\n5/8=10/EC\nEC=10×8/5=16"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.bpt",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "223",
+          "hi": "223"
+        },
+        {
+          "en": "228",
+          "hi": "228"
+        },
+        {
+          "en": "222",
+          "hi": "222"
+        },
+        {
+          "en": "216",
+          "hi": "216"
+        }
+      ],
+      "q": {
+        "en": "A triangle has sides 9, 13, 15 cm. A similar triangle has corresponding sides 6 times as long. Find its perimeter (cm).",
+        "hi": "एक त्रिभुज की भुजाएँ 9, 13, 15 cm हैं। समरूप दूसरे त्रिभुज की संगत भुजाएँ 6 गुनी हैं। उसका परिमाप (cm) क्या है?"
+      },
+      "solution": {
+        "en": "Perimeters scale by the same factor as sides.\nP₁=9+13+15=37\nP₂=6×37=222",
+        "hi": "परिमाप भी भुजा अनुपात में बदलता है।\nP₁=9+13+15=37\nP₂=6×37=222"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.perimeter",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "287",
+          "hi": "287"
+        },
+        {
+          "en": "280",
+          "hi": "280"
+        },
+        {
+          "en": "273",
+          "hi": "273"
+        },
+        {
+          "en": "281",
+          "hi": "281"
+        }
+      ],
+      "q": {
+        "en": "A triangle has sides 10, 14, 16 cm. A similar triangle has corresponding sides 7 times as long. Find its perimeter (cm).",
+        "hi": "एक त्रिभुज की भुजाएँ 10, 14, 16 cm हैं। समरूप दूसरे त्रिभुज की संगत भुजाएँ 7 गुनी हैं। उसका परिमाप (cm) क्या है?"
+      },
+      "solution": {
+        "en": "Perimeters scale by the same factor as sides.\nP₁=10+14+16=40\nP₂=7×40=280",
+        "hi": "परिमाप भी भुजा अनुपात में बदलता है।\nP₁=10+14+16=40\nP₂=7×40=280"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.perimeter",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "RHS",
+          "hi": "RHS"
+        },
+        {
+          "en": "SAS",
+          "hi": "SAS"
+        },
+        {
+          "en": "AA",
+          "hi": "AA"
+        },
+        {
+          "en": "SSS",
+          "hi": "SSS"
+        }
+      ],
+      "q": {
+        "en": "One triangle has sides 6, 8, 10 and another has 24, 32, 40. Which criterion directly proves similarity?",
+        "hi": "एक त्रिभुज की भुजाएँ 6, 8, 10 और दूसरे की 24, 32, 40 हैं। सीधे किस कसौटी से समरूपता सिद्ध होती है?"
+      },
+      "solution": {
+        "en": "24/6=32/8=40/10=4. All corresponding sides are proportional, so SSS applies.",
+        "hi": "24/6=32/8=40/10=4। तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.sss",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "DE ∥ BC",
+          "hi": "DE ∥ BC"
+        },
+        {
+          "en": "DE = BC",
+          "hi": "DE = BC"
+        },
+        {
+          "en": "DE and BC must intersect",
+          "hi": "DE और BC अवश्य प्रतिच्छेद करते हैं"
+        },
+        {
+          "en": "DE ⟂ BC",
+          "hi": "DE ⟂ BC"
+        }
+      ],
+      "q": {
+        "en": "In ΔABC, D∈AB, E∈AC, AD=5, DB=9, AE=15, EC=27. Which conclusion about DE and BC is correct?",
+        "hi": "ΔABC में D∈AB, E∈AC, AD=5, DB=9, AE=15, EC=27 हैं। DE और BC के बारे में कौन-सा निष्कर्ष सही है?"
+      },
+      "solution": {
+        "en": "AD/DB=5/9; AE/EC=15/27=5/9. The ratios agree; by the converse of BPT, DE∥BC.",
+        "hi": "AD/DB=5/9; AE/EC=15/27=5/9। अनुपात समान हैं; BPT के विलोम से DE∥BC।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.bpt-converse",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "DE ∥ BC",
+          "hi": "DE ∥ BC"
+        },
+        {
+          "en": "DE ⟂ BC",
+          "hi": "DE ⟂ BC"
+        },
+        {
+          "en": "DE and BC must intersect",
+          "hi": "DE और BC अवश्य प्रतिच्छेद करते हैं"
+        },
+        {
+          "en": "DE = BC",
+          "hi": "DE = BC"
+        }
+      ],
+      "q": {
+        "en": "In ΔABC, D∈AB, E∈AC, AD=6, DB=10, AE=18, EC=30. Which conclusion about DE and BC is correct?",
+        "hi": "ΔABC में D∈AB, E∈AC, AD=6, DB=10, AE=18, EC=30 हैं। DE और BC के बारे में कौन-सा निष्कर्ष सही है?"
+      },
+      "solution": {
+        "en": "AD/DB=6/10; AE/EC=18/30=6/10. The ratios agree; by the converse of BPT, DE∥BC.",
+        "hi": "AD/DB=6/10; AE/EC=18/30=6/10। अनुपात समान हैं; BPT के विलोम से DE∥BC।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.bpt-converse",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ],
+      "q": {
+        "en": "In ΔABC, D and E lie on AB and AC, and DE∥BC. If AD=7, DB=10, AE=14, find EC.",
+        "hi": "ΔABC में D, E क्रमशः AB, AC पर हैं और DE∥BC। AD=7, DB=10, AE=14 हो तो EC कितना है?"
+      },
+      "solution": {
+        "en": "Apply the Basic Proportionality Theorem.\nAD/DB=AE/EC\n7/10=14/EC\nEC=14×10/7=20",
+        "hi": "आधारभूत समानुपातिकता प्रमेय लगाएँ।\nAD/DB=AE/EC\n7/10=14/EC\nEC=14×10/7=20"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.bpt",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ],
+      "q": {
+        "en": "ΔABC ∼ ΔPQR. If AB=4, PQ=12, BC=9, find QR.",
+        "hi": "ΔABC ∼ ΔPQR है। AB=4, PQ=12, BC=9 से QR कितना है?"
+      },
+      "solution": {
+        "en": "Corresponding sides of similar triangles have the same ratio.\nPQ/AB=12/4=3\nQR=9×3=27",
+        "hi": "समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nPQ/AB=12/4=3\nQR=9×3=27"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.similarity-ratio",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "RHS",
+          "hi": "RHS"
+        },
+        {
+          "en": "SAS",
+          "hi": "SAS"
+        },
+        {
+          "en": "SSS",
+          "hi": "SSS"
+        },
+        {
+          "en": "AA",
+          "hi": "AA"
+        }
+      ],
+      "q": {
+        "en": "One triangle has sides 8, 10, 12 and another has 48, 60, 72. Which criterion directly proves similarity?",
+        "hi": "एक त्रिभुज की भुजाएँ 8, 10, 12 और दूसरे की 48, 60, 72 हैं। सीधे किस कसौटी से समरूपता सिद्ध होती है?"
+      },
+      "solution": {
+        "en": "48/8=60/10=72/12=6. All corresponding sides are proportional, so SSS applies.",
+        "hi": "48/8=60/10=72/12=6। तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.sss",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "AA",
+          "hi": "AA"
+        },
+        {
+          "en": "RHS",
+          "hi": "RHS"
+        },
+        {
+          "en": "SAS",
+          "hi": "SAS"
+        },
+        {
+          "en": "SSS",
+          "hi": "SSS"
+        }
+      ],
+      "q": {
+        "en": "One triangle has sides 4, 6, 8 and another has 8, 12, 16. Which criterion directly proves similarity?",
+        "hi": "एक त्रिभुज की भुजाएँ 4, 6, 8 और दूसरे की 8, 12, 16 हैं। सीधे किस कसौटी से समरूपता सिद्ध होती है?"
+      },
+      "solution": {
+        "en": "8/4=12/6=16/8=2. All corresponding sides are proportional, so SSS applies.",
+        "hi": "8/4=12/6=16/8=2। तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.sss",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "DE = BC",
+          "hi": "DE = BC"
+        },
+        {
+          "en": "DE ∥ BC",
+          "hi": "DE ∥ BC"
+        },
+        {
+          "en": "DE ⟂ BC",
+          "hi": "DE ⟂ BC"
+        },
+        {
+          "en": "DE and BC must intersect",
+          "hi": "DE और BC अवश्य प्रतिच्छेद करते हैं"
+        }
+      ],
+      "q": {
+        "en": "In ΔABC, D∈AB, E∈AC, AD=8, DB=12, AE=24, EC=36. Which conclusion about DE and BC is correct?",
+        "hi": "ΔABC में D∈AB, E∈AC, AD=8, DB=12, AE=24, EC=36 हैं। DE और BC के बारे में कौन-सा निष्कर्ष सही है?"
+      },
+      "solution": {
+        "en": "AD/DB=8/12; AE/EC=24/36=8/12. The ratios agree; by the converse of BPT, DE∥BC.",
+        "hi": "AD/DB=8/12; AE/EC=24/36=8/12। अनुपात समान हैं; BPT के विलोम से DE∥BC।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.bpt-converse",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ],
+      "q": {
+        "en": "ΔABC ∼ ΔPQR. If AB=3, PQ=6, BC=8, find QR.",
+        "hi": "ΔABC ∼ ΔPQR है। AB=3, PQ=6, BC=8 से QR कितना है?"
+      },
+      "solution": {
+        "en": "Corresponding sides of similar triangles have the same ratio.\nPQ/AB=6/3=2\nQR=8×2=16",
+        "hi": "समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nPQ/AB=6/3=2\nQR=8×2=16"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.similarity-ratio",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ],
+      "q": {
+        "en": "In ΔABC, D and E lie on AB and AC, and DE∥BC. If AD=8, DB=11, AE=16, find EC.",
+        "hi": "ΔABC में D, E क्रमशः AB, AC पर हैं और DE∥BC। AD=8, DB=11, AE=16 हो तो EC कितना है?"
+      },
+      "solution": {
+        "en": "Apply the Basic Proportionality Theorem.\nAD/DB=AE/EC\n8/11=16/EC\nEC=16×11/8=22",
+        "hi": "आधारभूत समानुपातिकता प्रमेय लगाएँ।\nAD/DB=AE/EC\n8/11=16/EC\nEC=16×11/8=22"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.bpt",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ],
+      "q": {
+        "en": "ΔABC ∼ ΔPQR. If AB=5, PQ=20, BC=10, find QR.",
+        "hi": "ΔABC ∼ ΔPQR है। AB=5, PQ=20, BC=10 से QR कितना है?"
+      },
+      "solution": {
+        "en": "Corresponding sides of similar triangles have the same ratio.\nPQ/AB=20/5=4\nQR=10×4=40",
+        "hi": "समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nPQ/AB=20/5=4\nQR=10×4=40"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.similarity-ratio",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "DE = BC",
+          "hi": "DE = BC"
+        },
+        {
+          "en": "DE ∥ BC",
+          "hi": "DE ∥ BC"
+        },
+        {
+          "en": "DE ⟂ BC",
+          "hi": "DE ⟂ BC"
+        },
+        {
+          "en": "DE and BC must intersect",
+          "hi": "DE और BC अवश्य प्रतिच्छेद करते हैं"
+        }
+      ],
+      "q": {
+        "en": "In ΔABC, D∈AB, E∈AC, AD=7, DB=11, AE=21, EC=33. Which conclusion about DE and BC is correct?",
+        "hi": "ΔABC में D∈AB, E∈AC, AD=7, DB=11, AE=21, EC=33 हैं। DE और BC के बारे में कौन-सा निष्कर्ष सही है?"
+      },
+      "solution": {
+        "en": "AD/DB=7/11; AE/EC=21/33=7/11. The ratios agree; by the converse of BPT, DE∥BC.",
+        "hi": "AD/DB=7/11; AE/EC=21/33=7/11। अनुपात समान हैं; BPT के विलोम से DE∥BC।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.bpt-converse",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "q": {
+        "en": "In ΔABC, D and E lie on AB and AC, and DE∥BC. If AD=4, DB=7, AE=8, find EC.",
+        "hi": "ΔABC में D, E क्रमशः AB, AC पर हैं और DE∥BC। AD=4, DB=7, AE=8 हो तो EC कितना है?"
+      },
+      "solution": {
+        "en": "Apply the Basic Proportionality Theorem.\nAD/DB=AE/EC\n4/7=8/EC\nEC=8×7/4=14",
+        "hi": "आधारभूत समानुपातिकता प्रमेय लगाएँ।\nAD/DB=AE/EC\n4/7=8/EC\nEC=8×7/4=14"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.bpt",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "61",
+          "hi": "61"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        }
+      ],
+      "q": {
+        "en": "ΔABC ∼ ΔPQR. If ∠A=47° and ∠B=71°, find ∠R in degrees.",
+        "hi": "ΔABC ∼ ΔPQR। ∠A=47°, ∠B=71° हो तो ∠R कितने अंश का है?"
+      },
+      "solution": {
+        "en": "Triangle angles sum to 180° and corresponding angles are equal.\n∠C=180°−47°−71°=62°\n∠R=∠C=62°",
+        "hi": "त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\n∠C=180°−47°−71°=62°\n∠R=∠C=62°"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.angles",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "79",
+          "hi": "79"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        }
+      ],
+      "q": {
+        "en": "ΔABC ∼ ΔPQR. If ∠A=35° and ∠B=65°, find ∠R in degrees.",
+        "hi": "ΔABC ∼ ΔPQR। ∠A=35°, ∠B=65° हो तो ∠R कितने अंश का है?"
+      },
+      "solution": {
+        "en": "Triangle angles sum to 180° and corresponding angles are equal.\n∠C=180°−35°−65°=80°\n∠R=∠C=80°",
+        "hi": "त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\n∠C=180°−35°−65°=80°\n∠R=∠C=80°"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.angles",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "76",
+          "hi": "76"
+        },
+        {
+          "en": "73",
+          "hi": "73"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "74",
+          "hi": "74"
+        }
+      ],
+      "q": {
+        "en": "ΔABC ∼ ΔPQR. If ∠A=39° and ∠B=67°, find ∠R in degrees.",
+        "hi": "ΔABC ∼ ΔPQR। ∠A=39°, ∠B=67° हो तो ∠R कितने अंश का है?"
+      },
+      "solution": {
+        "en": "Triangle angles sum to 180° and corresponding angles are equal.\n∠C=180°−39°−67°=74°\n∠R=∠C=74°",
+        "hi": "त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\n∠C=180°−39°−67°=74°\n∠R=∠C=74°"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.angles",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "DE ⟂ BC",
+          "hi": "DE ⟂ BC"
+        },
+        {
+          "en": "DE ∥ BC",
+          "hi": "DE ∥ BC"
+        },
+        {
+          "en": "DE = BC",
+          "hi": "DE = BC"
+        },
+        {
+          "en": "DE and BC must intersect",
+          "hi": "DE और BC अवश्य प्रतिच्छेद करते हैं"
+        }
+      ],
+      "q": {
+        "en": "In ΔABC, D∈AB, E∈AC, AD=9, DB=13, AE=27, EC=39. Which conclusion about DE and BC is correct?",
+        "hi": "ΔABC में D∈AB, E∈AC, AD=9, DB=13, AE=27, EC=39 हैं। DE और BC के बारे में कौन-सा निष्कर्ष सही है?"
+      },
+      "solution": {
+        "en": "AD/DB=9/13; AE/EC=27/39=9/13. The ratios agree; by the converse of BPT, DE∥BC.",
+        "hi": "AD/DB=9/13; AE/EC=27/39=9/13। अनुपात समान हैं; BPT के विलोम से DE∥BC।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.bpt-converse",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ],
+      "q": {
+        "en": "In ΔABC, D and E lie on AB and AC, and DE∥BC. If AD=6, DB=9, AE=12, find EC.",
+        "hi": "ΔABC में D, E क्रमशः AB, AC पर हैं और DE∥BC। AD=6, DB=9, AE=12 हो तो EC कितना है?"
+      },
+      "solution": {
+        "en": "Apply the Basic Proportionality Theorem.\nAD/DB=AE/EC\n6/9=12/EC\nEC=12×9/6=18",
+        "hi": "आधारभूत समानुपातिकता प्रमेय लगाएँ।\nAD/DB=AE/EC\n6/9=12/EC\nEC=12×9/6=18"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.bpt",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "SSS",
+          "hi": "SSS"
+        },
+        {
+          "en": "RHS",
+          "hi": "RHS"
+        },
+        {
+          "en": "SAS",
+          "hi": "SAS"
+        },
+        {
+          "en": "AA",
+          "hi": "AA"
+        }
+      ],
+      "q": {
+        "en": "One triangle has sides 5, 7, 9 and another has 15, 21, 27. Which criterion directly proves similarity?",
+        "hi": "एक त्रिभुज की भुजाएँ 5, 7, 9 और दूसरे की 15, 21, 27 हैं। सीधे किस कसौटी से समरूपता सिद्ध होती है?"
+      },
+      "solution": {
+        "en": "15/5=21/7=27/9=3. All corresponding sides are proportional, so SSS applies.",
+        "hi": "15/5=21/7=27/9=3। तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.sss",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "AA",
+          "hi": "AA"
+        },
+        {
+          "en": "RHS",
+          "hi": "RHS"
+        },
+        {
+          "en": "SSS",
+          "hi": "SSS"
+        },
+        {
+          "en": "SAS",
+          "hi": "SAS"
+        }
+      ],
+      "q": {
+        "en": "One triangle has sides 7, 9, 11 and another has 35, 45, 55. Which criterion directly proves similarity?",
+        "hi": "एक त्रिभुज की भुजाएँ 7, 9, 11 और दूसरे की 35, 45, 55 हैं। सीधे किस कसौटी से समरूपता सिद्ध होती है?"
+      },
+      "solution": {
+        "en": "35/7=45/9=55/11=5. All corresponding sides are proportional, so SSS applies.",
+        "hi": "35/7=45/9=55/11=5। तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.sss",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "87",
+          "hi": "87"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "86",
+          "hi": "86"
+        }
+      ],
+      "q": {
+        "en": "ΔABC ∼ ΔPQR. If ∠A=31° and ∠B=63°, find ∠R in degrees.",
+        "hi": "ΔABC ∼ ΔPQR। ∠A=31°, ∠B=63° हो तो ∠R कितने अंश का है?"
+      },
+      "solution": {
+        "en": "Triangle angles sum to 180° and corresponding angles are equal.\n∠C=180°−31°−63°=86°\n∠R=∠C=86°",
+        "hi": "त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\n∠C=180°−31°−63°=86°\n∠R=∠C=86°"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.angles",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "73",
+          "hi": "73"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        }
+      ],
+      "q": {
+        "en": "ΔABC ∼ ΔPQR. If AB=7, PQ=42, BC=12, find QR.",
+        "hi": "ΔABC ∼ ΔPQR है। AB=7, PQ=42, BC=12 से QR कितना है?"
+      },
+      "solution": {
+        "en": "Corresponding sides of similar triangles have the same ratio.\nPQ/AB=42/7=6\nQR=12×6=72",
+        "hi": "समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nPQ/AB=42/7=6\nQR=12×6=72"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.similarity-ratio",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        }
+      ],
+      "q": {
+        "en": "ΔABC ∼ ΔPQR. If ∠A=43° and ∠B=69°, find ∠R in degrees.",
+        "hi": "ΔABC ∼ ΔPQR। ∠A=43°, ∠B=69° हो तो ∠R कितने अंश का है?"
+      },
+      "solution": {
+        "en": "Triangle angles sum to 180° and corresponding angles are equal.\n∠C=180°−43°−69°=68°\n∠R=∠C=68°",
+        "hi": "त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\n∠C=180°−43°−69°=68°\n∠R=∠C=68°"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.angles",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH06-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ],
+      "q": {
+        "en": "ΔABC ∼ ΔPQR. If AB=6, PQ=30, BC=11, find QR.",
+        "hi": "ΔABC ∼ ΔPQR है। AB=6, PQ=30, BC=11 से QR कितना है?"
+      },
+      "solution": {
+        "en": "Corresponding sides of similar triangles have the same ratio.\nPQ/AB=30/6=5\nQR=11×5=55",
+        "hi": "समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nPQ/AB=30/6=5\nQR=11×5=55"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH06.similarity-ratio",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Triangles",
+    "hi": "त्रिभुज"
+  },
+  "version": "1.0"
+}

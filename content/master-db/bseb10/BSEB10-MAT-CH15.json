@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH15",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/11",
+          "hi": "1/11"
+        },
+        {
+          "en": "2/11",
+          "hi": "2/11"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "9/11",
+          "hi": "9/11"
+        }
+      ],
+      "q": {
+        "en": "An event E has probability 2/11. Find the probability that E does not occur.",
+        "hi": "किसी घटना E की प्रायिकता 2/11 है। E नहीं होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Complement rule: 1−P(E)=1−2/11. P=9/11=9/11.",
+        "hi": "पूरक नियम: 1−P(E)=1−2/11। P=9/11=9/11।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.complement",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "13/20",
+          "hi": "13/20"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "7/20",
+          "hi": "7/20"
+        },
+        {
+          "en": "1/20",
+          "hi": "1/20"
+        }
+      ],
+      "q": {
+        "en": "A bag contains 7 red and 13 blue identical-sized balls. One is drawn uniformly at random. Find the probability of red.",
+        "hi": "एक थैले में 7 लाल और 13 नीली समान आकार की गेंदें हैं। यादृच्छिक रूप से एक गेंद निकालने पर लाल की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable=7, total=7+13=20. P=7/20=7/20.",
+        "hi": "अनुकूल=7, कुल=7+13=20। P=7/20=7/20।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.balls",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/26",
+          "hi": "1/26"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/52",
+          "hi": "1/52"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        }
+      ],
+      "q": {
+        "en": "One card is drawn uniformly from a standard 52-card deck without jokers. Find the probability of a diamond.",
+        "hi": "52 पत्तों की सामान्य गड्डी (बिना जोकर) से एक पत्ता यादृच्छिक चुना जाता है। ईंट का कोई पत्ता होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "There are 13 favourable cards out of 52. P=13/52=1/4.",
+        "hi": "गड्डी में अनुकूल पत्ते 13 हैं। कुल 52। P=13/52=1/4।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.cards",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/10",
+          "hi": "1/10"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        }
+      ],
+      "q": {
+        "en": "One slip numbered from 1 to 10 is selected uniformly. Find the probability of a multiple of 3.",
+        "hi": "1 से 10 तक क्रमांकित पर्चियों में से एक समान प्रायिकता से चुनी जाती है। क्रमांक 3 का गुणज होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable numbers are 3,6,…,9: 3. Total 10. P=3/10=3/10.",
+        "hi": "अनुकूल क्रमांक 3,6,…,9 हैं: 3। कुल 10। P=3/10=3/10।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.marked_objects",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      ],
+      "q": {
+        "en": "Two distinguishable fair coins are tossed. Find the probability of both tails.",
+        "hi": "दो अलग निष्पक्ष सिक्के उछाले जाते हैं। दोनों पट प्राप्त होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Equally likely outcomes are HH, HT, TH, TT. Favourable: TT (1). Total 4. P=1/4=1/4.",
+        "hi": "समप्रायिक परिणाम HH, HT, TH, TT हैं। अनुकूल TT: 1। कुल 4। P=1/4=1/4।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.coins",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        }
+      ],
+      "q": {
+        "en": "A fair six-sided die is rolled. Find the probability of a number not 5.",
+        "hi": "एक निष्पक्ष छह-मुखी पासे पर प्राप्त अंक 5 नहीं होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable outcomes are [1, 2, 3, 4, 6], count 5. Total 6. P=5/6=5/6.",
+        "hi": "अनुकूल परिणाम [1, 2, 3, 4, 6] हैं, संख्या 5। कुल 6। P=5/6=5/6।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.dice",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/52",
+          "hi": "1/52"
+        },
+        {
+          "en": "1/26",
+          "hi": "1/26"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        }
+      ],
+      "q": {
+        "en": "One card is drawn uniformly from a standard 52-card deck without jokers. Find the probability of a red card.",
+        "hi": "52 पत्तों की सामान्य गड्डी (बिना जोकर) से एक पत्ता यादृच्छिक चुना जाता है। लाल पत्ता (पान या ईंट) होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "There are 26 favourable cards out of 52. P=26/52=1/2.",
+        "hi": "गड्डी में अनुकूल पत्ते 26 हैं। कुल 52। P=26/52=1/2।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.cards",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ],
+      "q": {
+        "en": "Two distinguishable fair coins are tossed. Find the probability of at least one tail.",
+        "hi": "दो अलग निष्पक्ष सिक्के उछाले जाते हैं। कम से कम एक पट प्राप्त होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Equally likely outcomes are HH, HT, TH, TT. Favourable: HT, TH, TT (3). Total 4. P=3/4=3/4.",
+        "hi": "समप्रायिक परिणाम HH, HT, TH, TT हैं। अनुकूल HT, TH, TT: 3। कुल 4। P=3/4=3/4।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.coins",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/52",
+          "hi": "1/52"
+        },
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        },
+        {
+          "en": "1/26",
+          "hi": "1/26"
+        }
+      ],
+      "q": {
+        "en": "One card is drawn uniformly from a standard 52-card deck without jokers. Find the probability of not a queen.",
+        "hi": "52 पत्तों की सामान्य गड्डी (बिना जोकर) से एक पत्ता यादृच्छिक चुना जाता है। रानी नहीं होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "There are 48 favourable cards out of 52. P=48/52=12/13.",
+        "hi": "गड्डी में अनुकूल पत्ते 48 हैं। कुल 52। P=48/52=12/13।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.cards",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "10/13",
+          "hi": "10/13"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/13",
+          "hi": "3/13"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        }
+      ],
+      "q": {
+        "en": "An event E has probability 3/13. Find the probability that E does not occur.",
+        "hi": "किसी घटना E की प्रायिकता 3/13 है। E नहीं होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Complement rule: 1−P(E)=1−3/13. P=10/13=10/13.",
+        "hi": "पूरक नियम: 1−P(E)=1−3/13। P=10/13=10/13।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.complement",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ],
+      "q": {
+        "en": "A fair six-sided die is rolled. Find the probability of a number a multiple of 4.",
+        "hi": "एक निष्पक्ष छह-मुखी पासे पर प्राप्त अंक 4 का गुणज होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable outcomes are [4], count 1. Total 6. P=1/6=1/6.",
+        "hi": "अनुकूल परिणाम [4] हैं, संख्या 1। कुल 6। P=1/6=1/6।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.dice",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/11",
+          "hi": "1/11"
+        },
+        {
+          "en": "7/11",
+          "hi": "7/11"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "4/11",
+          "hi": "4/11"
+        }
+      ],
+      "q": {
+        "en": "A bag contains 4 red and 7 blue identical-sized balls. One is drawn uniformly at random. Find the probability of red.",
+        "hi": "एक थैले में 4 लाल और 7 नीली समान आकार की गेंदें हैं। यादृच्छिक रूप से एक गेंद निकालने पर लाल की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable=4, total=4+7=11. P=4/11=4/11.",
+        "hi": "अनुकूल=4, कुल=4+7=11। P=4/11=4/11।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.balls",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ],
+      "q": {
+        "en": "A fair six-sided die is rolled. Find the probability of a number greater than 6.",
+        "hi": "एक निष्पक्ष छह-मुखी पासे पर प्राप्त अंक 6 से अधिक होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable outcomes are [], count 0. Total 6. P=0/6=0.",
+        "hi": "अनुकूल परिणाम [] हैं, संख्या 0। कुल 6। P=0/6=0।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.dice",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/26",
+          "hi": "1/26"
+        },
+        {
+          "en": "1/52",
+          "hi": "1/52"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        }
+      ],
+      "q": {
+        "en": "One card is drawn uniformly from a standard 52-card deck without jokers. Find the probability of the ace of spades.",
+        "hi": "52 पत्तों की सामान्य गड्डी (बिना जोकर) से एक पत्ता यादृच्छिक चुना जाता है। हुकुम का इक्का होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "There are 1 favourable cards out of 52. P=1/52=1/52.",
+        "hi": "गड्डी में अनुकूल पत्ते 1 हैं। कुल 52। P=1/52=1/52।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.cards",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "4/13",
+          "hi": "4/13"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        },
+        {
+          "en": "5/13",
+          "hi": "5/13"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ],
+      "q": {
+        "en": "One slip numbered from 1 to 13 is selected uniformly. Find the probability of a multiple of 3.",
+        "hi": "1 से 13 तक क्रमांकित पर्चियों में से एक समान प्रायिकता से चुनी जाती है। क्रमांक 3 का गुणज होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable numbers are 3,6,…,12: 4. Total 13. P=4/13=4/13.",
+        "hi": "अनुकूल क्रमांक 3,6,…,12 हैं: 4। कुल 13। P=4/13=4/13।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.marked_objects",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "5/17",
+          "hi": "5/17"
+        },
+        {
+          "en": "1/17",
+          "hi": "1/17"
+        },
+        {
+          "en": "12/17",
+          "hi": "12/17"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ],
+      "q": {
+        "en": "An event E has probability 5/17. Find the probability that E does not occur.",
+        "hi": "किसी घटना E की प्रायिकता 5/17 है। E नहीं होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Complement rule: 1−P(E)=1−5/17. P=12/17=12/17.",
+        "hi": "पूरक नियम: 1−P(E)=1−5/17। P=12/17=12/17।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.complement",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "6/19",
+          "hi": "6/19"
+        },
+        {
+          "en": "1/19",
+          "hi": "1/19"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "7/19",
+          "hi": "7/19"
+        }
+      ],
+      "q": {
+        "en": "One slip numbered from 1 to 19 is selected uniformly. Find the probability of a multiple of 3.",
+        "hi": "1 से 19 तक क्रमांकित पर्चियों में से एक समान प्रायिकता से चुनी जाती है। क्रमांक 3 का गुणज होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable numbers are 3,6,…,18: 6. Total 19. P=6/19=6/19.",
+        "hi": "अनुकूल क्रमांक 3,6,…,18 हैं: 6। कुल 19। P=6/19=6/19।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.marked_objects",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "5/14",
+          "hi": "5/14"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "9/14",
+          "hi": "9/14"
+        },
+        {
+          "en": "1/14",
+          "hi": "1/14"
+        }
+      ],
+      "q": {
+        "en": "A bag contains 5 red and 9 blue identical-sized balls. One is drawn uniformly at random. Find the probability of red.",
+        "hi": "एक थैले में 5 लाल और 9 नीली समान आकार की गेंदें हैं। यादृच्छिक रूप से एक गेंद निकालने पर लाल की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable=5, total=5+9=14. P=5/14=5/14.",
+        "hi": "अनुकूल=5, कुल=5+9=14। P=5/14=5/14।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.balls",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        },
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        }
+      ],
+      "q": {
+        "en": "One slip numbered from 1 to 7 is selected uniformly. Find the probability of a multiple of 3.",
+        "hi": "1 से 7 तक क्रमांकित पर्चियों में से एक समान प्रायिकता से चुनी जाती है। क्रमांक 3 का गुणज होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable numbers are 3,6,…,6: 2. Total 7. P=2/7=2/7.",
+        "hi": "अनुकूल क्रमांक 3,6,…,6 हैं: 2। कुल 7। P=2/7=2/7।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.marked_objects",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/17",
+          "hi": "1/17"
+        },
+        {
+          "en": "11/17",
+          "hi": "11/17"
+        },
+        {
+          "en": "6/17",
+          "hi": "6/17"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ],
+      "q": {
+        "en": "A bag contains 6 red and 11 blue identical-sized balls. One is drawn uniformly at random. Find the probability of red.",
+        "hi": "एक थैले में 6 लाल और 11 नीली समान आकार की गेंदें हैं। यादृच्छिक रूप से एक गेंद निकालने पर लाल की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable=6, total=6+11=17. P=6/17=6/17.",
+        "hi": "अनुकूल=6, कुल=6+11=17। P=6/17=6/17।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.balls",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ],
+      "q": {
+        "en": "Two distinguishable fair coins are tossed. Find the probability of first coin heads.",
+        "hi": "दो अलग निष्पक्ष सिक्के उछाले जाते हैं। पहला चित प्राप्त होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Equally likely outcomes are HH, HT, TH, TT. Favourable: HH, HT (2). Total 4. P=2/4=1/2.",
+        "hi": "समप्रायिक परिणाम HH, HT, TH, TT हैं। अनुकूल HH, HT: 2। कुल 4। P=2/4=1/2।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.coins",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ],
+      "q": {
+        "en": "Two distinguishable fair coins are tossed. Find the probability of first tails and second heads.",
+        "hi": "दो अलग निष्पक्ष सिक्के उछाले जाते हैं। पहला पट और दूसरा चित प्राप्त होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Equally likely outcomes are HH, HT, TH, TT. Favourable: TH (1). Total 4. P=1/4=1/4.",
+        "hi": "समप्रायिक परिणाम HH, HT, TH, TT हैं। अनुकूल TH: 1। कुल 4। P=1/4=1/4।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.coins",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ],
+      "q": {
+        "en": "A fair six-sided die is rolled. Find the probability of a number at most 3.",
+        "hi": "एक निष्पक्ष छह-मुखी पासे पर प्राप्त अंक 3 या उससे कम होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable outcomes are [1, 2, 3], count 3. Total 6. P=3/6=1/2.",
+        "hi": "अनुकूल परिणाम [1, 2, 3] हैं, संख्या 3। कुल 6। P=3/6=1/2।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.dice",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/15",
+          "hi": "1/15"
+        },
+        {
+          "en": "4/15",
+          "hi": "4/15"
+        },
+        {
+          "en": "11/15",
+          "hi": "11/15"
+        }
+      ],
+      "q": {
+        "en": "An event E has probability 4/15. Find the probability that E does not occur.",
+        "hi": "किसी घटना E की प्रायिकता 4/15 है। E नहीं होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Complement rule: 1−P(E)=1−4/15. P=11/15=11/15.",
+        "hi": "पूरक नियम: 1−P(E)=1−4/15। P=11/15=11/15।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.complement",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ],
+      "q": {
+        "en": "A fair six-sided die is rolled. Find the probability of a number less than 2.",
+        "hi": "एक निष्पक्ष छह-मुखी पासे पर प्राप्त अंक 2 से कम होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable outcomes are [1], count 1. Total 6. P=1/6=1/6.",
+        "hi": "अनुकूल परिणाम [1] हैं, संख्या 1। कुल 6। P=1/6=1/6।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.dice",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/19",
+          "hi": "1/19"
+        },
+        {
+          "en": "6/19",
+          "hi": "6/19"
+        },
+        {
+          "en": "13/19",
+          "hi": "13/19"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ],
+      "q": {
+        "en": "An event E has probability 6/19. Find the probability that E does not occur.",
+        "hi": "किसी घटना E की प्रायिकता 6/19 है। E नहीं होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Complement rule: 1−P(E)=1−6/19. P=13/19=13/19.",
+        "hi": "पूरक नियम: 1−P(E)=1−6/19। P=13/19=13/19।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.complement",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "8/23",
+          "hi": "8/23"
+        },
+        {
+          "en": "1/23",
+          "hi": "1/23"
+        },
+        {
+          "en": "15/23",
+          "hi": "15/23"
+        }
+      ],
+      "q": {
+        "en": "A bag contains 8 red and 15 blue identical-sized balls. One is drawn uniformly at random. Find the probability of red.",
+        "hi": "एक थैले में 8 लाल और 15 नीली समान आकार की गेंदें हैं। यादृच्छिक रूप से एक गेंद निकालने पर लाल की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable=8, total=8+15=23. P=8/23=8/23.",
+        "hi": "अनुकूल=8, कुल=8+15=23। P=8/23=8/23।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.balls",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ],
+      "q": {
+        "en": "Two distinguishable fair coins are tossed. Find the probability of matching results.",
+        "hi": "दो अलग निष्पक्ष सिक्के उछाले जाते हैं। दोनों परिणाम एक जैसे प्राप्त होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Equally likely outcomes are HH, HT, TH, TT. Favourable: HH, TT (2). Total 4. P=2/4=1/2.",
+        "hi": "समप्रायिक परिणाम HH, HT, TH, TT हैं। अनुकूल HH, TT: 2। कुल 4। P=2/4=1/2।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.coins",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "1/16",
+          "hi": "1/16"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "5/16",
+          "hi": "5/16"
+        }
+      ],
+      "q": {
+        "en": "One slip numbered from 1 to 16 is selected uniformly. Find the probability of a multiple of 3.",
+        "hi": "1 से 16 तक क्रमांकित पर्चियों में से एक समान प्रायिकता से चुनी जाती है। क्रमांक 3 का गुणज होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "Favourable numbers are 3,6,…,15: 5. Total 16. P=5/16=5/16.",
+        "hi": "अनुकूल क्रमांक 3,6,…,15 हैं: 5। कुल 16। P=5/16=5/16।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.marked_objects",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH15-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "1/26",
+          "hi": "1/26"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        },
+        {
+          "en": "1/52",
+          "hi": "1/52"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ],
+      "q": {
+        "en": "One card is drawn uniformly from a standard 52-card deck without jokers. Find the probability of a black king.",
+        "hi": "52 पत्तों की सामान्य गड्डी (बिना जोकर) से एक पत्ता यादृच्छिक चुना जाता है। काला बादशाह होने की प्रायिकता?"
+      },
+      "solution": {
+        "en": "There are 2 favourable cards out of 52. P=2/52=1/26.",
+        "hi": "गड्डी में अनुकूल पत्ते 2 हैं। कुल 52। P=2/52=1/26।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH15.cards",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Probability",
+    "hi": "प्रायिकता"
+  },
+  "version": "1.0"
+}

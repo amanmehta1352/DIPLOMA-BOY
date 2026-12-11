@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH03",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Copper",
+          "hi": "ताँबा"
+        },
+        {
+          "en": "Phosphorus",
+          "hi": "फॉस्फोरस"
+        },
+        {
+          "en": "Sulfur",
+          "hi": "सल्फर"
+        },
+        {
+          "en": "Wood",
+          "hi": "लकड़ी"
+        }
+      ],
+      "q": {
+        "en": "Which material is suitable for making flexible electric wires?",
+        "hi": "लचीले विद्युत तार बनाने के लिए कौन-सा पदार्थ उपयुक्त है?"
+      },
+      "solution": {
+        "en": "Copper is ductile and conducts electricity well.",
+        "hi": "ताँबा तन्य और विद्युत का सुचालक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.properties",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Solubility",
+          "hi": "विलेयता"
+        },
+        {
+          "en": "Transparency",
+          "hi": "पारदर्शिता"
+        },
+        {
+          "en": "Malleability",
+          "hi": "आघातवर्धनीयता"
+        },
+        {
+          "en": "Brittleness",
+          "hi": "भंगुरता"
+        }
+      ],
+      "q": {
+        "en": "An aluminium sheet is made by rolling metal. Which property enables this?",
+        "hi": "धातु को बेलकर एलुमिनियम की चादर बनाई जाती है। कौन-सा गुण यह संभव करता है?"
+      },
+      "solution": {
+        "en": "Malleability allows metals to be shaped into sheets.",
+        "hi": "आघातवर्धनीयता धातु की चादर बनाने देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.properties",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Aluminium",
+          "hi": "एलुमिनियम"
+        },
+        {
+          "en": "Copper",
+          "hi": "ताँबा"
+        },
+        {
+          "en": "Iron",
+          "hi": "लोहा"
+        },
+        {
+          "en": "Solid sulfur",
+          "hi": "ठोस सल्फर"
+        }
+      ],
+      "q": {
+        "en": "Which material is generally brittle and a poor conductor at room temperature?",
+        "hi": "कमरे के ताप पर कौन-सा पदार्थ सामान्यतः भंगुर और कुचालक है?"
+      },
+      "solution": {
+        "en": "Sulfur is a typical non-metal with these properties.",
+        "hi": "सल्फर इन गुणों वाली सामान्य अधातु है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.properties",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "They always dissolve in water",
+          "hi": "वे सदैव जल में घुलते हैं"
+        },
+        {
+          "en": "They are all gases",
+          "hi": "वे सभी गैस हैं"
+        },
+        {
+          "en": "They block all heat",
+          "hi": "वे सारी ऊष्मा रोकते हैं"
+        },
+        {
+          "en": "They conduct heat well",
+          "hi": "वे ऊष्मा के सुचालक हैं"
+        }
+      ],
+      "q": {
+        "en": "Why are metals commonly used for cooking vessels?",
+        "hi": "खाना पकाने के बर्तन प्रायः धातु के क्यों होते हैं?"
+      },
+      "solution": {
+        "en": "Thermal conductivity transfers heat to food.",
+        "hi": "ऊष्मा चालकता भोजन तक ऊष्मा पहुँचाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.properties",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Al₂O₃",
+          "hi": "Al₂O₃"
+        },
+        {
+          "en": "Al₂S₃",
+          "hi": "Al₂S₃"
+        },
+        {
+          "en": "AlCl₃",
+          "hi": "AlCl₃"
+        },
+        {
+          "en": "Al(OH)₃",
+          "hi": "Al(OH)₃"
+        }
+      ],
+      "q": {
+        "en": "Which oxide is formed when aluminium reacts with oxygen?",
+        "hi": "एलुमिनियम ऑक्सीजन से अभिक्रिया करे तो कौन-सा ऑक्साइड बनता है?"
+      },
+      "solution": {
+        "en": "Aluminium combines with oxygen to form alumina.",
+        "hi": "एलुमिनियम ऑक्सीजन से मिलकर एलुमिना बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.oxygen",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "SO₂",
+          "hi": "SO₂"
+        },
+        {
+          "en": "Na₂O",
+          "hi": "Na₂O"
+        },
+        {
+          "en": "CO₂",
+          "hi": "CO₂"
+        },
+        {
+          "en": "ZnO",
+          "hi": "ZnO"
+        }
+      ],
+      "q": {
+        "en": "An oxide reacts with both dilute acid and strong base. Which could it be?",
+        "hi": "एक ऑक्साइड तनु अम्ल और प्रबल क्षारक दोनों से अभिक्रिया करता है। वह कौन-सा हो सकता है?"
+      },
+      "solution": {
+        "en": "Zinc oxide is amphoteric.",
+        "hi": "जिंक ऑक्साइड उभयधर्मी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.oxygen",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "To cool it to absolute zero",
+          "hi": "उसे परम शून्य तक ठंडा करने के लिए"
+        },
+        {
+          "en": "To make it magnetic",
+          "hi": "उसे चुंबकीय बनाने के लिए"
+        },
+        {
+          "en": "To limit contact with air and water",
+          "hi": "वायु और जल से संपर्क रोकने के लिए"
+        },
+        {
+          "en": "To dissolve it into salt",
+          "hi": "उसे लवण में घोलने के लिए"
+        }
+      ],
+      "q": {
+        "en": "Why is sodium stored under kerosene?",
+        "hi": "सोडियम को मिट्टी के तेल में क्यों रखा जाता है?"
+      },
+      "solution": {
+        "en": "Sodium reacts readily with air and moisture.",
+        "hi": "सोडियम वायु और नमी से तेजी से अभिक्रिया करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.water",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Copper",
+          "hi": "ताँबा"
+        },
+        {
+          "en": "Silver",
+          "hi": "चाँदी"
+        },
+        {
+          "en": "Calcium",
+          "hi": "कैल्शियम"
+        },
+        {
+          "en": "Gold",
+          "hi": "सोना"
+        }
+      ],
+      "q": {
+        "en": "Which metal reacts readily with cold water to produce hydroxide and hydrogen?",
+        "hi": "कौन-सी धातु ठंडे जल से आसानी से अभिक्रिया कर हाइड्रॉक्साइड और हाइड्रोजन देती है?"
+      },
+      "solution": {
+        "en": "Ca + 2H₂O → Ca(OH)₂ + H₂.",
+        "hi": "Ca + 2H₂O → Ca(OH)₂ + H₂।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.water",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Fe₃O₄",
+          "hi": "Fe₃O₄"
+        },
+        {
+          "en": "FeCl₃",
+          "hi": "FeCl₃"
+        },
+        {
+          "en": "FeSO₄",
+          "hi": "FeSO₄"
+        },
+        {
+          "en": "FeS",
+          "hi": "FeS"
+        }
+      ],
+      "q": {
+        "en": "Which solid product forms when red-hot iron reacts with steam?",
+        "hi": "लाल-गरम लोहा भाप से अभिक्रिया करे तो कौन-सा ठोस उत्पाद बनता है?"
+      },
+      "solution": {
+        "en": "Steam oxidises iron to Fe₃O₄.",
+        "hi": "भाप लोहे का उपचयन कर Fe₃O₄ बनाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.water",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Zinc",
+          "hi": "जस्ता"
+        },
+        {
+          "en": "Silver",
+          "hi": "चाँदी"
+        },
+        {
+          "en": "Copper",
+          "hi": "ताँबा"
+        },
+        {
+          "en": "Gold",
+          "hi": "सोना"
+        }
+      ],
+      "q": {
+        "en": "Which metal can displace hydrogen from dilute sulfuric acid under ordinary conditions?",
+        "hi": "सामान्य दशा में कौन-सी धातु तनु सल्फ्यूरिक अम्ल से हाइड्रोजन विस्थापित कर सकती है?"
+      },
+      "solution": {
+        "en": "Zinc lies above hydrogen in the reactivity series.",
+        "hi": "जस्ता सक्रियता श्रेणी में हाइड्रोजन से ऊपर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.acid",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mg and ZnSO₄",
+          "hi": "Mg और ZnSO₄"
+        },
+        {
+          "en": "Ag and CuSO₄",
+          "hi": "Ag और CuSO₄"
+        },
+        {
+          "en": "Au and FeSO₄",
+          "hi": "Au और FeSO₄"
+        },
+        {
+          "en": "Cu and ZnSO₄",
+          "hi": "Cu और ZnSO₄"
+        }
+      ],
+      "q": {
+        "en": "Which pair is expected to undergo displacement in aqueous solution?",
+        "hi": "जलीय विलयन में किस युग्म में विस्थापन अपेक्षित है?"
+      },
+      "solution": {
+        "en": "Magnesium is more reactive than zinc.",
+        "hi": "मैग्नीशियम जस्ते से अधिक सक्रिय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.displacement",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Zinc",
+          "hi": "जस्ता"
+        },
+        {
+          "en": "Iron",
+          "hi": "लोहा"
+        },
+        {
+          "en": "Sodium",
+          "hi": "सोडियम"
+        },
+        {
+          "en": "Silver",
+          "hi": "चाँदी"
+        }
+      ],
+      "q": {
+        "en": "A copper wire is placed in silver nitrate solution. Which metal deposits?",
+        "hi": "कॉपर तार सिल्वर नाइट्रेट विलयन में रखा जाता है। कौन-सी धातु जमा होती है?"
+      },
+      "solution": {
+        "en": "Copper displaces silver from its salt solution.",
+        "hi": "ताँबा चाँदी को उसके लवण विलयन से विस्थापित करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.displacement",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Zn, Cu, Mg",
+          "hi": "Zn, Cu, Mg"
+        },
+        {
+          "en": "Mg, Zn, Cu",
+          "hi": "Mg, Zn, Cu"
+        },
+        {
+          "en": "Cu, Zn, Mg",
+          "hi": "Cu, Zn, Mg"
+        },
+        {
+          "en": "Cu, Mg, Zn",
+          "hi": "Cu, Mg, Zn"
+        }
+      ],
+      "q": {
+        "en": "Which order is decreasing reactivity?",
+        "hi": "कौन-सा क्रम घटती सक्रियता का है?"
+      },
+      "solution": {
+        "en": "Mg is above Zn, which is above Cu.",
+        "hi": "Mg, Zn से ऊपर है और Zn, Cu से ऊपर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.reactivity",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gold",
+          "hi": "सोना"
+        },
+        {
+          "en": "Sodium",
+          "hi": "सोडियम"
+        },
+        {
+          "en": "Calcium",
+          "hi": "कैल्शियम"
+        },
+        {
+          "en": "Magnesium",
+          "hi": "मैग्नीशियम"
+        }
+      ],
+      "q": {
+        "en": "Which metal is most resistant to ordinary oxidation among these?",
+        "hi": "इनमें सामान्य उपचयन के प्रति सबसे प्रतिरोधी धातु कौन-सी है?"
+      },
+      "solution": {
+        "en": "Gold is low in the reactivity series.",
+        "hi": "सोना सक्रियता श्रेणी में नीचे है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.reactivity",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "q": {
+        "en": "How many electrons does a magnesium atom lose to form Mg²⁺?",
+        "hi": "Mg²⁺ बनने में मैग्नीशियम परमाणु कितने इलेक्ट्रॉन खोता है?"
+      },
+      "solution": {
+        "en": "A +2 charge results from loss of two electrons.",
+        "hi": "दो इलेक्ट्रॉन खोने पर +2 आवेश आता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.ionic_bond",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "+1",
+          "hi": "+1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "−2",
+          "hi": "−2"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ],
+      "q": {
+        "en": "What charge does chlorine gain on accepting one electron?",
+        "hi": "एक इलेक्ट्रॉन ग्रहण करने पर क्लोरीन का आवेश क्या होता है?"
+      },
+      "solution": {
+        "en": "An added electron gives chloride a −1 charge.",
+        "hi": "एक अतिरिक्त इलेक्ट्रॉन क्लोराइड को −1 आवेश देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.ionic_bond",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Al₂O₃",
+          "hi": "Al₂O₃"
+        },
+        {
+          "en": "AlO₂",
+          "hi": "AlO₂"
+        },
+        {
+          "en": "AlO",
+          "hi": "AlO"
+        },
+        {
+          "en": "Al₃O₂",
+          "hi": "Al₃O₂"
+        }
+      ],
+      "q": {
+        "en": "What formula follows from Al³⁺ and O²⁻ ions?",
+        "hi": "Al³⁺ और O²⁻ आयनों से कौन-सा सूत्र बनता है?"
+      },
+      "solution": {
+        "en": "Two Al³⁺ balance three O²⁻ ions.",
+        "hi": "दो Al³⁺ तीन O²⁻ आयनों को संतुलित करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.ionic_bond",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "1:1",
+          "hi": "1:1"
+        },
+        {
+          "en": "1:2",
+          "hi": "1:2"
+        },
+        {
+          "en": "3:1",
+          "hi": "3:1"
+        },
+        {
+          "en": "2:1",
+          "hi": "2:1"
+        }
+      ],
+      "q": {
+        "en": "What is the ratio of sodium ions to oxide ions in Na₂O?",
+        "hi": "Na₂O में सोडियम आयनों और ऑक्साइड आयनों का अनुपात क्या है?"
+      },
+      "solution": {
+        "en": "Two Na⁺ ions balance one O²⁻ ion.",
+        "hi": "दो Na⁺ आयन एक O²⁻ को संतुलित करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.ionic_bond",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Weak gravitational force",
+          "hi": "दुर्बल गुरुत्व बल"
+        },
+        {
+          "en": "Strong electrostatic attraction",
+          "hi": "प्रबल वैद्युतस्थैतिक आकर्षण"
+        },
+        {
+          "en": "No attraction between ions",
+          "hi": "आयनों में आकर्षण नहीं"
+        },
+        {
+          "en": "Only air pressure",
+          "hi": "केवल वायुदाब"
+        }
+      ],
+      "q": {
+        "en": "Why is a high temperature generally needed to melt ionic solids?",
+        "hi": "आयनिक ठोस पिघलाने के लिए सामान्यतः अधिक ताप क्यों चाहिए?"
+      },
+      "solution": {
+        "en": "Oppositely charged ions are held tightly together.",
+        "hi": "विपरीत आवेशित आयन मजबूती से जुड़े होते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.ionic_properties",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pure solid sulfur",
+          "hi": "शुद्ध ठोस सल्फर"
+        },
+        {
+          "en": "Aqueous KCl",
+          "hi": "जलीय KCl"
+        },
+        {
+          "en": "Solid dry KCl",
+          "hi": "शुष्क ठोस KCl"
+        },
+        {
+          "en": "Dry sugar crystals",
+          "hi": "शुष्क चीनी क्रिस्टल"
+        }
+      ],
+      "q": {
+        "en": "Which sample can carry current through mobile ions?",
+        "hi": "कौन-सा नमूना गतिशील आयनों से विद्युत धारा चला सकता है?"
+      },
+      "solution": {
+        "en": "Ions move freely in aqueous KCl.",
+        "hi": "जलीय KCl में आयन स्वतंत्र चलते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.ionic_properties",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only friction",
+          "hi": "केवल घर्षण"
+        },
+        {
+          "en": "Magnetic repulsion",
+          "hi": "चुंबकीय प्रतिकर्षण"
+        },
+        {
+          "en": "Electrostatic attraction",
+          "hi": "वैद्युतस्थैतिक आकर्षण"
+        },
+        {
+          "en": "Nuclear fusion",
+          "hi": "नाभिकीय संलयन"
+        }
+      ],
+      "q": {
+        "en": "Which force holds Na⁺ and Cl⁻ together in NaCl?",
+        "hi": "NaCl में Na⁺ और Cl⁻ को कौन-सा बल बाँधता है?"
+      },
+      "solution": {
+        "en": "Unlike charges attract each other.",
+        "hi": "विपरीत आवेश एक-दूसरे को आकर्षित करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.ionic_properties",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Every synthetic plastic",
+          "hi": "प्रत्येक कृत्रिम प्लास्टिक"
+        },
+        {
+          "en": "Any inert gas",
+          "hi": "कोई निष्क्रिय गैस"
+        },
+        {
+          "en": "One from which a metal can be extracted economically",
+          "hi": "जिससे धातु आर्थिक रूप से निकाली जा सके"
+        },
+        {
+          "en": "Any pure water sample",
+          "hi": "कोई शुद्ध जल नमूना"
+        }
+      ],
+      "q": {
+        "en": "Which mineral qualifies as an ore?",
+        "hi": "कौन-सा खनिज अयस्क कहलाता है?"
+      },
+      "solution": {
+        "en": "An ore permits practical and economical extraction.",
+        "hi": "अयस्क से व्यावहारिक और आर्थिक निष्कर्षण संभव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.metallurgy",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "H₂",
+          "hi": "H₂"
+        },
+        {
+          "en": "CO₂",
+          "hi": "CO₂"
+        },
+        {
+          "en": "Cl₂",
+          "hi": "Cl₂"
+        },
+        {
+          "en": "N₂",
+          "hi": "N₂"
+        }
+      ],
+      "q": {
+        "en": "What gas generally leaves zinc carbonate during calcination?",
+        "hi": "जिंक कार्बोनेट के निस्तापन में सामान्यतः कौन-सी गैस निकलती है?"
+      },
+      "solution": {
+        "en": "ZnCO₃ → ZnO + CO₂.",
+        "hi": "ZnCO₃ → ZnO + CO₂।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.metallurgy",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "H₂",
+          "hi": "H₂"
+        },
+        {
+          "en": "SO₂",
+          "hi": "SO₂"
+        },
+        {
+          "en": "CO₂",
+          "hi": "CO₂"
+        },
+        {
+          "en": "Cl₂",
+          "hi": "Cl₂"
+        }
+      ],
+      "q": {
+        "en": "Which gas forms when ZnS is roasted in excess air?",
+        "hi": "ZnS का अधिक वायु में भर्जन करने पर कौन-सी गैस बनती है?"
+      },
+      "solution": {
+        "en": "2ZnS + 3O₂ → 2ZnO + 2SO₂.",
+        "hi": "2ZnS + 3O₂ → 2ZnO + 2SO₂।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.metallurgy",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sodium chloride",
+          "hi": "सोडियम क्लोराइड"
+        },
+        {
+          "en": "Water",
+          "hi": "जल"
+        },
+        {
+          "en": "Calcium carbonate",
+          "hi": "कैल्शियम कार्बोनेट"
+        },
+        {
+          "en": "Carbon",
+          "hi": "कार्बन"
+        }
+      ],
+      "q": {
+        "en": "Which material can reduce zinc oxide during extraction at suitable high temperature?",
+        "hi": "उपयुक्त उच्च ताप पर निष्कर्षण में कौन-सा पदार्थ जिंक ऑक्साइड का अपचयन कर सकता है?"
+      },
+      "solution": {
+        "en": "Carbon removes oxygen from zinc oxide.",
+        "hi": "कार्बन जिंक ऑक्साइड से ऑक्सीजन हटाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.metallurgy",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Aluminium is soluble in kerosene",
+          "hi": "एलुमिनियम मिट्टी के तेल में घुलता है"
+        },
+        {
+          "en": "Aluminium is too reactive for ordinary carbon reduction",
+          "hi": "एलुमिनियम सामान्य कार्बन अपचयन के लिए बहुत सक्रिय है"
+        },
+        {
+          "en": "Aluminium is inert gas",
+          "hi": "एलुमिनियम निष्क्रिय गैस है"
+        },
+        {
+          "en": "Aluminium oxide contains no metal",
+          "hi": "एलुमिना में धातु नहीं है"
+        }
+      ],
+      "q": {
+        "en": "Why is molten aluminium oxide electrolysed in aluminium extraction?",
+        "hi": "एलुमिनियम निष्कर्षण में गलित एलुमिना का विद्युत अपघटन क्यों किया जाता है?"
+      },
+      "solution": {
+        "en": "Highly reactive metals require electrolytic extraction.",
+        "hi": "अत्यधिक सक्रिय धातुओं के लिए विद्युत अपघटनी निष्कर्षण चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.metallurgy",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Neither electrode",
+          "hi": "कोई इलेक्ट्रोड नहीं"
+        },
+        {
+          "en": "Cathode",
+          "hi": "कैथोड"
+        },
+        {
+          "en": "Both electrodes necessarily pure",
+          "hi": "दोनों इलेक्ट्रोड अनिवार्यतः शुद्ध"
+        },
+        {
+          "en": "Anode",
+          "hi": "ऐनोड"
+        }
+      ],
+      "q": {
+        "en": "In electrolytic refining of copper, which electrode is impure copper?",
+        "hi": "ताँबे के विद्युत परिष्करण में अशुद्ध ताँबा कौन-सा इलेक्ट्रोड होता है?"
+      },
+      "solution": {
+        "en": "Impure copper dissolves from the anode.",
+        "hi": "अशुद्ध ताँबा ऐनोड से घुलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.refining",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "As hydrogen gas",
+          "hi": "हाइड्रोजन गैस के रूप में"
+        },
+        {
+          "en": "As pure cathode copper",
+          "hi": "शुद्ध कैथोड ताँबे के रूप में"
+        },
+        {
+          "en": "As anode mud",
+          "hi": "ऐनोड पंक के रूप में"
+        },
+        {
+          "en": "As distilled water",
+          "hi": "आसुत जल के रूप में"
+        }
+      ],
+      "q": {
+        "en": "Where do insoluble impurities collect during electrolytic copper refining?",
+        "hi": "ताँबे के विद्युत परिष्करण में अविलेय अशुद्धियाँ कहाँ जमा होती हैं?"
+      },
+      "solution": {
+        "en": "Insoluble impurities settle beneath the anode.",
+        "hi": "अविलेय अशुद्धियाँ ऐनोड के नीचे बैठती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.refining",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "It loses every electron",
+          "hi": "यह हर इलेक्ट्रॉन खो देता है"
+        },
+        {
+          "en": "A protective oxide layer forms",
+          "hi": "सुरक्षात्मक ऑक्साइड परत बनती है"
+        },
+        {
+          "en": "It has no surface",
+          "hi": "इसकी सतह नहीं होती"
+        },
+        {
+          "en": "It becomes pure gold",
+          "hi": "यह शुद्ध सोना बन जाता है"
+        }
+      ],
+      "q": {
+        "en": "Why does aluminium often resist further corrosion after initial oxidation?",
+        "hi": "प्रारंभिक उपचयन के बाद एलुमिनियम प्रायः आगे के संक्षारण का विरोध क्यों करता है?"
+      },
+      "solution": {
+        "en": "The adherent oxide layer restricts further reaction.",
+        "hi": "चिपकी ऑक्साइड परत आगे की अभिक्रिया सीमित करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.corrosion",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH03-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "It must always be a gas",
+          "hi": "वह सदैव गैस होती है"
+        },
+        {
+          "en": "It always dissolves in air",
+          "hi": "वह सदैव वायु में घुलती है"
+        },
+        {
+          "en": "It may have improved hardness",
+          "hi": "उसकी कठोरता बेहतर हो सकती है"
+        },
+        {
+          "en": "It has no atoms",
+          "hi": "उसमें परमाणु नहीं होते"
+        }
+      ],
+      "q": {
+        "en": "Why might an alloy be preferred over a pure metal for a tool?",
+        "hi": "औजार में शुद्ध धातु के बजाय मिश्रधातु क्यों पसंद की जा सकती है?"
+      },
+      "solution": {
+        "en": "Alloying can improve mechanical properties.",
+        "hi": "मिश्रधातु बनाना यांत्रिक गुण सुधार सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH03.alloys",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Metals and Non-metals",
+    "hi": "धातु एवं अधातु"
+  },
+  "version": "1.0"
+}

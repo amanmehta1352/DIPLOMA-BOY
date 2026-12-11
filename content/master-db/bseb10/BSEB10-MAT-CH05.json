@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH05",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "73",
+          "hi": "73"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "63",
+          "hi": "63"
+        }
+      ],
+      "q": {
+        "en": "Find term 13 of the AP 8, 13, 18, ….",
+        "hi": "AP 8, 13, 18, … का 13वाँ पद ज्ञात करें।"
+      },
+      "solution": {
+        "en": "Use the nth-term formula aₙ=a+(n−1)d.\naₙ=8+(13−1)×5=68",
+        "hi": "nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\naₙ=8+(13−1)×5=68"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.nth-term",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "-8",
+          "hi": "-8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "q": {
+        "en": "Find the common difference of the AP 11, 19, 27, ….",
+        "hi": "AP 11, 19, 27, … का सार्व अंतर कितना है?"
+      },
+      "solution": {
+        "en": "Subtract the first term from the second.\nd=19−11=8",
+        "hi": "दूसरे पद में से पहला पद घटाएँ।\nd=19−11=8"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.common-difference",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ],
+      "q": {
+        "en": "In the AP 11, 19, …, which term equals 131?",
+        "hi": "AP 11, 19, … में 131 कौन-सा पद है?"
+      },
+      "solution": {
+        "en": "Solve the general-term formula for n.\n131=11+(n−1)×8\nn−1=(131−11)/8=15\nn=16",
+        "hi": "सामान्य पद के सूत्र से n निकालें।\n131=11+(n−1)×8\nn−1=(131−11)/8=15\nn=16"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.term-number",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ],
+      "q": {
+        "en": "In the AP 10, 17, …, which term equals 108?",
+        "hi": "AP 10, 17, … में 108 कौन-सा पद है?"
+      },
+      "solution": {
+        "en": "Solve the general-term formula for n.\n108=10+(n−1)×7\nn−1=(108−10)/7=14\nn=15",
+        "hi": "सामान्य पद के सूत्र से n निकालें।\n108=10+(n−1)×7\nn−1=(108−10)/7=14\nn=15"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.term-number",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "285",
+          "hi": "285"
+        },
+        {
+          "en": "279",
+          "hi": "279"
+        },
+        {
+          "en": "292",
+          "hi": "292"
+        },
+        {
+          "en": "284",
+          "hi": "284"
+        }
+      ],
+      "q": {
+        "en": "An auditorium has 18 seats in the first row and 5 more seats in each next row. Find the total seats in 8 rows.",
+        "hi": "एक सभागार की पहली पंक्ति में 18 सीटें हैं। हर अगली पंक्ति में 5 अतिरिक्त सीटें हैं। 8 पंक्तियों में कुल सीटें कितनी हैं?"
+      },
+      "solution": {
+        "en": "The seat counts form an AP; apply its sum formula.\nl=18+(8−1)×5=53\nS=8×(18+53)/2=284",
+        "hi": "पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nl=18+(8−1)×5=53\nS=8×(18+53)/2=284"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "-6",
+          "hi": "-6"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "q": {
+        "en": "Find the common difference of the AP 9, 15, 21, ….",
+        "hi": "AP 9, 15, 21, … का सार्व अंतर कितना है?"
+      },
+      "solution": {
+        "en": "Subtract the first term from the second.\nd=15−9=6",
+        "hi": "दूसरे पद में से पहला पद घटाएँ।\nd=15−9=6"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.common-difference",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ],
+      "q": {
+        "en": "In the AP 9, 15, …, which term equals 87?",
+        "hi": "AP 9, 15, … में 87 कौन-सा पद है?"
+      },
+      "solution": {
+        "en": "Solve the general-term formula for n.\n87=9+(n−1)×6\nn−1=(87−9)/6=13\nn=14",
+        "hi": "सामान्य पद के सूत्र से n निकालें।\n87=9+(n−1)×6\nn−1=(87−9)/6=13\nn=14"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.term-number",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "139",
+          "hi": "139"
+        },
+        {
+          "en": "131",
+          "hi": "131"
+        },
+        {
+          "en": "123",
+          "hi": "123"
+        },
+        {
+          "en": "132",
+          "hi": "132"
+        }
+      ],
+      "q": {
+        "en": "Find term 16 of the AP 11, 19, 27, ….",
+        "hi": "AP 11, 19, 27, … का 16वाँ पद ज्ञात करें।"
+      },
+      "solution": {
+        "en": "Use the nth-term formula aₙ=a+(n−1)d.\naₙ=11+(16−1)×8=131",
+        "hi": "nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\naₙ=11+(16−1)×8=131"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.nth-term",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-6",
+          "hi": "-6"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "q": {
+        "en": "Find the fourth term of the decreasing AP 26, 18, 10, ….",
+        "hi": "घटती AP 26, 18, 10, … का चौथा पद क्या है?"
+      },
+      "solution": {
+        "en": "Substitute the negative common difference into the nth-term formula.\nd=−8\na₄=26+3×(−8)=2",
+        "hi": "ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nd=−8\na₄=26+3×(−8)=2"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.decreasing-ap",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ],
+      "q": {
+        "en": "Find term 12 of the AP 7, 11, 15, ….",
+        "hi": "AP 7, 11, 15, … का 12वाँ पद ज्ञात करें।"
+      },
+      "solution": {
+        "en": "Use the nth-term formula aₙ=a+(n−1)d.\naₙ=7+(12−1)×4=51",
+        "hi": "nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\naₙ=7+(12−1)×4=51"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.nth-term",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "870",
+          "hi": "870"
+        },
+        {
+          "en": "892",
+          "hi": "892"
+        },
+        {
+          "en": "885",
+          "hi": "885"
+        },
+        {
+          "en": "900",
+          "hi": "900"
+        }
+      ],
+      "q": {
+        "en": "Find the sum of the first 15 terms of the AP 10, 17, ….",
+        "hi": "AP 10, 17, … के प्रथम 15 पदों का योग क्या है?"
+      },
+      "solution": {
+        "en": "Find the last term, then use Sₙ=n(a+l)/2.\nl=10+(15−1)×7=108\nSₙ=15×(10+108)/2=885",
+        "hi": "अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nl=10+(15−1)×7=108\nSₙ=15×(10+108)/2=885"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.sum",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "672",
+          "hi": "672"
+        },
+        {
+          "en": "686",
+          "hi": "686"
+        },
+        {
+          "en": "678",
+          "hi": "678"
+        },
+        {
+          "en": "658",
+          "hi": "658"
+        }
+      ],
+      "q": {
+        "en": "Find the sum of the first 14 terms of the AP 9, 15, ….",
+        "hi": "AP 9, 15, … के प्रथम 14 पदों का योग क्या है?"
+      },
+      "solution": {
+        "en": "Find the last term, then use Sₙ=n(a+l)/2.\nl=9+(14−1)×6=87\nSₙ=14×(9+87)/2=672",
+        "hi": "अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nl=9+(14−1)×6=87\nSₙ=14×(9+87)/2=672"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.sum",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ],
+      "q": {
+        "en": "Find the fourth term of the decreasing AP 25, 18, 11, ….",
+        "hi": "घटती AP 25, 18, 11, … का चौथा पद क्या है?"
+      },
+      "solution": {
+        "en": "Substitute the negative common difference into the nth-term formula.\nd=−7\na₄=25+3×(−7)=4",
+        "hi": "ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nd=−7\na₄=25+3×(−7)=4"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.decreasing-ap",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ],
+      "q": {
+        "en": "Find the common difference of the AP 8, 13, 18, ….",
+        "hi": "AP 8, 13, 18, … का सार्व अंतर कितना है?"
+      },
+      "solution": {
+        "en": "Subtract the first term from the second.\nd=13−8=5",
+        "hi": "दूसरे पद में से पहला पद घटाएँ।\nd=13−8=5"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.common-difference",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ],
+      "q": {
+        "en": "Find the common difference of the AP 7, 11, 15, ….",
+        "hi": "AP 7, 11, 15, … का सार्व अंतर कितना है?"
+      },
+      "solution": {
+        "en": "Subtract the first term from the second.\nd=11−7=4",
+        "hi": "दूसरे पद में से पहला पद घटाएँ।\nd=11−7=4"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.common-difference",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "1136",
+          "hi": "1136"
+        },
+        {
+          "en": "1144",
+          "hi": "1144"
+        },
+        {
+          "en": "1120",
+          "hi": "1120"
+        },
+        {
+          "en": "1152",
+          "hi": "1152"
+        }
+      ],
+      "q": {
+        "en": "Find the sum of the first 16 terms of the AP 11, 19, ….",
+        "hi": "AP 11, 19, … के प्रथम 16 पदों का योग क्या है?"
+      },
+      "solution": {
+        "en": "Find the last term, then use Sₙ=n(a+l)/2.\nl=11+(16−1)×8=131\nSₙ=16×(11+131)/2=1136",
+        "hi": "अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nl=11+(16−1)×8=131\nSₙ=16×(11+131)/2=1136"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.sum",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "387",
+          "hi": "387"
+        },
+        {
+          "en": "396",
+          "hi": "396"
+        },
+        {
+          "en": "381",
+          "hi": "381"
+        },
+        {
+          "en": "388",
+          "hi": "388"
+        }
+      ],
+      "q": {
+        "en": "An auditorium has 19 seats in the first row and 6 more seats in each next row. Find the total seats in 9 rows.",
+        "hi": "एक सभागार की पहली पंक्ति में 19 सीटें हैं। हर अगली पंक्ति में 6 अतिरिक्त सीटें हैं। 9 पंक्तियों में कुल सीटें कितनी हैं?"
+      },
+      "solution": {
+        "en": "The seat counts form an AP; apply its sum formula.\nl=19+(9−1)×6=67\nS=9×(19+67)/2=387",
+        "hi": "पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nl=19+(9−1)×6=67\nS=9×(19+67)/2=387"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ],
+      "q": {
+        "en": "Find the fourth term of the decreasing AP 23, 18, 13, ….",
+        "hi": "घटती AP 23, 18, 13, … का चौथा पद क्या है?"
+      },
+      "solution": {
+        "en": "Substitute the negative common difference into the nth-term formula.\nd=−5\na₄=23+3×(−5)=8",
+        "hi": "ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nd=−5\na₄=23+3×(−5)=8"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.decreasing-ap",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ],
+      "q": {
+        "en": "Find the fourth term of the decreasing AP 22, 18, 14, ….",
+        "hi": "घटती AP 22, 18, 14, … का चौथा पद क्या है?"
+      },
+      "solution": {
+        "en": "Substitute the negative common difference into the nth-term formula.\nd=−4\na₄=22+3×(−4)=10",
+        "hi": "ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nd=−4\na₄=22+3×(−4)=10"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.decreasing-ap",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "481",
+          "hi": "481"
+        },
+        {
+          "en": "494",
+          "hi": "494"
+        },
+        {
+          "en": "507",
+          "hi": "507"
+        },
+        {
+          "en": "499",
+          "hi": "499"
+        }
+      ],
+      "q": {
+        "en": "Find the sum of the first 13 terms of the AP 8, 13, ….",
+        "hi": "AP 8, 13, … के प्रथम 13 पदों का योग क्या है?"
+      },
+      "solution": {
+        "en": "Find the last term, then use Sₙ=n(a+l)/2.\nl=8+(13−1)×5=68\nSₙ=13×(8+68)/2=494",
+        "hi": "अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nl=8+(13−1)×5=68\nSₙ=13×(8+68)/2=494"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.sum",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "849",
+          "hi": "849"
+        },
+        {
+          "en": "870",
+          "hi": "870"
+        },
+        {
+          "en": "858",
+          "hi": "858"
+        },
+        {
+          "en": "859",
+          "hi": "859"
+        }
+      ],
+      "q": {
+        "en": "An auditorium has 22 seats in the first row and 9 more seats in each next row. Find the total seats in 12 rows.",
+        "hi": "एक सभागार की पहली पंक्ति में 22 सीटें हैं। हर अगली पंक्ति में 9 अतिरिक्त सीटें हैं। 12 पंक्तियों में कुल सीटें कितनी हैं?"
+      },
+      "solution": {
+        "en": "The seat counts form an AP; apply its sum formula.\nl=22+(12−1)×9=121\nS=12×(22+121)/2=858",
+        "hi": "पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nl=22+(12−1)×9=121\nS=12×(22+121)/2=858"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "87",
+          "hi": "87"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "93",
+          "hi": "93"
+        }
+      ],
+      "q": {
+        "en": "Find term 14 of the AP 9, 15, 21, ….",
+        "hi": "AP 9, 15, 21, … का 14वाँ पद ज्ञात करें।"
+      },
+      "solution": {
+        "en": "Use the nth-term formula aₙ=a+(n−1)d.\naₙ=9+(14−1)×6=87",
+        "hi": "nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\naₙ=9+(14−1)×6=87"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.nth-term",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "101",
+          "hi": "101"
+        },
+        {
+          "en": "115",
+          "hi": "115"
+        },
+        {
+          "en": "109",
+          "hi": "109"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        }
+      ],
+      "q": {
+        "en": "Find term 15 of the AP 10, 17, 24, ….",
+        "hi": "AP 10, 17, 24, … का 15वाँ पद ज्ञात करें।"
+      },
+      "solution": {
+        "en": "Use the nth-term formula aₙ=a+(n−1)d.\naₙ=10+(15−1)×7=108",
+        "hi": "nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\naₙ=10+(15−1)×7=108"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.nth-term",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "516",
+          "hi": "516"
+        },
+        {
+          "en": "525",
+          "hi": "525"
+        },
+        {
+          "en": "508",
+          "hi": "508"
+        },
+        {
+          "en": "515",
+          "hi": "515"
+        }
+      ],
+      "q": {
+        "en": "An auditorium has 20 seats in the first row and 7 more seats in each next row. Find the total seats in 10 rows.",
+        "hi": "एक सभागार की पहली पंक्ति में 20 सीटें हैं। हर अगली पंक्ति में 7 अतिरिक्त सीटें हैं। 10 पंक्तियों में कुल सीटें कितनी हैं?"
+      },
+      "solution": {
+        "en": "The seat counts form an AP; apply its sum formula.\nl=20+(10−1)×7=83\nS=10×(20+83)/2=515",
+        "hi": "पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nl=20+(10−1)×7=83\nS=10×(20+83)/2=515"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ],
+      "q": {
+        "en": "In the AP 8, 13, …, which term equals 68?",
+        "hi": "AP 8, 13, … में 68 कौन-सा पद है?"
+      },
+      "solution": {
+        "en": "Solve the general-term formula for n.\n68=8+(n−1)×5\nn−1=(68−8)/5=12\nn=13",
+        "hi": "सामान्य पद के सूत्र से n निकालें।\n68=8+(n−1)×5\nn−1=(68−8)/5=12\nn=13"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.term-number",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "q": {
+        "en": "Find the common difference of the AP 10, 17, 24, ….",
+        "hi": "AP 10, 17, 24, … का सार्व अंतर कितना है?"
+      },
+      "solution": {
+        "en": "Subtract the first term from the second.\nd=17−10=7",
+        "hi": "दूसरे पद में से पहला पद घटाएँ।\nd=17−10=7"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.common-difference",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "q": {
+        "en": "Find the fourth term of the decreasing AP 24, 18, 12, ….",
+        "hi": "घटती AP 24, 18, 12, … का चौथा पद क्या है?"
+      },
+      "solution": {
+        "en": "Substitute the negative common difference into the nth-term formula.\nd=−6\na₄=24+3×(−6)=6",
+        "hi": "ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nd=−6\na₄=24+3×(−6)=6"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.decreasing-ap",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "352",
+          "hi": "352"
+        },
+        {
+          "en": "348",
+          "hi": "348"
+        },
+        {
+          "en": "360",
+          "hi": "360"
+        },
+        {
+          "en": "336",
+          "hi": "336"
+        }
+      ],
+      "q": {
+        "en": "Find the sum of the first 12 terms of the AP 7, 11, ….",
+        "hi": "AP 7, 11, … के प्रथम 12 पदों का योग क्या है?"
+      },
+      "solution": {
+        "en": "Find the last term, then use Sₙ=n(a+l)/2.\nl=7+(12−1)×4=51\nSₙ=12×(7+51)/2=348",
+        "hi": "अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nl=7+(12−1)×4=51\nSₙ=12×(7+51)/2=348"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.sum",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ],
+      "q": {
+        "en": "In the AP 7, 11, …, which term equals 51?",
+        "hi": "AP 7, 11, … में 51 कौन-सा पद है?"
+      },
+      "solution": {
+        "en": "Solve the general-term formula for n.\n51=7+(n−1)×4\nn−1=(51−7)/4=11\nn=12",
+        "hi": "सामान्य पद के सूत्र से n निकालें।\n51=7+(n−1)×4\nn−1=(51−7)/4=11\nn=12"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.term-number",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH05-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "663",
+          "hi": "663"
+        },
+        {
+          "en": "672",
+          "hi": "672"
+        },
+        {
+          "en": "671",
+          "hi": "671"
+        },
+        {
+          "en": "682",
+          "hi": "682"
+        }
+      ],
+      "q": {
+        "en": "An auditorium has 21 seats in the first row and 8 more seats in each next row. Find the total seats in 11 rows.",
+        "hi": "एक सभागार की पहली पंक्ति में 21 सीटें हैं। हर अगली पंक्ति में 8 अतिरिक्त सीटें हैं। 11 पंक्तियों में कुल सीटें कितनी हैं?"
+      },
+      "solution": {
+        "en": "The seat counts form an AP; apply its sum formula.\nl=21+(11−1)×8=101\nS=11×(21+101)/2=671",
+        "hi": "पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nl=21+(11−1)×8=101\nS=11×(21+101)/2=671"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH05.application",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Arithmetic Progressions",
+    "hi": "समांतर श्रेढ़ियाँ"
+  },
+  "version": "1.0"
+}

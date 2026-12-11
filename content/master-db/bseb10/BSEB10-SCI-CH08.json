@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SCI.CH08",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "New individuals must replace those that die",
+          "hi": "मरने वाले जीवों के स्थान पर नए जीव चाहिए"
+        },
+        {
+          "en": "Reproduction stops ageing",
+          "hi": "जनन वृद्धावस्था रोकता है"
+        },
+        {
+          "en": "Every individual dies immediately without offspring",
+          "hi": "संतति न होने पर हर जीव तुरंत मरता है"
+        },
+        {
+          "en": "Reproduction supplies all food",
+          "hi": "जनन सारा भोजन देता है"
+        }
+      ],
+      "q": {
+        "en": "Why can an individual survive without reproducing while its species cannot persist indefinitely without reproduction?",
+        "hi": "कोई जीव जनन के बिना जीवित रह सकता है, लेकिन उसकी प्रजाति जनन के बिना अनिश्चित काल तक क्यों नहीं टिक सकती?"
+      },
+      "solution": {
+        "en": "Reproduction maintains continuity across generations.",
+        "hi": "जनन पीढ़ियों की निरंतरता बनाए रखता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.reproduction",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Copying errors",
+          "hi": "प्रतिलिपि त्रुटियाँ"
+        },
+        {
+          "en": "Absence of DNA in both",
+          "hi": "दोनों में DNA का अभाव"
+        },
+        {
+          "en": "Loss of all cells",
+          "hi": "सारी कोशिकाओं का नाश"
+        },
+        {
+          "en": "Identical copying only",
+          "hi": "केवल बिल्कुल समान प्रतिलिपि"
+        }
+      ],
+      "q": {
+        "en": "What can introduce small differences between a parent and offspring during DNA copying?",
+        "hi": "DNA प्रतिलिपि बनते समय जनक और संतति में छोटे अंतर किससे आ सकते हैं?"
+      },
+      "solution": {
+        "en": "Occasional copying variations can create heritable differences.",
+        "hi": "प्रतिलिपि में कभी-कभी बदलाव वंशागत अंतर बना सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.variation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "No offspring can survive",
+          "hi": "कोई संतति नहीं बच सकती"
+        },
+        {
+          "en": "All individuals become identical",
+          "hi": "सभी जीव समान हो जाते हैं"
+        },
+        {
+          "en": "Every individual is guaranteed to survive",
+          "hi": "हर जीव का बचना निश्चित है"
+        },
+        {
+          "en": "Some individuals may have suitable traits",
+          "hi": "कुछ जीवों में अनुकूल लक्षण हो सकते हैं"
+        }
+      ],
+      "q": {
+        "en": "Why can variation help a species survive an environmental change?",
+        "hi": "विविधता किसी प्रजाति को पर्यावरण परिवर्तन में टिकने में कैसे मदद कर सकती है?"
+      },
+      "solution": {
+        "en": "Diverse traits can improve the chance that some individuals survive.",
+        "hi": "विविध लक्षण कुछ जीवों के बचने की संभावना बढ़ा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.variation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Always two parents",
+          "hi": "सदैव दो जनक"
+        },
+        {
+          "en": "No fusion of gametes",
+          "hi": "युग्मकों का संलयन नहीं"
+        },
+        {
+          "en": "Only seed formation",
+          "hi": "केवल बीज निर्माण"
+        },
+        {
+          "en": "Fusion of male and female gametes",
+          "hi": "नर और मादा युग्मक का संलयन"
+        }
+      ],
+      "q": {
+        "en": "Which feature is common to typical asexual reproduction?",
+        "hi": "सामान्य अलैंगिक जनन का साझा गुण कौन-सा है?"
+      },
+      "solution": {
+        "en": "Asexual reproduction does not require gamete fusion.",
+        "hi": "अलैंगिक जनन में युग्मक संलयन आवश्यक नहीं है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.asexual",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Two",
+          "hi": "दो"
+        },
+        {
+          "en": "Eight",
+          "hi": "आठ"
+        },
+        {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        {
+          "en": "One",
+          "hi": "एक"
+        }
+      ],
+      "q": {
+        "en": "In binary fission, how many daughter individuals normally arise from one parent cell at a division?",
+        "hi": "द्विखंडन में एक जनक कोशिका से एक विभाजन में सामान्यतः कितनी संततियाँ बनती हैं?"
+      },
+      "solution": {
+        "en": "Binary fission divides one cell into two daughter cells.",
+        "hi": "द्विखंडन एक कोशिका को दो संतति कोशिकाओं में बाँटता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.fission",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "It forms flowers",
+          "hi": "यह पुष्प बनाता है"
+        },
+        {
+          "en": "It has no cell membrane",
+          "hi": "इसमें कोशिका झिल्ली नहीं है"
+        },
+        {
+          "en": "It lacks genetic material",
+          "hi": "इसमें आनुवंशिक पदार्थ नहीं है"
+        },
+        {
+          "en": "It has a definite cell shape and orientation",
+          "hi": "इसका निश्चित कोशिका आकार और अभिविन्यास है"
+        }
+      ],
+      "q": {
+        "en": "Why can Leishmania divide along a definite orientation unlike Amoeba?",
+        "hi": "अमीबा के विपरीत लेशमैनिया निश्चित दिशा में क्यों विभाजित हो सकता है?"
+      },
+      "solution": {
+        "en": "Its organised elongated structure constrains the division plane.",
+        "hi": "इसकी व्यवस्थित लंबी संरचना विभाजन तल निर्धारित करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.fission",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Implantation",
+          "hi": "प्रत्यारोपण"
+        },
+        {
+          "en": "Fragmentation",
+          "hi": "खंडन"
+        },
+        {
+          "en": "Fertilisation",
+          "hi": "निषेचन"
+        },
+        {
+          "en": "Pollination",
+          "hi": "परागण"
+        }
+      ],
+      "q": {
+        "en": "Pieces of a mature Spirogyra filament grow into separate filaments. What has occurred?",
+        "hi": "परिपक्व स्पाइरोगाइरा तंतु के टुकड़े अलग तंतु बन जाते हैं। क्या हुआ है?"
+      },
+      "solution": {
+        "en": "Each viable fragment can grow into a new filament.",
+        "hi": "प्रत्येक जीवक्षम खंड नया तंतु बन सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.fragmentation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Human",
+          "hi": "मानव"
+        },
+        {
+          "en": "Sparrow",
+          "hi": "गौरैया"
+        },
+        {
+          "en": "Planaria",
+          "hi": "प्लेनेरिया"
+        },
+        {
+          "en": "Cow",
+          "hi": "गाय"
+        }
+      ],
+      "q": {
+        "en": "Which organism can regenerate a complete individual from suitable body fragments?",
+        "hi": "कौन-सा जीव उपयुक्त शारीरिक खंडों से पूरा जीव पुनर्जनित कर सकता है?"
+      },
+      "solution": {
+        "en": "Planaria has specialised cells capable of regeneration.",
+        "hi": "प्लेनेरिया में पुनर्जनन सक्षम विशेष कोशिकाएँ होती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.regeneration",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "No new individual is produced",
+          "hi": "नया जीव नहीं बनता"
+        },
+        {
+          "en": "All DNA is destroyed",
+          "hi": "सारा DNA नष्ट होता है"
+        },
+        {
+          "en": "No cells divide during healing",
+          "hi": "घाव भरने में कोशिकाएँ विभाजित नहीं होतीं"
+        },
+        {
+          "en": "It always requires gamete fusion",
+          "hi": "इसमें हमेशा युग्मक संलयन चाहिए"
+        }
+      ],
+      "q": {
+        "en": "Why is healing a skin wound not necessarily reproduction?",
+        "hi": "त्वचा का घाव भरना अनिवार्यतः जनन क्यों नहीं है?"
+      },
+      "solution": {
+        "en": "Repair restores tissue rather than producing a new organism.",
+        "hi": "मरम्मत नया जीव बनाने के बजाय ऊतक बहाल करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.regeneration",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Spore germination",
+          "hi": "बीजाणु अंकुरण"
+        },
+        {
+          "en": "Budding",
+          "hi": "मुकुलन"
+        },
+        {
+          "en": "Binary fission",
+          "hi": "द्विखंडन"
+        },
+        {
+          "en": "Pollination",
+          "hi": "परागण"
+        }
+      ],
+      "q": {
+        "en": "In Hydra, a growing lateral outgrowth eventually detaches. Which process is illustrated?",
+        "hi": "हाइड्रा में बगल का बढ़ता उभार अंततः अलग हो जाता है। कौन-सी प्रक्रिया दर्शाई गई है?"
+      },
+      "solution": {
+        "en": "A bud grows on the parent and becomes a new individual.",
+        "hi": "जनक पर मुकुल बढ़कर नया जीव बनता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.budding",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "They ensure immediate fertilisation",
+          "hi": "वे तत्काल निषेचन निश्चित करते हैं"
+        },
+        {
+          "en": "They resist unfavourable conditions",
+          "hi": "वे प्रतिकूल दशाओं का सामना करते हैं"
+        },
+        {
+          "en": "They change spores into animals",
+          "hi": "वे बीजाणु पशु बना देते हैं"
+        },
+        {
+          "en": "They prevent every future germination",
+          "hi": "वे भविष्य का हर अंकुरण रोकते हैं"
+        }
+      ],
+      "q": {
+        "en": "How do thick protective walls help fungal spores?",
+        "hi": "मोटी सुरक्षात्मक दीवारें कवक बीजाणुओं की कैसे मदद करती हैं?"
+      },
+      "solution": {
+        "en": "Protective walls help spores remain viable until conditions improve.",
+        "hi": "सुरक्षात्मक दीवारें दशा सुधरने तक बीजाणु जीवक्षम रखने में मदद करती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.spores",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vegetative propagation",
+          "hi": "कायिक प्रवर्धन"
+        },
+        {
+          "en": "Seed fertilisation",
+          "hi": "बीज निषेचन"
+        },
+        {
+          "en": "Multiple fission",
+          "hi": "बहुखंडन"
+        },
+        {
+          "en": "Spore formation",
+          "hi": "बीजाणु निर्माण"
+        }
+      ],
+      "q": {
+        "en": "A gardener grows a new rose plant from a stem cutting. Which reproductive method is used?",
+        "hi": "माली तने की कलम से नया गुलाब उगाता है। कौन-सी जनन विधि उपयोग हुई?"
+      },
+      "solution": {
+        "en": "A vegetative organ develops into a new plant.",
+        "hi": "कायिक अंग नया पौधा बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.vegetative",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "It converts plants into fungi",
+          "hi": "यह पौधों को कवक बनाता है"
+        },
+        {
+          "en": "Plants can be multiplied without seeds",
+          "hi": "बीज के बिना पौधे बढ़ाए जा सकते हैं"
+        },
+        {
+          "en": "It always needs pollen",
+          "hi": "इसमें हमेशा पराग चाहिए"
+        },
+        {
+          "en": "It prevents all growth",
+          "hi": "यह सारी वृद्धि रोकता है"
+        }
+      ],
+      "q": {
+        "en": "Why is vegetative propagation useful for many seedless cultivated plants?",
+        "hi": "अनेक बीजरहित खेती के पौधों में कायिक प्रवर्धन क्यों उपयोगी है?"
+      },
+      "solution": {
+        "en": "New plants can grow from stems, roots or leaves.",
+        "hi": "तने, जड़ या पत्ती से नए पौधे उग सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.vegetative",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only growth of existing tissues",
+          "hi": "केवल मौजूदा ऊतक की वृद्धि"
+        },
+        {
+          "en": "No cell division at any stage",
+          "hi": "किसी चरण में कोशिका विभाजन नहीं"
+        },
+        {
+          "en": "Absence of genetic material",
+          "hi": "आनुवंशिक पदार्थ का अभाव"
+        },
+        {
+          "en": "Fusion of gametes",
+          "hi": "युग्मकों का संलयन"
+        }
+      ],
+      "q": {
+        "en": "What distinguishes sexual reproduction from typical asexual reproduction?",
+        "hi": "लैंगिक जनन को सामान्य अलैंगिक जनन से क्या अलग करता है?"
+      },
+      "solution": {
+        "en": "Sexual reproduction involves union of gametes.",
+        "hi": "लैंगिक जनन में युग्मकों का मिलन होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.sexual",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ovary and ovule",
+          "hi": "अंडाशय और बीजांड"
+        },
+        {
+          "en": "Petal and sepal",
+          "hi": "पंखुड़ी और बाह्यदल"
+        },
+        {
+          "en": "Anther and filament",
+          "hi": "परागकोश और तंतु"
+        },
+        {
+          "en": "Stigma and style",
+          "hi": "वर्तिकाग्र और वर्तिका"
+        }
+      ],
+      "q": {
+        "en": "Which two structures make up the stamen of a typical flower?",
+        "hi": "सामान्य पुष्प के पुंकेसर के दो भाग कौन-से हैं?"
+      },
+      "solution": {
+        "en": "The filament supports the pollen-producing anther.",
+        "hi": "तंतु पराग बनाने वाले परागकोश को सहारा देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.flower",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Anther",
+          "hi": "परागकोश"
+        },
+        {
+          "en": "Filament",
+          "hi": "तंतु"
+        },
+        {
+          "en": "Sepal",
+          "hi": "बाह्यदल"
+        },
+        {
+          "en": "Stigma",
+          "hi": "वर्तिकाग्र"
+        }
+      ],
+      "q": {
+        "en": "Which part of the pistil receives pollen in a typical flower?",
+        "hi": "सामान्य पुष्प के स्त्रीकेसर का कौन-सा भाग पराग ग्रहण करता है?"
+      },
+      "solution": {
+        "en": "Pollen lands on the stigma before pollen tube growth.",
+        "hi": "पराग नलिका बनने से पहले पराग वर्तिकाग्र पर पहुँचता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.flower",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Filament",
+          "hi": "तंतु"
+        },
+        {
+          "en": "Anther",
+          "hi": "परागकोश"
+        },
+        {
+          "en": "Petal",
+          "hi": "पंखुड़ी"
+        },
+        {
+          "en": "Ovule",
+          "hi": "बीजांड"
+        }
+      ],
+      "q": {
+        "en": "Which structure is enclosed within the ovary before fertilisation?",
+        "hi": "निषेचन से पहले अंडाशय के भीतर कौन-सी संरचना रहती है?"
+      },
+      "solution": {
+        "en": "Ovules are contained in the ovary.",
+        "hi": "बीजांड अंडाशय में रहते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.flower",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Binary fission",
+          "hi": "द्विखंडन"
+        },
+        {
+          "en": "Self-pollination only",
+          "hi": "केवल स्वपरागण"
+        },
+        {
+          "en": "Cross-pollination",
+          "hi": "परपरागण"
+        },
+        {
+          "en": "Budding",
+          "hi": "मुकुलन"
+        }
+      ],
+      "q": {
+        "en": "A bee carries pollen between flowers of two plants of the same species. What kind of pollination is this?",
+        "hi": "मधुमक्खी समान प्रजाति के दो पौधों के पुष्पों में पराग ले जाती है। यह कौन-सा परागण है?"
+      },
+      "solution": {
+        "en": "Pollen moves between different plants of the same species.",
+        "hi": "पराग समान प्रजाति के अलग पौधों के बीच जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.pollination",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Carry male gametes toward the ovule",
+          "hi": "नर युग्मकों को बीजांड की ओर ले जाना"
+        },
+        {
+          "en": "Prevent every fertilisation",
+          "hi": "हर निषेचन रोकना"
+        },
+        {
+          "en": "Make petals green",
+          "hi": "पंखुड़ियाँ हरी करना"
+        },
+        {
+          "en": "Transport water to roots only",
+          "hi": "केवल जड़ तक जल ले जाना"
+        }
+      ],
+      "q": {
+        "en": "What is the function of a pollen tube after compatible pollen reaches the stigma?",
+        "hi": "अनुकूल पराग वर्तिकाग्र पर पहुँचने के बाद पराग नलिका का कार्य क्या है?"
+      },
+      "solution": {
+        "en": "The pollen tube provides a path for male gametes.",
+        "hi": "पराग नलिका नर युग्मकों को मार्ग देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.pollination",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only root absorption",
+          "hi": "केवल जड़ अवशोषण"
+        },
+        {
+          "en": "Only leaf growth",
+          "hi": "केवल पत्ती वृद्धि"
+        },
+        {
+          "en": "Fusion of male and female gametes",
+          "hi": "नर और मादा युग्मकों का संलयन"
+        },
+        {
+          "en": "Only pollen dispersal",
+          "hi": "केवल पराग फैलना"
+        }
+      ],
+      "q": {
+        "en": "Which event must occur for a zygote to form in a sexually reproducing organism?",
+        "hi": "लैंगिक जनन करने वाले जीव में युग्मनज बनने के लिए कौन-सी घटना आवश्यक है?"
+      },
+      "solution": {
+        "en": "Fertilisation unites gametes to form a zygote.",
+        "hi": "निषेचन युग्मकों को मिलाकर युग्मनज बनाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.fertilisation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only dry nitrogen",
+          "hi": "केवल शुष्क नाइट्रोजन"
+        },
+        {
+          "en": "Water, oxygen and suitable temperature",
+          "hi": "जल, ऑक्सीजन और उपयुक्त ताप"
+        },
+        {
+          "en": "Permanent freezing",
+          "hi": "स्थायी हिमकरण"
+        },
+        {
+          "en": "No water and no oxygen",
+          "hi": "जल और ऑक्सीजन दोनों नहीं"
+        }
+      ],
+      "q": {
+        "en": "Which conditions generally support germination of a viable seed?",
+        "hi": "जीवक्षम बीज के अंकुरण के लिए सामान्यतः कौन-सी दशाएँ सहायक हैं?"
+      },
+      "solution": {
+        "en": "Germination needs hydration, respiration and suitable temperature.",
+        "hi": "अंकुरण को जलयोजन, श्वसन और उपयुक्त ताप चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.seed",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "They store urine",
+          "hi": "वे मूत्र रखते हैं"
+        },
+        {
+          "en": "Sperm production requires a slightly lower temperature",
+          "hi": "शुक्राणु निर्माण के लिए थोड़ा कम ताप चाहिए"
+        },
+        {
+          "en": "They produce bile",
+          "hi": "वे पित्त बनाते हैं"
+        },
+        {
+          "en": "They must be hotter than the body",
+          "hi": "वे शरीर से अधिक गरम होने चाहिए"
+        }
+      ],
+      "q": {
+        "en": "Why are the human testes located in the scrotum outside the abdominal cavity?",
+        "hi": "मानव वृषण उदर गुहा के बाहर अंडकोश में क्यों होते हैं?"
+      },
+      "solution": {
+        "en": "The scrotum helps maintain a suitable temperature for sperm formation.",
+        "hi": "अंडकोश शुक्राणु निर्माण हेतु उपयुक्त ताप बनाए रखने में सहायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.male_system",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ureter",
+          "hi": "मूत्रवाहिनी"
+        },
+        {
+          "en": "Oviduct",
+          "hi": "अंडवाहिनी"
+        },
+        {
+          "en": "Vas deferens",
+          "hi": "शुक्रवाहिनी"
+        },
+        {
+          "en": "Trachea",
+          "hi": "श्वासनली"
+        }
+      ],
+      "q": {
+        "en": "Which tube transports sperm from the epididymis toward the urethra?",
+        "hi": "कौन-सी नली अधिवृषण से शुक्राणुओं को मूत्रमार्ग की ओर ले जाती है?"
+      },
+      "solution": {
+        "en": "The vas deferens is part of the sperm transport pathway.",
+        "hi": "शुक्रवाहिनी शुक्राणु परिवहन मार्ग का भाग है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.male_system",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Seminal vesicles",
+          "hi": "शुक्राशय"
+        },
+        {
+          "en": "Salivary glands",
+          "hi": "लार ग्रंथियाँ"
+        },
+        {
+          "en": "Sweat glands",
+          "hi": "स्वेद ग्रंथियाँ"
+        },
+        {
+          "en": "Thyroid",
+          "hi": "थायरॉइड"
+        }
+      ],
+      "q": {
+        "en": "Which glandular secretion helps provide a fluid medium for sperm in semen?",
+        "hi": "वीर्य में शुक्राणुओं हेतु द्रव माध्यम देने में किसका स्राव मदद करता है?"
+      },
+      "solution": {
+        "en": "Seminal vesicles contribute nutrient-rich fluid to semen.",
+        "hi": "शुक्राशय वीर्य में पोषकयुक्त द्रव जोड़ते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.male_system",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Support implantation and early development",
+          "hi": "प्रत्यारोपण और आरंभिक विकास में सहायता"
+        },
+        {
+          "en": "Pump blood to lungs",
+          "hi": "फेफड़ों को रक्त पंप करना"
+        },
+        {
+          "en": "Produce sperm",
+          "hi": "शुक्राणु बनाना"
+        },
+        {
+          "en": "Digest food",
+          "hi": "भोजन पचाना"
+        }
+      ],
+      "q": {
+        "en": "What is the role of the uterine lining during early pregnancy?",
+        "hi": "आरंभिक गर्भावस्था में गर्भाशय की परत की भूमिका क्या है?"
+      },
+      "solution": {
+        "en": "The prepared endometrium supports implantation.",
+        "hi": "तैयार अंतर्गर्भाशयी परत प्रत्यारोपण में सहायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.female_system",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "It becomes bone",
+          "hi": "यह हड्डी बनती है"
+        },
+        {
+          "en": "It produces sperm",
+          "hi": "यह शुक्राणु बनाती है"
+        },
+        {
+          "en": "It is shed during menstruation",
+          "hi": "यह मासिक धर्म में निकलती है"
+        },
+        {
+          "en": "It permanently becomes placenta",
+          "hi": "यह स्थायी अपरा बनती है"
+        }
+      ],
+      "q": {
+        "en": "When pregnancy does not occur in a normal menstrual cycle, what happens to the prepared uterine lining?",
+        "hi": "सामान्य मासिक चक्र में गर्भ न ठहरे तो तैयार गर्भाशय परत का क्या होता है?"
+      },
+      "solution": {
+        "en": "Hormonal changes cause shedding of the endometrium.",
+        "hi": "हार्मोन परिवर्तन अंतर्गर्भाशयी परत का झड़ना कराते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.female_system",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Maternal glucose",
+          "hi": "मातृ ग्लूकोज"
+        },
+        {
+          "en": "Maternal oxygen",
+          "hi": "मातृ ऑक्सीजन"
+        },
+        {
+          "en": "Maternal amino acids only",
+          "hi": "केवल मातृ अमीनो अम्ल"
+        },
+        {
+          "en": "Carbon dioxide",
+          "hi": "कार्बन डाइऑक्साइड"
+        }
+      ],
+      "q": {
+        "en": "Which substance moves from fetal circulation toward maternal circulation through the placenta?",
+        "hi": "कौन-सा पदार्थ अपरा द्वारा भ्रूण के रक्त परिसंचरण से मातृ परिसंचरण की ओर जाता है?"
+      },
+      "solution": {
+        "en": "The placenta helps transfer fetal metabolic waste to the mother.",
+        "hi": "अपरा भ्रूण के उपापचयी अपशिष्ट माँ की ओर भेजने में सहायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.placenta",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Oral hormonal pill",
+          "hi": "मौखिक हार्मोन गोली"
+        },
+        {
+          "en": "Copper IUD",
+          "hi": "कॉपर IUD"
+        },
+        {
+          "en": "Calendar tracking",
+          "hi": "चक्र की तिथियों का लेखा"
+        },
+        {
+          "en": "Condom",
+          "hi": "कंडोम"
+        }
+      ],
+      "q": {
+        "en": "Which contraceptive method acts as a physical barrier to sperm?",
+        "hi": "कौन-सी गर्भनिरोधक विधि शुक्राणु के लिए भौतिक अवरोध बनती है?"
+      },
+      "solution": {
+        "en": "A condom blocks sperm passage when used correctly.",
+        "hi": "सही उपयोग पर कंडोम शुक्राणु का मार्ग रोकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.health",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Syphilis",
+          "hi": "उपदंश"
+        },
+        {
+          "en": "Chlamydia",
+          "hi": "क्लैमाइडिया"
+        },
+        {
+          "en": "Gonorrhoea",
+          "hi": "सूजाक"
+        },
+        {
+          "en": "HIV infection",
+          "hi": "HIV संक्रमण"
+        }
+      ],
+      "q": {
+        "en": "Which infection is caused by a virus rather than bacteria?",
+        "hi": "कौन-सा संक्रमण जीवाणु के बजाय विषाणु से होता है?"
+      },
+      "solution": {
+        "en": "HIV is a virus; the other listed infections are bacterial.",
+        "hi": "HIV विषाणु है; अन्य सूचीबद्ध संक्रमण जीवाणुजनित हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.health",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SCI-CH08-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Appendectomy",
+          "hi": "अपेंडिक्स हटाना"
+        },
+        {
+          "en": "Tonsillectomy",
+          "hi": "टॉन्सिल हटाना"
+        },
+        {
+          "en": "Vasectomy",
+          "hi": "पुरुष नसबंदी"
+        },
+        {
+          "en": "Tubectomy",
+          "hi": "महिला नसबंदी"
+        }
+      ],
+      "q": {
+        "en": "Which surgical contraceptive method blocks the vas deferens?",
+        "hi": "कौन-सी शल्य गर्भनिरोधक विधि शुक्रवाहिनी को अवरुद्ध करती है?"
+      },
+      "solution": {
+        "en": "Vasectomy interrupts sperm transport through the vas deferens.",
+        "hi": "पुरुष नसबंदी शुक्रवाहिनी से शुक्राणु परिवहन रोकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SCI.CH08.health",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "How do Organisms Reproduce?",
+    "hi": "जीव जनन कैसे करते हैं"
+  },
+  "version": "1.0"
+}

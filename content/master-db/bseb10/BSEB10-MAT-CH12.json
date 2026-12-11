@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.MAT.CH12",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "4π cm",
+          "hi": "4π cm"
+        },
+        {
+          "en": "24π cm",
+          "hi": "24π cm"
+        },
+        {
+          "en": "16π cm",
+          "hi": "16π cm"
+        },
+        {
+          "en": "8π cm",
+          "hi": "8π cm"
+        }
+      ],
+      "q": {
+        "en": "Find the length of a 90° arc in a circle of radius 8 cm. Give the answer in terms of π.",
+        "hi": "8 सेमी त्रिज्या के वृत्त में 90° चाप की लंबाई? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "s=(90/360)×2π×8=4π cm.",
+        "hi": "s=(90/360)×2π×8=4π सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.arc_length",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "12π cm",
+          "hi": "12π cm"
+        },
+        {
+          "en": "18π cm",
+          "hi": "18π cm"
+        },
+        {
+          "en": "3π cm",
+          "hi": "3π cm"
+        },
+        {
+          "en": "6π cm",
+          "hi": "6π cm"
+        }
+      ],
+      "q": {
+        "en": "Find the length of a 90° arc in a circle of radius 6 cm. Give the answer in terms of π.",
+        "hi": "6 सेमी त्रिज्या के वृत्त में 90° चाप की लंबाई? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "s=(90/360)×2π×6=3π cm.",
+        "hi": "s=(90/360)×2π×6=3π सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.arc_length",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "6π cm",
+          "hi": "6π cm"
+        },
+        {
+          "en": "24π cm",
+          "hi": "24π cm"
+        },
+        {
+          "en": "12π cm",
+          "hi": "12π cm"
+        },
+        {
+          "en": "36π cm",
+          "hi": "36π cm"
+        }
+      ],
+      "q": {
+        "en": "Find the length of a 90° arc in a circle of radius 12 cm. Give the answer in terms of π.",
+        "hi": "12 सेमी त्रिज्या के वृत्त में 90° चाप की लंबाई? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "s=(90/360)×2π×12=6π cm.",
+        "hi": "s=(90/360)×2π×12=6π सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.arc_length",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "6π cm",
+          "hi": "6π cm"
+        },
+        {
+          "en": "6π + 12 cm",
+          "hi": "6π + 12 cm"
+        },
+        {
+          "en": "12π + 6 cm",
+          "hi": "12π + 6 cm"
+        },
+        {
+          "en": "6π + 6 cm",
+          "hi": "6π + 6 cm"
+        }
+      ],
+      "q": {
+        "en": "What is the full perimeter of a semicircle of radius 6 cm?",
+        "hi": "6 सेमी त्रिज्या के अर्धवृत्त की पूरी परिमाप क्या है?"
+      },
+      "solution": {
+        "en": "Semicircular arc=πr=6π. Diameter=2r=12. Perimeter=6π+12 cm.",
+        "hi": "अर्धचाप=πr=6π। व्यास=2r=12। परिमाप=6π+12 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.semicircle",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "64π cm²",
+          "hi": "64π cm²"
+        },
+        {
+          "en": "128π cm²",
+          "hi": "128π cm²"
+        },
+        {
+          "en": "16π cm²",
+          "hi": "16π cm²"
+        },
+        {
+          "en": "32π cm²",
+          "hi": "32π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the area of a 180° sector of a circle of radius 8 cm. Give the answer in terms of π.",
+        "hi": "8 सेमी त्रिज्या के वृत्त के 180° त्रिज्यखंड का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=(180/360)π×8²=32π cm².",
+        "hi": "A=(180/360)π×8²=32π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.sector",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "25π cm²",
+          "hi": "25π cm²"
+        },
+        {
+          "en": "100π cm²",
+          "hi": "100π cm²"
+        },
+        {
+          "en": "50π cm²",
+          "hi": "50π cm²"
+        },
+        {
+          "en": "200π cm²",
+          "hi": "200π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the area of a 180° sector of a circle of radius 10 cm. Give the answer in terms of π.",
+        "hi": "10 सेमी त्रिज्या के वृत्त के 180° त्रिज्यखंड का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=(180/360)π×10²=50π cm².",
+        "hi": "A=(180/360)π×10²=50π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.sector",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "72π cm²",
+          "hi": "72π cm²"
+        },
+        {
+          "en": "144π cm²",
+          "hi": "144π cm²"
+        },
+        {
+          "en": "36π cm²",
+          "hi": "36π cm²"
+        },
+        {
+          "en": "108π cm²",
+          "hi": "108π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the area of a circle of radius 6 cm. Give the answer in terms of π.",
+        "hi": "त्रिज्या 6 सेमी के वृत्त का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=πr²=π×6²=36π cm².",
+        "hi": "A=πr²=π×6²=36π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.area",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "2π cm",
+          "hi": "2π cm"
+        },
+        {
+          "en": "12π cm",
+          "hi": "12π cm"
+        },
+        {
+          "en": "4π cm",
+          "hi": "4π cm"
+        },
+        {
+          "en": "8π cm",
+          "hi": "8π cm"
+        }
+      ],
+      "q": {
+        "en": "Find the length of a 90° arc in a circle of radius 4 cm. Give the answer in terms of π.",
+        "hi": "4 सेमी त्रिज्या के वृत्त में 90° चाप की लंबाई? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "s=(90/360)×2π×4=2π cm.",
+        "hi": "s=(90/360)×2π×4=2π सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.arc_length",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "128π cm²",
+          "hi": "128π cm²"
+        },
+        {
+          "en": "256π cm²",
+          "hi": "256π cm²"
+        },
+        {
+          "en": "192π cm²",
+          "hi": "192π cm²"
+        },
+        {
+          "en": "64π cm²",
+          "hi": "64π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the area of a circle of radius 8 cm. Give the answer in terms of π.",
+        "hi": "त्रिज्या 8 सेमी के वृत्त का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=πr²=π×8²=64π cm².",
+        "hi": "A=πr²=π×8²=64π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.area",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "200π cm²",
+          "hi": "200π cm²"
+        },
+        {
+          "en": "300π cm²",
+          "hi": "300π cm²"
+        },
+        {
+          "en": "100π cm²",
+          "hi": "100π cm²"
+        },
+        {
+          "en": "400π cm²",
+          "hi": "400π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the area of a circle of radius 10 cm. Give the answer in terms of π.",
+        "hi": "त्रिज्या 10 सेमी के वृत्त का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=πr²=π×10²=100π cm².",
+        "hi": "A=πr²=π×10²=100π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.area",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "8π − 4 cm²",
+          "hi": "8π − 4 cm²"
+        },
+        {
+          "en": "4π cm²",
+          "hi": "4π cm²"
+        },
+        {
+          "en": "4π + 8 cm²",
+          "hi": "4π + 8 cm²"
+        },
+        {
+          "en": "4π − 8 cm²",
+          "hi": "4π − 8 cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the minor segment area for a 90° central angle in a circle of radius 4 cm.",
+        "hi": "4 सेमी त्रिज्या के वृत्त में 90° के केंद्रीय कोण वाले लघु वृत्तखंड का क्षेत्रफल?"
+      },
+      "solution": {
+        "en": "Sector=4π. Triangle=½×4×4=8. Difference=4π−8 cm².",
+        "hi": "त्रिज्यखंड=4π। त्रिभुज=½×4×4=8। अंतर=4π−8 सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.segment",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "9π cm²",
+          "hi": "9π cm²"
+        },
+        {
+          "en": "9π − 18 cm²",
+          "hi": "9π − 18 cm²"
+        },
+        {
+          "en": "9π + 18 cm²",
+          "hi": "9π + 18 cm²"
+        },
+        {
+          "en": "18π − 9 cm²",
+          "hi": "18π − 9 cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the minor segment area for a 90° central angle in a circle of radius 6 cm.",
+        "hi": "6 सेमी त्रिज्या के वृत्त में 90° के केंद्रीय कोण वाले लघु वृत्तखंड का क्षेत्रफल?"
+      },
+      "solution": {
+        "en": "Sector=9π. Triangle=½×6×6=18. Difference=9π−18 cm².",
+        "hi": "त्रिज्यखंड=9π। त्रिभुज=½×6×6=18। अंतर=9π−18 सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.segment",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "16π + 8 cm",
+          "hi": "16π + 8 cm"
+        },
+        {
+          "en": "8π cm",
+          "hi": "8π cm"
+        },
+        {
+          "en": "8π + 16 cm",
+          "hi": "8π + 16 cm"
+        },
+        {
+          "en": "8π + 8 cm",
+          "hi": "8π + 8 cm"
+        }
+      ],
+      "q": {
+        "en": "What is the full perimeter of a semicircle of radius 8 cm?",
+        "hi": "8 सेमी त्रिज्या के अर्धवृत्त की पूरी परिमाप क्या है?"
+      },
+      "solution": {
+        "en": "Semicircular arc=πr=8π. Diameter=2r=16. Perimeter=8π+16 cm.",
+        "hi": "अर्धचाप=πr=8π। व्यास=2r=16। परिमाप=8π+16 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.semicircle",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "10π cm",
+          "hi": "10π cm"
+        },
+        {
+          "en": "5π cm",
+          "hi": "5π cm"
+        },
+        {
+          "en": "20π cm",
+          "hi": "20π cm"
+        },
+        {
+          "en": "30π cm",
+          "hi": "30π cm"
+        }
+      ],
+      "q": {
+        "en": "Find the length of a 90° arc in a circle of radius 10 cm. Give the answer in terms of π.",
+        "hi": "10 सेमी त्रिज्या के वृत्त में 90° चाप की लंबाई? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "s=(90/360)×2π×10=5π cm.",
+        "hi": "s=(90/360)×2π×10=5π सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.arc_length",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "117π cm²",
+          "hi": "117π cm²"
+        },
+        {
+          "en": "81π cm²",
+          "hi": "81π cm²"
+        },
+        {
+          "en": "36π cm²",
+          "hi": "36π cm²"
+        },
+        {
+          "en": "45π cm²",
+          "hi": "45π cm²"
+        }
+      ],
+      "q": {
+        "en": "Two concentric circles have radii 9 and 6 cm. Find the annulus area. Give the answer in terms of π.",
+        "hi": "दो संकेंद्रित वृत्तों की त्रिज्याएँ 9 और 6 सेमी हैं। वलय का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=π(R²−r²)=π(9²−6²)=45π cm².",
+        "hi": "A=π(R²−r²)=π(9²−6²)=45π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.annulus",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "64π cm²",
+          "hi": "64π cm²"
+        },
+        {
+          "en": "48π cm²",
+          "hi": "48π cm²"
+        },
+        {
+          "en": "32π cm²",
+          "hi": "32π cm²"
+        },
+        {
+          "en": "16π cm²",
+          "hi": "16π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the area of a circle of radius 4 cm. Give the answer in terms of π.",
+        "hi": "त्रिज्या 4 सेमी के वृत्त का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=πr²=π×4²=16π cm².",
+        "hi": "A=πr²=π×4²=16π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.area",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "24π + 12 cm",
+          "hi": "24π + 12 cm"
+        },
+        {
+          "en": "12π + 12 cm",
+          "hi": "12π + 12 cm"
+        },
+        {
+          "en": "12π + 24 cm",
+          "hi": "12π + 24 cm"
+        },
+        {
+          "en": "12π cm",
+          "hi": "12π cm"
+        }
+      ],
+      "q": {
+        "en": "What is the full perimeter of a semicircle of radius 12 cm?",
+        "hi": "12 सेमी त्रिज्या के अर्धवृत्त की पूरी परिमाप क्या है?"
+      },
+      "solution": {
+        "en": "Semicircular arc=πr=12π. Diameter=2r=24. Perimeter=12π+24 cm.",
+        "hi": "अर्धचाप=πr=12π। व्यास=2r=24। परिमाप=12π+24 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.semicircle",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "18π cm²",
+          "hi": "18π cm²"
+        },
+        {
+          "en": "9π cm²",
+          "hi": "9π cm²"
+        },
+        {
+          "en": "36π cm²",
+          "hi": "36π cm²"
+        },
+        {
+          "en": "72π cm²",
+          "hi": "72π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the area of a 180° sector of a circle of radius 6 cm. Give the answer in terms of π.",
+        "hi": "6 सेमी त्रिज्या के वृत्त के 180° त्रिज्यखंड का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=(180/360)π×6²=18π cm².",
+        "hi": "A=(180/360)π×6²=18π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.sector",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "144π cm²",
+          "hi": "144π cm²"
+        },
+        {
+          "en": "432π cm²",
+          "hi": "432π cm²"
+        },
+        {
+          "en": "288π cm²",
+          "hi": "288π cm²"
+        },
+        {
+          "en": "576π cm²",
+          "hi": "576π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the area of a circle of radius 12 cm. Give the answer in terms of π.",
+        "hi": "त्रिज्या 12 सेमी के वृत्त का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=πr²=π×12²=144π cm².",
+        "hi": "A=πr²=π×12²=144π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.area",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "65π cm²",
+          "hi": "65π cm²"
+        },
+        {
+          "en": "49π cm²",
+          "hi": "49π cm²"
+        },
+        {
+          "en": "33π cm²",
+          "hi": "33π cm²"
+        },
+        {
+          "en": "16π cm²",
+          "hi": "16π cm²"
+        }
+      ],
+      "q": {
+        "en": "Two concentric circles have radii 7 and 4 cm. Find the annulus area. Give the answer in terms of π.",
+        "hi": "दो संकेंद्रित वृत्तों की त्रिज्याएँ 7 और 4 सेमी हैं। वलय का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=π(R²−r²)=π(7²−4²)=33π cm².",
+        "hi": "A=π(R²−r²)=π(7²−4²)=33π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.annulus",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "36π cm²",
+          "hi": "36π cm²"
+        },
+        {
+          "en": "72π cm²",
+          "hi": "72π cm²"
+        },
+        {
+          "en": "288π cm²",
+          "hi": "288π cm²"
+        },
+        {
+          "en": "144π cm²",
+          "hi": "144π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the area of a 180° sector of a circle of radius 12 cm. Give the answer in terms of π.",
+        "hi": "12 सेमी त्रिज्या के वृत्त के 180° त्रिज्यखंड का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=(180/360)π×12²=72π cm².",
+        "hi": "A=(180/360)π×12²=72π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.sector",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "25π cm²",
+          "hi": "25π cm²"
+        },
+        {
+          "en": "25π − 50 cm²",
+          "hi": "25π − 50 cm²"
+        },
+        {
+          "en": "50π − 25 cm²",
+          "hi": "50π − 25 cm²"
+        },
+        {
+          "en": "25π + 50 cm²",
+          "hi": "25π + 50 cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the minor segment area for a 90° central angle in a circle of radius 10 cm.",
+        "hi": "10 सेमी त्रिज्या के वृत्त में 90° के केंद्रीय कोण वाले लघु वृत्तखंड का क्षेत्रफल?"
+      },
+      "solution": {
+        "en": "Sector=25π. Triangle=½×10×10=50. Difference=25π−50 cm².",
+        "hi": "त्रिज्यखंड=25π। त्रिभुज=½×10×10=50। अंतर=25π−50 सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.segment",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "4π cm",
+          "hi": "4π cm"
+        },
+        {
+          "en": "4π + 4 cm",
+          "hi": "4π + 4 cm"
+        },
+        {
+          "en": "4π + 8 cm",
+          "hi": "4π + 8 cm"
+        },
+        {
+          "en": "8π + 4 cm",
+          "hi": "8π + 4 cm"
+        }
+      ],
+      "q": {
+        "en": "What is the full perimeter of a semicircle of radius 4 cm?",
+        "hi": "4 सेमी त्रिज्या के अर्धवृत्त की पूरी परिमाप क्या है?"
+      },
+      "solution": {
+        "en": "Semicircular arc=πr=4π. Diameter=2r=8. Perimeter=4π+8 cm.",
+        "hi": "अर्धचाप=πr=4π। व्यास=2r=8। परिमाप=4π+8 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.semicircle",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "269π cm²",
+          "hi": "269π cm²"
+        },
+        {
+          "en": "69π cm²",
+          "hi": "69π cm²"
+        },
+        {
+          "en": "100π cm²",
+          "hi": "100π cm²"
+        },
+        {
+          "en": "169π cm²",
+          "hi": "169π cm²"
+        }
+      ],
+      "q": {
+        "en": "Two concentric circles have radii 13 and 10 cm. Find the annulus area. Give the answer in terms of π.",
+        "hi": "दो संकेंद्रित वृत्तों की त्रिज्याएँ 13 और 10 सेमी हैं। वलय का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=π(R²−r²)=π(13²−10²)=69π cm².",
+        "hi": "A=π(R²−r²)=π(13²−10²)=69π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.annulus",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "36π − 72 cm²",
+          "hi": "36π − 72 cm²"
+        },
+        {
+          "en": "36π cm²",
+          "hi": "36π cm²"
+        },
+        {
+          "en": "72π − 36 cm²",
+          "hi": "72π − 36 cm²"
+        },
+        {
+          "en": "36π + 72 cm²",
+          "hi": "36π + 72 cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the minor segment area for a 90° central angle in a circle of radius 12 cm.",
+        "hi": "12 सेमी त्रिज्या के वृत्त में 90° के केंद्रीय कोण वाले लघु वृत्तखंड का क्षेत्रफल?"
+      },
+      "solution": {
+        "en": "Sector=36π. Triangle=½×12×12=72. Difference=36π−72 cm².",
+        "hi": "त्रिज्यखंड=36π। त्रिभुज=½×12×12=72। अंतर=36π−72 सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.segment",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "32π cm²",
+          "hi": "32π cm²"
+        },
+        {
+          "en": "16π cm²",
+          "hi": "16π cm²"
+        },
+        {
+          "en": "4π cm²",
+          "hi": "4π cm²"
+        },
+        {
+          "en": "8π cm²",
+          "hi": "8π cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the area of a 180° sector of a circle of radius 4 cm. Give the answer in terms of π.",
+        "hi": "4 सेमी त्रिज्या के वृत्त के 180° त्रिज्यखंड का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=(180/360)π×4²=8π cm².",
+        "hi": "A=(180/360)π×4²=8π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.sector",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "369π cm²",
+          "hi": "369π cm²"
+        },
+        {
+          "en": "144π cm²",
+          "hi": "144π cm²"
+        },
+        {
+          "en": "225π cm²",
+          "hi": "225π cm²"
+        },
+        {
+          "en": "81π cm²",
+          "hi": "81π cm²"
+        }
+      ],
+      "q": {
+        "en": "Two concentric circles have radii 15 and 12 cm. Find the annulus area. Give the answer in terms of π.",
+        "hi": "दो संकेंद्रित वृत्तों की त्रिज्याएँ 15 और 12 सेमी हैं। वलय का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=π(R²−r²)=π(15²−12²)=81π cm².",
+        "hi": "A=π(R²−r²)=π(15²−12²)=81π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.annulus",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "16π − 32 cm²",
+          "hi": "16π − 32 cm²"
+        },
+        {
+          "en": "32π − 16 cm²",
+          "hi": "32π − 16 cm²"
+        },
+        {
+          "en": "16π cm²",
+          "hi": "16π cm²"
+        },
+        {
+          "en": "16π + 32 cm²",
+          "hi": "16π + 32 cm²"
+        }
+      ],
+      "q": {
+        "en": "Find the minor segment area for a 90° central angle in a circle of radius 8 cm.",
+        "hi": "8 सेमी त्रिज्या के वृत्त में 90° के केंद्रीय कोण वाले लघु वृत्तखंड का क्षेत्रफल?"
+      },
+      "solution": {
+        "en": "Sector=16π. Triangle=½×8×8=32. Difference=16π−32 cm².",
+        "hi": "त्रिज्यखंड=16π। त्रिभुज=½×8×8=32। अंतर=16π−32 सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.segment",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "185π cm²",
+          "hi": "185π cm²"
+        },
+        {
+          "en": "121π cm²",
+          "hi": "121π cm²"
+        },
+        {
+          "en": "64π cm²",
+          "hi": "64π cm²"
+        },
+        {
+          "en": "57π cm²",
+          "hi": "57π cm²"
+        }
+      ],
+      "q": {
+        "en": "Two concentric circles have radii 11 and 8 cm. Find the annulus area. Give the answer in terms of π.",
+        "hi": "दो संकेंद्रित वृत्तों की त्रिज्याएँ 11 और 8 सेमी हैं। वलय का क्षेत्रफल? उत्तर π के रूप में दें।"
+      },
+      "solution": {
+        "en": "A=π(R²−r²)=π(11²−8²)=57π cm².",
+        "hi": "A=π(R²−r²)=π(11²−8²)=57π सेमी²।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.annulus",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-MAT-CH12-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "20π + 10 cm",
+          "hi": "20π + 10 cm"
+        },
+        {
+          "en": "10π + 20 cm",
+          "hi": "10π + 20 cm"
+        },
+        {
+          "en": "10π cm",
+          "hi": "10π cm"
+        },
+        {
+          "en": "10π + 10 cm",
+          "hi": "10π + 10 cm"
+        }
+      ],
+      "q": {
+        "en": "What is the full perimeter of a semicircle of radius 10 cm?",
+        "hi": "10 सेमी त्रिज्या के अर्धवृत्त की पूरी परिमाप क्या है?"
+      },
+      "solution": {
+        "en": "Semicircular arc=πr=10π. Diameter=2r=20. Perimeter=10π+20 cm.",
+        "hi": "अर्धचाप=πr=10π। व्यास=2r=20। परिमाप=10π+20 सेमी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.MAT.CH12.semicircle",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Areas Related to Circles",
+    "hi": "वृत्तों से संबंधित क्षेत्रफल"
+  },
+  "version": "1.0"
+}

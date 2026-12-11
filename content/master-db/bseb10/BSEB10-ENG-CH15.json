@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.ENG.CH15",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vidyapati",
+          "hi": "विद्यापति"
+        },
+        {
+          "en": "Puran Singh",
+          "hi": "पूरन सिंह"
+        },
+        {
+          "en": "Laxmi Prasad Devkota",
+          "hi": "लक्ष्मी प्रसाद देवकोटा"
+        },
+        {
+          "en": "Cowper",
+          "hi": "काउपर"
+        }
+      ],
+      "q": {
+        "en": "Who composed The Sleeping Porter?",
+        "hi": "द स्लीपिंग पोर्टर किसने रची?"
+      },
+      "solution": {
+        "en": "The chapter credits Devkota.",
+        "hi": "पाठ देवकोटा को रचनाकार बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.author",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sailor",
+          "hi": "नाविक"
+        },
+        {
+          "en": "Teacher",
+          "hi": "शिक्षक"
+        },
+        {
+          "en": "Merchant",
+          "hi": "व्यापारी"
+        },
+        {
+          "en": "Porter",
+          "hi": "कुली"
+        }
+      ],
+      "q": {
+        "en": "What is the central character's occupation?",
+        "hi": "मुख्य पात्र का पेशा क्या है?"
+      },
+      "solution": {
+        "en": "He carries a heavy load up the mountain.",
+        "hi": "वह पहाड़ पर भारी बोझ ढोता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Monsoon flood",
+          "hi": "मानसूनी बाढ़"
+        },
+        {
+          "en": "Spring sunshine",
+          "hi": "वसंत की धूप"
+        },
+        {
+          "en": "Winter snow",
+          "hi": "सर्दी की बर्फ"
+        },
+        {
+          "en": "Tropical humidity",
+          "hi": "उष्णकटिबंधीय उमस"
+        }
+      ],
+      "q": {
+        "en": "Which weather condition makes the climb difficult?",
+        "hi": "कौन-सी मौसमी दशा चढ़ाई कठिन बनाती है?"
+      },
+      "solution": {
+        "en": "The climb takes place through snow.",
+        "hi": "चढ़ाई बर्फ के बीच होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "A palace courtyard",
+          "hi": "महल का आँगन"
+        },
+        {
+          "en": "A steep mountain",
+          "hi": "खड़ा पहाड़"
+        },
+        {
+          "en": "A river ferry",
+          "hi": "नदी की नौका"
+        },
+        {
+          "en": "A city square",
+          "hi": "नगर चौक"
+        }
+      ],
+      "q": {
+        "en": "What kind of terrain does he climb?",
+        "hi": "वह किस तरह के भूभाग पर चढ़ता है?"
+      },
+      "solution": {
+        "en": "He faces an uphill mountain route.",
+        "hi": "वह पहाड़ की चढ़ाई का सामना करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "50 kilograms",
+          "hi": "50 किलोग्राम"
+        },
+        {
+          "en": "25 kilograms",
+          "hi": "25 किलोग्राम"
+        },
+        {
+          "en": "10 kilograms",
+          "hi": "10 किलोग्राम"
+        },
+        {
+          "en": "5 kilograms",
+          "hi": "5 किलोग्राम"
+        }
+      ],
+      "q": {
+        "en": "How heavy is the porter's load?",
+        "hi": "कुली का बोझ कितना भारी है?"
+      },
+      "solution": {
+        "en": "The source specifies a twenty-five-kilo load.",
+        "hi": "स्रोत पच्चीस किलो बोझ बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Twelve miles",
+          "hi": "बारह मील"
+        },
+        {
+          "en": "Two miles",
+          "hi": "दो मील"
+        },
+        {
+          "en": "Six miles",
+          "hi": "छह मील"
+        },
+        {
+          "en": "Ten miles",
+          "hi": "दस मील"
+        }
+      ],
+      "q": {
+        "en": "What distance is stated for the climb?",
+        "hi": "चढ़ाई की बताई गई दूरी कितनी है?"
+      },
+      "solution": {
+        "en": "The porter climbs six miles in winter.",
+        "hi": "कुली सर्दी में छह मील चढ़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "His ear",
+          "hi": "उसका कान"
+        },
+        {
+          "en": "His fingers",
+          "hi": "उसकी उँगलियाँ"
+        },
+        {
+          "en": "His wrist",
+          "hi": "उसकी कलाई"
+        },
+        {
+          "en": "His spine",
+          "hi": "उसकी रीढ़"
+        }
+      ],
+      "q": {
+        "en": "Which part bends under the weight?",
+        "hi": "बोझ से कौन-सा अंग झुकता है?"
+      },
+      "solution": {
+        "en": "The bent back reflects the burden.",
+        "hi": "झुकी पीठ बोझ का प्रभाव दिखाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.body",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pants",
+          "hi": "हाँफता है"
+        },
+        {
+          "en": "Whistles",
+          "hi": "सीटी बजाता है"
+        },
+        {
+          "en": "Laughs",
+          "hi": "हँसता है"
+        },
+        {
+          "en": "Sings",
+          "hi": "गाता है"
+        }
+      ],
+      "q": {
+        "en": "What does the porter do as he struggles for breath?",
+        "hi": "साँस लेने में संघर्ष करते समय कुली क्या करता है?"
+      },
+      "solution": {
+        "en": "Panting conveys physical strain.",
+        "hi": "हाँफना शारीरिक थकान दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.body",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Laughs",
+          "hi": "हँसता है"
+        },
+        {
+          "en": "Sweat",
+          "hi": "पसीना"
+        },
+        {
+          "en": "Whistles",
+          "hi": "सीटी बजाता है"
+        },
+        {
+          "en": "Sings",
+          "hi": "गाता है"
+        }
+      ],
+      "q": {
+        "en": "What physical detail is associated with his cap?",
+        "hi": "उसकी टोपी से कौन-सा शारीरिक विवरण जुड़ा है?"
+      },
+      "solution": {
+        "en": "Sweat indicates strenuous work even in cold weather.",
+        "hi": "ठंड में भी पसीना कठिन श्रम दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.body",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Indifference",
+          "hi": "उदासीनता"
+        },
+        {
+          "en": "Thin and frail",
+          "hi": "दुबला और दुर्बल"
+        },
+        {
+          "en": "Arrogance",
+          "hi": "अहंकार"
+        },
+        {
+          "en": "Cruelty",
+          "hi": "क्रूरता"
+        }
+      ],
+      "q": {
+        "en": "How is the porter's frame described?",
+        "hi": "कुली के शरीर का वर्णन कैसा है?"
+      },
+      "solution": {
+        "en": "The poem contrasts his frail appearance with his endurance.",
+        "hi": "कविता दुर्बल रूप और सहनशक्ति का विरोध दिखाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.body",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "A bird",
+          "hi": "चिड़िया"
+        },
+        {
+          "en": "Snake",
+          "hi": "साँप"
+        },
+        {
+          "en": "Horse",
+          "hi": "घोड़ा"
+        },
+        {
+          "en": "Elephant",
+          "hi": "हाथी"
+        }
+      ],
+      "q": {
+        "en": "What creature is associated with his quick heartbeat?",
+        "hi": "उसकी तेज धड़कन किस जीव से जुड़ी है?"
+      },
+      "solution": {
+        "en": "The bird image evokes the rapid motion of the heart.",
+        "hi": "चिड़िया का बिंब धड़कन की तेजी दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.imagery",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "A palace courtyard",
+          "hi": "महल का आँगन"
+        },
+        {
+          "en": "A river ferry",
+          "hi": "नदी की नौका"
+        },
+        {
+          "en": "A hut",
+          "hi": "झोंपड़ी"
+        },
+        {
+          "en": "A beach",
+          "hi": "समुद्र तट"
+        }
+      ],
+      "q": {
+        "en": "Where does his family live?",
+        "hi": "उसका परिवार कहाँ रहता है?"
+      },
+      "solution": {
+        "en": "The modest hut reveals his poor living conditions.",
+        "hi": "साधारण झोंपड़ी गरीबी दिखाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.family",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "His son",
+          "hi": "उसका बेटा"
+        },
+        {
+          "en": "A merchant",
+          "hi": "व्यापारी"
+        },
+        {
+          "en": "A stranger",
+          "hi": "अजनबी"
+        },
+        {
+          "en": "A soldier",
+          "hi": "सैनिक"
+        }
+      ],
+      "q": {
+        "en": "Who suffers from cold in the hut?",
+        "hi": "झोंपड़ी में किसे ठंड लगती है?"
+      },
+      "solution": {
+        "en": "The cold child is part of the family scene.",
+        "hi": "ठंड से पीड़ित बच्चा पारिवारिक दृश्य का हिस्सा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.family",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Nettles and vines",
+          "hi": "बिच्छू बूटी और लताएँ"
+        },
+        {
+          "en": "Apples and pears",
+          "hi": "सेब और नाशपाती"
+        },
+        {
+          "en": "Peas and beans",
+          "hi": "मटर और सेम"
+        },
+        {
+          "en": "Rice and wheat",
+          "hi": "चावल और गेहूँ"
+        }
+      ],
+      "q": {
+        "en": "What plants are mentioned in the search for food?",
+        "hi": "भोजन की तलाश में किन पौधों का उल्लेख है?"
+      },
+      "solution": {
+        "en": "The mother seeks these plants in poverty.",
+        "hi": "माँ गरीबी में इन पौधों को खोजती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.family",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "School examinations",
+          "hi": "विद्यालय परीक्षाएँ"
+        },
+        {
+          "en": "Maritime commerce",
+          "hi": "समुद्री व्यापार"
+        },
+        {
+          "en": "Agricultural profits",
+          "hi": "कृषि लाभ"
+        },
+        {
+          "en": "Economic hardship",
+          "hi": "आर्थिक कठिनाई"
+        }
+      ],
+      "q": {
+        "en": "What does the hut scene reveal?",
+        "hi": "झोंपड़ी का दृश्य क्या प्रकट करता है?"
+      },
+      "solution": {
+        "en": "Hunger and cold show the family's deprivation.",
+        "hi": "भूख और ठंड परिवार की अभावग्रस्त दशा दिखाती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.family",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cruelty",
+          "hi": "क्रूरता"
+        },
+        {
+          "en": "Laziness",
+          "hi": "आलस्य"
+        },
+        {
+          "en": "Endurance",
+          "hi": "सहनशक्ति"
+        },
+        {
+          "en": "Indifference",
+          "hi": "उदासीनता"
+        }
+      ],
+      "q": {
+        "en": "What inner strength does the worker display?",
+        "hi": "मजदूर कौन-सी आंतरिक शक्ति दिखाता है?"
+      },
+      "solution": {
+        "en": "He continues despite exhaustion and severe weather.",
+        "hi": "वह थकान और कठोर मौसम के बावजूद चलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "During the climb",
+          "hi": "चढ़ाई के दौरान"
+        },
+        {
+          "en": "At midday",
+          "hi": "दोपहर में"
+        },
+        {
+          "en": "At night",
+          "hi": "रात में"
+        },
+        {
+          "en": "At dawn",
+          "hi": "भोर में"
+        }
+      ],
+      "q": {
+        "en": "When does the porter enjoy deep rest?",
+        "hi": "कुली गहरा विश्राम कब करता है?"
+      },
+      "solution": {
+        "en": "Sleep follows the day's exhausting labour.",
+        "hi": "दिन के कठिन श्रम के बाद नींद आती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "A clerk",
+          "hi": "लिपिक"
+        },
+        {
+          "en": "A shopkeeper",
+          "hi": "दुकानदार"
+        },
+        {
+          "en": "A tax collector",
+          "hi": "कर अधिकारी"
+        },
+        {
+          "en": "A ruler",
+          "hi": "शासक"
+        }
+      ],
+      "q": {
+        "en": "What status does the poet symbolically grant him?",
+        "hi": "कवि प्रतीकात्मक रूप से उसे कौन-सा दर्जा देता है?"
+      },
+      "solution": {
+        "en": "The sleeping porter reigns over his realm of rest.",
+        "hi": "सोता कुली अपने विश्राम के राज्य पर राज करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Royal taxation",
+          "hi": "राजकीय कर"
+        },
+        {
+          "en": "A sporting rivalry",
+          "hi": "खेल प्रतिस्पर्धा"
+        },
+        {
+          "en": "Sleep",
+          "hi": "नींद"
+        },
+        {
+          "en": "Maritime commerce",
+          "hi": "समुद्री व्यापार"
+        }
+      ],
+      "q": {
+        "en": "What is his symbolic kingdom?",
+        "hi": "उसका प्रतीकात्मक राज्य क्या है?"
+      },
+      "solution": {
+        "en": "The rich realm refers to sleep, not actual political power.",
+        "hi": "समृद्ध राज्य नींद है, वास्तविक राजनीतिक शक्ति नहीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "A palace courtyard",
+          "hi": "महल का आँगन"
+        },
+        {
+          "en": "A beach",
+          "hi": "समुद्र तट"
+        },
+        {
+          "en": "A city square",
+          "hi": "नगर चौक"
+        },
+        {
+          "en": "Stars",
+          "hi": "तारे"
+        }
+      ],
+      "q": {
+        "en": "What rises above him in the closing scene?",
+        "hi": "अंतिम दृश्य में उसके ऊपर क्या है?"
+      },
+      "solution": {
+        "en": "Stars frame the night-time image.",
+        "hi": "तारे रात के दृश्य को सजाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.ending",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "A person who carries loads",
+          "hi": "बोझ ढोने वाला व्यक्ति"
+        },
+        {
+          "en": "A written order",
+          "hi": "लिखित आदेश"
+        },
+        {
+          "en": "A loud melody",
+          "hi": "तेज धुन"
+        },
+        {
+          "en": "A metal pot",
+          "hi": "धातु का घड़ा"
+        }
+      ],
+      "q": {
+        "en": "What does porter mean?",
+        "hi": "Porter का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The term describes the worker's occupation.",
+        "hi": "शब्द मजदूर का पेशा बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "A written order",
+          "hi": "लिखित आदेश"
+        },
+        {
+          "en": "Physically weak",
+          "hi": "शारीरिक रूप से कमजोर"
+        },
+        {
+          "en": "A distant village",
+          "hi": "दूर का गाँव"
+        },
+        {
+          "en": "A metal pot",
+          "hi": "धातु का घड़ा"
+        }
+      ],
+      "q": {
+        "en": "What does frail mean?",
+        "hi": "Frail का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Frail refers to a delicate or weak condition.",
+        "hi": "Frail कमजोर या नाजुक स्थिति बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "A loud melody",
+          "hi": "तेज धुन"
+        },
+        {
+          "en": "Towards higher ground",
+          "hi": "ऊँची भूमि की ओर"
+        },
+        {
+          "en": "A shiny coin",
+          "hi": "चमकीला सिक्का"
+        },
+        {
+          "en": "A distant village",
+          "hi": "दूर का गाँव"
+        }
+      ],
+      "q": {
+        "en": "What does uphill describe?",
+        "hi": "Uphill किसका वर्णन करता है?"
+      },
+      "solution": {
+        "en": "The route rises rather than descends.",
+        "hi": "रास्ता नीचे नहीं, ऊपर जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "A metal pot",
+          "hi": "धातु का घड़ा"
+        },
+        {
+          "en": "A distant village",
+          "hi": "दूर का गाँव"
+        },
+        {
+          "en": "A shiny coin",
+          "hi": "चमकीला सिक्का"
+        },
+        {
+          "en": "Breathing rapidly",
+          "hi": "तेजी से साँस लेना"
+        }
+      ],
+      "q": {
+        "en": "What does panting mean?",
+        "hi": "Panting का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Laboured breathing follows intense exertion.",
+        "hi": "कठिन मेहनत के बाद साँस तेज होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "A written order",
+          "hi": "लिखित आदेश"
+        },
+        {
+          "en": "Sleep",
+          "hi": "नींद"
+        },
+        {
+          "en": "A metal pot",
+          "hi": "धातु का घड़ा"
+        },
+        {
+          "en": "A shiny coin",
+          "hi": "चमकीला सिक्का"
+        }
+      ],
+      "q": {
+        "en": "What is slumber?",
+        "hi": "Slumber क्या है?"
+      },
+      "solution": {
+        "en": "The term refers to a state of rest.",
+        "hi": "शब्द विश्राम की अवस्था बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "A written order",
+          "hi": "लिखित आदेश"
+        },
+        {
+          "en": "Rule as a sovereign",
+          "hi": "शासक की तरह राज करना"
+        },
+        {
+          "en": "A distant village",
+          "hi": "दूर का गाँव"
+        },
+        {
+          "en": "A metal pot",
+          "hi": "धातु का घड़ा"
+        }
+      ],
+      "q": {
+        "en": "What does reign mean?",
+        "hi": "Reign का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The closing metaphor uses the language of kingship.",
+        "hi": "अंतिम रूपक राज करने की भाषा प्रयोग करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.vocab",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rhyme",
+          "hi": "तुक"
+        },
+        {
+          "en": "Onomatopoeia",
+          "hi": "ध्वन्यात्मकता"
+        },
+        {
+          "en": "Pun",
+          "hi": "श्लेष"
+        },
+        {
+          "en": "Metaphor",
+          "hi": "रूपक"
+        }
+      ],
+      "q": {
+        "en": "What device is used in the kingdom of sleep?",
+        "hi": "नींद के राज्य में कौन-सा उपकरण प्रयुक्त है?"
+      },
+      "solution": {
+        "en": "Sleep is represented as a kingdom.",
+        "hi": "नींद को राज्य के रूप में दर्शाया गया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.figures",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "His courage during hardship",
+          "hi": "कठिनाई में उसका साहस"
+        },
+        {
+          "en": "Royal taxation",
+          "hi": "राजकीय कर"
+        },
+        {
+          "en": "Agricultural profits",
+          "hi": "कृषि लाभ"
+        },
+        {
+          "en": "A sporting rivalry",
+          "hi": "खेल प्रतिस्पर्धा"
+        }
+      ],
+      "q": {
+        "en": "Why is the labourer called a hero?",
+        "hi": "मजदूर को नायक क्यों कहा गया है?"
+      },
+      "solution": {
+        "en": "He faces a heavy burden despite poverty and exhaustion.",
+        "hi": "वह गरीबी और थकान के बावजूद भारी बोझ उठाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Poverty and dignity",
+          "hi": "गरीबी और गरिमा"
+        },
+        {
+          "en": "School examinations",
+          "hi": "विद्यालय परीक्षाएँ"
+        },
+        {
+          "en": "A sporting rivalry",
+          "hi": "खेल प्रतिस्पर्धा"
+        },
+        {
+          "en": "Maritime commerce",
+          "hi": "समुद्री व्यापार"
+        }
+      ],
+      "q": {
+        "en": "What contrast is central to the portrayal?",
+        "hi": "चित्रण में कौन-सा विरोध केंद्रीय है?"
+      },
+      "solution": {
+        "en": "The worker's deprivation does not erase his human worth.",
+        "hi": "मजदूर का अभाव उसकी मानवीय गरिमा नहीं मिटाता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH15-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "School examinations",
+          "hi": "विद्यालय परीक्षाएँ"
+        },
+        {
+          "en": "Royal taxation",
+          "hi": "राजकीय कर"
+        },
+        {
+          "en": "The worth of ordinary workers",
+          "hi": "साधारण मजदूरों का मूल्य"
+        },
+        {
+          "en": "Agricultural profits",
+          "hi": "कृषि लाभ"
+        }
+      ],
+      "q": {
+        "en": "What does the ending encourage the reader to recognise?",
+        "hi": "अंत पाठक को क्या पहचानने के लिए प्रेरित करता है?"
+      },
+      "solution": {
+        "en": "The poet honours the labourer through the image of a ruler.",
+        "hi": "कवि शासक के बिंब से मजदूर का सम्मान करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH15.theme",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "The Sleeping Porter",
+    "hi": "सोता हुआ कुली"
+  },
+  "version": "1.0"
+}

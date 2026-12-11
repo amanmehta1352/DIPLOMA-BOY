@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.ENG.CH29",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Seema runs every morning.",
+          "hi": "Seema runs every morning."
+        },
+        {
+          "en": "Seema ran yesterday morning.",
+          "hi": "Seema ran yesterday morning."
+        },
+        {
+          "en": "Seema is sleeping every morning.",
+          "hi": "Seema is sleeping every morning."
+        },
+        {
+          "en": "Seema will run tomorrow.",
+          "hi": "Seema will run tomorrow."
+        }
+      ],
+      "q": {
+        "en": "Translate: सीमा रोज सुबह दौड़ती है।",
+        "hi": "अंग्रेजी में अनुवाद करें: सीमा रोज सुबह दौड़ती है।"
+      },
+      "solution": {
+        "en": "A daily habit takes the simple present.",
+        "hi": "दैनिक आदत के लिए सरल वर्तमान आता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "The children are reading in the field.",
+          "hi": "The children are reading in the field."
+        },
+        {
+          "en": "The children played in the field.",
+          "hi": "The children played in the field."
+        },
+        {
+          "en": "The child is playing in the field.",
+          "hi": "The child is playing in the field."
+        },
+        {
+          "en": "The children are playing in the field.",
+          "hi": "The children are playing in the field."
+        }
+      ],
+      "q": {
+        "en": "Translate: बच्चे मैदान में खेल रहे हैं।",
+        "hi": "अंग्रेजी में अनुवाद करें: बच्चे मैदान में खेल रहे हैं।"
+      },
+      "solution": {
+        "en": "The plural subject and ongoing action require are playing.",
+        "hi": "बहुवचन कर्ता और जारी क्रिया के लिए are playing आता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "I did not saw that person yesterday.",
+          "hi": "I did not saw that person yesterday."
+        },
+        {
+          "en": "I do not see that person today.",
+          "hi": "I do not see that person today."
+        },
+        {
+          "en": "I did not see that person yesterday.",
+          "hi": "I did not see that person yesterday."
+        },
+        {
+          "en": "I will not see that person tomorrow.",
+          "hi": "I will not see that person tomorrow."
+        }
+      ],
+      "q": {
+        "en": "Translate: मैंने कल उसे नहीं देखा।",
+        "hi": "अंग्रेजी में अनुवाद करें: मैंने कल उसे नहीं देखा।"
+      },
+      "solution": {
+        "en": "Past negative uses did not plus the base verb.",
+        "hi": "भूतकालीन नकार में did not और मूल क्रिया आते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "We went to Patna last week.",
+          "hi": "We went to Patna last week."
+        },
+        {
+          "en": "We will go to Patna next week.",
+          "hi": "We will go to Patna next week."
+        },
+        {
+          "en": "We go to Patna every day.",
+          "hi": "We go to Patna every day."
+        },
+        {
+          "en": "They will go to Patna next week.",
+          "hi": "They will go to Patna next week."
+        }
+      ],
+      "q": {
+        "en": "Translate: हम अगले सप्ताह पटना जाएँगे।",
+        "hi": "अंग्रेजी में अनुवाद करें: हम अगले सप्ताह पटना जाएँगे।"
+      },
+      "solution": {
+        "en": "The sentence expresses a future action with we.",
+        "hi": "वाक्य हम कर्ता के साथ भविष्य की क्रिया बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Must you leave me?",
+          "hi": "Must you leave me?"
+        },
+        {
+          "en": "Can I help you?",
+          "hi": "Can I help you?"
+        },
+        {
+          "en": "Did you help me?",
+          "hi": "Did you help me?"
+        },
+        {
+          "en": "Can you help me?",
+          "hi": "Can you help me?"
+        }
+      ],
+      "q": {
+        "en": "Translate: क्या तुम मेरी मदद कर सकते हो?",
+        "hi": "अंग्रेजी में अनुवाद करें: क्या तुम मेरी मदद कर सकते हो?"
+      },
+      "solution": {
+        "en": "Can expresses ability or a polite request.",
+        "hi": "Can क्षमता या विनम्र अनुरोध बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "You should arrive on time.",
+          "hi": "You should arrive on time."
+        },
+        {
+          "en": "You arrived on time.",
+          "hi": "You arrived on time."
+        },
+        {
+          "en": "You cannot arrive on time.",
+          "hi": "You cannot arrive on time."
+        },
+        {
+          "en": "You might leave late.",
+          "hi": "You might leave late."
+        }
+      ],
+      "q": {
+        "en": "Translate: तुम्हें समय पर पहुँचना चाहिए।",
+        "hi": "अंग्रेजी में अनुवाद करें: तुम्हें समय पर पहुँचना चाहिए।"
+      },
+      "solution": {
+        "en": "Should expresses advice.",
+        "hi": "Should सलाह व्यक्त करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "There is a chair near the door.",
+          "hi": "There is a chair near the door."
+        },
+        {
+          "en": "There are two chairs near the door.",
+          "hi": "There are two chairs near the door."
+        },
+        {
+          "en": "There is a door under the chair.",
+          "hi": "There is a door under the chair."
+        },
+        {
+          "en": "There was a chair near the door.",
+          "hi": "There was a chair near the door."
+        }
+      ],
+      "q": {
+        "en": "Translate: दरवाजे के पास एक कुर्सी है।",
+        "hi": "अंग्रेजी में अनुवाद करें: दरवाजे के पास एक कुर्सी है।"
+      },
+      "solution": {
+        "en": "There is introduces one existing object.",
+        "hi": "There is एक मौजूद वस्तु बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "The book is in the drawer.",
+          "hi": "The book is in the drawer."
+        },
+        {
+          "en": "The book is under the table.",
+          "hi": "The book is under the table."
+        },
+        {
+          "en": "The book is on the table.",
+          "hi": "The book is on the table."
+        },
+        {
+          "en": "The table is on the book.",
+          "hi": "The table is on the book."
+        }
+      ],
+      "q": {
+        "en": "Translate: पुस्तक मेज पर है।",
+        "hi": "अंग्रेजी में अनुवाद करें: पुस्तक मेज पर है।"
+      },
+      "solution": {
+        "en": "On means resting on the surface.",
+        "hi": "On सतह पर रखे होने का अर्थ देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Please open the window.",
+          "hi": "Please open the window."
+        },
+        {
+          "en": "Please close the window.",
+          "hi": "Please close the window."
+        },
+        {
+          "en": "Please clean the door.",
+          "hi": "Please clean the door."
+        },
+        {
+          "en": "You closed the window.",
+          "hi": "You closed the window."
+        }
+      ],
+      "q": {
+        "en": "Translate: कृपया खिड़की बंद कर दीजिए।",
+        "hi": "अंग्रेजी में अनुवाद करें: कृपया खिड़की बंद कर दीजिए।"
+      },
+      "solution": {
+        "en": "Please plus a base verb expresses a polite request.",
+        "hi": "Please और मूल क्रिया विनम्र अनुरोध बनाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Come here after lunch.",
+          "hi": "Come here after lunch."
+        },
+        {
+          "en": "Leave here before the rain stops.",
+          "hi": "Leave here before the rain stops."
+        },
+        {
+          "en": "Wait there because it is sunny.",
+          "hi": "Wait there because it is sunny."
+        },
+        {
+          "en": "Wait here until the rain stops.",
+          "hi": "Wait here until the rain stops."
+        }
+      ],
+      "q": {
+        "en": "Translate: बारिश रुकने तक यहाँ रुको।",
+        "hi": "अंग्रेजी में अनुवाद करें: बारिश रुकने तक यहाँ रुको।"
+      },
+      "solution": {
+        "en": "Until expresses the endpoint of waiting.",
+        "hi": "Until प्रतीक्षा की अंतिम सीमा बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "My brother is taller than me.",
+          "hi": "My brother is taller than me."
+        },
+        {
+          "en": "My brother is shorter than me.",
+          "hi": "My brother is shorter than me."
+        },
+        {
+          "en": "My sister is taller than me.",
+          "hi": "My sister is taller than me."
+        },
+        {
+          "en": "I am taller than my brother.",
+          "hi": "I am taller than my brother."
+        }
+      ],
+      "q": {
+        "en": "Translate: मेरा भाई मुझसे लंबा है।",
+        "hi": "अंग्रेजी में अनुवाद करें: मेरा भाई मुझसे लंबा है।"
+      },
+      "solution": {
+        "en": "Taller than preserves the comparison.",
+        "hi": "Taller than तुलना का अर्थ बनाए रखता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mohan will complete his work.",
+          "hi": "Mohan will complete his work."
+        },
+        {
+          "en": "Mohan has completed his work.",
+          "hi": "Mohan has completed his work."
+        },
+        {
+          "en": "Mohan has not completed his work.",
+          "hi": "Mohan has not completed his work."
+        },
+        {
+          "en": "Mohan is beginning his work.",
+          "hi": "Mohan is beginning his work."
+        }
+      ],
+      "q": {
+        "en": "Translate: मोहन ने अपना काम पूरा कर लिया है।",
+        "hi": "अंग्रेजी में अनुवाद करें: मोहन ने अपना काम पूरा कर लिया है।"
+      },
+      "solution": {
+        "en": "Has completed expresses a completed action relevant now.",
+        "hi": "Has completed वर्तमान से जुड़ी पूर्ण क्रिया बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "We should not waste water.",
+          "hi": "We should not waste water."
+        },
+        {
+          "en": "We should waste water.",
+          "hi": "We should waste water."
+        },
+        {
+          "en": "We cannot drink water.",
+          "hi": "We cannot drink water."
+        },
+        {
+          "en": "We wasted water yesterday.",
+          "hi": "We wasted water yesterday."
+        }
+      ],
+      "q": {
+        "en": "Translate: हमें पानी बर्बाद नहीं करना चाहिए।",
+        "hi": "अंग्रेजी में अनुवाद करें: हमें पानी बर्बाद नहीं करना चाहिए।"
+      },
+      "solution": {
+        "en": "Should not conveys negative advice.",
+        "hi": "Should not नकारात्मक सलाह देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "He looks after his younger sister.",
+          "hi": "He looks after his younger sister."
+        },
+        {
+          "en": "She looks for her elder brother.",
+          "hi": "She looks for her elder brother."
+        },
+        {
+          "en": "She looks after her younger brother.",
+          "hi": "She looks after her younger brother."
+        },
+        {
+          "en": "She looks at her younger brother.",
+          "hi": "She looks at her younger brother."
+        }
+      ],
+      "q": {
+        "en": "Translate: वह अपने छोटे भाई का ध्यान रखती है।",
+        "hi": "अंग्रेजी में अनुवाद करें: वह अपने छोटे भाई का ध्यान रखती है।"
+      },
+      "solution": {
+        "en": "Look after means take care of.",
+        "hi": "Look after का अर्थ देखभाल करना है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "The moon rose and the birds slept.",
+          "hi": "The moon rose and the birds slept."
+        },
+        {
+          "en": "The sun sets and birds stop singing.",
+          "hi": "The sun sets and birds stop singing."
+        },
+        {
+          "en": "The sun rose and the birds began to sing.",
+          "hi": "The sun rose and the birds began to sing."
+        },
+        {
+          "en": "The sun will rise before the birds sing.",
+          "hi": "The sun will rise before the birds sing."
+        }
+      ],
+      "q": {
+        "en": "Translate: सूरज निकला और पक्षी गाने लगे।",
+        "hi": "अंग्रेजी में अनुवाद करें: सूरज निकला और पक्षी गाने लगे।"
+      },
+      "solution": {
+        "en": "Both actions occurred in the past in the given order.",
+        "hi": "दोनों क्रियाएँ दिए गए क्रम में भूतकाल में हुईं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.hindi_to_english",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "रेलगाड़ी कल देर से पहुँचेगी।",
+          "hi": "रेलगाड़ी कल देर से पहुँचेगी।"
+        },
+        {
+          "en": "रेलगाड़ी आज जल्दी पहुँची।",
+          "hi": "रेलगाड़ी आज जल्दी पहुँची।"
+        },
+        {
+          "en": "रेलगाड़ी कल देर से पहुँची।",
+          "hi": "रेलगाड़ी कल देर से पहुँची।"
+        },
+        {
+          "en": "बस कल देर से पहुँची।",
+          "hi": "बस कल देर से पहुँची।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: The train arrived late yesterday.",
+        "hi": "हिंदी में अनुवाद करें: The train arrived late yesterday."
+      },
+      "solution": {
+        "en": "Arrived and yesterday refer to a past event.",
+        "hi": "Arrived और yesterday बीती घटना बताते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "मेरी बहन ने एक पुस्तक पढ़ी।",
+          "hi": "मेरी बहन ने एक पुस्तक पढ़ी।"
+        },
+        {
+          "en": "मेरा भाई एक पुस्तक पढ़ रहा है।",
+          "hi": "मेरा भाई एक पुस्तक पढ़ रहा है।"
+        },
+        {
+          "en": "मेरी बहन एक पुस्तक लिख रही है।",
+          "hi": "मेरी बहन एक पुस्तक लिख रही है।"
+        },
+        {
+          "en": "मेरी बहन एक पुस्तक पढ़ रही है।",
+          "hi": "मेरी बहन एक पुस्तक पढ़ रही है।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: My sister is reading a book.",
+        "hi": "हिंदी में अनुवाद करें: My sister is reading a book."
+      },
+      "solution": {
+        "en": "Is reading indicates an action in progress.",
+        "hi": "Is reading जारी क्रिया बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "कृपया मुझे एक गिलास दूध दीजिए।",
+          "hi": "कृपया मुझे एक गिलास दूध दीजिए।"
+        },
+        {
+          "en": "कृपया मुझे एक गिलास पानी दीजिए।",
+          "hi": "कृपया मुझे एक गिलास पानी दीजिए।"
+        },
+        {
+          "en": "कृपया पानी मत दीजिए।",
+          "hi": "कृपया पानी मत दीजिए।"
+        },
+        {
+          "en": "मैं आपको पानी दूँगा।",
+          "hi": "मैं आपको पानी दूँगा।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: Please give me a glass of water.",
+        "hi": "हिंदी में अनुवाद करें: Please give me a glass of water."
+      },
+      "solution": {
+        "en": "Please conveys politeness and the requested item is water.",
+        "hi": "Please विनम्रता बताता है और माँगी गई वस्तु पानी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "वे शाम को लौटेंगे।",
+          "hi": "वे शाम को लौटेंगे।"
+        },
+        {
+          "en": "वे सुबह लौटेंगे।",
+          "hi": "वे सुबह लौटेंगे।"
+        },
+        {
+          "en": "वे शाम को लौट आए।",
+          "hi": "वे शाम को लौट आए।"
+        },
+        {
+          "en": "हम शाम को लौटेंगे।",
+          "hi": "हम शाम को लौटेंगे।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: They will return in the evening.",
+        "hi": "हिंदी में अनुवाद करें: They will return in the evening."
+      },
+      "solution": {
+        "en": "Will return denotes future return.",
+        "hi": "Will return भविष्य में लौटने को बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "गीले रंग को छुओ।",
+          "hi": "गीले रंग को छुओ।"
+        },
+        {
+          "en": "गीले रंग को मत छुओ।",
+          "hi": "गीले रंग को मत छुओ।"
+        },
+        {
+          "en": "सूखे रंग को मत छुओ।",
+          "hi": "सूखे रंग को मत छुओ।"
+        },
+        {
+          "en": "दीवार को रंग दो।",
+          "hi": "दीवार को रंग दो।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: Do not touch the wet paint.",
+        "hi": "हिंदी में अनुवाद करें: Do not touch the wet paint."
+      },
+      "solution": {
+        "en": "Do not marks a prohibition.",
+        "hi": "Do not मनाही बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "टोकरी में पाँच सेब हैं।",
+          "hi": "टोकरी में पाँच सेब हैं।"
+        },
+        {
+          "en": "टोकरी में चार सेब हैं।",
+          "hi": "टोकरी में चार सेब हैं।"
+        },
+        {
+          "en": "मेज पर पाँच सेब हैं।",
+          "hi": "मेज पर पाँच सेब हैं।"
+        },
+        {
+          "en": "टोकरी में पाँच आम हैं।",
+          "hi": "टोकरी में पाँच आम हैं।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: There are five apples in the basket.",
+        "hi": "हिंदी में अनुवाद करें: There are five apples in the basket."
+      },
+      "solution": {
+        "en": "The number and location must be preserved.",
+        "hi": "संख्या और स्थान का अर्थ बनाए रखना चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "वह इस डिब्बे को उठाएगी।",
+          "hi": "वह इस डिब्बे को उठाएगी।"
+        },
+        {
+          "en": "वह इस डिब्बे को उठा सकती है।",
+          "hi": "वह इस डिब्बे को उठा सकती है।"
+        },
+        {
+          "en": "वह उस डिब्बे को नहीं खोल सकती।",
+          "hi": "वह उस डिब्बे को नहीं खोल सकती।"
+        },
+        {
+          "en": "वह इस डिब्बे को नहीं उठा सकती।",
+          "hi": "वह इस डिब्बे को नहीं उठा सकती।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: She cannot lift this box.",
+        "hi": "हिंदी में अनुवाद करें: She cannot lift this box."
+      },
+      "solution": {
+        "en": "Cannot indicates inability.",
+        "hi": "Cannot असमर्थता बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "हमने बस स्टॉप पर इंतजार किया।",
+          "hi": "हमने बस स्टॉप पर इंतजार किया।"
+        },
+        {
+          "en": "हम बस स्टॉप पर इंतजार करेंगे।",
+          "hi": "हम बस स्टॉप पर इंतजार करेंगे।"
+        },
+        {
+          "en": "उन्होंने स्टेशन पर इंतजार किया।",
+          "hi": "उन्होंने स्टेशन पर इंतजार किया।"
+        },
+        {
+          "en": "हम बस में सो गए।",
+          "hi": "हम बस में सो गए।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: We waited at the bus stop.",
+        "hi": "हिंदी में अनुवाद करें: We waited at the bus stop."
+      },
+      "solution": {
+        "en": "Waited is a completed past action.",
+        "hi": "Waited पूर्ण भूतकालीन क्रिया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "सामान को खरीद लो।",
+          "hi": "सामान को खरीद लो।"
+        },
+        {
+          "en": "सामान को फेंक दो।",
+          "hi": "सामान को फेंक दो।"
+        },
+        {
+          "en": "सामान से दूर रहो।",
+          "hi": "सामान से दूर रहो।"
+        },
+        {
+          "en": "सामान पर नजर रखो।",
+          "hi": "सामान पर नजर रखो।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: Keep an eye on the luggage.",
+        "hi": "हिंदी में अनुवाद करें: Keep an eye on the luggage."
+      },
+      "solution": {
+        "en": "Keep an eye on means watch carefully.",
+        "hi": "Keep an eye on का अर्थ ध्यान से नजर रखना है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "क्या आप यह काम रोक सकते हैं?",
+          "hi": "क्या आप यह काम रोक सकते हैं?"
+        },
+        {
+          "en": "क्या आप इस काम में मेरी मदद कर सकते हैं?",
+          "hi": "क्या आप इस काम में मेरी मदद कर सकते हैं?"
+        },
+        {
+          "en": "क्या मैं आपका काम भूल जाऊँ?",
+          "hi": "क्या मैं आपका काम भूल जाऊँ?"
+        },
+        {
+          "en": "क्या आप मेरे हाथ को देख सकते हैं?",
+          "hi": "क्या आप मेरे हाथ को देख सकते हैं?"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: Could you give me a hand with this task?",
+        "hi": "हिंदी में अनुवाद करें: Could you give me a hand with this task?"
+      },
+      "solution": {
+        "en": "Give a hand is an idiom meaning help.",
+        "hi": "Give a hand मुहावरे का अर्थ मदद करना है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "रानी पेन ढूँढ़ लेगी।",
+          "hi": "रानी पेन ढूँढ़ लेगी।"
+        },
+        {
+          "en": "रानी ने पेन खरीद लिया है।",
+          "hi": "रानी ने पेन खरीद लिया है।"
+        },
+        {
+          "en": "रानी का पेन खो गया है।",
+          "hi": "रानी का पेन खो गया है।"
+        },
+        {
+          "en": "रानी का पेन नहीं खोया है।",
+          "hi": "रानी का पेन नहीं खोया है।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: Rani has lost her pen.",
+        "hi": "हिंदी में अनुवाद करें: Rani has lost her pen."
+      },
+      "solution": {
+        "en": "Has lost describes a loss with a present consequence.",
+        "hi": "Has lost वर्तमान परिणाम वाला खोना बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "विद्यालय अस्पताल के अंदर है।",
+          "hi": "विद्यालय अस्पताल के अंदर है।"
+        },
+        {
+          "en": "विद्यालय अस्पताल के सामने है।",
+          "hi": "विद्यालय अस्पताल के सामने है।"
+        },
+        {
+          "en": "अस्पताल विद्यालय के पीछे है।",
+          "hi": "अस्पताल विद्यालय के पीछे है।"
+        },
+        {
+          "en": "विद्यालय अस्पताल के पीछे है।",
+          "hi": "विद्यालय अस्पताल के पीछे है।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: The school is behind the hospital.",
+        "hi": "हिंदी में अनुवाद करें: The school is behind the hospital."
+      },
+      "solution": {
+        "en": "Behind indicates position at the back.",
+        "hi": "Behind पीछे की स्थिति बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "तुम शायद हेलमेट खरीदो।",
+          "hi": "तुम शायद हेलमेट खरीदो।"
+        },
+        {
+          "en": "तुम हेलमेट नहीं पहन सकते।",
+          "hi": "तुम हेलमेट नहीं पहन सकते।"
+        },
+        {
+          "en": "तुम हेलमेट भूल गए।",
+          "hi": "तुम हेलमेट भूल गए।"
+        },
+        {
+          "en": "तुम्हें हेलमेट जरूर पहनना चाहिए।",
+          "hi": "तुम्हें हेलमेट जरूर पहनना चाहिए।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: You must wear a helmet.",
+        "hi": "हिंदी में अनुवाद करें: You must wear a helmet."
+      },
+      "solution": {
+        "en": "Must conveys a strong obligation.",
+        "hi": "Must मजबूत अनिवार्यता व्यक्त करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "मैं दरवाजा खोलूँगा और बत्ती जलाऊँगा।",
+          "hi": "मैं दरवाजा खोलूँगा और बत्ती जलाऊँगा।"
+        },
+        {
+          "en": "मैंने दरवाजा बंद किया और बत्ती बुझाई।",
+          "hi": "मैंने दरवाजा बंद किया और बत्ती बुझाई।"
+        },
+        {
+          "en": "मैंने दरवाजा खोला और बत्ती जलाई।",
+          "hi": "मैंने दरवाजा खोला और बत्ती जलाई।"
+        },
+        {
+          "en": "उसने दरवाजा खोला और बत्ती जलाई।",
+          "hi": "उसने दरवाजा खोला और बत्ती जलाई।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: I opened the door and switched on the light.",
+        "hi": "हिंदी में अनुवाद करें: I opened the door and switched on the light."
+      },
+      "solution": {
+        "en": "The translation preserves the subject and past action sequence.",
+        "hi": "अनुवाद कर्ता और भूतकालीन क्रियाओं का क्रम बनाए रखता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-ENG-CH29-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "यदि तुम पढ़ना छोड़ोगे, तो सुधार होगा।",
+          "hi": "यदि तुम पढ़ना छोड़ोगे, तो सुधार होगा।"
+        },
+        {
+          "en": "यदि तुम नियमित पढ़ोगे, तो सुधार होगा।",
+          "hi": "यदि तुम नियमित पढ़ोगे, तो सुधार होगा।"
+        },
+        {
+          "en": "तुम नियमित पढ़ते थे और सुधार नहीं हुआ।",
+          "hi": "तुम नियमित पढ़ते थे और सुधार नहीं हुआ।"
+        },
+        {
+          "en": "तुम्हें कभी नहीं पढ़ना चाहिए।",
+          "hi": "तुम्हें कभी नहीं पढ़ना चाहिए।"
+        }
+      ],
+      "q": {
+        "en": "Translate into Hindi: If you study regularly, you will improve.",
+        "hi": "हिंदी में अनुवाद करें: If you study regularly, you will improve."
+      },
+      "solution": {
+        "en": "If introduces the condition and will expresses its future result.",
+        "hi": "If शर्त तथा will उसका भविष्य परिणाम बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.ENG.CH29.english_to_hindi",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Translation",
+    "hi": "अनुवाद"
+  },
+  "version": "1.0"
+}
