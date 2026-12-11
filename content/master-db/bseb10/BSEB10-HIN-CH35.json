@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH35",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Samudra",
+          "hi": "समुद्र"
+        },
+        {
+          "en": "Shashi",
+          "hi": "शशि"
+        },
+        {
+          "en": "Gagan",
+          "hi": "गगन"
+        },
+        {
+          "en": "Saroj",
+          "hi": "सरोज"
+        }
+      ],
+      "q": {
+        "en": "Which word is a synonym of “Moon”?",
+        "hi": "‘चंद्रमा’ का निकटार्थी शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Moon” is Shashi.",
+        "hi": "‘चंद्रमा’ का सही उत्तर शशि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.synonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Giri",
+          "hi": "गिरि"
+        },
+        {
+          "en": "Shashi",
+          "hi": "शशि"
+        },
+        {
+          "en": "Gagan",
+          "hi": "गगन"
+        },
+        {
+          "en": "Aranya",
+          "hi": "अरण्य"
+        }
+      ],
+      "q": {
+        "en": "Which word is a synonym of “Sky”?",
+        "hi": "‘आकाश’ का निकटार्थी शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Sky” is Gagan.",
+        "hi": "‘आकाश’ का सही उत्तर गगन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.synonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sarita",
+          "hi": "सरिता"
+        },
+        {
+          "en": "Aranya",
+          "hi": "अरण्य"
+        },
+        {
+          "en": "Saroj",
+          "hi": "सरोज"
+        },
+        {
+          "en": "Gagan",
+          "hi": "गगन"
+        }
+      ],
+      "q": {
+        "en": "Which word is a synonym of “Forest”?",
+        "hi": "‘वन’ का निकटार्थी शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Forest” is Aranya.",
+        "hi": "‘वन’ का सही उत्तर अरण्य है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.synonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Shashi",
+          "hi": "शशि"
+        },
+        {
+          "en": "Aranya",
+          "hi": "अरण्य"
+        },
+        {
+          "en": "Sarita",
+          "hi": "सरिता"
+        },
+        {
+          "en": "Gagan",
+          "hi": "गगन"
+        }
+      ],
+      "q": {
+        "en": "Which word is a synonym of “River”?",
+        "hi": "‘नदी’ का निकटार्थी शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "The correct answer for “River” is Sarita.",
+        "hi": "‘नदी’ का सही उत्तर सरिता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.synonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Shashi",
+          "hi": "शशि"
+        },
+        {
+          "en": "Giri",
+          "hi": "गिरि"
+        },
+        {
+          "en": "Gagan",
+          "hi": "गगन"
+        },
+        {
+          "en": "Sameer",
+          "hi": "समीर"
+        }
+      ],
+      "q": {
+        "en": "Which word is a synonym of “Wind”?",
+        "hi": "‘पवन’ का निकटार्थी शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Wind” is Sameer.",
+        "hi": "‘पवन’ का सही उत्तर समीर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.synonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Shashi",
+          "hi": "शशि"
+        },
+        {
+          "en": "Sarita",
+          "hi": "सरिता"
+        },
+        {
+          "en": "Saroj",
+          "hi": "सरोज"
+        },
+        {
+          "en": "Samudra",
+          "hi": "समुद्र"
+        }
+      ],
+      "q": {
+        "en": "Which word is a synonym of “Ocean”?",
+        "hi": "‘सागर’ का निकटार्थी शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Ocean” is Samudra.",
+        "hi": "‘सागर’ का सही उत्तर समुद्र है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.synonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Giri",
+          "hi": "गिरि"
+        },
+        {
+          "en": "Sarita",
+          "hi": "सरिता"
+        },
+        {
+          "en": "Aranya",
+          "hi": "अरण्य"
+        },
+        {
+          "en": "Saroj",
+          "hi": "सरोज"
+        }
+      ],
+      "q": {
+        "en": "Which word is a synonym of “Lotus”?",
+        "hi": "‘कमल’ का निकटार्थी शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Lotus” is Saroj.",
+        "hi": "‘कमल’ का सही उत्तर सरोज है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.synonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sarita",
+          "hi": "सरिता"
+        },
+        {
+          "en": "Aranya",
+          "hi": "अरण्य"
+        },
+        {
+          "en": "Giri",
+          "hi": "गिरि"
+        },
+        {
+          "en": "Saroj",
+          "hi": "सरोज"
+        }
+      ],
+      "q": {
+        "en": "Which word is a synonym of “Mountain”?",
+        "hi": "‘पर्वत’ का निकटार्थी शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Mountain” is Giri.",
+        "hi": "‘पर्वत’ का सही उत्तर गिरि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.synonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dependent",
+          "hi": "परतंत्र"
+        },
+        {
+          "en": "Outside",
+          "hi": "बाहर"
+        },
+        {
+          "en": "Set",
+          "hi": "अस्त"
+        },
+        {
+          "en": "End",
+          "hi": "अंत"
+        }
+      ],
+      "q": {
+        "en": "Choose the antonym of “Beginning”.",
+        "hi": "‘आदि’ का विलोम चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “Beginning” is End.",
+        "hi": "‘आदि’ का सही उत्तर अंत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.antonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Outside",
+          "hi": "बाहर"
+        },
+        {
+          "en": "Absent",
+          "hi": "अनुपस्थित"
+        },
+        {
+          "en": "Falsehood",
+          "hi": "असत्य"
+        },
+        {
+          "en": "End",
+          "hi": "अंत"
+        }
+      ],
+      "q": {
+        "en": "Choose the antonym of “Inside”.",
+        "hi": "‘अंदर’ का विलोम चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “Inside” is Outside.",
+        "hi": "‘अंदर’ का सही उत्तर बाहर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.antonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Outside",
+          "hi": "बाहर"
+        },
+        {
+          "en": "Falsehood",
+          "hi": "असत्य"
+        },
+        {
+          "en": "Dependent",
+          "hi": "परतंत्र"
+        },
+        {
+          "en": "Inappropriate",
+          "hi": "अनुचित"
+        }
+      ],
+      "q": {
+        "en": "Choose the antonym of “Truth”.",
+        "hi": "‘सत्य’ का विलोम चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “Truth” is Falsehood.",
+        "hi": "‘सत्य’ का सही उत्तर असत्य है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.antonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Outside",
+          "hi": "बाहर"
+        },
+        {
+          "en": "Falsehood",
+          "hi": "असत्य"
+        },
+        {
+          "en": "End",
+          "hi": "अंत"
+        },
+        {
+          "en": "Inappropriate",
+          "hi": "अनुचित"
+        }
+      ],
+      "q": {
+        "en": "Choose the antonym of “Appropriate”.",
+        "hi": "‘उचित’ का विलोम चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “Appropriate” is Inappropriate.",
+        "hi": "‘उचित’ का सही उत्तर अनुचित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.antonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Absent",
+          "hi": "अनुपस्थित"
+        },
+        {
+          "en": "End",
+          "hi": "अंत"
+        },
+        {
+          "en": "Ancient",
+          "hi": "प्राचीन"
+        },
+        {
+          "en": "Outside",
+          "hi": "बाहर"
+        }
+      ],
+      "q": {
+        "en": "Choose the antonym of “New”.",
+        "hi": "‘नवीन’ का विलोम चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “New” is Ancient.",
+        "hi": "‘नवीन’ का सही उत्तर प्राचीन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.antonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dependent",
+          "hi": "परतंत्र"
+        },
+        {
+          "en": "End",
+          "hi": "अंत"
+        },
+        {
+          "en": "Inappropriate",
+          "hi": "अनुचित"
+        },
+        {
+          "en": "Set",
+          "hi": "अस्त"
+        }
+      ],
+      "q": {
+        "en": "Choose the antonym of “Rise”.",
+        "hi": "‘उदय’ का विलोम चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “Rise” is Set.",
+        "hi": "‘उदय’ का सही उत्तर अस्त है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.antonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dependent",
+          "hi": "परतंत्र"
+        },
+        {
+          "en": "Absent",
+          "hi": "अनुपस्थित"
+        },
+        {
+          "en": "Falsehood",
+          "hi": "असत्य"
+        },
+        {
+          "en": "Inappropriate",
+          "hi": "अनुचित"
+        }
+      ],
+      "q": {
+        "en": "Choose the antonym of “Independent”.",
+        "hi": "‘स्वतंत्र’ का विलोम चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “Independent” is Dependent.",
+        "hi": "‘स्वतंत्र’ का सही उत्तर परतंत्र है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.antonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Falsehood",
+          "hi": "असत्य"
+        },
+        {
+          "en": "Dependent",
+          "hi": "परतंत्र"
+        },
+        {
+          "en": "Inappropriate",
+          "hi": "अनुचित"
+        },
+        {
+          "en": "Absent",
+          "hi": "अनुपस्थित"
+        }
+      ],
+      "q": {
+        "en": "Choose the antonym of “Present”.",
+        "hi": "‘उपस्थित’ का विलोम चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “Present” is Absent.",
+        "hi": "‘उपस्थित’ का सही उत्तर अनुपस्थित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.antonym",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bank",
+          "hi": "किनारा"
+        },
+        {
+          "en": "Arrow",
+          "hi": "बाण"
+        },
+        {
+          "en": "Letter",
+          "hi": "चिट्ठी"
+        },
+        {
+          "en": "Necklace",
+          "hi": "माला"
+        }
+      ],
+      "q": {
+        "en": "What is the contextual meaning of the quoted word in “He saw the river’s ‘teer’.”?",
+        "hi": "‘उसने नदी का ‘तीर’ देखा।’ में उद्धृत शब्द का प्रसंगगत अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “He saw the river’s ‘teer’.” is Bank.",
+        "hi": "‘उसने नदी का ‘तीर’ देखा।’ का सही उत्तर किनारा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.context",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Arrow",
+          "hi": "बाण"
+        },
+        {
+          "en": "Edible fruit",
+          "hi": "खाने योग्य फल"
+        },
+        {
+          "en": "Leaf",
+          "hi": "पत्ता"
+        },
+        {
+          "en": "Bank",
+          "hi": "किनारा"
+        }
+      ],
+      "q": {
+        "en": "What is the contextual meaning of the quoted word in “The ‘teer’ flew from the bow.”?",
+        "hi": "‘धनुष से ‘तीर’ निकला।’ में उद्धृत शब्द का प्रसंगगत अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “The ‘teer’ flew from the bow.” is Arrow.",
+        "hi": "‘धनुष से ‘तीर’ निकला।’ का सही उत्तर बाण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.context",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Letter",
+          "hi": "चिट्ठी"
+        },
+        {
+          "en": "Edible fruit",
+          "hi": "खाने योग्य फल"
+        },
+        {
+          "en": "Result",
+          "hi": "परिणाम"
+        },
+        {
+          "en": "Arrow",
+          "hi": "बाण"
+        }
+      ],
+      "q": {
+        "en": "What is the contextual meaning of the quoted word in “She ate a ‘phal’.”?",
+        "hi": "‘उसने ‘फल’ खाया।’ में उद्धृत शब्द का प्रसंगगत अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “She ate a ‘phal’.” is Edible fruit.",
+        "hi": "‘उसने ‘फल’ खाया।’ का सही उत्तर खाने योग्य फल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.context",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Arrow",
+          "hi": "बाण"
+        },
+        {
+          "en": "Edible fruit",
+          "hi": "खाने योग्य फल"
+        },
+        {
+          "en": "Result",
+          "hi": "परिणाम"
+        },
+        {
+          "en": "Bank",
+          "hi": "किनारा"
+        }
+      ],
+      "q": {
+        "en": "What is the contextual meaning of the quoted word in “He received the ‘phal’ of hard work.”?",
+        "hi": "‘मेहनत का ‘फल’ मिला।’ में उद्धृत शब्द का प्रसंगगत अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “He received the ‘phal’ of hard work.” is Result.",
+        "hi": "‘मेहनत का ‘फल’ मिला।’ का सही उत्तर परिणाम है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.context",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Defeat",
+          "hi": "पराजय"
+        },
+        {
+          "en": "Bank",
+          "hi": "किनारा"
+        },
+        {
+          "en": "Arrow",
+          "hi": "बाण"
+        },
+        {
+          "en": "Leaf",
+          "hi": "पत्ता"
+        }
+      ],
+      "q": {
+        "en": "What is the contextual meaning of the quoted word in “The player accepted his ‘haar’.”?",
+        "hi": "‘खिलाड़ी ने अपनी ‘हार’ स्वीकार की।’ में उद्धृत शब्द का प्रसंगगत अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “The player accepted his ‘haar’.” is Defeat.",
+        "hi": "‘खिलाड़ी ने अपनी ‘हार’ स्वीकार की।’ का सही उत्तर पराजय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.context",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Letter",
+          "hi": "चिट्ठी"
+        },
+        {
+          "en": "Necklace",
+          "hi": "माला"
+        },
+        {
+          "en": "Result",
+          "hi": "परिणाम"
+        },
+        {
+          "en": "Bank",
+          "hi": "किनारा"
+        }
+      ],
+      "q": {
+        "en": "What is the contextual meaning of the quoted word in “The bride wore a pearl ‘haar’.”?",
+        "hi": "‘दुल्हन ने मोतियों का ‘हार’ पहना।’ में उद्धृत शब्द का प्रसंगगत अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “The bride wore a pearl ‘haar’.” is Necklace.",
+        "hi": "‘दुल्हन ने मोतियों का ‘हार’ पहना।’ का सही उत्तर माला है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.context",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Result",
+          "hi": "परिणाम"
+        },
+        {
+          "en": "Letter",
+          "hi": "चिट्ठी"
+        },
+        {
+          "en": "Leaf",
+          "hi": "पत्ता"
+        },
+        {
+          "en": "Edible fruit",
+          "hi": "खाने योग्य फल"
+        }
+      ],
+      "q": {
+        "en": "What is the contextual meaning of the quoted word in “He sends a ‘patra’ by post.”?",
+        "hi": "‘वह ‘पत्र’ डाक से भेजता है।’ में उद्धृत शब्द का प्रसंगगत अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “He sends a ‘patra’ by post.” is Letter.",
+        "hi": "‘वह ‘पत्र’ डाक से भेजता है।’ का सही उत्तर चिट्ठी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.context",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Edible fruit",
+          "hi": "खाने योग्य फल"
+        },
+        {
+          "en": "Result",
+          "hi": "परिणाम"
+        },
+        {
+          "en": "Leaf",
+          "hi": "पत्ता"
+        },
+        {
+          "en": "Letter",
+          "hi": "चिट्ठी"
+        }
+      ],
+      "q": {
+        "en": "What is the contextual meaning of the quoted word in “The plant’s ‘patra’ is green.”?",
+        "hi": "‘वनस्पति का ‘पत्र’ हरा है।’ में उद्धृत शब्द का प्रसंगगत अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “The plant’s ‘patra’ is green.” is Leaf.",
+        "hi": "‘वनस्पति का ‘पत्र’ हरा है।’ का सही उत्तर पत्ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.context",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Paropakari",
+          "hi": "परोपकारी"
+        },
+        {
+          "en": "Deshbhakt",
+          "hi": "देशभक्त"
+        },
+        {
+          "en": "Amar",
+          "hi": "अमर"
+        },
+        {
+          "en": "Ajatashatru",
+          "hi": "अजातशत्रु"
+        }
+      ],
+      "q": {
+        "en": "Choose the single Hindi word for “One who never dies”.",
+        "hi": "‘जो कभी न मरे’ के लिए उचित एक शब्द चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “One who never dies” is Amar.",
+        "hi": "‘जो कभी न मरे’ का सही उत्तर अमर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.oneword",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Amar",
+          "hi": "अमर"
+        },
+        {
+          "en": "Ajatashatru",
+          "hi": "अजातशत्रु"
+        },
+        {
+          "en": "Satyavadi",
+          "hi": "सत्यवादी"
+        },
+        {
+          "en": "Drishtiheen",
+          "hi": "दृष्टिहीन"
+        }
+      ],
+      "q": {
+        "en": "Choose the single Hindi word for “One who cannot see”.",
+        "hi": "‘जो देख न सके’ के लिए उचित एक शब्द चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “One who cannot see” is Drishtiheen.",
+        "hi": "‘जो देख न सके’ का सही उत्तर दृष्टिहीन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.oneword",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Deshbhakt",
+          "hi": "देशभक्त"
+        },
+        {
+          "en": "Amar",
+          "hi": "अमर"
+        },
+        {
+          "en": "Ajatashatru",
+          "hi": "अजातशत्रु"
+        },
+        {
+          "en": "Satyavadi",
+          "hi": "सत्यवादी"
+        }
+      ],
+      "q": {
+        "en": "Choose the single Hindi word for “One who loves their country”.",
+        "hi": "‘जो देश से प्रेम करे’ के लिए उचित एक शब्द चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “One who loves their country” is Deshbhakt.",
+        "hi": "‘जो देश से प्रेम करे’ का सही उत्तर देशभक्त है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.oneword",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Paropakari",
+          "hi": "परोपकारी"
+        },
+        {
+          "en": "Amar",
+          "hi": "अमर"
+        },
+        {
+          "en": "Drishtiheen",
+          "hi": "दृष्टिहीन"
+        },
+        {
+          "en": "Satyavadi",
+          "hi": "सत्यवादी"
+        }
+      ],
+      "q": {
+        "en": "Choose the single Hindi word for “One who helps others selflessly”.",
+        "hi": "‘जो दूसरों का भला करे’ के लिए उचित एक शब्द चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “One who helps others selflessly” is Paropakari.",
+        "hi": "‘जो दूसरों का भला करे’ का सही उत्तर परोपकारी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.oneword",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Paropakari",
+          "hi": "परोपकारी"
+        },
+        {
+          "en": "Deshbhakt",
+          "hi": "देशभक्त"
+        },
+        {
+          "en": "Ajatashatru",
+          "hi": "अजातशत्रु"
+        },
+        {
+          "en": "Drishtiheen",
+          "hi": "दृष्टिहीन"
+        }
+      ],
+      "q": {
+        "en": "Choose the single Hindi word for “One who has no enemy”.",
+        "hi": "‘जिसका कोई शत्रु न हो’ के लिए उचित एक शब्द चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “One who has no enemy” is Ajatashatru.",
+        "hi": "‘जिसका कोई शत्रु न हो’ का सही उत्तर अजातशत्रु है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.oneword",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH35-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Amar",
+          "hi": "अमर"
+        },
+        {
+          "en": "Satyavadi",
+          "hi": "सत्यवादी"
+        },
+        {
+          "en": "Deshbhakt",
+          "hi": "देशभक्त"
+        },
+        {
+          "en": "Drishtiheen",
+          "hi": "दृष्टिहीन"
+        }
+      ],
+      "q": {
+        "en": "Choose the single Hindi word for “One who speaks the truth”.",
+        "hi": "‘जो सत्य बोलता हो’ के लिए उचित एक शब्द चुनिए।"
+      },
+      "solution": {
+        "en": "The correct answer for “One who speaks the truth” is Satyavadi.",
+        "hi": "‘जो सत्य बोलता हो’ का सही उत्तर सत्यवादी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH35.oneword",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Synonyms, Antonyms, Multiple Meanings and One-word Substitution",
+    "hi": "पर्याय, विलोम, अनेकार्थ और अनेक शब्दों के लिए एक शब्द"
+  },
+  "version": "1.0"
+}

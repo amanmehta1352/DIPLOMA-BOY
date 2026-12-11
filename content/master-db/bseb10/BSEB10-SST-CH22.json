@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH22",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bank deposit",
+          "hi": "बैंक जमा"
+        },
+        {
+          "en": "Barter",
+          "hi": "वस्तु विनिमय"
+        },
+        {
+          "en": "Insurance",
+          "hi": "बीमा"
+        },
+        {
+          "en": "Digital payment",
+          "hi": "डिजिटल भुगतान"
+        }
+      ],
+      "q": {
+        "en": "What is exchanging milk directly for grain called?",
+        "hi": "दूध देकर सीधे अनाज लेने की व्यवस्था क्या कहलाती है?"
+      },
+      "solution": {
+        "en": "Barter is the direct exchange of goods.",
+        "hi": "दो वस्तुओं का सीधे आदान-प्रदान वस्तु विनिमय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.barter",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Absence of double coincidence of wants",
+          "hi": "इच्छाओं का दोहरा संयोग नहीं होना"
+        },
+        {
+          "en": "Rise in interest rates",
+          "hi": "ब्याज की दर बढ़ना"
+        },
+        {
+          "en": "Rise in savings",
+          "hi": "बचत बढ़ना"
+        },
+        {
+          "en": "Opening of a bank branch",
+          "hi": "बैंक की शाखा खुलना"
+        }
+      ],
+      "q": {
+        "en": "A potter wants rice but the rice seller does not want pots. What prevents the exchange?",
+        "hi": "एक कुम्हार को चावल चाहिए, लेकिन चावल वाले को बर्तन नहीं चाहिए। सौदे की बाधा क्या है?"
+      },
+      "solution": {
+        "en": "The two parties' wants do not match.",
+        "hi": "दोनों पक्षों की जरूरतें आपस में नहीं मिलतीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.double-coincidence",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Loan collateral alone",
+          "hi": "ऋण की जमानत मात्र"
+        },
+        {
+          "en": "Means of production alone",
+          "hi": "उत्पादन का साधन मात्र"
+        },
+        {
+          "en": "Medium of exchange",
+          "hi": "विनिमय का माध्यम"
+        },
+        {
+          "en": "Wage regulation",
+          "hi": "मजदूरी का नियमन"
+        }
+      ],
+      "q": {
+        "en": "A person sells vegetables and uses the money to buy shoes. Which function did money serve?",
+        "hi": "एक व्यक्ति सब्जी बेचकर मिले रुपये से जूते खरीदता है। रुपये ने कौन-सा कार्य किया?"
+      },
+      "solution": {
+        "en": "Money enables separate exchange transactions.",
+        "hi": "मुद्रा अलग-अलग सौदों को संभव बनाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.medium-of-exchange",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Physical warehousing",
+          "hi": "भौतिक भंडारण"
+        },
+        {
+          "en": "Debt collection",
+          "hi": "ऋण वसूली"
+        },
+        {
+          "en": "Goods production",
+          "hi": "वस्तु उत्पादन"
+        },
+        {
+          "en": "Common unit of value",
+          "hi": "मूल्य की समान इकाई"
+        }
+      ],
+      "q": {
+        "en": "Writing prices of two goods as ₹45 and ₹60 illustrates which function?",
+        "hi": "दो वस्तुओं के दाम ₹45 और ₹60 लिखने से कौन-सा कार्य स्पष्ट है?"
+      },
+      "solution": {
+        "en": "A common monetary unit allows price comparison.",
+        "hi": "समान मौद्रिक इकाई से कीमतों की तुलना होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.unit-of-account",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Manufacturing",
+          "hi": "वस्तु निर्माण"
+        },
+        {
+          "en": "Double coincidence",
+          "hi": "दोहरा संयोग"
+        },
+        {
+          "en": "Store of value",
+          "hi": "मूल्य संचय"
+        },
+        {
+          "en": "Value added",
+          "hi": "मूल्य संवर्धन"
+        }
+      ],
+      "q": {
+        "en": "Which function of money is illustrated by keeping some of today's earnings for next month?",
+        "hi": "आज की कमाई का कुछ पैसा अगले महीने के लिए रखने में मुद्रा का कौन-सा कार्य है?"
+      },
+      "solution": {
+        "en": "Money can preserve purchasing power for future use.",
+        "hi": "मुद्रा भविष्य के उपयोग के लिए क्रय शक्ति रख सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.store-of-value",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Direct barter",
+          "hi": "प्रत्यक्ष वस्तु विनिमय"
+        },
+        {
+          "en": "Output calculation",
+          "hi": "उत्पादन गणना"
+        },
+        {
+          "en": "Land measurement",
+          "hi": "भूमि मापन"
+        },
+        {
+          "en": "Standard of deferred payment",
+          "hi": "भविष्य के भुगतान का मानक"
+        }
+      ],
+      "q": {
+        "en": "An agreement to pay ₹5,000 after six months illustrates which function of money?",
+        "hi": "किसी समझौते में छह महीने बाद ₹5,000 चुकाने की शर्त मुद्रा का कौन-सा कार्य दर्शाती है?"
+      },
+      "solution": {
+        "en": "The future obligation is expressed in money.",
+        "hi": "भविष्य की देनदारी मुद्रा में तय की गई है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.deferred-payment",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Books, pens and tables",
+          "hi": "किताब, कलम और मेज"
+        },
+        {
+          "en": "Coins, notes and bank deposits",
+          "hi": "सिक्के, नोट और बैंक जमाएँ"
+        },
+        {
+          "en": "Insurance policies, land and houses",
+          "hi": "बीमा पॉलिसी, जमीन और मकान"
+        },
+        {
+          "en": "Crops, tools and roads",
+          "hi": "फसल, औजार और सड़क"
+        }
+      ],
+      "q": {
+        "en": "Which group gives examples of forms of money?",
+        "hi": "कौन-सा समूह मुद्रा के रूपों के उदाहरण देता है?"
+      },
+      "solution": {
+        "en": "Coins, notes and suitable bank deposits facilitate payments.",
+        "hi": "सिक्के, नोट और उपयुक्त बैंक जमाएँ भुगतान में काम आते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.money-forms",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "The bank's entire capital",
+          "hi": "बैंक की पूरी पूंजी"
+        },
+        {
+          "en": "Authority to print notes",
+          "hi": "कागजी नोट की छपाई का अधिकार"
+        },
+        {
+          "en": "Ownership of the shop",
+          "hi": "दुकान का स्वामित्व"
+        },
+        {
+          "en": "Funds from an account",
+          "hi": "खाते से धन"
+        }
+      ],
+      "q": {
+        "en": "What is normally transferred when a customer pays a merchant through UPI?",
+        "hi": "UPI से दुकानदार को भुगतान करने पर सामान्यतः क्या स्थानांतरित होता है?"
+      },
+      "solution": {
+        "en": "UPI facilitates account-based digital payments.",
+        "hi": "UPI खाते आधारित डिजिटल भुगतान का माध्यम है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.digital-payment",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Printing new currency",
+          "hi": "नई मुद्रा छापना"
+        },
+        {
+          "en": "Setting shop prices",
+          "hi": "दुकान की कीमत तय करना"
+        },
+        {
+          "en": "Facilitating payment from a bank account",
+          "hi": "बैंक खाते से भुगतान की सुविधा"
+        },
+        {
+          "en": "Issuing an insurance policy",
+          "hi": "बीमा पॉलिसी जारी करना"
+        }
+      ],
+      "q": {
+        "en": "What is the main role of a debit card during a purchase?",
+        "hi": "डेबिट कार्ड से खरीदारी में कार्ड की मुख्य भूमिका क्या है?"
+      },
+      "solution": {
+        "en": "A card is a payment instrument.",
+        "hi": "कार्ड भुगतान का साधन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.digital-payment",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "₹26,200",
+          "hi": "₹26,200"
+        },
+        {
+          "en": "₹4,200",
+          "hi": "₹4,200"
+        },
+        {
+          "en": "₹3,800",
+          "hi": "₹3,800"
+        },
+        {
+          "en": "₹11,200",
+          "hi": "₹11,200"
+        }
+      ],
+      "q": {
+        "en": "Monthly income is ₹15,000 and expenditure ₹11,200. What is savings?",
+        "hi": "मासिक आय ₹15,000 और खर्च ₹11,200 है। बचत कितनी है?"
+      },
+      "solution": {
+        "en": "15,000 − 11,200 = ₹3,800.",
+        "hi": "15,000 − 11,200 = 3,800 रुपये।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.savings",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Twice expenditure",
+          "hi": "खर्च का दुगुना"
+        },
+        {
+          "en": "Half of income",
+          "hi": "आय का आधा"
+        },
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "Equal to income",
+          "hi": "आय के बराबर"
+        }
+      ],
+      "q": {
+        "en": "If a family's income equals its spending, what are its savings for that period?",
+        "hi": "यदि किसी परिवार की आय और खर्च समान हैं, तो उस अवधि की बचत कितनी है?"
+      },
+      "solution": {
+        "en": "Subtracting equal expenditure from income leaves zero.",
+        "hi": "आय में से बराबर खर्च घटाने पर शून्य बचता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.savings",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Increase by ₹500",
+          "hi": "₹500 बढ़ेगी"
+        },
+        {
+          "en": "Decrease by ₹500",
+          "hi": "₹500 घटेगी"
+        },
+        {
+          "en": "No change",
+          "hi": "कोई बदलाव नहीं होगा"
+        },
+        {
+          "en": "Necessarily double",
+          "hi": "दुगुनी होना निश्चित है"
+        }
+      ],
+      "q": {
+        "en": "If income stays unchanged and spending falls by ₹500, how do savings change?",
+        "hi": "आय समान रहे और खर्च ₹500 घटे तो बचत में क्या बदलाव होगा?"
+      },
+      "solution": {
+        "en": "Savings equal income minus expenditure.",
+        "hi": "बचत आय और खर्च का अंतर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.savings",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Every illness disappears",
+          "hi": "हर बीमारी समाप्त हो जाती है"
+        },
+        {
+          "en": "It may reduce the need for emergency borrowing",
+          "hi": "आपातकालीन ऋण की जरूरत कम हो सकती है"
+        },
+        {
+          "en": "Expenses always remain zero",
+          "hi": "खर्च हमेशा शून्य रहता है"
+        },
+        {
+          "en": "Banking rules disappear",
+          "hi": "बैंक नियम समाप्त हो जाते हैं"
+        }
+      ],
+      "q": {
+        "en": "What is a benefit of setting aside money for unexpected medical expenses?",
+        "hi": "अचानक चिकित्सा खर्च के लिए पहले से धन अलग रखने का लाभ क्या है?"
+      },
+      "solution": {
+        "en": "Savings provide funds for unexpected needs.",
+        "hi": "बचत आकस्मिक जरूरतों में उपलब्ध धन देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.savings-purpose",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Authority to issue currency",
+          "hi": "मुद्रा जारी करने का अधिकार"
+        },
+        {
+          "en": "Authority to enact tax laws",
+          "hi": "कर कानून बनाने का अधिकार"
+        },
+        {
+          "en": "Deposit service",
+          "hi": "जमा सेवा"
+        },
+        {
+          "en": "Guaranteed loan waiver",
+          "hi": "ऋण माफी की गारंटी"
+        }
+      ],
+      "q": {
+        "en": "What facility does a person receive by keeping savings in a bank?",
+        "hi": "बचत को बैंक में रखने वाले व्यक्ति को क्या सुविधा मिलती है?"
+      },
+      "solution": {
+        "en": "Banks accept customer deposits.",
+        "hi": "बैंक ग्राहकों की जमा स्वीकार करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.bank",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only the borrower's favourite colour",
+          "hi": "केवल उधारकर्ता का पसंदीदा रंग"
+        },
+        {
+          "en": "Giving everyone the same amount",
+          "hi": "हर व्यक्ति को समान राशि देना"
+        },
+        {
+          "en": "Only the season",
+          "hi": "केवल वर्ष का मौसम"
+        },
+        {
+          "en": "Repayment capacity and risk",
+          "hi": "ऋण चुकाने की क्षमता और जोखिम"
+        }
+      ],
+      "q": {
+        "en": "What do banks assess when granting a loan?",
+        "hi": "बैंक ऋण देते समय किस बात का आकलन करते हैं?"
+      },
+      "solution": {
+        "en": "Rules and risk matter in lending decisions.",
+        "hi": "नियम और जोखिम ऋण निर्णय में महत्वपूर्ण होते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.bank",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Credit",
+          "hi": "साख"
+        },
+        {
+          "en": "Net exports",
+          "hi": "शुद्ध निर्यात"
+        },
+        {
+          "en": "Population growth",
+          "hi": "जनसंख्या वृद्धि"
+        },
+        {
+          "en": "Depreciation",
+          "hi": "मूल्यह्रास"
+        }
+      ],
+      "q": {
+        "en": "Receiving money now and agreeing to repay later relates to which concept?",
+        "hi": "अभी धन लेकर तय समय में चुकाने की व्यवस्था किस अवधारणा से जुड़ी है?"
+      },
+      "solution": {
+        "en": "Credit provides funds or goods subject to future repayment.",
+        "hi": "साख भविष्य के भुगतान की शर्त पर धन या वस्तु उपलब्ध कराती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.credit",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Exports",
+          "hi": "निर्यात"
+        },
+        {
+          "en": "Principal",
+          "hi": "मूलधन"
+        },
+        {
+          "en": "Savings",
+          "hi": "बचत"
+        },
+        {
+          "en": "Interest",
+          "hi": "ब्याज"
+        }
+      ],
+      "q": {
+        "en": "What is the amount paid to a lender for using borrowed funds, in addition to principal?",
+        "hi": "ऋणदाता को मूलधन के अतिरिक्त धन उपयोग के बदले दी जाने वाली राशि क्या है?"
+      },
+      "solution": {
+        "en": "Interest is the cost of using borrowed money.",
+        "hi": "ब्याज उधार के उपयोग की लागत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.credit-cost",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "₹500",
+          "hi": "₹500"
+        },
+        {
+          "en": "₹4,400",
+          "hi": "₹4,400"
+        },
+        {
+          "en": "₹3,500",
+          "hi": "₹3,500"
+        },
+        {
+          "en": "₹4,500",
+          "hi": "₹4,500"
+        }
+      ],
+      "q": {
+        "en": "A ₹4,000 loan incurs ₹400 interest and ₹100 in fees. What is total repayment?",
+        "hi": "₹4,000 के ऋण पर ₹400 ब्याज और ₹100 शुल्क लगे। कुल भुगतान कितना होगा?"
+      },
+      "solution": {
+        "en": "Principal, interest and fees total ₹4,500.",
+        "hi": "मूलधन, ब्याज और शुल्क का योग 4,500 है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.credit-cost",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "The one with no fees",
+          "hi": "बिना शुल्क वाला"
+        },
+        {
+          "en": "The one with lower fees",
+          "hi": "कम शुल्क वाला"
+        },
+        {
+          "en": "Both necessarily equal",
+          "hi": "दोनों अनिवार्यतः समान"
+        },
+        {
+          "en": "The one with higher fees",
+          "hi": "अधिक शुल्क वाला"
+        }
+      ],
+      "q": {
+        "en": "Two loans have equal interest amounts but one charges higher fees. All else equal, which is costlier?",
+        "hi": "दो ऋणों की ब्याज राशि बराबर है, लेकिन एक का शुल्क अधिक है। अन्य शर्तें समान हों तो कौन अधिक महंगा है?"
+      },
+      "solution": {
+        "en": "Fees also contribute to borrowing costs.",
+        "hi": "शुल्क भी ऋण की लागत में शामिल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.credit-cost",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Colour of the bank wall",
+          "hi": "बैंक की दीवार का रंग"
+        },
+        {
+          "en": "Size of a banknote",
+          "hi": "नोट का आकार"
+        },
+        {
+          "en": "Length of the lender's name",
+          "hi": "ऋणदाता के नाम की लंबाई"
+        },
+        {
+          "en": "Ability to pay instalments from income",
+          "hi": "आय से किस्त चुकाने की क्षमता"
+        }
+      ],
+      "q": {
+        "en": "What should a family consider when assessing a loan instalment?",
+        "hi": "किस्त तय करते समय परिवार को सबसे पहले क्या देखना चाहिए?"
+      },
+      "solution": {
+        "en": "Borrowing within repayment capacity reduces risk.",
+        "hi": "भुगतान क्षमता के अनुसार ऋण लेने से जोखिम घटता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.repayment",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Formal",
+          "hi": "औपचारिक"
+        },
+        {
+          "en": "Grant only",
+          "hi": "अनुदान मात्र"
+        },
+        {
+          "en": "Informal",
+          "hi": "अनौपचारिक"
+        },
+        {
+          "en": "Barter",
+          "hi": "वस्तु विनिमय"
+        }
+      ],
+      "q": {
+        "en": "Borrowing from a regulated commercial bank for farm equipment is which type of credit?",
+        "hi": "कृषि उपकरण के लिए विनियमित वाणिज्यिक बैंक से ऋण लेना किस प्रकार की साख है?"
+      },
+      "solution": {
+        "en": "A regulated bank is a formal credit source.",
+        "hi": "विनियमित बैंक औपचारिक ऋण स्रोत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.formal-credit",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bank deposit",
+          "hi": "बैंक जमा"
+        },
+        {
+          "en": "Informal credit",
+          "hi": "अनौपचारिक साख"
+        },
+        {
+          "en": "Central bank monetary policy",
+          "hi": "केंद्रीय बैंक की मौद्रिक नीति"
+        },
+        {
+          "en": "Government final consumption",
+          "hi": "सरकारी अंतिम उपभोग"
+        }
+      ],
+      "q": {
+        "en": "Borrowing from a local moneylender through a private arrangement belongs to which category?",
+        "hi": "स्थानीय साहूकार से निजी समझौते पर उधार किस श्रेणी में आता है?"
+      },
+      "solution": {
+        "en": "A moneylender is not a formal banking institution.",
+        "hi": "साहूकार औपचारिक बैंकिंग संस्था नहीं है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.informal-credit",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Commercial bank and cooperative bank",
+          "hi": "वाणिज्यिक बैंक और सहकारी बैंक"
+        },
+        {
+          "en": "Friend and relative",
+          "hi": "मित्र और रिश्तेदार"
+        },
+        {
+          "en": "Moneylender and neighbour",
+          "hi": "साहूकार और पड़ोसी"
+        },
+        {
+          "en": "Acquaintance and private shop credit",
+          "hi": "निजी परिचित और दुकानदार का निजी उधार"
+        }
+      ],
+      "q": {
+        "en": "Which pair consists of two formal credit sources?",
+        "hi": "किस जोड़ी के दोनों सदस्य औपचारिक ऋण स्रोत हैं?"
+      },
+      "solution": {
+        "en": "Both banks are regulated institutions.",
+        "hi": "दोनों बैंक नियमबद्ध संस्थाएँ हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.formal-credit",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mandatory sale of foreign currency",
+          "hi": "विदेशी मुद्रा की अनिवार्य बिक्री से"
+        },
+        {
+          "en": "Free land distribution",
+          "hi": "मुफ्त भूमि वितरण से"
+        },
+        {
+          "en": "Pooled member savings",
+          "hi": "सदस्यों की सामूहिक बचत"
+        },
+        {
+          "en": "Members printing currency",
+          "hi": "सदस्यों द्वारा नोट छापने से"
+        }
+      ],
+      "q": {
+        "en": "Where do self-help groups generally obtain funds for internal lending?",
+        "hi": "स्वयं सहायता समूह में आंतरिक ऋण के लिए आम तौर पर धन कहाँ से आता है?"
+      },
+      "solution": {
+        "en": "Pooled savings can fund small internal loans.",
+        "hi": "सामूहिक बचत छोटे आंतरिक ऋण का आधार बन सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.shg",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Authority to legislate interest rates",
+          "hi": "ब्याज दर कानून बनाने का अधिकार"
+        },
+        {
+          "en": "Control over exports",
+          "hi": "निर्यात पर नियंत्रण"
+        },
+        {
+          "en": "Access to formal credit",
+          "hi": "औपचारिक ऋण तक पहुँच"
+        },
+        {
+          "en": "Permission to print currency",
+          "hi": "मुद्रा छापने की अनुमति"
+        }
+      ],
+      "q": {
+        "en": "What opportunity can bank linkage improve for an eligible self-help group?",
+        "hi": "बैंक से जुड़ने पर पात्र स्वयं सहायता समूह को किस सुविधा की संभावना बढ़ती है?"
+      },
+      "solution": {
+        "en": "Bank linkage supports access to financial services.",
+        "hi": "बैंक संपर्क वित्तीय सेवाओं तक पहुँच में सहायता करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.shg",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Destroying the borrowed funds",
+          "hi": "उधार की पूरी राशि नष्ट करना"
+        },
+        {
+          "en": "Buying productive equipment",
+          "hi": "काम के लिए उपयोगी उपकरण खरीदना"
+        },
+        {
+          "en": "Hiding the loan document",
+          "hi": "ऋणपत्र छिपाना"
+        },
+        {
+          "en": "Ignoring instalment details",
+          "hi": "किस्त की जानकारी न रखना"
+        }
+      ],
+      "q": {
+        "en": "Which borrowing purpose can generate additional earnings?",
+        "hi": "किस उद्देश्य का ऋण अतिरिक्त कमाई पैदा कर सकता है?"
+      },
+      "solution": {
+        "en": "Productive equipment can increase earning capacity.",
+        "hi": "उपयोगी उपकरण उत्पादन क्षमता बढ़ा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.productive-credit",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mandatory change of lender",
+          "hi": "ऋणदाता बदलना अनिवार्य"
+        },
+        {
+          "en": "Difficulty repaying",
+          "hi": "चुकौती में कठिनाई"
+        },
+        {
+          "en": "Automatic elimination of interest",
+          "hi": "ब्याज का स्वतः समाप्त होना"
+        },
+        {
+          "en": "Guaranteed increase in savings",
+          "hi": "बचत का निश्चित बढ़ना"
+        }
+      ],
+      "q": {
+        "en": "If loan instalments continually exceed regular income, what is a major risk?",
+        "hi": "यदि ऋण की किस्त नियमित आय से लगातार अधिक हो तो मुख्य जोखिम क्या है?"
+      },
+      "solution": {
+        "en": "Insufficient repayment capacity can lead to arrears.",
+        "hi": "कम भुगतान क्षमता से बकाया बढ़ सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.credit-risk",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Interest, fees, term and instalments",
+          "hi": "ब्याज, शुल्क, अवधि और किस्त"
+        },
+        {
+          "en": "Only signature colour",
+          "hi": "सिर्फ हस्ताक्षर का रंग"
+        },
+        {
+          "en": "Only office size",
+          "hi": "केवल कार्यालय का आकार"
+        },
+        {
+          "en": "Only lender's first name",
+          "hi": "केवल ऋणदाता का पहला नाम"
+        }
+      ],
+      "q": {
+        "en": "Which written information is useful before borrowing?",
+        "hi": "उधार लेने से पहले लिखित शर्तों में कौन-सी जानकारी उपयोगी है?"
+      },
+      "solution": {
+        "en": "These terms clarify cost and repayment obligations.",
+        "hi": "इन शर्तों से लागत और भुगतान दायित्व स्पष्ट होते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.credit-terms",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Accumulating funds for future needs",
+          "hi": "भविष्य की जरूरतों के लिए धन जमा करना"
+        },
+        {
+          "en": "Conducting a bank's monetary policy",
+          "hi": "बैंक की मुद्रा नीति चलाना"
+        },
+        {
+          "en": "Setting prices of all goods",
+          "hi": "सभी वस्तुओं का दाम तय करना"
+        },
+        {
+          "en": "Removing lending rules",
+          "hi": "ऋण नियम हटाना"
+        }
+      ],
+      "q": {
+        "en": "What is a practical purpose of saving small amounts regularly?",
+        "hi": "नियमित छोटी बचत करने का व्यावहारिक उद्देश्य क्या है?"
+      },
+      "solution": {
+        "en": "Regular saving supports future financial needs.",
+        "hi": "नियमित बचत भविष्य की वित्तीय जरूरतों को सहारा देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.savings-plan",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH22-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "All wants become identical",
+          "hi": "सभी इच्छाएँ समान हो जाती हैं"
+        },
+        {
+          "en": "Sale and purchase can be separate transactions",
+          "hi": "बिक्री और खरीद अलग सौदे बन सकते हैं"
+        },
+        {
+          "en": "Trade no longer involves payment",
+          "hi": "व्यापार में कोई भुगतान नहीं रहता"
+        },
+        {
+          "en": "Every good becomes free",
+          "hi": "हर माल मुफ्त मिलता है"
+        }
+      ],
+      "q": {
+        "en": "Why does using money remove the need to obtain the desired good from the same buyer?",
+        "hi": "मुद्रा अपनाने से विक्रेता को अपनी जरूरत की वस्तु उसी खरीदार से लेना क्यों जरूरी नहीं रहता?"
+      },
+      "solution": {
+        "en": "A seller can spend received money with another seller.",
+        "hi": "विक्रेता प्राप्त मुद्रा किसी अन्य विक्रेता के पास खर्च कर सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH22.barter-money",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Money, Savings and Credit",
+    "hi": "मुद्रा, बचत एवं साख"
+  },
+  "version": "1.0"
+}

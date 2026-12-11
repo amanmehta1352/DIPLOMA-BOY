@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH31",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Visarga sandhi",
+          "hi": "विसर्ग संधि"
+        },
+        {
+          "en": "Dirgha vowel sandhi",
+          "hi": "दीर्घ स्वर संधि"
+        },
+        {
+          "en": "Guna vowel sandhi",
+          "hi": "गुण स्वर संधि"
+        },
+        {
+          "en": "Vriddhi vowel sandhi",
+          "hi": "वृद्धि स्वर संधि"
+        }
+      ],
+      "q": {
+        "en": "Which sandhi type occurs in “Himalaya (him + aalaya)”?",
+        "hi": "‘हिमालय (हिम + आलय)’ में कौन-सा संधि-भेद है?"
+      },
+      "solution": {
+        "en": "A and aa combine to form aa.",
+        "hi": "अ और आ मिलकर आ बनते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.sandhi",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Consonant sandhi",
+          "hi": "व्यंजन संधि"
+        },
+        {
+          "en": "Dirgha vowel sandhi",
+          "hi": "दीर्घ स्वर संधि"
+        },
+        {
+          "en": "Guna vowel sandhi",
+          "hi": "गुण स्वर संधि"
+        },
+        {
+          "en": "Vriddhi vowel sandhi",
+          "hi": "वृद्धि स्वर संधि"
+        }
+      ],
+      "q": {
+        "en": "Which sandhi type occurs in “devalaya (dev + aalaya)”?",
+        "hi": "‘देवालय (देव + आलय)’ में कौन-सा संधि-भेद है?"
+      },
+      "solution": {
+        "en": "The correct answer for “devalaya (dev + aalaya)” is Dirgha vowel sandhi.",
+        "hi": "‘देवालय (देव + आलय)’ का सही उत्तर दीर्घ स्वर संधि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.sandhi",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Visarga sandhi",
+          "hi": "विसर्ग संधि"
+        },
+        {
+          "en": "Consonant sandhi",
+          "hi": "व्यंजन संधि"
+        },
+        {
+          "en": "Yan vowel sandhi",
+          "hi": "यण स्वर संधि"
+        },
+        {
+          "en": "Guna vowel sandhi",
+          "hi": "गुण स्वर संधि"
+        }
+      ],
+      "q": {
+        "en": "Which sandhi type occurs in “naresh (nar + eesh)”?",
+        "hi": "‘नरेश (नर + ईश)’ में कौन-सा संधि-भेद है?"
+      },
+      "solution": {
+        "en": "A and ee combine to form e.",
+        "hi": "अ और ई से ए बनता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.sandhi",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Consonant sandhi",
+          "hi": "व्यंजन संधि"
+        },
+        {
+          "en": "Guna vowel sandhi",
+          "hi": "गुण स्वर संधि"
+        },
+        {
+          "en": "Visarga sandhi",
+          "hi": "विसर्ग संधि"
+        },
+        {
+          "en": "Yan vowel sandhi",
+          "hi": "यण स्वर संधि"
+        }
+      ],
+      "q": {
+        "en": "Which sandhi type occurs in “paropkar (par + upkar)”?",
+        "hi": "‘परोपकार (पर + उपकार)’ में कौन-सा संधि-भेद है?"
+      },
+      "solution": {
+        "en": "The correct answer for “paropkar (par + upkar)” is Guna vowel sandhi.",
+        "hi": "‘परोपकार (पर + उपकार)’ का सही उत्तर गुण स्वर संधि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.sandhi",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Visarga sandhi",
+          "hi": "विसर्ग संधि"
+        },
+        {
+          "en": "Vriddhi vowel sandhi",
+          "hi": "वृद्धि स्वर संधि"
+        },
+        {
+          "en": "Guna vowel sandhi",
+          "hi": "गुण स्वर संधि"
+        },
+        {
+          "en": "Dirgha vowel sandhi",
+          "hi": "दीर्घ स्वर संधि"
+        }
+      ],
+      "q": {
+        "en": "Which sandhi type occurs in “sadaiv (sada + eva)”?",
+        "hi": "‘सदैव (सदा + एव)’ में कौन-सा संधि-भेद है?"
+      },
+      "solution": {
+        "en": "Aa and e combine to form ai.",
+        "hi": "आ और ए के मेल से ऐ बनता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.sandhi",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vriddhi vowel sandhi",
+          "hi": "वृद्धि स्वर संधि"
+        },
+        {
+          "en": "Guna vowel sandhi",
+          "hi": "गुण स्वर संधि"
+        },
+        {
+          "en": "Dirgha vowel sandhi",
+          "hi": "दीर्घ स्वर संधि"
+        },
+        {
+          "en": "Yan vowel sandhi",
+          "hi": "यण स्वर संधि"
+        }
+      ],
+      "q": {
+        "en": "Which sandhi type occurs in “mataikya (mat + aikya)”?",
+        "hi": "‘मतैक्य (मत + ऐक्य)’ में कौन-सा संधि-भेद है?"
+      },
+      "solution": {
+        "en": "The correct answer for “mataikya (mat + aikya)” is Vriddhi vowel sandhi.",
+        "hi": "‘मतैक्य (मत + ऐक्य)’ का सही उत्तर वृद्धि स्वर संधि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.sandhi",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Visarga sandhi",
+          "hi": "विसर्ग संधि"
+        },
+        {
+          "en": "Vriddhi vowel sandhi",
+          "hi": "वृद्धि स्वर संधि"
+        },
+        {
+          "en": "Yan vowel sandhi",
+          "hi": "यण स्वर संधि"
+        },
+        {
+          "en": "Consonant sandhi",
+          "hi": "व्यंजन संधि"
+        }
+      ],
+      "q": {
+        "en": "Which sandhi type occurs in “atyadhik (ati + adhik)”?",
+        "hi": "‘अत्यधिक (अति + अधिक)’ में कौन-सा संधि-भेद है?"
+      },
+      "solution": {
+        "en": "I changes to y before a dissimilar vowel.",
+        "hi": "इ के बाद भिन्न स्वर आने पर य् होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.sandhi",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vriddhi vowel sandhi",
+          "hi": "वृद्धि स्वर संधि"
+        },
+        {
+          "en": "Guna vowel sandhi",
+          "hi": "गुण स्वर संधि"
+        },
+        {
+          "en": "Yan vowel sandhi",
+          "hi": "यण स्वर संधि"
+        },
+        {
+          "en": "Consonant sandhi",
+          "hi": "व्यंजन संधि"
+        }
+      ],
+      "q": {
+        "en": "Which sandhi type occurs in “swagat (su + aagat)”?",
+        "hi": "‘स्वागत (सु + आगत)’ में कौन-सा संधि-भेद है?"
+      },
+      "solution": {
+        "en": "The correct answer for “swagat (su + aagat)” is Yan vowel sandhi.",
+        "hi": "‘स्वागत (सु + आगत)’ का सही उत्तर यण स्वर संधि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.sandhi",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dirgha vowel sandhi",
+          "hi": "दीर्घ स्वर संधि"
+        },
+        {
+          "en": "Yan vowel sandhi",
+          "hi": "यण स्वर संधि"
+        },
+        {
+          "en": "Consonant sandhi",
+          "hi": "व्यंजन संधि"
+        },
+        {
+          "en": "Visarga sandhi",
+          "hi": "विसर्ग संधि"
+        }
+      ],
+      "q": {
+        "en": "Which sandhi type occurs in “diggaj (dik + gaj)”?",
+        "hi": "‘दिग्गज (दिक् + गज)’ में कौन-सा संधि-भेद है?"
+      },
+      "solution": {
+        "en": "The correct answer for “diggaj (dik + gaj)” is Consonant sandhi.",
+        "hi": "‘दिग्गज (दिक् + गज)’ का सही उत्तर व्यंजन संधि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.sandhi",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vriddhi vowel sandhi",
+          "hi": "वृद्धि स्वर संधि"
+        },
+        {
+          "en": "Dirgha vowel sandhi",
+          "hi": "दीर्घ स्वर संधि"
+        },
+        {
+          "en": "Consonant sandhi",
+          "hi": "व्यंजन संधि"
+        },
+        {
+          "en": "Visarga sandhi",
+          "hi": "विसर्ग संधि"
+        }
+      ],
+      "q": {
+        "en": "Which sandhi type occurs in “ujjwal (ut + jwal)”?",
+        "hi": "‘उज्ज्वल (उत् + ज्वल)’ में कौन-सा संधि-भेद है?"
+      },
+      "solution": {
+        "en": "The correct answer for “ujjwal (ut + jwal)” is Consonant sandhi.",
+        "hi": "‘उज्ज्वल (उत् + ज्वल)’ का सही उत्तर व्यंजन संधि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.sandhi",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Visarga sandhi",
+          "hi": "विसर्ग संधि"
+        },
+        {
+          "en": "Dirgha vowel sandhi",
+          "hi": "दीर्घ स्वर संधि"
+        },
+        {
+          "en": "Yan vowel sandhi",
+          "hi": "यण स्वर संधि"
+        },
+        {
+          "en": "Vriddhi vowel sandhi",
+          "hi": "वृद्धि स्वर संधि"
+        }
+      ],
+      "q": {
+        "en": "Which sandhi type occurs in “manobal (manah + bal)”?",
+        "hi": "‘मनोबल (मनः + बल)’ में कौन-सा संधि-भेद है?"
+      },
+      "solution": {
+        "en": "The correct answer for “manobal (manah + bal)” is Visarga sandhi.",
+        "hi": "‘मनोबल (मनः + बल)’ का सही उत्तर विसर्ग संधि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.sandhi",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Visarga sandhi",
+          "hi": "विसर्ग संधि"
+        },
+        {
+          "en": "Guna vowel sandhi",
+          "hi": "गुण स्वर संधि"
+        },
+        {
+          "en": "Consonant sandhi",
+          "hi": "व्यंजन संधि"
+        },
+        {
+          "en": "Yan vowel sandhi",
+          "hi": "यण स्वर संधि"
+        }
+      ],
+      "q": {
+        "en": "Which sandhi type occurs in “Yashoda (yashah + da)”?",
+        "hi": "‘यशोदा (यशः + दा)’ में कौन-सा संधि-भेद है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Yashoda (yashah + da)” is Visarga sandhi.",
+        "hi": "‘यशोदा (यशः + दा)’ का सही उत्तर विसर्ग संधि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.sandhi",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Bahuvrihi",
+          "hi": "बहुव्रीहि"
+        },
+        {
+          "en": "Tatpurusha",
+          "hi": "तत्पुरुष"
+        },
+        {
+          "en": "Dvigu",
+          "hi": "द्विगु"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “grihakarya (work of the home)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘गृहकार्य (गृह का कार्य)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “grihakarya (work of the home)” is Tatpurusha.",
+        "hi": "‘गृहकार्य (गृह का कार्य)’ का सही उत्तर तत्पुरुष है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dvandva",
+          "hi": "द्वंद्व"
+        },
+        {
+          "en": "Dvigu",
+          "hi": "द्विगु"
+        },
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Tatpurusha",
+          "hi": "तत्पुरुष"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “vanvas (dwelling in a forest)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘वनवास (वन में वास)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “vanvas (dwelling in a forest)” is Tatpurusha.",
+        "hi": "‘वनवास (वन में वास)’ का सही उत्तर तत्पुरुष है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dvigu",
+          "hi": "द्विगु"
+        },
+        {
+          "en": "Karmadharaya",
+          "hi": "कर्मधारय"
+        },
+        {
+          "en": "Tatpurusha",
+          "hi": "तत्पुरुष"
+        },
+        {
+          "en": "Bahuvrihi",
+          "hi": "बहुव्रीहि"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “hastalikhit (written by hand)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘हस्तलिखित (हाथ से लिखित)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “hastalikhit (written by hand)” is Tatpurusha.",
+        "hi": "‘हस्तलिखित (हाथ से लिखित)’ का सही उत्तर तत्पुरुष है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bahuvrihi",
+          "hi": "बहुव्रीहि"
+        },
+        {
+          "en": "Tatpurusha",
+          "hi": "तत्पुरुष"
+        },
+        {
+          "en": "Karmadharaya",
+          "hi": "कर्मधारय"
+        },
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “mahapurush (great person)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘महापुरुष (महान पुरुष)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “mahapurush (great person)” is Karmadharaya.",
+        "hi": "‘महापुरुष (महान पुरुष)’ का सही उत्तर कर्मधारय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Tatpurusha",
+          "hi": "तत्पुरुष"
+        },
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Dvigu",
+          "hi": "द्विगु"
+        },
+        {
+          "en": "Karmadharaya",
+          "hi": "कर्मधारय"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “lal mirch (red chilli)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘लालमिर्च (लाल मिर्च)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “lal mirch (red chilli)” is Karmadharaya.",
+        "hi": "‘लालमिर्च (लाल मिर्च)’ का सही उत्तर कर्मधारय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bahuvrihi",
+          "hi": "बहुव्रीहि"
+        },
+        {
+          "en": "Dvigu",
+          "hi": "द्विगु"
+        },
+        {
+          "en": "Dvandva",
+          "hi": "द्वंद्व"
+        },
+        {
+          "en": "Karmadharaya",
+          "hi": "कर्मधारय"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “neelgagan (blue sky)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘नीलगगन (नीला गगन)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “neelgagan (blue sky)” is Karmadharaya.",
+        "hi": "‘नीलगगन (नीला गगन)’ का सही उत्तर कर्मधारय है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bahuvrihi",
+          "hi": "बहुव्रीहि"
+        },
+        {
+          "en": "Tatpurusha",
+          "hi": "तत्पुरुष"
+        },
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Dvandva",
+          "hi": "द्वंद्व"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “sukh-dukh (joy and sorrow)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘सुख-दुःख (सुख और दुःख)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “sukh-dukh (joy and sorrow)” is Dvandva.",
+        "hi": "‘सुख-दुःख (सुख और दुःख)’ का सही उत्तर द्वंद्व है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Dvandva",
+          "hi": "द्वंद्व"
+        },
+        {
+          "en": "Karmadharaya",
+          "hi": "कर्मधारय"
+        },
+        {
+          "en": "Bahuvrihi",
+          "hi": "बहुव्रीहि"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “din-raat (day and night)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘दिन-रात (दिन और रात)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “din-raat (day and night)” is Dvandva.",
+        "hi": "‘दिन-रात (दिन और रात)’ का सही उत्तर द्वंद्व है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Dvigu",
+          "hi": "द्विगु"
+        },
+        {
+          "en": "Tatpurusha",
+          "hi": "तत्पुरुष"
+        },
+        {
+          "en": "Dvandva",
+          "hi": "द्वंद्व"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “ann-jal (food and water)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘अन्न-जल (अन्न और जल)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “ann-jal (food and water)” is Dvandva.",
+        "hi": "‘अन्न-जल (अन्न और जल)’ का सही उत्तर द्वंद्व है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Tatpurusha",
+          "hi": "तत्पुरुष"
+        },
+        {
+          "en": "Karmadharaya",
+          "hi": "कर्मधारय"
+        },
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Bahuvrihi",
+          "hi": "बहुव्रीहि"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “yathashakti (according to ability)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘यथाशक्ति (शक्ति के अनुसार)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “yathashakti (according to ability)” is Avyayibhava.",
+        "hi": "‘यथाशक्ति (शक्ति के अनुसार)’ का सही उत्तर अव्ययीभाव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dvandva",
+          "hi": "द्वंद्व"
+        },
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Dvigu",
+          "hi": "द्विगु"
+        },
+        {
+          "en": "Bahuvrihi",
+          "hi": "बहुव्रीहि"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “prativarsh (each year)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘प्रतिवर्ष (प्रत्येक वर्ष)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “prativarsh (each year)” is Avyayibhava.",
+        "hi": "‘प्रतिवर्ष (प्रत्येक वर्ष)’ का सही उत्तर अव्ययीभाव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dvigu",
+          "hi": "द्विगु"
+        },
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Dvandva",
+          "hi": "द्वंद्व"
+        },
+        {
+          "en": "Karmadharaya",
+          "hi": "कर्मधारय"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “ajivan (throughout life)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘आजीवन (जीवन भर)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “ajivan (throughout life)” is Avyayibhava.",
+        "hi": "‘आजीवन (जीवन भर)’ का सही उत्तर अव्ययीभाव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dvigu",
+          "hi": "द्विगु"
+        },
+        {
+          "en": "Tatpurusha",
+          "hi": "तत्पुरुष"
+        },
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Karmadharaya",
+          "hi": "कर्मधारय"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “tribhuvan (group of three worlds)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘त्रिभुवन (तीन भुवनों का समूह)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “tribhuvan (group of three worlds)” is Dvigu.",
+        "hi": "‘त्रिभुवन (तीन भुवनों का समूह)’ का सही उत्तर द्विगु है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dvigu",
+          "hi": "द्विगु"
+        },
+        {
+          "en": "Karmadharaya",
+          "hi": "कर्मधारय"
+        },
+        {
+          "en": "Bahuvrihi",
+          "hi": "बहुव्रीहि"
+        },
+        {
+          "en": "Dvandva",
+          "hi": "द्वंद्व"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “panchavati (group of five banyan trees)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘पंचवटी (पाँच वटों का समूह)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “panchavati (group of five banyan trees)” is Dvigu.",
+        "hi": "‘पंचवटी (पाँच वटों का समूह)’ का सही उत्तर द्विगु है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dvigu",
+          "hi": "द्विगु"
+        },
+        {
+          "en": "Dvandva",
+          "hi": "द्वंद्व"
+        },
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Bahuvrihi",
+          "hi": "बहुव्रीहि"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “navratra (group of nine nights)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘नवरात्र (नौ रातों का समूह)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “navratra (group of nine nights)” is Dvigu.",
+        "hi": "‘नवरात्र (नौ रातों का समूह)’ का सही उत्तर द्विगु है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Tatpurusha",
+          "hi": "तत्पुरुष"
+        },
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Dvandva",
+          "hi": "द्वंद्व"
+        },
+        {
+          "en": "Bahuvrihi",
+          "hi": "बहुव्रीहि"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “Lambodar (Ganesha, whose belly is large)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘लंबोदर (लंबा उदर है जिसका, गणेश)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Lambodar (Ganesha, whose belly is large)” is Bahuvrihi.",
+        "hi": "‘लंबोदर (लंबा उदर है जिसका, गणेश)’ का सही उत्तर बहुव्रीहि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Karmadharaya",
+          "hi": "कर्मधारय"
+        },
+        {
+          "en": "Tatpurusha",
+          "hi": "तत्पुरुष"
+        },
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Bahuvrihi",
+          "hi": "बहुव्रीहि"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “Chaturbhuj (Vishnu, who has four arms)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘चतुर्भुज (चार भुजाएँ हैं जिसकी, विष्णु)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Chaturbhuj (Vishnu, who has four arms)” is Bahuvrihi.",
+        "hi": "‘चतुर्भुज (चार भुजाएँ हैं जिसकी, विष्णु)’ का सही उत्तर बहुव्रीहि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH31-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bahuvrihi",
+          "hi": "बहुव्रीहि"
+        },
+        {
+          "en": "Avyayibhava",
+          "hi": "अव्ययीभाव"
+        },
+        {
+          "en": "Tatpurusha",
+          "hi": "तत्पुरुष"
+        },
+        {
+          "en": "Karmadharaya",
+          "hi": "कर्मधारय"
+        }
+      ],
+      "q": {
+        "en": "According to the supplied expansion, classify “Trinetra (Shiva, who has three eyes)”.",
+        "hi": "दिए हुए विग्रह के अनुसार ‘त्रिनेत्र (तीन नेत्र हैं जिसके, शिव)’ का समास-भेद क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Trinetra (Shiva, who has three eyes)” is Bahuvrihi.",
+        "hi": "‘त्रिनेत्र (तीन नेत्र हैं जिसके, शिव)’ का सही उत्तर बहुव्रीहि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH31.compound",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Sandhi and Compounds",
+    "hi": "संधि और समास"
+  },
+  "version": "1.0"
+}

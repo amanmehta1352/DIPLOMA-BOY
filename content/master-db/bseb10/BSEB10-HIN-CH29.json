@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH29",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sanwar Daiya",
+          "hi": "साँवर दइया"
+        },
+        {
+          "en": "Premchand",
+          "hi": "प्रेमचंद"
+        },
+        {
+          "en": "Ramdhari Singh Dinkar",
+          "hi": "रामधारी सिंह दिनकर"
+        },
+        {
+          "en": "Ghananand",
+          "hi": "घनानंद"
+        }
+      ],
+      "q": {
+        "en": "Who wrote this story?",
+        "hi": "इस कहानी का लेखन किसने किया?"
+      },
+      "solution": {
+        "en": "The chapter credits Sanwar Daiya as the author.",
+        "hi": "पाठ के परिचय में साँवर दइया लेखक हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.author",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bengali",
+          "hi": "बंगाली"
+        },
+        {
+          "en": "Awadhi",
+          "hi": "अवधी"
+        },
+        {
+          "en": "Urdu",
+          "hi": "उर्दू"
+        },
+        {
+          "en": "Rajasthani",
+          "hi": "राजस्थानी"
+        }
+      ],
+      "q": {
+        "en": "What is the original language of the story?",
+        "hi": "कहानी की मूल भाषा कौन-सी है?"
+      },
+      "solution": {
+        "en": "The story was translated from Rajasthani into Hindi.",
+        "hi": "यह कहानी राजस्थानी से हिंदी में आई है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.language",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Radha",
+          "hi": "राधा"
+        },
+        {
+          "en": "Meera",
+          "hi": "मीरा"
+        },
+        {
+          "en": "Sita",
+          "hi": "सीता"
+        },
+        {
+          "en": "Sarla",
+          "hi": "सरला"
+        }
+      ],
+      "q": {
+        "en": "Whose life is central to the story?",
+        "hi": "कथा के केंद्र में किस स्त्री का जीवन है?"
+      },
+      "solution": {
+        "en": "Sita’s family experience is central to the story.",
+        "hi": "सीता का पारिवारिक अनुभव कथा का केंद्र है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "A son’s wedding",
+          "hi": "बेटे का विवाह"
+        },
+        {
+          "en": "Her husband’s death",
+          "hi": "पति की मृत्यु"
+        },
+        {
+          "en": "House repairs",
+          "hi": "घर की मरम्मत"
+        },
+        {
+          "en": "A village fair",
+          "hi": "गाँव में मेला"
+        }
+      ],
+      "q": {
+        "en": "Which event changes Sita’s family circumstances?",
+        "hi": "सीता की पारिवारिक स्थिति किस घटना के बाद बदलती है?"
+      },
+      "solution": {
+        "en": "After her husband dies, her sons arrange her meals.",
+        "hi": "पति की मृत्यु के बाद भोजन की व्यवस्था बेटों पर आती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Four",
+          "hi": "चार"
+        },
+        {
+          "en": "Two",
+          "hi": "दो"
+        },
+        {
+          "en": "Five",
+          "hi": "पाँच"
+        },
+        {
+          "en": "Three",
+          "hi": "तीन"
+        }
+      ],
+      "q": {
+        "en": "How many sons does Sita have?",
+        "hi": "सीता के कितने बेटे हैं?"
+      },
+      "solution": {
+        "en": "Kailas, Narayan and Bijju are her three sons.",
+        "hi": "कैलास, नारायण और बिज्जू उसके तीन बेटे हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bijju",
+          "hi": "बिज्जू"
+        },
+        {
+          "en": "Mohan",
+          "hi": "मोहन"
+        },
+        {
+          "en": "Hari",
+          "hi": "हरि"
+        },
+        {
+          "en": "Ravi",
+          "hi": "रवि"
+        }
+      ],
+      "q": {
+        "en": "Which name belongs to Sita’s son?",
+        "hi": "कौन-सा नाम सीता के बेटे का है?"
+      },
+      "solution": {
+        "en": "Bijju is one of the three sons.",
+        "hi": "बिज्जू तीन बेटों में शामिल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "A monthly turn",
+          "hi": "महीने की बारी"
+        },
+        {
+          "en": "Weekly market",
+          "hi": "साप्ताहिक बाजार"
+        },
+        {
+          "en": "Harvest time",
+          "hi": "फसल की कटाई"
+        },
+        {
+          "en": "Annual festival",
+          "hi": "वार्षिक पर्व"
+        }
+      ],
+      "q": {
+        "en": "What determined the rotation of meal responsibility?",
+        "hi": "भोजन की जिम्मेदारी बदलने का आधार क्या था?"
+      },
+      "solution": {
+        "en": "The responsible son changed each month.",
+        "hi": "हर महीने एक बेटे की पाली बदलती थी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Feed the sons in rotation",
+          "hi": "बारी-बारी बेटों को खिलाना"
+        },
+        {
+          "en": "Manage a village shop",
+          "hi": "गाँव की दुकान सँभालना"
+        },
+        {
+          "en": "Cook her own meals with the money",
+          "hi": "रुपये लेकर स्वयं भोजन बनाना"
+        },
+        {
+          "en": "Send children to school",
+          "hi": "बच्चों को स्कूल भेजना"
+        }
+      ],
+      "q": {
+        "en": "What was Sita expected to do under the new plan?",
+        "hi": "बेटों की नई योजना में सीता को क्या करना था?"
+      },
+      "solution": {
+        "en": "The new arrangement left cooking to Sita in return for money.",
+        "hi": "नई योजना में आर्थिक योगदान देकर भोजन सीता पर छोड़ दिया गया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "50 rupees",
+          "hi": "पचास रुपये"
+        },
+        {
+          "en": "150 rupees",
+          "hi": "डेढ़ सौ रुपये"
+        },
+        {
+          "en": "200 rupees",
+          "hi": "दो सौ रुपये"
+        },
+        {
+          "en": "300 rupees",
+          "hi": "तीन सौ रुपये"
+        }
+      ],
+      "q": {
+        "en": "What was the sons’ total proposed monthly contribution?",
+        "hi": "तीनों बेटों का प्रस्तावित कुल मासिक योगदान कितना था?"
+      },
+      "solution": {
+        "en": "Three contributions of 50 rupees total 150.",
+        "hi": "तीन बेटों के पचास रुपये मिलाकर 150 होते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Formal distance",
+          "hi": "औपचारिक दूरी"
+        },
+        {
+          "en": "Commercial rivalry",
+          "hi": "व्यापारिक प्रतिस्पर्धा"
+        },
+        {
+          "en": "Fear",
+          "hi": "भय"
+        },
+        {
+          "en": "Affection",
+          "hi": "स्नेह"
+        }
+      ],
+      "q": {
+        "en": "How do the children relate to their grandmother?",
+        "hi": "दादी के साथ बच्चे किस भाव से जुड़े हैं?"
+      },
+      "solution": {
+        "en": "The children enjoy their grandmother’s company.",
+        "hi": "बच्चों को दादी का साथ अच्छा लगता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Adults play; children count expenses",
+          "hi": "बड़े खेलते हैं, बच्चे खर्च गिनते हैं"
+        },
+        {
+          "en": "Adults count expenses; children want company",
+          "hi": "बड़े खर्च गिनते हैं, बच्चे साथ चाहते हैं"
+        },
+        {
+          "en": "Both treat her as a teacher",
+          "hi": "दोनों उसे शिक्षक मानते हैं"
+        },
+        {
+          "en": "Both consider her a stranger",
+          "hi": "दोनों उसे अनजान मानते हैं"
+        }
+      ],
+      "q": {
+        "en": "How do the adults’ and children’s attitudes differ?",
+        "hi": "बड़ों और बच्चों का रवैया किस बात में अलग है?"
+      },
+      "solution": {
+        "en": "Children’s affection contrasts with adults’ calculating attitude.",
+        "hi": "बच्चों का अपनापन बड़ों के हिसाबी व्यवहार से अलग है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.contrast",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "She wants to farm",
+          "hi": "वह खेती करना चाहती है"
+        },
+        {
+          "en": "The dignity of her contribution is overlooked",
+          "hi": "उसके योगदान की गरिमा नहीं समझी जाती"
+        },
+        {
+          "en": "She dislikes kitchens",
+          "hi": "उसे रसोई पसंद नहीं"
+        },
+        {
+          "en": "She cannot count money",
+          "hi": "वह धन गिनना नहीं जानती"
+        }
+      ],
+      "q": {
+        "en": "Why does the new financial arrangement hurt Sita most?",
+        "hi": "सीता को नई आर्थिक व्यवस्था से सबसे अधिक ठेस क्यों पहुँचती है?"
+      },
+      "solution": {
+        "en": "Reducing her care and labour to money wounds her.",
+        "hi": "ममता और श्रम को केवल पैसों के हिसाब में देखना उसे आहत करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Childcare and household work",
+          "hi": "बच्चों की देखभाल और घरेलू श्रम"
+        },
+        {
+          "en": "Buying a shop",
+          "hi": "दुकान खरीदकर"
+        },
+        {
+          "en": "Running a court",
+          "hi": "न्यायालय चलाकर"
+        },
+        {
+          "en": "Driving trains",
+          "hi": "रेल चलाकर"
+        }
+      ],
+      "q": {
+        "en": "How had Sita contributed at home?",
+        "hi": "सीता घर में किस तरह योगदान करती रही थी?"
+      },
+      "solution": {
+        "en": "She provided care and performed household tasks.",
+        "hi": "वह देखभाल और हाथ के काम करती थी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Host a feast",
+          "hi": "सभी को भोज देना"
+        },
+        {
+          "en": "Build a new kitchen",
+          "hi": "नई रसोई बनवाना"
+        },
+        {
+          "en": "Leave the house",
+          "hi": "घर से निकल जाना"
+        },
+        {
+          "en": "Demand more money",
+          "hi": "बेटों से अधिक रकम माँगना"
+        }
+      ],
+      "q": {
+        "en": "What decision does Sita make at the end?",
+        "hi": "अंत में सीता कौन-सा फैसला करती है?"
+      },
+      "solution": {
+        "en": "She leaves the degrading routine and chooses her own path.",
+        "hi": "वह अपमानजनक क्रम छोड़कर अपनी राह चुनती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "In a wooden chest",
+          "hi": "लकड़ी की पेटी में"
+        },
+        {
+          "en": "On a cart",
+          "hi": "ठेले में"
+        },
+        {
+          "en": "In a bundle",
+          "hi": "गठरी में"
+        },
+        {
+          "en": "In an iron cupboard",
+          "hi": "लोहे की अलमारी में"
+        }
+      ],
+      "q": {
+        "en": "How does Sita carry her belongings when leaving?",
+        "hi": "घर से निकलते वक्त सीता अपने सामान को किस रूप में ले जाती है?"
+      },
+      "solution": {
+        "en": "She ties her belongings into a bundle before leaving.",
+        "hi": "वह सामान की गठरी बाँधकर निकलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "A year later",
+          "hi": "एक वर्ष बाद"
+        },
+        {
+          "en": "At that very moment",
+          "hi": "उसी क्षण"
+        },
+        {
+          "en": "The next day",
+          "hi": "अगले दिन"
+        },
+        {
+          "en": "A month later",
+          "hi": "एक महीने बाद"
+        }
+      ],
+      "q": {
+        "en": "When does Sita leave after hearing the new arrangement?",
+        "hi": "नई व्यवस्था सुनने के बाद सीता कब निकलती है?"
+      },
+      "solution": {
+        "en": "The story describes her leaving the next day.",
+        "hi": "कथा में अगले दिन उसके निकलने का वर्णन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Selling crops",
+          "hi": "फसल बेचना"
+        },
+        {
+          "en": "Dividing her sons’ property",
+          "hi": "बेटों की संपत्ति बाँटना"
+        },
+        {
+          "en": "Measuring city limits",
+          "hi": "शहर की सीमा नापना"
+        },
+        {
+          "en": "Choosing her own direction",
+          "hi": "अपनी दिशा चुनना"
+        }
+      ],
+      "q": {
+        "en": "What possibility does the wide road suggest for Sita?",
+        "hi": "चौड़ा रास्ता सीता के लिए किस संभावना का चित्र है?"
+      },
+      "solution": {
+        "en": "The open road symbolizes freedom to decide.",
+        "hi": "खुला मार्ग स्वतंत्र निर्णय का प्रतीक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Village and sea",
+          "hi": "गाँव और समुद्र"
+        },
+        {
+          "en": "Restriction and freedom",
+          "hi": "बंधन और स्वतंत्रता"
+        },
+        {
+          "en": "Heat and cold",
+          "hi": "गर्मी और सर्दी"
+        },
+        {
+          "en": "Day and night",
+          "hi": "दिन और रात"
+        }
+      ],
+      "q": {
+        "en": "What contrast exists between the oppressive home and the outdoor air?",
+        "hi": "घर की घुटन और बाहर की हवा में किस तरह का विरोध है?"
+      },
+      "solution": {
+        "en": "Outdoor openness contrasts with domestic confinement.",
+        "hi": "बाहर का खुलापन घरेलू बंदिश का विपरीत अनुभव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Self-reliance",
+          "hi": "आत्मनिर्भरता"
+        },
+        {
+          "en": "Ostentation",
+          "hi": "दिखावा"
+        },
+        {
+          "en": "Envy",
+          "hi": "ईर्ष्या"
+        },
+        {
+          "en": "Laziness",
+          "hi": "आलस्य"
+        }
+      ],
+      "q": {
+        "en": "Which quality is strengthened by Sita’s awareness of her labour?",
+        "hi": "कहानी में सीता का श्रम-बोध किस गुण को मजबूत करता है?"
+      },
+      "solution": {
+        "en": "Recognizing her abilities helps her trust her own decisions.",
+        "hi": "अपनी क्षमता पहचानकर वह अपने निर्णय पर भरोसा करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "A farming tool",
+          "hi": "खेती का औजार"
+        },
+        {
+          "en": "A turn of responsibility",
+          "hi": "जिम्मेदारी की बारी"
+        },
+        {
+          "en": "A money pouch",
+          "hi": "धन की थैली"
+        },
+        {
+          "en": "A road name",
+          "hi": "सड़क का नाम"
+        }
+      ],
+      "q": {
+        "en": "What does “paali” mean in this story?",
+        "hi": "कहानी में ‘पाली’ का आशय क्या है?"
+      },
+      "solution": {
+        "en": "The duty to provide meals rotates by turns.",
+        "hi": "भोजन देने की जिम्मेदारी बारी से बदलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.meaning",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Neglecting necessary attention",
+          "hi": "आवश्यक ध्यान न देना"
+        },
+        {
+          "en": "Requesting assistance",
+          "hi": "सहायता का अनुरोध करना"
+        },
+        {
+          "en": "Welcoming respectfully",
+          "hi": "सम्मानपूर्वक स्वागत करना"
+        },
+        {
+          "en": "Giving excessive praise",
+          "hi": "अतिरिक्त प्रशंसा करना"
+        }
+      ],
+      "q": {
+        "en": "What behaviour does “upeksha” mean?",
+        "hi": "‘उपेक्षा’ किस व्यवहार को कहते हैं?"
+      },
+      "solution": {
+        "en": "Neglect involves overlooking a person’s needs and dignity.",
+        "hi": "उपेक्षा में किसी की आवश्यकताओं और गरिमा को अनदेखा किया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.meaning",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Arrogance toward others",
+          "hi": "दूसरों पर घमंड"
+        },
+        {
+          "en": "Fear of travel",
+          "hi": "यात्रा का डर"
+        },
+        {
+          "en": "A habit of saving money",
+          "hi": "पैसा जमा करने की आदत"
+        },
+        {
+          "en": "Awareness of one’s dignity",
+          "hi": "अपने सम्मान का बोध"
+        }
+      ],
+      "q": {
+        "en": "Choose the appropriate meaning of “swabhiman”.",
+        "hi": "‘स्वाभिमान’ का उचित अर्थ चुनिए।"
+      },
+      "solution": {
+        "en": "Swabhiman relates to self-respect.",
+        "hi": "स्वाभिमान अपने आत्मसम्मान से जुड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.meaning",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Distress caused by restriction",
+          "hi": "बंदिश से पैदा बेचैनी"
+        },
+        {
+          "en": "Enthusiasm for study",
+          "hi": "पढ़ाई का उत्साह"
+        },
+        {
+          "en": "Festive joy",
+          "hi": "उत्सव की खुशी"
+        },
+        {
+          "en": "The taste of food",
+          "hi": "भोजन का स्वाद"
+        }
+      ],
+      "q": {
+        "en": "What feeling does “ghutan” express here?",
+        "hi": "‘घुटन’ यहाँ किस अनुभूति को बताती है?"
+      },
+      "solution": {
+        "en": "Sita experiences pressure and distress in her relationships.",
+        "hi": "सीता संबंधों में दबाव और बेचैनी अनुभव करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.meaning",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Repeated neglect",
+          "hi": "बार-बार लौटती उपेक्षा"
+        },
+        {
+          "en": "River flooding",
+          "hi": "नदी की बाढ़"
+        },
+        {
+          "en": "Regular school examinations",
+          "hi": "नियमित विद्यालय परीक्षा"
+        },
+        {
+          "en": "Opening a shop",
+          "hi": "दुकान का खुलना"
+        }
+      ],
+      "q": {
+        "en": "What recurring pattern is suggested by the turning earth in the title?",
+        "hi": "शीर्षक में घूमती धरती किस दोहराव की ओर संकेत करती है?"
+      },
+      "solution": {
+        "en": "The cycle of neglect returns with each meal rotation.",
+        "hi": "भोजन की पाली के साथ उपेक्षा का चक्र लौटता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.title",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "She is a grandmother",
+          "hi": "वह दादी है"
+        },
+        {
+          "en": "She is entirely dependent on others",
+          "hi": "वह पूरी तरह दूसरों पर निर्भर है"
+        },
+        {
+          "en": "She wants to read",
+          "hi": "वह पढ़ना चाहती है"
+        },
+        {
+          "en": "She likes travelling",
+          "hi": "वह यात्रा पसंद करती है"
+        }
+      ],
+      "q": {
+        "en": "By trusting her labour, what assumption does Sita challenge?",
+        "hi": "सीता अपने श्रम पर भरोसा करके किस सोच को चुनौती देती है?"
+      },
+      "solution": {
+        "en": "She realizes that her own labour may support her.",
+        "hi": "वह पहचानती है कि अपने श्रम से भी जीवन चला सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "A shortage of food ingredients",
+          "hi": "भोजन की सामग्री का अभाव"
+        },
+        {
+          "en": "Lack of travel planning",
+          "hi": "यात्रा की योजना न होना"
+        },
+        {
+          "en": "Ignoring their mother’s opinion and dignity",
+          "hi": "माँ की राय और गरिमा की अनदेखी"
+        },
+        {
+          "en": "Inability to count time",
+          "hi": "समय की गणना न आना"
+        }
+      ],
+      "q": {
+        "en": "What shortcoming does the sons’ decision reveal?",
+        "hi": "बेटों का फैसला किस कमी को उजागर करता है?"
+      },
+      "solution": {
+        "en": "Her arrangements are decided without her participation.",
+        "hi": "सीता की भागीदारी के बिना उसकी व्यवस्था तय होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Departure, rotation, financial proposal",
+          "hi": "प्रस्थान, पाली, आर्थिक प्रस्ताव"
+        },
+        {
+          "en": "Financial proposal, departure, rotation",
+          "hi": "आर्थिक प्रस्ताव, प्रस्थान, पाली"
+        },
+        {
+          "en": "Departure, financial proposal, rotation",
+          "hi": "प्रस्थान, आर्थिक प्रस्ताव, पाली"
+        },
+        {
+          "en": "Meal rotation, financial proposal, departure",
+          "hi": "भोजन की पाली, आर्थिक प्रस्ताव, प्रस्थान"
+        }
+      ],
+      "q": {
+        "en": "Which sequence of events is correct?",
+        "hi": "कौन-सा घटनाक्रम सही है?"
+      },
+      "solution": {
+        "en": "Meal rotation precedes the money proposal and then departure.",
+        "hi": "पहले बारी से भोजन, फिर रुपये की योजना और अंत में प्रस्थान होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.sequence",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Lack of education",
+          "hi": "शिक्षा की कमी"
+        },
+        {
+          "en": "Transport problems",
+          "hi": "यातायात की समस्या"
+        },
+        {
+          "en": "Agricultural difficulties",
+          "hi": "खेती की कठिनाई"
+        },
+        {
+          "en": "Treating human relationships as expenses",
+          "hi": "मानवीय रिश्तों को केवल खर्च मानना"
+        }
+      ],
+      "q": {
+        "en": "What broader problem does the financial calculation reveal?",
+        "hi": "कहानी में पैसों का हिसाब किस व्यापक समस्या को दिखाता है?"
+      },
+      "solution": {
+        "en": "Relationships and care are reduced to expenses.",
+        "hi": "रिश्ते और देखभाल को खर्च तक सीमित कर दिया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Desire for entertainment",
+          "hi": "मनोरंजन की इच्छा"
+        },
+        {
+          "en": "Desire to win a contest",
+          "hi": "प्रतियोगिता जीतने की चाह"
+        },
+        {
+          "en": "Determination to preserve her dignity",
+          "hi": "अपनी गरिमा बचाने का संकल्प"
+        },
+        {
+          "en": "Joy in accumulating money",
+          "hi": "धन संग्रह का आनंद"
+        }
+      ],
+      "q": {
+        "en": "Which feeling dominates Sita’s final action?",
+        "hi": "सीता के अंतिम कदम में कौन-सा भाव प्रधान है?"
+      },
+      "solution": {
+        "en": "Her departure follows from self-respect and independent choice.",
+        "hi": "उसका प्रस्थान आत्मसम्मान और स्वतंत्र चुनाव का परिणाम है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH29-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Scientific article",
+          "hi": "वैज्ञानिक लेख"
+        },
+        {
+          "en": "Short story",
+          "hi": "कहानी"
+        },
+        {
+          "en": "Letter",
+          "hi": "पत्र"
+        },
+        {
+          "en": "Travelogue",
+          "hi": "यात्रा-वृत्तांत"
+        }
+      ],
+      "q": {
+        "en": "In which literary genre is this chapter presented?",
+        "hi": "यह पाठ किस साहित्यिक विधा में प्रस्तुत है?"
+      },
+      "solution": {
+        "en": "The narrative develops through characters and events.",
+        "hi": "पात्रों और घटनाओं के माध्यम से कथा आगे बढ़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH29.genre",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "How Long Will the Earth Keep Turning?",
+    "hi": "धरती कब तक घूमेगी"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH05",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Proto-industrialization",
+          "hi": "पूर्व-औद्योगीकरण"
+        },
+        {
+          "en": "Fully factory-based production",
+          "hi": "पूर्ण कारखाना उत्पादन"
+        },
+        {
+          "en": "Collective farming",
+          "hi": "सामूहिक खेती"
+        },
+        {
+          "en": "Nationalization",
+          "hi": "राष्ट्रीयकरण"
+        }
+      ],
+      "q": {
+        "en": "A merchant supplies raw material to villages and commissions cloth made in homes. What does this illustrate?",
+        "hi": "व्यापारी गाँव में कच्चा माल देकर घरों में कपड़ा बनवाता है। यह किसका उदाहरण है?"
+      },
+      "solution": {
+        "en": "Goods were made for markets before factory production spread.",
+        "hi": "बाजार के लिए उत्पादन कारखानों से पहले भी होता था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.proto-industrialization",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "The end of maritime trade",
+          "hi": "समुद्री व्यापार का बंद होना"
+        },
+        {
+          "en": "A shortage of labour",
+          "hi": "श्रम का अभाव"
+        },
+        {
+          "en": "A complete boycott of production",
+          "hi": "उत्पादन का पूर्ण बहिष्कार"
+        },
+        {
+          "en": "Coal and steam power",
+          "hi": "कोयला और भाप की शक्ति"
+        }
+      ],
+      "q": {
+        "en": "What helped British factories expand?",
+        "hi": "ब्रिटेन के कारखानों के फैलाव में कौन-सा कारक सहायक था?"
+      },
+      "solution": {
+        "en": "Fuel and power helped many industries increase production.",
+        "hi": "ईंधन और शक्ति ने कई उद्योगों का उत्पादन बढ़ाया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.coal-and-steam",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Silk",
+          "hi": "रेशम"
+        },
+        {
+          "en": "Motor vehicles",
+          "hi": "मोटर वाहन"
+        },
+        {
+          "en": "Aluminium",
+          "hi": "एल्यूमिनियम"
+        },
+        {
+          "en": "Jute",
+          "hi": "जूट"
+        }
+      ],
+      "q": {
+        "en": "Which industry developed along the Hooghly River?",
+        "hi": "हुगली नदी के किनारे कौन-सा उद्योग विकसित हुआ?"
+      },
+      "solution": {
+        "en": "Jute mills benefited from the river, the port and access to raw material.",
+        "hi": "जूट मिलों को नदी, बंदरगाह और कच्चे माल का लाभ मिला।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.jute",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Shipping",
+          "hi": "जहाजरानी"
+        },
+        {
+          "en": "Iron and steel",
+          "hi": "लौह-इस्पात"
+        },
+        {
+          "en": "Jute spinning",
+          "hi": "जूट कताई"
+        },
+        {
+          "en": "Tea processing",
+          "hi": "चाय प्रसंस्करण"
+        }
+      ],
+      "q": {
+        "en": "Which industry is associated with Jamshedpur?",
+        "hi": "जमशेदपुर किस उद्योग से जुड़ा है?"
+      },
+      "solution": {
+        "en": "It was among India’s early major iron and steel centres.",
+        "hi": "यह भारत के शुरुआती बड़े लौह-इस्पात केंद्रों में है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.steel",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Stop domestic production",
+          "hi": "घरेलू उत्पादन रोकें"
+        },
+        {
+          "en": "Choose Indian goods",
+          "hi": "भारतीय वस्तुएँ अपनाएँ"
+        },
+        {
+          "en": "Buy only imported cloth",
+          "hi": "आयातित कपड़ा ही खरीदें"
+        },
+        {
+          "en": "Cut wages",
+          "hi": "मजदूरी घटाएँ"
+        }
+      ],
+      "q": {
+        "en": "What did the Swadeshi Movement urge consumers to do?",
+        "hi": "स्वदेशी आंदोलन में उपभोक्ताओं से क्या आग्रह था?"
+      },
+      "solution": {
+        "en": "The movement sought to support domestic production.",
+        "hi": "स्वदेशी का मकसद देशी उत्पादन को समर्थन देना था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.swadeshi",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "The end of cotton cultivation",
+          "hi": "कपास की खेती का समाप्त होना"
+        },
+        {
+          "en": "A permanent ban on foreign cloth",
+          "hi": "विदेशी कपड़ों का स्थायी निषेध"
+        },
+        {
+          "en": "Local demand for distinctive designs",
+          "hi": "विशेष डिज़ाइनों की स्थानीय माँग"
+        },
+        {
+          "en": "The absence of machines from mills",
+          "hi": "मिलों में मशीनों का न होना"
+        }
+      ],
+      "q": {
+        "en": "What helped handloom production survive?",
+        "hi": "हथकरघे के बने रहने का एक कारण क्या था?"
+      },
+      "solution": {
+        "en": "Artisans could make goods for particular customers and local needs.",
+        "hi": "कारीगर खास ग्राहकों और स्थानीय जरूरतों के अनुसार माल बना सके।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.handloom-markets",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Distribution only on nearby farms",
+          "hi": "केवल पास के खेतों में बाँटने के लिए"
+        },
+        {
+          "en": "Home use by the artisans’ families alone",
+          "hi": "केवल कारीगर परिवारों का घरेलू उपयोग"
+        },
+        {
+          "en": "Urban and overseas markets",
+          "hi": "शहरों और विदेशों के बाज़ार"
+        },
+        {
+          "en": "Factory workers’ uniforms alone",
+          "hi": "केवल कारखाना श्रमिकों की वर्दी के लिए"
+        }
+      ],
+      "q": {
+        "en": "What markets did merchants commission village-made cloth for before factories?",
+        "hi": "कारखानों से पहले व्यापारी गाँवों में बने कपड़े किन बाज़ारों के लिए बनवाते थे?"
+      },
+      "solution": {
+        "en": "Merchants linked village production to sales in cities and abroad.",
+        "hi": "व्यापारी ग्रामीण उत्पादन को शहरों और विदेशों की बिक्री से जोड़ते थे।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.proto-industrialization",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "In mining centres exclusively with miners",
+          "hi": "खनन केंद्र में केवल खनिकों के साथ"
+        },
+        {
+          "en": "At home with their families",
+          "hi": "घर पर अपने परिवार के साथ"
+        },
+        {
+          "en": "In mills exclusively with their managers",
+          "hi": "मिल में केवल प्रबंधकों के साथ"
+        },
+        {
+          "en": "In ports exclusively with sailors",
+          "hi": "बंदरगाह पर केवल नाविकों के साथ"
+        }
+      ],
+      "q": {
+        "en": "Where and with whom could artisans work in proto-industrial production?",
+        "hi": "पूर्व-औद्योगिक उत्पादन में कारीगर कहाँ और किसके साथ काम कर सकते थे?"
+      },
+      "solution": {
+        "en": "A home-based workplace allowed artisans to work with family members.",
+        "hi": "घरेलू कार्यस्थल ने कारीगरों को परिवार के साथ काम करने का अवसर दिया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.household-labour",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Seventeenth century",
+          "hi": "सत्रहवीं सदी"
+        },
+        {
+          "en": "Sixteenth century",
+          "hi": "सोलहवीं सदी"
+        },
+        {
+          "en": "Eighteenth century",
+          "hi": "अठारहवीं सदी"
+        },
+        {
+          "en": "Twentieth century",
+          "hi": "बीसवीं सदी"
+        }
+      ],
+      "q": {
+        "en": "In the latter half of which century did early mechanization reshape British textile production?",
+        "hi": "ब्रिटेन में कपड़ा उत्पादन के शुरुआती मशीनी बदलाव किस सदी के उत्तरार्ध में आए?"
+      },
+      "solution": {
+        "en": "Spinning and weaving machines came into wider use in the late eighteenth century.",
+        "hi": "कताई-बुनाई की मशीनों का बढ़ता उपयोग अठारहवीं सदी के उत्तरार्ध में हुआ।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.british-mechanization",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cloth packing and tariff collection",
+          "hi": "कपड़े की पैकिंग और सीमा शुल्क वसूली"
+        },
+        {
+          "en": "Spinning and weaving",
+          "hi": "कताई और बुनाई"
+        },
+        {
+          "en": "Retail sale and advertising of cotton",
+          "hi": "कपास की खुदरा बिक्री और विज्ञापन"
+        },
+        {
+          "en": "Tax accounting and shop rental",
+          "hi": "कर लेखा और दुकान किराया"
+        }
+      ],
+      "q": {
+        "en": "In which textile-making processes did Britain increase the use of machines?",
+        "hi": "ब्रिटेन में वस्त्र बनाने की किन प्रक्रियाओं में मशीनों का उपयोग बढ़ा?"
+      },
+      "solution": {
+        "en": "Mechanized spinning and weaving changed how cloth was produced.",
+        "hi": "कताई और बुनाई के मशीनीकरण से कपड़ा उत्पादन का तरीका बदला।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.textile-machines",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "They ended wage labour.",
+          "hi": "उन्होंने मजदूरी का काम समाप्त कर दिया।"
+        },
+        {
+          "en": "They supported industrial growth.",
+          "hi": "उन्होंने उद्योगों के विकास को सहारा दिया।"
+        },
+        {
+          "en": "They stopped factories using machinery.",
+          "hi": "उन्होंने कारखानों में मशीनों का उपयोग रोक दिया।"
+        },
+        {
+          "en": "They cut links with external markets.",
+          "hi": "उन्होंने बाहरी बाज़ारों से संपर्क काट दिया।"
+        }
+      ],
+      "q": {
+        "en": "What part did iron, capital and ports play in early British industrialization?",
+        "hi": "प्रारंभिक ब्रिटिश औद्योगीकरण में लोहा, पूँजी और बंदरगाहों ने क्या भूमिका निभाई?"
+      },
+      "solution": {
+        "en": "Resources, investment and trading links helped industries develop.",
+        "hi": "कच्चे संसाधनों, निवेश और व्यापारिक संपर्कों ने उद्योगों के विकास में मदद की।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.industrial-resources",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Management began setting working hours.",
+          "hi": "काम का समय प्रबंधन तय करने लगा।"
+        },
+        {
+          "en": "Fixed working hours were abolished.",
+          "hi": "नियत समय की व्यवस्था समाप्त हो गई।"
+        },
+        {
+          "en": "Each worker could begin work whenever they chose.",
+          "hi": "हर मजदूर कभी भी काम शुरू कर सकता था।"
+        },
+        {
+          "en": "Customers buying cloth began setting working hours.",
+          "hi": "समय का फैसला कपड़ा खरीदने वाले ग्राहक करने लगे।"
+        }
+      ],
+      "q": {
+        "en": "What happened to working time when production moved from homes into factories?",
+        "hi": "घरेलू उत्पादन से कारखाने में आने पर काम के समय में कौन-सा बदलाव आया?"
+      },
+      "solution": {
+        "en": "Factory work followed set hours under management supervision.",
+        "hi": "कारखाने में काम निर्धारित समय और प्रबंधकों की निगरानी में होता था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.factory-schedules",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Each household independently makes the entire cloth.",
+          "hi": "हर परिवार स्वतंत्र रूप से पूरा कपड़ा तैयार करे।"
+        },
+        {
+          "en": "Every worker sells finished cloth instead of producing it.",
+          "hi": "उत्पादन की जगह सभी श्रमिक तैयार कपड़ा बेचें।"
+        },
+        {
+          "en": "One group spins and another weaves.",
+          "hi": "एक समूह कताई करे और दूसरा बुनाई।"
+        },
+        {
+          "en": "Each worker completes all stages alone.",
+          "hi": "हर श्रमिक अकेले उत्पादन के सभी चरण पूरे करे।"
+        }
+      ],
+      "q": {
+        "en": "Which example illustrates division of labour in a factory?",
+        "hi": "कारखाने में श्रम-विभाजन का कौन-सा उदाहरण है?"
+      },
+      "solution": {
+        "en": "Division of labour assigns separate production tasks to different workers.",
+        "hi": "श्रम-विभाजन में उत्पादन के अलग काम अलग श्रमिकों को दिए जाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.division-of-labour",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "They all returned to working at home.",
+          "hi": "वे सभी अपने घर लौटकर काम करने लगे।"
+        },
+        {
+          "en": "They distributed machines among separate fields.",
+          "hi": "उन्होंने मशीनों को अलग-अलग खेतों में बाँट दिया।"
+        },
+        {
+          "en": "Every production stage moved into customers’ homes.",
+          "hi": "हर उत्पादन चरण ग्राहकों के घर में होने लगा।"
+        },
+        {
+          "en": "They began working at a single designated site.",
+          "hi": "वे एक ही निर्धारित स्थल पर काम करने लगे।"
+        }
+      ],
+      "q": {
+        "en": "How did the factory system change where workers carried out their jobs?",
+        "hi": "कारखाना व्यवस्था में श्रमिकों के कार्यस्थल में क्या बदलाव आया?"
+      },
+      "solution": {
+        "en": "Factory production brought workers and machines together at one site.",
+        "hi": "कारखाना उत्पादन कई श्रमिकों और मशीनों को एक स्थान पर लाया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.factory-workplace",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Factory management",
+          "hi": "कारखाना प्रबंधन"
+        },
+        {
+          "en": "The final buyer of the cloth",
+          "hi": "कपड़े का अंतिम खरीदार"
+        },
+        {
+          "en": "Each worker’s family",
+          "hi": "प्रत्येक मजदूर का परिवार"
+        },
+        {
+          "en": "The village council",
+          "hi": "गाँव की पंचायत"
+        }
+      ],
+      "q": {
+        "en": "Who gained more control over the pace of production in the factory system?",
+        "hi": "उत्पादन की गति पर किसका नियंत्रण कारखाना प्रणाली में बढ़ा?"
+      },
+      "solution": {
+        "en": "The pace of factory work increasingly followed management and machinery.",
+        "hi": "कारखाने में काम की गति प्रबंधन और मशीनों की व्यवस्था से तय होने लगी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.work-pace",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "To increase production by cutting wages",
+          "hi": "मजदूरी घटाकर उत्पादन बढ़ाना"
+        },
+        {
+          "en": "To end recruitment of new workers",
+          "hi": "नए श्रमिकों की भर्ती बंद कराना"
+        },
+        {
+          "en": "To challenge low wages, long hours and unsafe work",
+          "hi": "कम मजदूरी, लंबे घंटे और असुरक्षित काम के विरुद्ध आवाज़ उठाना"
+        },
+        {
+          "en": "To set trade taxes paid by factory owners",
+          "hi": "कारखाना मालिकों के व्यापारिक कर तय करना"
+        }
+      ],
+      "q": {
+        "en": "What was a major reason why workers formed organizations?",
+        "hi": "श्रमिक संगठन बनने की एक प्रमुख वजह क्या थी?"
+      },
+      "solution": {
+        "en": "By organizing, workers could press for better pay, hours and safety.",
+        "hi": "संगठित होकर श्रमिक बेहतर मजदूरी, समय और सुरक्षा की माँग कर सके।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.labour-organizing",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "From villages to towns and cities",
+          "hi": "गाँवों से शहरों की ओर"
+        },
+        {
+          "en": "From ports exclusively to foreign cities",
+          "hi": "बंदरगाहों से केवल विदेशी नगरों की ओर"
+        },
+        {
+          "en": "From cities exclusively to forests",
+          "hi": "शहरों से केवल जंगलों की ओर"
+        },
+        {
+          "en": "From factory towns to remote farms",
+          "hi": "कारखाना नगरों से दूरस्थ खेतों की ओर"
+        }
+      ],
+      "q": {
+        "en": "In which direction did wage jobs in factories encourage people to move?",
+        "hi": "मजदूरी वाले कारखाना रोजगार ने आबादी की आवाजाही को किस दिशा में बढ़ाया?"
+      },
+      "solution": {
+        "en": "Wage opportunities attracted rural people to towns and cities for work.",
+        "hi": "मजदूरी के अवसरों ने ग्रामीण लोगों को काम के लिए शहरों की ओर आकर्षित किया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.urban-migration",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Insecure employment",
+          "hi": "रोजगार की अस्थिरता"
+        },
+        {
+          "en": "Complete worker control over working hours",
+          "hi": "काम के समय पर श्रमिकों का पूरा नियंत्रण"
+        },
+        {
+          "en": "Guaranteed permanent jobs for every worker",
+          "hi": "हर श्रमिक को स्थायी काम की गारंटी"
+        },
+        {
+          "en": "The elimination of hazards at every workplace",
+          "hi": "सभी कार्यस्थलों पर खतरे का अंत"
+        }
+      ],
+      "q": {
+        "en": "What problem accompanied the new employment opportunities in factories?",
+        "hi": "कारखानों से रोजगार के नए अवसरों के साथ कौन-सी समस्या भी जुड़ी थी?"
+      },
+      "solution": {
+        "en": "New wage opportunities arose, but employment could remain insecure.",
+        "hi": "मजदूरी के नए अवसर मिले, पर रोजगार हमेशा स्थिर नहीं था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.industrial-livelihood",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "The ability to distinguish cloth colours",
+          "hi": "कपड़े का रंग पहचानने की क्षमता"
+        },
+        {
+          "en": "The ability to bargain over terms of sale",
+          "hi": "सौदे की शर्तों पर मोलभाव करने की क्षमता"
+        },
+        {
+          "en": "The ability to work at home with family",
+          "hi": "परिवार के साथ घर में काम करने की क्षमता"
+        },
+        {
+          "en": "The ability to learn spinning",
+          "hi": "कताई की विधि सीखने की क्षमता"
+        }
+      ],
+      "q": {
+        "en": "What ability did Company control of trade weaken for many Indian weavers?",
+        "hi": "कंपनी के व्यापारिक नियंत्रण ने कई भारतीय बुनकरों की किस क्षमता को कमजोर किया?"
+      },
+      "solution": {
+        "en": "Company control left many weavers with less leverage over the terms of trade.",
+        "hi": "कंपनी के नियंत्रण में कई बुनकरों के पास सौदे की शर्तें तय करने की गुंजाइश कम हो गई।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.company-control",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Domestically produced cotton cloth from Bombay",
+          "hi": "बंबई का घरेलू सूती कपड़ा"
+        },
+        {
+          "en": "Steel from Jamshedpur",
+          "hi": "जमशेदपुर का इस्पात"
+        },
+        {
+          "en": "Jute from Bengal",
+          "hi": "बंगाल का जूट"
+        },
+        {
+          "en": "Machine-made British cloth",
+          "hi": "ब्रिटेन का मशीन-निर्मित कपड़ा"
+        }
+      ],
+      "q": {
+        "en": "Which import increased competitive pressure on Indian household weavers?",
+        "hi": "भारतीय घरेलू बुनकरों पर प्रतिस्पर्धा बढ़ाने वाला आयात कौन-सा था?"
+      },
+      "solution": {
+        "en": "Sales of machine-made British cloth in India put pressure on domestic weavers.",
+        "hi": "भारत में ब्रिटिश मशीन-निर्मित कपड़े की बिक्री बढ़ने से घरेलू बुनकरों पर दबाव पड़ा।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.cloth-imports",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Their cloth faced stronger competition in the domestic market.",
+          "hi": "घरेलू बाजार में उनके कपड़े को अधिक प्रतिस्पर्धा का सामना करना पड़ा।"
+        },
+        {
+          "en": "British cloth disappeared completely from local markets.",
+          "hi": "स्थानीय बाज़ारों में ब्रिटिश कपड़ा पूरी तरह बंद हो गया।"
+        },
+        {
+          "en": "British cloth secured fixed public salaries for all weavers.",
+          "hi": "ब्रिटिश कपड़े से सभी बुनकरों को निश्चित सरकारी वेतन मिला।"
+        },
+        {
+          "en": "The Company raised the sale price of every item they made.",
+          "hi": "कंपनी ने उनके हर कपड़े का बिक्री मूल्य बढ़ाया।"
+        }
+      ],
+      "q": {
+        "en": "Why did machine-made British cloth put pressure on many Indian weavers’ incomes?",
+        "hi": "मशीन-निर्मित ब्रिटिश कपड़े से कई भारतीय बुनकरों की आय पर दबाव क्यों पड़ा?"
+      },
+      "solution": {
+        "en": "Increased competition put pressure on domestic weavers’ sales and earnings.",
+        "hi": "प्रतिस्पर्धा बढ़ने पर घरेलू बुनकरों की बिक्री और कमाई पर दबाव बढ़ा।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.weavers-income",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Artisans’ skill and ability to adapt their techniques",
+          "hi": "कारीगरों का कौशल और तकनीक में बदलाव करने की क्षमता"
+        },
+        {
+          "en": "Dependence exclusively on foreign mills",
+          "hi": "केवल विदेशी मिलों की तकनीक पर निर्भरता"
+        },
+        {
+          "en": "The ability to stop growing raw cotton",
+          "hi": "कच्चा कपास उगाना बंद करने की क्षमता"
+        },
+        {
+          "en": "A rule requiring every weaver to make identical cloth",
+          "hi": "सभी बुनकरों का एक ही कपड़ा बनाने का नियम"
+        }
+      ],
+      "q": {
+        "en": "Beyond local demand, which productive ability helped handlooms survive?",
+        "hi": "स्थानीय माँग के साथ हथकरघे को बनाए रखने में उत्पादन से जुड़ी कौन-सी क्षमता काम आई?"
+      },
+      "solution": {
+        "en": "Artisans’ skill and technical adaptation helped handlooms survive in many areas.",
+        "hi": "कारीगरों के कौशल और तकनीकी अनुकूलन ने कई इलाकों में हथकरघे को टिकाए रखा।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.handloom-technique",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cotton textile mills",
+          "hi": "सूती वस्त्र मिलें"
+        },
+        {
+          "en": "Jute mills",
+          "hi": "जूट मिलें"
+        },
+        {
+          "en": "Woollen mills",
+          "hi": "ऊन की मिलें"
+        },
+        {
+          "en": "Silk mills",
+          "hi": "रेशम की मिलें"
+        }
+      ],
+      "q": {
+        "en": "What type of modern textile mill developed in Bombay?",
+        "hi": "बंबई में कौन-सी आधुनिक वस्त्र मिलें विकसित हुईं?"
+      },
+      "solution": {
+        "en": "The chapter associates Bombay with the development of modern cotton mills.",
+        "hi": "पाठ बंबई में आधुनिक सूती वस्त्र मिलों के विकास का उल्लेख करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.bombay-cotton",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Iron ore and steel furnaces alone",
+          "hi": "केवल लौह अयस्क और इस्पात की भट्टियाँ"
+        },
+        {
+          "en": "Cotton, a port and commercial capital",
+          "hi": "कपास, बंदरगाह और व्यापारिक पूँजी"
+        },
+        {
+          "en": "The closure of shipping alone",
+          "hi": "केवल जहाजरानी का बंद होना"
+        },
+        {
+          "en": "Imports of finished cloth alone",
+          "hi": "केवल तैयार कपड़े का आयात"
+        }
+      ],
+      "q": {
+        "en": "Which economic advantages supported Bombay’s cotton industry?",
+        "hi": "बंबई के सूती उद्योग को किन स्थानीय आर्थिक सुविधाओं से सहारा मिला?"
+      },
+      "solution": {
+        "en": "Access to cotton, a port and merchant capital helped the industry grow.",
+        "hi": "कपास की उपलब्धता, बंदरगाह और व्यापारियों की पूँजी ने उद्योग को बढ़ावा दिया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.bombay-industry",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bombay–jute, Hooghly–iron and steel, Jamshedpur–cotton textiles",
+          "hi": "बंबई–जूट, हुगली–लौह-इस्पात, जमशेदपुर–सूती वस्त्र"
+        },
+        {
+          "en": "Bombay–cotton textiles, Hooghly–iron and steel, Jamshedpur–jute",
+          "hi": "बंबई–सूती वस्त्र, हुगली–लौह-इस्पात, जमशेदपुर–जूट"
+        },
+        {
+          "en": "Bombay–cotton textiles, Hooghly–jute, Jamshedpur–iron and steel",
+          "hi": "बंबई–सूती वस्त्र, हुगली–जूट, जमशेदपुर–लौह-इस्पात"
+        },
+        {
+          "en": "Bombay–iron and steel, Hooghly–cotton textiles, Jamshedpur–jute",
+          "hi": "बंबई–लौह-इस्पात, हुगली–सूती वस्त्र, जमशेदपुर–जूट"
+        }
+      ],
+      "q": {
+        "en": "Which set correctly matches the industrial areas described in the chapter?",
+        "hi": "पाठ में वर्णित औद्योगिक क्षेत्रों का कौन-सा समूह सही है?"
+      },
+      "solution": {
+        "en": "The chapter associates the three areas with cotton textiles, jute, and iron and steel respectively.",
+        "hi": "पाठ इन तीन क्षेत्रों को क्रमशः सूती वस्त्र, जूट और लौह-इस्पात से जोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.industry-geography",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "An opportunity to cancel all previous orders",
+          "hi": "अपने सभी पुराने आदेश रद्द करने का अवसर"
+        },
+        {
+          "en": "An opportunity to close every mill permanently",
+          "hi": "सभी मिलों को स्थायी रूप से बंद करने का अवसर"
+        },
+        {
+          "en": "An opportunity to rely entirely on imported goods",
+          "hi": "विदेशी माल की बिक्री पर पूरी तरह निर्भर होने का अवसर"
+        },
+        {
+          "en": "An opportunity to increase domestic production",
+          "hi": "घरेलू उत्पादन बढ़ाने का अवसर"
+        }
+      ],
+      "q": {
+        "en": "What opportunity did disrupted wartime imports create for some Indian mills?",
+        "hi": "विश्वयुद्धों के दौरान आयात में रुकावट ने कुछ भारतीय मिलों के लिए क्या अवसर बनाया?"
+      },
+      "solution": {
+        "en": "When imports were disrupted, some Indian mills had an opportunity to produce more goods.",
+        "hi": "आयात में बाधा के बीच कुछ भारतीय मिलों को ज्यादा माल बनाने का अवसर मिला।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.wartime-imports",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "The compulsory removal of workers from cities",
+          "hi": "शहरों से मजदूरों का अनिवार्य निष्कासन"
+        },
+        {
+          "en": "The complete closure of handloom production",
+          "hi": "हथकरघे का पूरी तरह बंद होना"
+        },
+        {
+          "en": "Demand for wartime supplies",
+          "hi": "युद्ध-सामग्री की माँग"
+        },
+        {
+          "en": "A nationwide ban on growing cotton",
+          "hi": "कपास की खेती पर देशव्यापी रोक"
+        }
+      ],
+      "q": {
+        "en": "Apart from disruptions to imports, what generated new orders for Indian mills during the world wars?",
+        "hi": "आयात में बाधा के अलावा, विश्वयुद्धों के दौरान भारतीय मिलों को नए आदेश किससे मिले?"
+      },
+      "solution": {
+        "en": "Wartime needs brought new orders to some Indian mills.",
+        "hi": "युद्ध की जरूरतों से कुछ भारतीय मिलों को नए ऑर्डर मिले।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.wartime-orders",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cloth made specifically by British mills",
+          "hi": "विशेष रूप से ब्रिटिश मिलों के कपड़े की"
+        },
+        {
+          "en": "Goods made by domestic producers",
+          "hi": "देशी उत्पादकों की वस्तुओं की"
+        },
+        {
+          "en": "Foreign ships specifically",
+          "hi": "विशेष रूप से विदेशी जहाजों की"
+        },
+        {
+          "en": "Imports ordered by the colonial government alone",
+          "hi": "केवल औपनिवेशिक सरकार के आयात की"
+        }
+      ],
+      "q": {
+        "en": "If customers followed Swadeshi appeals, whose goods were expected to gain demand?",
+        "hi": "यदि उपभोक्ता स्वदेशी के आग्रह के अनुसार खरीदते, तो किसकी माँग बढ़ने की उम्मीद थी?"
+      },
+      "solution": {
+        "en": "Swadeshi sought to support local producers by increasing purchases of Indian goods.",
+        "hi": "स्वदेशी ने भारतीय वस्तुओं की खरीद बढ़ाकर स्थानीय उत्पादकों को सहारा देना चाहा।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.swadeshi-demand",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "In both, work necessarily followed hours set by a manager.",
+          "hi": "दोनों में काम अनिवार्य रूप से प्रबंधक के तय समय पर होता था।"
+        },
+        {
+          "en": "Both required the use of steam-powered machinery.",
+          "hi": "दोनों में भाप की मशीन का इस्तेमाल अनिवार्य था।"
+        },
+        {
+          "en": "Both always took place in the family home.",
+          "hi": "दोनों में काम हमेशा परिवार के घर में होता था।"
+        },
+        {
+          "en": "Both could produce goods for sale in markets.",
+          "hi": "दोनों में बाजार में बिक्री के लिए वस्तुएँ बनाई जा सकती थीं।"
+        }
+      ],
+      "q": {
+        "en": "Which feature applied to both proto-industrial production and factory production?",
+        "hi": "पूर्व-औद्योगिक और कारखाना उत्पादन में कौन-सी बात दोनों के बारे में सही है?"
+      },
+      "solution": {
+        "en": "Production for markets existed before factories. Industrialization changed how it was organized.",
+        "hi": "कारखानों से पहले भी बाजार के लिए उत्पादन होता था। औद्योगीकरण ने उसे संगठित करने का तरीका बदला।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.production-transition",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH05-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Raw cotton",
+          "hi": "कच्चा कपास"
+        },
+        {
+          "en": "Wages",
+          "hi": "मजदूरी"
+        },
+        {
+          "en": "Port access",
+          "hi": "बंदरगाह की सुविधा"
+        },
+        {
+          "en": "Commercial capital",
+          "hi": "व्यापारिक पूँजी"
+        }
+      ],
+      "q": {
+        "en": "If a merchant invests money to establish a cotton mill in Bombay, what kind of industrial support does the money illustrate?",
+        "hi": "अगर कोई व्यापारी बंबई में सूती मिल लगाने में धन लगाता है, तो उसका धन किस औद्योगिक सहारे का उदाहरण है?"
+      },
+      "solution": {
+        "en": "A merchant’s money invested in establishing a mill is commercial capital.",
+        "hi": "मिल लगाने के लिए लगाया गया व्यापारी का धन व्यापारिक पूँजी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH05.industrial-investment",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Economy and Livelihood",
+    "hi": "अर्थ-व्यवस्था और आजीविका"
+  },
+  "version": "1.0"
+}

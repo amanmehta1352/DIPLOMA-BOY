@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH30",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Who will take photographs",
+          "hi": "कौन फोटो लेगा"
+        },
+        {
+          "en": "Whether the scene is safe",
+          "hi": "स्थल सुरक्षित है या नहीं"
+        },
+        {
+          "en": "The exam date",
+          "hi": "परीक्षा की तारीख"
+        },
+        {
+          "en": "Next year’s budget",
+          "hi": "अगले वर्ष का बजट"
+        }
+      ],
+      "q": {
+        "en": "What should be checked first in an emergency response?",
+        "hi": "आपात प्रतिक्रिया में सबसे पहले क्या जाँचें?"
+      },
+      "solution": {
+        "en": "An unsafe scene can create further danger.",
+        "hi": "असुरक्षित स्थल नया जोखिम पैदा कर सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.scene-safety",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "191",
+          "hi": "191"
+        },
+        {
+          "en": "112",
+          "hi": "112"
+        },
+        {
+          "en": "1010",
+          "hi": "1010"
+        },
+        {
+          "en": "118",
+          "hi": "118"
+        }
+      ],
+      "q": {
+        "en": "What is India's integrated emergency assistance number?",
+        "hi": "भारत में एकीकृत आपात सहायता के लिए कौन-सा नंबर है?"
+      },
+      "solution": {
+        "en": "112 provides access to services such as police, fire and medical assistance.",
+        "hi": "112 पुलिस, अग्निशमन और चिकित्सा जैसी आपात सेवाओं से संपर्क के लिए है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.emergency-number",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Make the injured person run",
+          "hi": "घायल को दौड़ाना"
+        },
+        {
+          "en": "Apply direct pressure to the wound with a clean cloth",
+          "hi": "साफ कपड़े से घाव पर सीधा दबाव"
+        },
+        {
+          "en": "Put soil on the wound",
+          "hi": "घाव पर मिट्टी डालना"
+        },
+        {
+          "en": "Probe the wound unnecessarily",
+          "hi": "घाव को बिना वजह कुरेदना"
+        }
+      ],
+      "q": {
+        "en": "What can be an initial response to heavy external bleeding?",
+        "hi": "तेज बाहरी रक्तस्राव में शुरुआती मदद क्या हो सकती है?"
+      },
+      "solution": {
+        "en": "Direct pressure helps control bleeding. Call emergency services as well.",
+        "hi": "सीधा दबाव रक्तस्राव कम करने में मदद करता है, साथ ही आपात सहायता बुलाएँ।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.bleeding",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Return for belongings",
+          "hi": "सामान लेने वापस जाएँ"
+        },
+        {
+          "en": "Turn off the alarm and wait in a room",
+          "hi": "अलार्म बंद कर कमरे में रुकें"
+        },
+        {
+          "en": "Take the lift",
+          "hi": "लिफ्ट लें"
+        },
+        {
+          "en": "Exit via the stairs and go to the designated outdoor area",
+          "hi": "सीढ़ी से निकलकर बाहर निर्धारित जगह पर जाएँ"
+        }
+      ],
+      "q": {
+        "en": "A safe stairway is available in a fire. What should you do?",
+        "hi": "आग में सुरक्षित सीढ़ी उपलब्ध है। कौन-सा कदम उचित है?"
+      },
+      "solution": {
+        "en": "A safe exit is the priority during a fire.",
+        "hi": "आग में सुरक्षित निकास प्राथमिक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.fire-exit",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "A relative’s name without an address",
+          "hi": "किसी रिश्तेदार का नाम बिना पते के"
+        },
+        {
+          "en": "General weather information only",
+          "hi": "केवल मौसम की सामान्य जानकारी"
+        },
+        {
+          "en": "The exact location, danger and condition of trapped people",
+          "hi": "सही स्थान, खतरा और फँसे लोगों की स्थिति"
+        },
+        {
+          "en": "An unverified rumour",
+          "hi": "अंदाज से अफवाह"
+        }
+      ],
+      "q": {
+        "en": "What information is initially most useful on a call to rescuers?",
+        "hi": "बचाव दल को फोन पर कौन-सी सूचना पहले उपयोगी है?"
+      },
+      "solution": {
+        "en": "An accurate location and description help responders send suitable assistance.",
+        "hi": "ठीक स्थान और घटना से उपयुक्त सहायता भेजी जा सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.emergency-call",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Safe water and sanitation",
+          "hi": "सुरक्षित जल और स्वच्छता"
+        },
+        {
+          "en": "Storing medicines in a damp place",
+          "hi": "दवाइयों को गीले स्थान पर रखना"
+        },
+        {
+          "en": "Removing the information list",
+          "hi": "सूचना सूची हटाना"
+        },
+        {
+          "en": "Unnecessary decorative lighting",
+          "hi": "अनावश्यक रोशनी की सजावट"
+        }
+      ],
+      "q": {
+        "en": "What is a priority at a relief camp?",
+        "hi": "राहत शिविर की प्राथमिक जरूरत क्या है?"
+      },
+      "solution": {
+        "en": "Safe water and sanitation reduce disease risk alongside provision of food.",
+        "hi": "भोजन के साथ सुरक्षित पानी और स्वच्छता बीमारी का जोखिम घटाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.relief-camp",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Leave the coast via a marked route",
+          "hi": "चिह्नित रास्ते से तट छोड़ना"
+        },
+        {
+          "en": "Drop, cover the head and hold on",
+          "hi": "झुकना, सिर ढकना और आसरा पकड़ना"
+        },
+        {
+          "en": "Raise the alarm and use a safe exit",
+          "hi": "अलार्म बजाकर सुरक्षित निकास लेना"
+        },
+        {
+          "en": "Take an elevated route away from moving water",
+          "hi": "जलधारा से दूर ऊँचे मार्ग से जाना"
+        }
+      ],
+      "q": {
+        "en": "Fast water crosses a road and an elevated alternate route is open. What is the safe action?",
+        "hi": "सड़क पर तेज पानी बह रहा है और वैकल्पिक ऊँचा मार्ग खुला है। सुरक्षित कदम क्या है?"
+      },
+      "solution": {
+        "en": "Avoid entering moving water and use the higher route.",
+        "hi": "बहते पानी में उतरने से बचकर ऊँचे मार्ग का उपयोग करें।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.flood-response",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Raise the alarm and use a safe exit",
+          "hi": "अलार्म बजाकर सुरक्षित निकास लेना"
+        },
+        {
+          "en": "Leave the coast via a marked route",
+          "hi": "चिह्नित रास्ते से तट छोड़ना"
+        },
+        {
+          "en": "Drop, cover the head and hold on",
+          "hi": "झुकना, सिर ढकना और आसरा पकड़ना"
+        },
+        {
+          "en": "Take an elevated route away from moving water",
+          "hi": "जलधारा से दूर ऊँचे मार्ग से जाना"
+        }
+      ],
+      "q": {
+        "en": "Earthquake shaking is ongoing in a classroom and a sturdy table is nearby. What should you do?",
+        "hi": "कक्षा में भूकंप के झटके जारी हैं और मजबूत मेज पास है। क्या करें?"
+      },
+      "solution": {
+        "en": "Drop and protect your head under the sturdy shelter while holding on.",
+        "hi": "नीचे झुककर सुरक्षित आसरे में सिर ढकें और उसे पकड़े रहें।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.earthquake-response",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Drop, cover the head and hold on",
+          "hi": "झुकना, सिर ढकना और आसरा पकड़ना"
+        },
+        {
+          "en": "Raise the alarm and use a safe exit",
+          "hi": "अलार्म बजाकर सुरक्षित निकास लेना"
+        },
+        {
+          "en": "Take an elevated route away from moving water",
+          "hi": "जलधारा से दूर ऊँचे मार्ग से जाना"
+        },
+        {
+          "en": "Leave the coast via a marked route",
+          "hi": "चिह्नित रास्ते से तट छोड़ना"
+        }
+      ],
+      "q": {
+        "en": "How should people head for safe high ground after a coastal tsunami warning?",
+        "hi": "तट पर सुनामी चेतावनी के बाद सुरक्षित ऊँचाई की ओर कैसे निकलें?"
+      },
+      "solution": {
+        "en": "The marked route guides people away from the coast toward safety.",
+        "hi": "चिह्नित निकासी मार्ग तट से दूर सुरक्षित जगह की दिशा बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.tsunami-response",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Drop, cover the head and hold on",
+          "hi": "झुकना, सिर ढकना और आसरा पकड़ना"
+        },
+        {
+          "en": "Take an elevated route away from moving water",
+          "hi": "जलधारा से दूर ऊँचे मार्ग से जाना"
+        },
+        {
+          "en": "Raise the alarm and use a safe exit",
+          "hi": "अलार्म बजाकर सुरक्षित निकास लेना"
+        },
+        {
+          "en": "Leave the coast via a marked route",
+          "hi": "चिह्नित रास्ते से तट छोड़ना"
+        }
+      ],
+      "q": {
+        "en": "What should you do to protect nearby people as soon as a fire is spotted in a school lab?",
+        "hi": "विद्यालय की प्रयोगशाला में आग दिखते ही आसपास के लोगों की सुरक्षा के लिए क्या करें?"
+      },
+      "solution": {
+        "en": "The alarm warns people so they can leave via a safe exit.",
+        "hi": "अलार्म से लोग सतर्क होते हैं और सुरक्षित निकास से बाहर जा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.fire-response",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "A precise landmark",
+          "hi": "सटीक पहचान-चिह्न"
+        },
+        {
+          "en": "The estimated number of people trapped",
+          "hi": "फँसे लोगों की अनुमानित संख्या"
+        },
+        {
+          "en": "Type of incident",
+          "hi": "घटना का प्रकार"
+        },
+        {
+          "en": "A callback number",
+          "hi": "वापस संपर्क का नंबर"
+        }
+      ],
+      "q": {
+        "en": "What should a call include to distinguish two schools with the same name?",
+        "hi": "एक जैसे नाम वाले दो स्कूलों में भ्रम रोकने के लिए कॉल में क्या जोड़ें?"
+      },
+      "solution": {
+        "en": "A landmark helps the team reach the correct site.",
+        "hi": "पहचान-चिह्न सही स्थान तक पहुँचने में मदद करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.call-landmark",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "The estimated number of people trapped",
+          "hi": "फँसे लोगों की अनुमानित संख्या"
+        },
+        {
+          "en": "Type of incident",
+          "hi": "घटना का प्रकार"
+        },
+        {
+          "en": "A precise landmark",
+          "hi": "सटीक पहचान-चिह्न"
+        },
+        {
+          "en": "A callback number",
+          "hi": "वापस संपर्क का नंबर"
+        }
+      ],
+      "q": {
+        "en": "What should callers provide so that dispatch can ask follow-up questions after a disconnection?",
+        "hi": "कॉल कटने पर नियंत्रण कक्ष दोबारा पूछ सके, इसके लिए कौन-सी जानकारी दें?"
+      },
+      "solution": {
+        "en": "A callback number lets dispatch reconnect.",
+        "hi": "वापस संपर्क का नंबर दोबारा बात करने देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.call-contact",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "The estimated number of people trapped",
+          "hi": "फँसे लोगों की अनुमानित संख्या"
+        },
+        {
+          "en": "A precise landmark",
+          "hi": "सटीक पहचान-चिह्न"
+        },
+        {
+          "en": "A callback number",
+          "hi": "वापस संपर्क का नंबर"
+        },
+        {
+          "en": "Type of incident",
+          "hi": "घटना का प्रकार"
+        }
+      ],
+      "q": {
+        "en": "What detail gives responders an initial estimate of how many people need rescue?",
+        "hi": "बचाव के लिए कितने लोगों की मदद करनी है, इसका प्रारंभिक अंदाजा किस विवरण से लगेगा?"
+      },
+      "solution": {
+        "en": "An estimated headcount helps responders prepare.",
+        "hi": "पता हुए लोगों की अनुमानित संख्या बचाव की तैयारी में मदद करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.call-headcount",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "A precise landmark",
+          "hi": "सटीक पहचान-चिह्न"
+        },
+        {
+          "en": "The estimated number of people trapped",
+          "hi": "फँसे लोगों की अनुमानित संख्या"
+        },
+        {
+          "en": "Type of incident",
+          "hi": "घटना का प्रकार"
+        },
+        {
+          "en": "A callback number",
+          "hi": "वापस संपर्क का नंबर"
+        }
+      ],
+      "q": {
+        "en": "What call detail distinguishes a fire from a building collapse?",
+        "hi": "यह बताने के लिए कि धुआँ आग से उठा है या इमारत ढह गई है, कॉल में कौन-सा विवरण दें?"
+      },
+      "solution": {
+        "en": "Incident type tells responders which response is needed.",
+        "hi": "घटना का प्रकार अलग-अलग प्रतिक्रिया की जरूरत बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.call-incident",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gauze",
+          "hi": "गॉज"
+        },
+        {
+          "en": "Bandage",
+          "hi": "पट्टी"
+        },
+        {
+          "en": "Drill record",
+          "hi": "अभ्यास का रिकॉर्ड"
+        },
+        {
+          "en": "Gloves",
+          "hi": "दस्ताने"
+        }
+      ],
+      "q": {
+        "en": "Which first-aid kit item provides a clean dressing to cover a wound?",
+        "hi": "प्राथमिक उपचार किट में घाव को साफ ड्रेसिंग से ढकने के लिए कौन-सी सामग्री है?"
+      },
+      "solution": {
+        "en": "Gauze can serve as a dressing over a wound.",
+        "hi": "गॉज घाव पर रखी जाने वाली ड्रेसिंग है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.kit-dressing",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bandage",
+          "hi": "पट्टी"
+        },
+        {
+          "en": "Drill record",
+          "hi": "अभ्यास का रिकॉर्ड"
+        },
+        {
+          "en": "Gauze",
+          "hi": "गॉज"
+        },
+        {
+          "en": "Gloves",
+          "hi": "दस्ताने"
+        }
+      ],
+      "q": {
+        "en": "What should a helper wear to reduce direct contact between hands and blood?",
+        "hi": "सहायता देते समय हाथों और रक्त के सीधे संपर्क को कम करने के लिए कौन-सी सामग्री पहनें?"
+      },
+      "solution": {
+        "en": "Gloves provide a protective barrier for the hands.",
+        "hi": "दस्ताने हाथों पर सुरक्षा की परत देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.kit-protection",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gloves",
+          "hi": "दस्ताने"
+        },
+        {
+          "en": "Bandage",
+          "hi": "पट्टी"
+        },
+        {
+          "en": "Gauze",
+          "hi": "गॉज"
+        },
+        {
+          "en": "Drill record",
+          "hi": "अभ्यास का रिकॉर्ड"
+        }
+      ],
+      "q": {
+        "en": "What can be wrapped around an existing dressing to secure it?",
+        "hi": "रखी गई ड्रेसिंग को चारों ओर लपेटकर टिकाने के लिए कौन-सी सामग्री काम आती है?"
+      },
+      "solution": {
+        "en": "A wrap bandage holds the dressing in place.",
+        "hi": "लपेटने वाली पट्टी ड्रेसिंग को जगह पर रखती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.kit-securing",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Drill record",
+          "hi": "अभ्यास का रिकॉर्ड"
+        },
+        {
+          "en": "Gloves",
+          "hi": "दस्ताने"
+        },
+        {
+          "en": "Bandage",
+          "hi": "पट्टी"
+        },
+        {
+          "en": "Gauze",
+          "hi": "गॉज"
+        }
+      ],
+      "q": {
+        "en": "Where should evacuation times be kept for the next review?",
+        "hi": "निकासी में लगा समय अगली समीक्षा के लिए कहाँ दर्ज करें?"
+      },
+      "solution": {
+        "en": "A drill record retains findings such as dates and times.",
+        "hi": "अभ्यास का रिकॉर्ड तारीख और समय जैसे नतीजे सँभालता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.drill-audit",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Take a headcount",
+          "hi": "उपस्थिति गिनना"
+        },
+        {
+          "en": "Avoid moving the injured person unnecessarily",
+          "hi": "घायल को अनावश्यक न हिलाना"
+        },
+        {
+          "en": "Call for professional help",
+          "hi": "विशेषज्ञ सहायता बुलाना"
+        },
+        {
+          "en": "Stay outside and inform rescuers",
+          "hi": "बाहर रहकर बचाव दल को सूचना देना"
+        }
+      ],
+      "q": {
+        "en": "After a fall at a safe scene, a neck injury is suspected and help is on the way. How should the person be handled?",
+        "hi": "सुरक्षित स्थल पर गिरने के बाद गर्दन की चोट की आशंका है और मदद रास्ते में है। घायल के साथ क्या करें?"
+      },
+      "solution": {
+        "en": "Unnecessary movement can worsen a possible injury.",
+        "hi": "अनावश्यक हलचल से संभावित चोट बढ़ सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.spine-risk",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Take a headcount",
+          "hi": "उपस्थिति गिनना"
+        },
+        {
+          "en": "Call for professional help",
+          "hi": "विशेषज्ञ सहायता बुलाना"
+        },
+        {
+          "en": "Stay outside and inform rescuers",
+          "hi": "बाहर रहकर बचाव दल को सूचना देना"
+        },
+        {
+          "en": "Avoid moving the injured person unnecessarily",
+          "hi": "घायल को अनावश्यक न हिलाना"
+        }
+      ],
+      "q": {
+        "en": "After exiting a building, you learn that someone may still be inside. What is the next safe action?",
+        "hi": "बाहर निकलते ही पता चला कि कोई अंदर रह गया हो सकता है। अगला सुरक्षित कदम क्या है?"
+      },
+      "solution": {
+        "en": "Tell trained responders the possible location and avoid re-entering.",
+        "hi": "प्रशिक्षित दल को संभावित स्थान बताएँ और भवन में दोबारा प्रवेश से बचें।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.fire-reentry",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Avoid moving the injured person unnecessarily",
+          "hi": "घायल को अनावश्यक न हिलाना"
+        },
+        {
+          "en": "Call for professional help",
+          "hi": "विशेषज्ञ सहायता बुलाना"
+        },
+        {
+          "en": "Stay outside and inform rescuers",
+          "hi": "बाहर रहकर बचाव दल को सूचना देना"
+        },
+        {
+          "en": "Take a headcount",
+          "hi": "उपस्थिति गिनना"
+        }
+      ],
+      "q": {
+        "en": "How do you check that all students reached the safe assembly point?",
+        "hi": "सुरक्षित एकत्रीकरण स्थल पर कैसे जाँचें कि सभी विद्यार्थी पहुँचे हैं?"
+      },
+      "solution": {
+        "en": "Checking the class roll can identify anyone who is missing.",
+        "hi": "नामावली से उपस्थिति मिलाकर लापता व्यक्ति पहचाने जा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.assembly-headcount",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Avoid moving the injured person unnecessarily",
+          "hi": "घायल को अनावश्यक न हिलाना"
+        },
+        {
+          "en": "Take a headcount",
+          "hi": "उपस्थिति गिनना"
+        },
+        {
+          "en": "Stay outside and inform rescuers",
+          "hi": "बाहर रहकर बचाव दल को सूचना देना"
+        },
+        {
+          "en": "Call for professional help",
+          "hi": "विशेषज्ञ सहायता बुलाना"
+        }
+      ],
+      "q": {
+        "en": "A serious injury remains after first aid. What is needed to continue care?",
+        "hi": "प्राथमिक उपचार के बाद भी गंभीर चोट है। उपचार आगे बढ़ाने के लिए क्या जरूरी है?"
+      },
+      "solution": {
+        "en": "First aid is immediate support, and a serious injury requires professional care.",
+        "hi": "प्राथमिक उपचार तत्काल मदद है और गंभीर चोट में विशेषज्ञ देखभाल चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.first-aid-scope",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Registration and family reunification",
+          "hi": "पंजीकरण और परिवारों का मिलान"
+        },
+        {
+          "en": "Accessible entry and support",
+          "hi": "सुलभ प्रवेश और सहायक व्यवस्था"
+        },
+        {
+          "en": "Provision of sanitary toilets",
+          "hi": "स्वच्छ शौचालय की व्यवस्था"
+        },
+        {
+          "en": "Checking essential medication needs",
+          "hi": "जरूरी दवाओं की जाँच"
+        }
+      ],
+      "q": {
+        "en": "Two siblings arrive in different parts of a relief camp. What most directly helps reunite them?",
+        "hi": "दो भाई शिविर के अलग हिस्सों में पहुँच गए। उन्हें फिर मिलाने में क्या सबसे सीधे मदद करेगा?"
+      },
+      "solution": {
+        "en": "Registration helps match relatives’ names and locations.",
+        "hi": "पंजीकरण से परिजनों के नाम और ठिकाने मिलाए जा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.reunification",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Provision of sanitary toilets",
+          "hi": "स्वच्छ शौचालय की व्यवस्था"
+        },
+        {
+          "en": "Accessible entry and support",
+          "hi": "सुलभ प्रवेश और सहायक व्यवस्था"
+        },
+        {
+          "en": "Registration and family reunification",
+          "hi": "पंजीकरण और परिवारों का मिलान"
+        },
+        {
+          "en": "Checking essential medication needs",
+          "hi": "जरूरी दवाओं की जाँच"
+        }
+      ],
+      "q": {
+        "en": "What should the camp prioritize for people who need ongoing treatment?",
+        "hi": "शिविर में नियमित उपचार ले रहे लोगों के लिए किस काम को प्राथमिकता दें?"
+      },
+      "solution": {
+        "en": "Identifying medication needs early helps keep treatment going.",
+        "hi": "दवा की जरूरत पहले पहचानने से उपचार जारी रखने में मदद मिलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.continuity-of-care",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Checking essential medication needs",
+          "hi": "जरूरी दवाओं की जाँच"
+        },
+        {
+          "en": "Accessible entry and support",
+          "hi": "सुलभ प्रवेश और सहायक व्यवस्था"
+        },
+        {
+          "en": "Provision of sanitary toilets",
+          "hi": "स्वच्छ शौचालय की व्यवस्था"
+        },
+        {
+          "en": "Registration and family reunification",
+          "hi": "पंजीकरण और परिवारों का मिलान"
+        }
+      ],
+      "q": {
+        "en": "What directly helps if a person using a wheelchair cannot enter the camp easily?",
+        "hi": "व्हीलचेयर से शिविर में पहुँचने में दिक्कत हो तो कौन-सा सुधार सबसे सीधा है?"
+      },
+      "solution": {
+        "en": "Accessible entry and assistance reduce barriers.",
+        "hi": "सुलभ प्रवेश और जरूरत के अनुसार सहायता से बाधा घटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.accessible-camp",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Accessible entry and support",
+          "hi": "सुलभ प्रवेश और सहायक व्यवस्था"
+        },
+        {
+          "en": "Provision of sanitary toilets",
+          "hi": "स्वच्छ शौचालय की व्यवस्था"
+        },
+        {
+          "en": "Checking essential medication needs",
+          "hi": "जरूरी दवाओं की जाँच"
+        },
+        {
+          "en": "Registration and family reunification",
+          "hi": "पंजीकरण और परिवारों का मिलान"
+        }
+      ],
+      "q": {
+        "en": "What helps reduce the risks of open defecation near the living area of a camp?",
+        "hi": "शिविर के रहने वाले हिस्से में खुले में मलत्याग से होने वाला जोखिम कैसे घटाएँ?"
+      },
+      "solution": {
+        "en": "Sanitary toilets help keep waste away from living areas and water.",
+        "hi": "स्वच्छ शौचालय मल को रहने और जल के क्षेत्रों से अलग रखने में मदद करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.camp-sanitation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Follow local instructions once shaking stops",
+          "hi": "झटके रुकने पर स्थानीय निर्देशों का पालन"
+        },
+        {
+          "en": "Choose a safe assembly point beforehand",
+          "hi": "सुरक्षित एकत्रीकरण स्थल पहले तय करना"
+        },
+        {
+          "en": "Clear the route and repeat the drill",
+          "hi": "मार्ग में बाधा हटाकर नया अभ्यास"
+        },
+        {
+          "en": "Report the missing person's last known location",
+          "hi": "लापता व्यक्ति की अंतिम ज्ञात जगह बताना"
+        }
+      ],
+      "q": {
+        "en": "Items block a doorway during an evacuation drill. What improvement follows?",
+        "hi": "निकासी अभ्यास में रखा सामान दरवाजे की राह रोकता मिला। क्या सुधार करें?"
+      },
+      "solution": {
+        "en": "Clearing the obstruction and running the drill again tests the fix.",
+        "hi": "बाधा हटाकर दोबारा अभ्यास करने से सुधार की जाँच होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.drill-improvement",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Report the missing person's last known location",
+          "hi": "लापता व्यक्ति की अंतिम ज्ञात जगह बताना"
+        },
+        {
+          "en": "Clear the route and repeat the drill",
+          "hi": "मार्ग में बाधा हटाकर नया अभ्यास"
+        },
+        {
+          "en": "Follow local instructions once shaking stops",
+          "hi": "झटके रुकने पर स्थानीय निर्देशों का पालन"
+        },
+        {
+          "en": "Choose a safe assembly point beforehand",
+          "hi": "सुरक्षित एकत्रीकरण स्थल पहले तय करना"
+        }
+      ],
+      "q": {
+        "en": "One student is missing from the headcount. What can directly help rescuers search?",
+        "hi": "गिनती में एक छात्र कम है। खोज में बचाव दल की सीधे क्या मदद करेगी?"
+      },
+      "solution": {
+        "en": "The last known location gives responders a starting point.",
+        "hi": "अंतिम ज्ञात स्थान से खोज शुरू करने की दिशा मिलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.missing-student",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Follow local instructions once shaking stops",
+          "hi": "झटके रुकने पर स्थानीय निर्देशों का पालन"
+        },
+        {
+          "en": "Report the missing person's last known location",
+          "hi": "लापता व्यक्ति की अंतिम ज्ञात जगह बताना"
+        },
+        {
+          "en": "Choose a safe assembly point beforehand",
+          "hi": "सुरक्षित एकत्रीकरण स्थल पहले तय करना"
+        },
+        {
+          "en": "Clear the route and repeat the drill",
+          "hi": "मार्ग में बाधा हटाकर नया अभ्यास"
+        }
+      ],
+      "q": {
+        "en": "How can a school make clear where all classes should gather after an emergency evacuation?",
+        "hi": "आपात स्थिति में बाहर निकली सभी कक्षाएँ कहाँ मिलेंगी, यह स्पष्ट करने का उपाय क्या है?"
+      },
+      "solution": {
+        "en": "A prearranged safe point gives every class the same destination.",
+        "hi": "पूर्वनिर्धारित सुरक्षित स्थल सभी दलों को एक जगह पहुँचने देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.school-planning",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH30-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Report the missing person's last known location",
+          "hi": "लापता व्यक्ति की अंतिम ज्ञात जगह बताना"
+        },
+        {
+          "en": "Follow local instructions once shaking stops",
+          "hi": "झटके रुकने पर स्थानीय निर्देशों का पालन"
+        },
+        {
+          "en": "Clear the route and repeat the drill",
+          "hi": "मार्ग में बाधा हटाकर नया अभ्यास"
+        },
+        {
+          "en": "Choose a safe assembly point beforehand",
+          "hi": "सुरक्षित एकत्रीकरण स्थल पहले तय करना"
+        }
+      ],
+      "q": {
+        "en": "Shaking has stopped and a wall has a new crack. What guidance should be used when leaving?",
+        "hi": "झटके रुक गए और दीवार में नई दरार दिखी। इमारत से हटने में क्या मार्गदर्शन अपनाएँ?"
+      },
+      "solution": {
+        "en": "Local instructions account for safe routes and evacuation conditions.",
+        "hi": "स्थानीय निर्देश उपलब्ध सुरक्षित मार्ग और निकासी की स्थिति बताते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH30.after-shaking",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Emergency Life-Saving Management",
+    "hi": "जीवन रक्षक आकस्मिक प्रबंधन"
+  },
+  "version": "1.0"
+}

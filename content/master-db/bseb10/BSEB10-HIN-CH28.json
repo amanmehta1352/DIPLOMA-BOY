@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH28",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Sujata",
+          "hi": "सुजाता"
+        },
+        {
+          "en": "Ishwar Petlikar",
+          "hi": "ईश्वर पेटलीकर"
+        },
+        {
+          "en": "Ramdhari Singh Dinkar",
+          "hi": "रामधारी सिंह दिनकर"
+        },
+        {
+          "en": "Agyeya",
+          "hi": "अज्ञेय"
+        }
+      ],
+      "q": {
+        "en": "Who wrote the story Nagar?",
+        "hi": "नगर कहानी किस लेखक की रचना है?"
+      },
+      "solution": {
+        "en": "Nagar is written by Sujata.",
+        "hi": "नगर की रचनाकार सुजाता हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.writer",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gujarati",
+          "hi": "गुजराती"
+        },
+        {
+          "en": "Bengali",
+          "hi": "बंगला"
+        },
+        {
+          "en": "Marathi",
+          "hi": "मराठी"
+        },
+        {
+          "en": "Tamil",
+          "hi": "तमिल"
+        }
+      ],
+      "q": {
+        "en": "In which language was Nagar originally written?",
+        "hi": "नगर का मूल पाठ किस भाषा में है?"
+      },
+      "solution": {
+        "en": "The story was translated from Tamil into Hindi.",
+        "hi": "कहानी तमिल से हिंदी में अनूदित है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.translation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "K. A. Jamuna",
+          "hi": "के. ए. जमुना"
+        },
+        {
+          "en": "Sujata",
+          "hi": "सुजाता"
+        },
+        {
+          "en": "Premchand",
+          "hi": "प्रेमचंद"
+        },
+        {
+          "en": "Mahadevi Verma",
+          "hi": "महादेवी वर्मा"
+        }
+      ],
+      "q": {
+        "en": "Who translated Nagar into Hindi?",
+        "hi": "नगर का हिंदी अनुवाद किसने किया?"
+      },
+      "solution": {
+        "en": "K. A. Jamuna is credited as the translator.",
+        "hi": "स्रोत में के. ए. जमुना अनुवादक हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.translation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Kusum",
+          "hi": "कुसुम"
+        },
+        {
+          "en": "Mangu",
+          "hi": "मंगु"
+        },
+        {
+          "en": "Nanjamma",
+          "hi": "नंजम्मा"
+        },
+        {
+          "en": "Valli Ammal",
+          "hi": "वल्लि अम्माल"
+        }
+      ],
+      "q": {
+        "en": "What is the name of Pappati’s mother?",
+        "hi": "पाप्पाति की माँ का नाम क्या है?"
+      },
+      "solution": {
+        "en": "Valli Ammal brings her daughter Pappati for treatment.",
+        "hi": "वल्लि अम्माल अपनी बेटी पाप्पाति को इलाज के लिए लाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Patna",
+          "hi": "पटना"
+        },
+        {
+          "en": "Mysuru",
+          "hi": "मैसूर"
+        },
+        {
+          "en": "Madurai",
+          "hi": "मदुरै"
+        },
+        {
+          "en": "Mumbai",
+          "hi": "मुंबई"
+        }
+      ],
+      "q": {
+        "en": "Where is the main hospital in the story located?",
+        "hi": "कहानी में मुख्य अस्पताल कहाँ स्थित है?"
+      },
+      "solution": {
+        "en": "The main setting is a hospital in Madurai.",
+        "hi": "घटनाओं का मुख्य स्थान मदुरै का अस्पताल है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "For her daughter’s medical care",
+          "hi": "बेटी की चिकित्सा के लिए"
+        },
+        {
+          "en": "For her daughter’s wedding",
+          "hi": "बेटी की शादी के लिए"
+        },
+        {
+          "en": "For employment",
+          "hi": "नौकरी के लिए"
+        },
+        {
+          "en": "For business",
+          "hi": "व्यापार करने के लिए"
+        }
+      ],
+      "q": {
+        "en": "Why does Valli Ammal come to the city?",
+        "hi": "वल्लि अम्माल नगर क्यों पहुँचती है?"
+      },
+      "solution": {
+        "en": "Her daughter is ill and needs treatment.",
+        "hi": "उसकी बेटी बीमार है और उसे चिकित्सा चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Envy of the patient",
+          "hi": "रोगी से ईर्ष्या"
+        },
+        {
+          "en": "Concern for the patient",
+          "hi": "रोगी के प्रति संवेदनशीलता"
+        },
+        {
+          "en": "Desire for entertainment",
+          "hi": "मनोरंजन की चाह"
+        },
+        {
+          "en": "Attraction to the village",
+          "hi": "गाँव के प्रति आकर्षण"
+        }
+      ],
+      "q": {
+        "en": "Which quality is evident in the senior doctor’s response?",
+        "hi": "वरिष्ठ डॉक्टर की प्रतिक्रिया से कौन-सा गुण प्रकट होता है?"
+      },
+      "solution": {
+        "en": "The doctor recognizes the severity and seeks immediate admission.",
+        "hi": "डॉक्टर गंभीरता समझकर तत्काल भर्ती चाहते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Natural disaster",
+          "hi": "प्राकृतिक आपदा"
+        },
+        {
+          "en": "Administrative procedures",
+          "hi": "प्रशासनिक प्रक्रिया"
+        },
+        {
+          "en": "Language examination",
+          "hi": "भाषाई परीक्षा"
+        },
+        {
+          "en": "Family celebration",
+          "hi": "परिवार का उत्सव"
+        }
+      ],
+      "q": {
+        "en": "What mainly obstructs implementation of the doctor’s decision?",
+        "hi": "डॉक्टर के निर्णय को लागू करने में मुख्य रुकावट किस प्रकार की है?"
+      },
+      "solution": {
+        "en": "Slips, counters and bed arrangements delay care.",
+        "hi": "पर्ची, काउंटर और बिस्तर की प्रक्रिया उपचार में देरी करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Toward the bus station",
+          "hi": "बस अड्डे की ओर"
+        },
+        {
+          "en": "Toward a railway factory",
+          "hi": "रेल कारखाने की ओर"
+        },
+        {
+          "en": "Toward a school",
+          "hi": "विद्यालय की ओर"
+        },
+        {
+          "en": "Toward a courthouse",
+          "hi": "न्यायालय की ओर"
+        }
+      ],
+      "q": {
+        "en": "Where does the mother head after leaving the hospital?",
+        "hi": "अस्पताल से निकलने के बाद माँ किस ओर जाती है?"
+      },
+      "solution": {
+        "en": "She heads toward the bus station to return to her village.",
+        "hi": "वह बेटी को लेकर गाँव लौटने के लिए बस अड्डे की ओर जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Village teacher",
+          "hi": "गाँव का शिक्षक"
+        },
+        {
+          "en": "Bus driver",
+          "hi": "बस चालक"
+        },
+        {
+          "en": "Senior doctor",
+          "hi": "वरिष्ठ डॉक्टर"
+        },
+        {
+          "en": "Shopkeeper",
+          "hi": "दुकानदार"
+        }
+      ],
+      "q": {
+        "en": "Who later orders a search for the mother?",
+        "hi": "माँ को खोजने का निर्देश बाद में कौन देता है?"
+      },
+      "solution": {
+        "en": "The senior doctor tries to find and admit the patient.",
+        "hi": "वरिष्ठ डॉक्टर मरीज को ढूँढकर भर्ती कराने का प्रयास करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Constructing the hospital",
+          "hi": "अस्पताल का निर्माण"
+        },
+        {
+          "en": "Selling bus tickets",
+          "hi": "बस टिकट बेचना"
+        },
+        {
+          "en": "Preparing meals only",
+          "hi": "केवल भोजन बनाना"
+        },
+        {
+          "en": "Examining patients without admission",
+          "hi": "बिना भर्ती रोगियों की जाँच"
+        }
+      ],
+      "q": {
+        "en": "What is the function of an outpatient department?",
+        "hi": "बहिरंग विभाग का कार्य क्या है?"
+      },
+      "solution": {
+        "en": "Outpatients can receive consultation without admission.",
+        "hi": "बहिरंग विभाग में रोगी भर्ती हुए बिना परामर्श पा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.meaning",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Prayer",
+          "hi": "प्रार्थना"
+        },
+        {
+          "en": "Signature",
+          "hi": "हस्ताक्षर"
+        },
+        {
+          "en": "Departure",
+          "hi": "प्रस्थान"
+        },
+        {
+          "en": "Permit",
+          "hi": "अनुमति पत्र"
+        }
+      ],
+      "q": {
+        "en": "What is a synonym of dastakhat?",
+        "hi": "दस्तखत शब्द का समानार्थी क्या है?"
+      },
+      "solution": {
+        "en": "Dastakhat means signature.",
+        "hi": "दस्तखत का अर्थ हस्ताक्षर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.meaning",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "The highest official",
+          "hi": "सबसे बड़ा अधिकारी"
+        },
+        {
+          "en": "An independent traveler",
+          "hi": "स्वतंत्र यात्री"
+        },
+        {
+          "en": "A person working under an official",
+          "hi": "किसी अधिकारी के निर्देशन में काम करने वाला"
+        },
+        {
+          "en": "A patient visiting a hospital",
+          "hi": "अस्पताल में आया रोगी"
+        }
+      ],
+      "q": {
+        "en": "Who is called a subordinate?",
+        "hi": "अधीनस्थ किसे कहते हैं?"
+      },
+      "solution": {
+        "en": "A subordinate works under an official’s direction.",
+        "hi": "अधीनस्थ अधिकारी के निर्देश में कार्य करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.meaning",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Unnecessary waiting",
+          "hi": "अनावश्यक प्रतीक्षा"
+        },
+        {
+          "en": "Festival preparations",
+          "hi": "उत्सव की तैयारी"
+        },
+        {
+          "en": "Immediate necessary action",
+          "hi": "तत्काल आवश्यक कार्रवाई"
+        },
+        {
+          "en": "Next year’s planning",
+          "hi": "अगले वर्ष की योजना"
+        }
+      ],
+      "q": {
+        "en": "What should take priority in an emergency?",
+        "hi": "आपात स्थिति में किस बात को प्राथमिकता मिलनी चाहिए?"
+      },
+      "solution": {
+        "en": "Delay in an emergency can be serious.",
+        "hi": "आपात स्थिति में विलंब गंभीर हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.meaning",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Procedural and paperwork tasks",
+          "hi": "नियमगत और कागजी काम"
+        },
+        {
+          "en": "Change in weather",
+          "hi": "मौसम में बदलाव"
+        },
+        {
+          "en": "Family memory",
+          "hi": "परिवार की स्मृति"
+        },
+        {
+          "en": "Sports competition",
+          "hi": "खेल की प्रतियोगिता"
+        }
+      ],
+      "q": {
+        "en": "What does formality refer to here?",
+        "hi": "औपचारिकता का संदर्भ यहाँ किससे है?"
+      },
+      "solution": {
+        "en": "Admission paperwork constitutes formalities.",
+        "hi": "भर्ती के लिए कागजी नियम औपचारिकताएँ हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.meaning",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "To manufacture medicine",
+          "hi": "दवा बनाने के लिए"
+        },
+        {
+          "en": "To record information or instructions",
+          "hi": "जानकारी या निर्देश दर्ज करने के लिए"
+        },
+        {
+          "en": "To put a patient to sleep",
+          "hi": "रोगी को सुलाने के लिए"
+        },
+        {
+          "en": "To measure body temperature",
+          "hi": "शरीर का ताप मापने के लिए"
+        }
+      ],
+      "q": {
+        "en": "What is a slip used for in a hospital?",
+        "hi": "पर्ची का उपयोग अस्पताल में किस लिए होता है?"
+      },
+      "solution": {
+        "en": "A slip is a paper carrying information or instructions.",
+        "hi": "पर्ची सूचना और निर्देश पहुँचाने वाला कागज है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.meaning",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Their being always identical",
+          "hi": "दोनों का हमेशा एक होना"
+        },
+        {
+          "en": "The pointlessness of help",
+          "hi": "मदद की अनावश्यकता"
+        },
+        {
+          "en": "A gap in access to services",
+          "hi": "सुविधा तक पहुँच में अंतर"
+        },
+        {
+          "en": "Perfect rural facilities",
+          "hi": "ग्रामीण सुविधा की पूर्णता"
+        }
+      ],
+      "q": {
+        "en": "What does the story reveal about available facilities and actual help?",
+        "hi": "अस्पताल की उपलब्ध सुविधा और वास्तविक मदद के बीच कहानी क्या दिखाती है?"
+      },
+      "solution": {
+        "en": "Procedures keep the patient from accessing available facilities.",
+        "hi": "सुविधा होने के बावजूद प्रक्रिया मरीज को उससे दूर रखती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Greed to settle in the city",
+          "hi": "शहर में बसने का लोभ"
+        },
+        {
+          "en": "Desire for fame",
+          "hi": "प्रसिद्धि पाने की इच्छा"
+        },
+        {
+          "en": "Concern for her daughter",
+          "hi": "बेटी की चिंता"
+        },
+        {
+          "en": "Indifference to family",
+          "hi": "परिवार से उदासीनता"
+        }
+      ],
+      "q": {
+        "en": "What does Valli Ammal’s journey reveal?",
+        "hi": "वल्लि अम्माल की यात्रा उसके किस भाव को दर्शाती है?"
+      },
+      "solution": {
+        "en": "She travels from her village seeking care.",
+        "hi": "वह इलाज की आशा में गाँव से नगर आती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "There are no doctors there",
+          "hi": "वहाँ कोई डॉक्टर नहीं है"
+        },
+        {
+          "en": "Its procedures and surroundings are unfamiliar",
+          "hi": "नियम और स्थान उसके लिए अपरिचित हैं"
+        },
+        {
+          "en": "She is healthy",
+          "hi": "वह स्वस्थ है"
+        },
+        {
+          "en": "It is only a school",
+          "hi": "वहाँ केवल स्कूल है"
+        }
+      ],
+      "q": {
+        "en": "Why does the hospital environment become difficult for the mother?",
+        "hi": "माँ के लिए अस्पताल का वातावरण कठिन क्यों बनता है?"
+      },
+      "solution": {
+        "en": "The mother lacks clear guidance in an unfamiliar system.",
+        "hi": "अपरिचित व्यवस्था में माँ को स्पष्ट मार्गदर्शन नहीं मिलता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Distance between village and sea",
+          "hi": "गाँव और समुद्र की दूरी"
+        },
+        {
+          "en": "Personal friendship between two doctors",
+          "hi": "दो चिकित्सकों की व्यक्तिगत मित्रता"
+        },
+        {
+          "en": "Urgent medical need versus procedural delay",
+          "hi": "तत्काल चिकित्सा की जरूरत और प्रक्रियागत देरी"
+        },
+        {
+          "en": "Competition between school and market",
+          "hi": "विद्यालय और बाजार की प्रतिस्पर्धा"
+        }
+      ],
+      "q": {
+        "en": "What contrast exists between the senior doctor and the admission process?",
+        "hi": "वरिष्ठ डॉक्टर और भर्ती प्रक्रिया के बीच कौन-सा विरोध है?"
+      },
+      "solution": {
+        "en": "The doctor wants immediate admission, but procedures consume time.",
+        "hi": "डॉक्टर तुरंत भर्ती चाहते हैं लेकिन प्रक्रिया में समय निकलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Modern facilities exist but may be hard to access",
+          "hi": "आधुनिक सुविधा होते हुए भी उस तक पहुँचना कठिन है"
+        },
+        {
+          "en": "Cities have no medical knowledge",
+          "hi": "नगर में कोई चिकित्सा ज्ञान नहीं होता"
+        },
+        {
+          "en": "Every rural patient recovers without effort",
+          "hi": "हर ग्रामीण रोगी बिना प्रयास ठीक होता है"
+        },
+        {
+          "en": "All urban rules disappear",
+          "hi": "सभी शहरी नियम समाप्त हो जाते हैं"
+        }
+      ],
+      "q": {
+        "en": "What paradox does the title The City highlight?",
+        "hi": "कहानी का शीर्षक नगर किस विरोधाभास पर ध्यान दिलाता है?"
+      },
+      "solution": {
+        "en": "The title captures both the facility and the difficulty of accessing it.",
+        "hi": "शीर्षक सुविधा और उसके उपयोग की कठिनाई दोनों को समेटता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Excitement of victory",
+          "hi": "विजय का उत्साह"
+        },
+        {
+          "en": "Amusement",
+          "hi": "मजाक का आनंद"
+        },
+        {
+          "en": "Business satisfaction",
+          "hi": "व्यापारिक संतोष"
+        },
+        {
+          "en": "Fear and confusion",
+          "hi": "घबराहट और असमंजस"
+        }
+      ],
+      "q": {
+        "en": "In what state of mind does the mother decide to return to her village?",
+        "hi": "माँ गाँव की ओर लौटने का निर्णय किस मनोदशा में करती है?"
+      },
+      "solution": {
+        "en": "Confused by hospital procedures, she becomes frightened.",
+        "hi": "अस्पताल में उलझकर वह भयभीत हो जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only through vague hints",
+          "hi": "केवल अस्पष्ट संकेतों से"
+        },
+        {
+          "en": "Only in difficult terms",
+          "hi": "सिर्फ कठिन शब्दों में"
+        },
+        {
+          "en": "Without communicating with patients",
+          "hi": "बिना रोगी से संवाद के"
+        },
+        {
+          "en": "Clearly and understandably",
+          "hi": "स्पष्ट और समझने योग्य ढंग से"
+        }
+      ],
+      "q": {
+        "en": "What does the story suggest about giving medical instructions?",
+        "hi": "कहानी में चिकित्सा संबंधी निर्देश कैसे दिए जाने चाहिए, इसका क्या संकेत मिलता है?"
+      },
+      "solution": {
+        "en": "Clear instructions could have guided the mother to the right service.",
+        "hi": "स्पष्ट निर्देश माँ को सही सेवा तक पहुँचा सकते थे।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Departure, hospital arrival, journey begins, order issued",
+          "hi": "वापस निकलना, अस्पताल पहुँचना, यात्रा शुरू करना, निर्देश मिलना"
+        },
+        {
+          "en": "Hospital arrival, admission order, procedural delay, departure",
+          "hi": "अस्पताल पहुँचना, भर्ती का निर्देश, प्रक्रियागत देरी, वापस निकलना"
+        },
+        {
+          "en": "Admission, recovery at home, hospital arrival, receiving a slip",
+          "hi": "भर्ती, घर में स्वस्थ होना, अस्पताल पहुँचना, पर्ची लेना"
+        },
+        {
+          "en": "Celebration, shopping, school, hospital construction",
+          "hi": "उत्सव, खरीदारी, विद्यालय, अस्पताल निर्माण"
+        }
+      ],
+      "q": {
+        "en": "Which sequence of events is correct?",
+        "hi": "कहानी में घटनाओं का कौन-सा क्रम सही है?"
+      },
+      "solution": {
+        "en": "The mother arrives at the hospital and leaves after delays.",
+        "hi": "माँ पहले अस्पताल आती है और देरी के बाद वहाँ से निकलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "A beautiful description of the city",
+          "hi": "नगर का सुंदर वर्णन"
+        },
+        {
+          "en": "Market profit",
+          "hi": "बाजार का लाभ"
+        },
+        {
+          "en": "The seriously ill patient not receiving timely help",
+          "hi": "गंभीर रोगी को समय पर मदद न मिलना"
+        },
+        {
+          "en": "Entertainment during the bus ride",
+          "hi": "बस यात्रा का मनोरंजन"
+        }
+      ],
+      "q": {
+        "en": "What increases the reader’s concern in the story?",
+        "hi": "कहानी में पाठक की चिंता किस कारण बढ़ती है?"
+      },
+      "solution": {
+        "en": "Admission delays heighten concern about the daughter’s treatment.",
+        "hi": "भर्ती में देरी से बेटी के उपचार को लेकर चिंता बढ़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "School admission",
+          "hi": "विद्यालय में प्रवेश"
+        },
+        {
+          "en": "Sale of crops",
+          "hi": "फसल की बिक्री"
+        },
+        {
+          "en": "Construction of a new home",
+          "hi": "नए घर का निर्माण"
+        },
+        {
+          "en": "Specialist medical care",
+          "hi": "विशेषज्ञ चिकित्सा"
+        }
+      ],
+      "q": {
+        "en": "What does the hospital in Madurai offer the rural mother hope of?",
+        "hi": "मदुरै का अस्पताल ग्रामीण माँ को किस चीज की आशा देता है?"
+      },
+      "solution": {
+        "en": "She comes to the city seeking advanced medical care.",
+        "hi": "वह बड़ी चिकित्सा सुविधा पाने के लिए नगर आती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.setting",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "The decision has nothing to do with the patient",
+          "hi": "निर्णय का रोगी से कोई संबंध नहीं है"
+        },
+        {
+          "en": "It must be implemented in time",
+          "hi": "उसे समय पर व्यवहार में लागू करना आवश्यक है"
+        },
+        {
+          "en": "Decisions are always wrong",
+          "hi": "निर्णय हमेशा गलत होता है"
+        },
+        {
+          "en": "Paperwork automatically cures patients",
+          "hi": "सभी कागज स्वतः उपचार करते हैं"
+        }
+      ],
+      "q": {
+        "en": "Why is a correct medical decision alone insufficient in the story?",
+        "hi": "कहानी के अनुसार केवल सही चिकित्सा निर्णय पर्याप्त क्यों नहीं है?"
+      },
+      "solution": {
+        "en": "A medical decision benefits a patient only when implemented.",
+        "hi": "चिकित्सा का लाभ तभी मिलता है जब निर्णय रोगी तक पहुँचे।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Its people and ways are familiar",
+          "hi": "वहाँ के लोग और तरीके उसके परिचित हैं"
+        },
+        {
+          "en": "Every illness is cured immediately there",
+          "hi": "वहाँ हर बीमारी तुरंत ठीक होती है"
+        },
+        {
+          "en": "Nobody lives there",
+          "hi": "वहाँ कोई व्यक्ति नहीं रहता"
+        },
+        {
+          "en": "A doctor’s order is never needed there",
+          "hi": "वहाँ डॉक्टर के आदेश की जरूरत नहीं होती"
+        }
+      ],
+      "q": {
+        "en": "Why might the mother find her village more comfortable than the city?",
+        "hi": "माँ अपने गाँव को नगर की अपेक्षा अधिक सहज क्यों मान सकती है?"
+      },
+      "solution": {
+        "en": "Distressed by the unfamiliar city, the mother returns toward familiar local ways.",
+        "hi": "अपरिचित नगर से परेशान माँ परिचित स्थानीय उपायों की ओर लौटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Patients should always be left alone",
+          "hi": "रोगी को हर हाल में अकेला छोड़ना चाहिए"
+        },
+        {
+          "en": "Entertainment should precede treatment",
+          "hi": "चिकित्सा से पहले मनोरंजन होना चाहिए"
+        },
+        {
+          "en": "All rural travel should be stopped",
+          "hi": "सभी ग्रामीण यात्राएँ रोक देनी चाहिए"
+        },
+        {
+          "en": "Healthcare should be accessible and supportive",
+          "hi": "स्वास्थ्य सेवा सुलभ और सहयोगपूर्ण होनी चाहिए"
+        }
+      ],
+      "q": {
+        "en": "Which social message emerges from Nagar?",
+        "hi": "नगर की घटनाओं से कौन-सा सामाजिक संदेश निकलता है?"
+      },
+      "solution": {
+        "en": "Compassionate support and timely action are essential for patients.",
+        "hi": "संवेदनशील सहायता और समय पर कार्रवाई मरीज के लिए आवश्यक हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH28-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Pappati is immediately declared healthy",
+          "hi": "पाप्पाति को तुरंत स्वस्थ घोषित किया जाता है"
+        },
+        {
+          "en": "The mother becomes a hospital official",
+          "hi": "माँ अस्पताल की अधिकारी बन जाती है"
+        },
+        {
+          "en": "The doctor denies the need for treatment",
+          "hi": "डॉक्टर उपचार की जरूरत से इनकार करते हैं"
+        },
+        {
+          "en": "The attempt to admit the patient in time does not succeed",
+          "hi": "समय पर भर्ती कराने का प्रयास सफल नहीं हो पाता"
+        }
+      ],
+      "q": {
+        "en": "Based on the source, which statement about the ending is correct?",
+        "hi": "स्रोत के आधार पर कहानी के अंत के बारे में कौन-सा कथन सही है?"
+      },
+      "solution": {
+        "en": "The mother leaves and the later attempt does not succeed in time.",
+        "hi": "माँ निकल जाती है और बाद का प्रयास समय पर फल नहीं देता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH28.interpretation",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "The City",
+    "hi": "नगर"
+  },
+  "version": "1.0"
+}

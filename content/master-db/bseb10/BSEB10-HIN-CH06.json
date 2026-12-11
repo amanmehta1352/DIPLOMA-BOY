@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH06",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Girdhar",
+          "hi": "गिरधर"
+        },
+        {
+          "en": "Dilbahadur",
+          "hi": "दिलबहादुर"
+        },
+        {
+          "en": "Kishore",
+          "hi": "किशोर"
+        },
+        {
+          "en": "Khokha",
+          "hi": "खोखा"
+        }
+      ],
+      "q": {
+        "en": "What is Bahadur’s original name?",
+        "hi": "बहादुर का मूल नाम क्या है?"
+      },
+      "solution": {
+        "en": "He introduces himself as Dilbahadur.",
+        "hi": "दिलबहादुर। बालक अपना नाम दिलबहादुर बताता है और घर में उसे बहादुर कहा जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.original-name",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "A school holiday",
+          "hi": "स्कूल की छुट्टी होने से"
+        },
+        {
+          "en": "Bahadur singing for the first time",
+          "hi": "बहादुर के पहली बार गाने से"
+        },
+        {
+          "en": "Bahadur being blamed after money goes missing",
+          "hi": "रुपये खोने पर बहादुर पर आरोप लगने से"
+        },
+        {
+          "en": "Reading a job advertisement",
+          "hi": "नौकरी का विज्ञापन पढ़ने से"
+        }
+      ],
+      "q": {
+        "en": "What changes the atmosphere in the house most sharply?",
+        "hi": "घर के वातावरण में सबसे बड़ा बदलाव किस घटना से आता है?"
+      },
+      "solution": {
+        "en": "The accusation brings a long period of mistreatment to a head.",
+        "hi": "रुपये खोने पर बहादुर पर आरोप लगने से। आरोप उसके साथ लंबे समय से हो रहे बुरे व्यवहार को निर्णायक स्थिति तक पहुँचा देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.accusation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "A member of the family that employs Bahadur",
+          "hi": "बहादुर को काम पर रखने वाले परिवार का सदस्य"
+        },
+        {
+          "en": "A stranger met while travelling",
+          "hi": "यात्रा में मिलने वाला अजनबी"
+        },
+        {
+          "en": "Bahadur’s classmate",
+          "hi": "बहादुर का सहपाठी"
+        },
+        {
+          "en": "An investigating officer from outside",
+          "hi": "बाहर से जाँच करने वाला अधिकारी"
+        }
+      ],
+      "q": {
+        "en": "What is the narrator’s position in the story?",
+        "hi": "कहानी का कथावाचक कौन-सी स्थिति में है?"
+      },
+      "solution": {
+        "en": "The story is told from inside the household.",
+        "hi": "बहादुर को काम पर रखने वाले परिवार का सदस्य। कथा घर के भीतर से कही गई है और कथावाचक अपनी भूमिका भी देखता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.narrator",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rivalry",
+          "hi": "प्रतियोगिता"
+        },
+        {
+          "en": "Celebration",
+          "hi": "जश्न"
+        },
+        {
+          "en": "Pride",
+          "hi": "गर्व"
+        },
+        {
+          "en": "Regret",
+          "hi": "पछतावा"
+        }
+      ],
+      "q": {
+        "en": "What does the family feel after Bahadur leaves?",
+        "hi": "बहादुर के जाने के बाद घरवालों में कौन-सा भाव दिखता है?"
+      },
+      "solution": {
+        "en": "His departure makes the family reconsider its conduct.",
+        "hi": "पछतावा। उसके जाने से परिवार अपने व्यवहार और उसके महत्व पर विचार करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.regret",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Yatindra Mishra",
+          "hi": "यतींद्र मिश्र"
+        },
+        {
+          "en": "Amarkant",
+          "hi": "अमरकांत"
+        },
+        {
+          "en": "Nalin Vilochan Sharma",
+          "hi": "नलिन विलोचन शर्मा"
+        },
+        {
+          "en": "Vinod Kumar Shukla",
+          "hi": "विनोद कुमार शुक्ल"
+        }
+      ],
+      "q": {
+        "en": "Who wrote ‘Bahadur’?",
+        "hi": "‘बहादुर’ के रचनाकार कौन हैं?"
+      },
+      "solution": {
+        "en": "Amarkant wrote this story about a child domestic worker.",
+        "hi": "अमरकांत ने बाल घरेलू कामगार के अनुभव पर यह कहानी लिखी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.author",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bhutan",
+          "hi": "भूटान"
+        },
+        {
+          "en": "Bangladesh",
+          "hi": "बांग्लादेश"
+        },
+        {
+          "en": "Nepal",
+          "hi": "नेपाल"
+        },
+        {
+          "en": "India",
+          "hi": "भारत"
+        }
+      ],
+      "q": {
+        "en": "Which country is Bahadur from?",
+        "hi": "बहादुर मूल रूप से किस देश का बालक है?"
+      },
+      "solution": {
+        "en": "Bahadur is a Nepali boy in the story.",
+        "hi": "बहादुर कहानी में नेपाली बालक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.nepal",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "A relative’s",
+          "hi": "एक रिश्तेदार के"
+        },
+        {
+          "en": "Bahadur’s classmate’s",
+          "hi": "बहादुर के सहपाठी की"
+        },
+        {
+          "en": "A neighbouring shopkeeper’s",
+          "hi": "पड़ोस के व्यापारी की"
+        },
+        {
+          "en": "Kishore’s",
+          "hi": "किशोर की"
+        }
+      ],
+      "q": {
+        "en": "Whose harshness within the household affects Bahadur?",
+        "hi": "घर में किसकी कठोरता का बहादुर पर असर पड़ता है?"
+      },
+      "solution": {
+        "en": "Kishore’s harshness changes Bahadur’s experience.",
+        "hi": "किशोर का सख्त व्यवहार बहादुर के अनुभव को बदलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.kishore",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "A neighbouring shopkeeper’s",
+          "hi": "पड़ोस के व्यापारी की"
+        },
+        {
+          "en": "An outside investigator’s",
+          "hi": "बाहर के जाँच अधिकारी की"
+        },
+        {
+          "en": "Kishore’s",
+          "hi": "किशोर की"
+        },
+        {
+          "en": "A relative’s",
+          "hi": "एक रिश्तेदार के"
+        }
+      ],
+      "q": {
+        "en": "To whom did the missing money belong?",
+        "hi": "खोए हुए रुपये किसके थे?"
+      },
+      "solution": {
+        "en": "Suspicion falls on Bahadur when a relative’s money disappears.",
+        "hi": "रिश्तेदार के रुपये गायब होने पर शक बहादुर पर जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.money-owner",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cheerful and diligent",
+          "hi": "हँसमुख और लगनशील"
+        },
+        {
+          "en": "He leaves the household.",
+          "hi": "वह घर छोड़ देता है।"
+        },
+        {
+          "en": "He comes to do domestic work.",
+          "hi": "घर के रोज़ के काम करना"
+        },
+        {
+          "en": "They feel his absence.",
+          "hi": "उन्हें उसकी कमी महसूस होती है।"
+        }
+      ],
+      "q": {
+        "en": "What is Bahadur like in his early days at the house?",
+        "hi": "काम के शुरुआती दिनों में बहादुर कैसा दिखाई देता है?"
+      },
+      "solution": {
+        "en": "Cheerful and diligent",
+        "hi": "हँसमुख और लगनशील"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.initial-trait",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "He leaves the household.",
+          "hi": "वह घर छोड़ देता है।"
+        },
+        {
+          "en": "They feel his absence.",
+          "hi": "उन्हें उसकी कमी महसूस होती है।"
+        },
+        {
+          "en": "Cheerful and diligent",
+          "hi": "हँसमुख और लगनशील"
+        },
+        {
+          "en": "He comes to do domestic work.",
+          "hi": "घर के रोज़ के काम करना"
+        }
+      ],
+      "q": {
+        "en": "What brings Bahadur into contact with the family?",
+        "hi": "बहादुर परिवार से किस काम के लिए जुड़ता है?"
+      },
+      "solution": {
+        "en": "He comes to do domestic work.",
+        "hi": "घर के रोज़ के काम करना"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.entrance",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "They feel his absence.",
+          "hi": "उन्हें उसकी कमी महसूस होती है।"
+        },
+        {
+          "en": "He leaves the household.",
+          "hi": "वह घर छोड़ देता है।"
+        },
+        {
+          "en": "He comes to do domestic work.",
+          "hi": "घर के रोज़ के काम करना"
+        },
+        {
+          "en": "Cheerful and diligent",
+          "hi": "हँसमुख और लगनशील"
+        }
+      ],
+      "q": {
+        "en": "What does Bahadur decide after repeated mistreatment?",
+        "hi": "लगातार बुरे व्यवहार के बाद बहादुर क्या फैसला करता है?"
+      },
+      "solution": {
+        "en": "He leaves the household.",
+        "hi": "वह घर छोड़ देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.choice-to-leave",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Cheerful and diligent",
+          "hi": "हँसमुख और लगनशील"
+        },
+        {
+          "en": "He comes to do domestic work.",
+          "hi": "घर के रोज़ के काम करना"
+        },
+        {
+          "en": "They feel his absence.",
+          "hi": "उन्हें उसकी कमी महसूस होती है।"
+        },
+        {
+          "en": "He leaves the household.",
+          "hi": "वह घर छोड़ देता है।"
+        }
+      ],
+      "q": {
+        "en": "What do the people in the house notice once Bahadur is gone?",
+        "hi": "बहादुर के जाने पर घरवाले किस बात को महसूस करते हैं?"
+      },
+      "solution": {
+        "en": "They feel his absence.",
+        "hi": "उन्हें उसकी कमी महसूस होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.after-leaving",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Scolding directed at him",
+          "hi": "उसके साथ डाँट-फटकार"
+        },
+        {
+          "en": "Firm evidence for the accusation",
+          "hi": "आरोप की पुख्ता पुष्टि"
+        },
+        {
+          "en": "Its own convenience",
+          "hi": "अपनी सुविधा"
+        },
+        {
+          "en": "The child’s feelings and dignity",
+          "hi": "बच्चे की भावनाएँ और गरिमा"
+        }
+      ],
+      "q": {
+        "en": "What matters most to the family when it first wants to hire help?",
+        "hi": "परिवार नौकर रखने की शुरुआत में किस बात पर जोर देता है?"
+      },
+      "solution": {
+        "en": "Its own convenience",
+        "hi": "अपनी सुविधा"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.convenience",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Firm evidence for the accusation",
+          "hi": "आरोप की पुख्ता पुष्टि"
+        },
+        {
+          "en": "The child’s feelings and dignity",
+          "hi": "बच्चे की भावनाएँ और गरिमा"
+        },
+        {
+          "en": "Its own convenience",
+          "hi": "अपनी सुविधा"
+        },
+        {
+          "en": "Scolding directed at him",
+          "hi": "उसके साथ डाँट-फटकार"
+        }
+      ],
+      "q": {
+        "en": "What is missing from the family’s way of accusing Bahadur?",
+        "hi": "बहादुर पर आरोप लगाते समय परिवार की प्रक्रिया में क्या कमी है?"
+      },
+      "solution": {
+        "en": "Firm evidence for the accusation",
+        "hi": "आरोप की पुख्ता पुष्टि"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.accusation-evidence",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "The child’s feelings and dignity",
+          "hi": "बच्चे की भावनाएँ और गरिमा"
+        },
+        {
+          "en": "Scolding directed at him",
+          "hi": "उसके साथ डाँट-फटकार"
+        },
+        {
+          "en": "Its own convenience",
+          "hi": "अपनी सुविधा"
+        },
+        {
+          "en": "Firm evidence for the accusation",
+          "hi": "आरोप की पुख्ता पुष्टि"
+        }
+      ],
+      "q": {
+        "en": "What repeated conduct makes life worse for Bahadur?",
+        "hi": "बहादुर का अनुभव बिगाड़ने वाला रोज़ का व्यवहार क्या है?"
+      },
+      "solution": {
+        "en": "Scolding directed at him",
+        "hi": "उसके साथ डाँट-फटकार"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.daily-pattern",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Its own convenience",
+          "hi": "अपनी सुविधा"
+        },
+        {
+          "en": "The child’s feelings and dignity",
+          "hi": "बच्चे की भावनाएँ और गरिमा"
+        },
+        {
+          "en": "Firm evidence for the accusation",
+          "hi": "आरोप की पुख्ता पुष्टि"
+        },
+        {
+          "en": "Scolding directed at him",
+          "hi": "उसके साथ डाँट-फटकार"
+        }
+      ],
+      "q": {
+        "en": "What does the family overlook while focusing on housework?",
+        "hi": "घर के काम पर जोर देते हुए परिवार किस चीज़ की अनदेखी करता है?"
+      },
+      "solution": {
+        "en": "The child’s feelings and dignity",
+        "hi": "बच्चे की भावनाएँ और गरिमा"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.what-ignored",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "He has little power in the household.",
+          "hi": "घर में उसकी स्थिति कमजोर है।"
+        },
+        {
+          "en": "The event concerns school rules.",
+          "hi": "घटना का संबंध विद्यालय के नियमों से है।"
+        },
+        {
+          "en": "A family member’s own responsibility comes into view.",
+          "hi": "घरवाले की अपनी जिम्मेदारी भी सामने आती है।"
+        },
+        {
+          "en": "As stages in a pattern of increasing humiliation",
+          "hi": "गहरे होते अपमान की कड़ियों की तरह"
+        }
+      ],
+      "q": {
+        "en": "Why is Bahadur such an easy target for suspicion over the money?",
+        "hi": "रुपयों के प्रसंग में आसानी से शक बहादुर पर क्यों जाता है?"
+      },
+      "solution": {
+        "en": "He has little power in the household.",
+        "hi": "घर में उसकी स्थिति कमजोर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.critical-turn",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "He has little power in the household.",
+          "hi": "घर में उसकी स्थिति कमजोर है।"
+        },
+        {
+          "en": "A family member’s own responsibility comes into view.",
+          "hi": "घरवाले की अपनी जिम्मेदारी भी सामने आती है।"
+        },
+        {
+          "en": "The event concerns school rules.",
+          "hi": "घटना का संबंध विद्यालय के नियमों से है।"
+        },
+        {
+          "en": "As stages in a pattern of increasing humiliation",
+          "hi": "गहरे होते अपमान की कड़ियों की तरह"
+        }
+      ],
+      "q": {
+        "en": "How should the events before Bahadur’s departure be read?",
+        "hi": "बहादुर के जाने से पहले की घटनाओं को किस रूप में पढ़ना ठीक है?"
+      },
+      "solution": {
+        "en": "As stages in a pattern of increasing humiliation",
+        "hi": "गहरे होते अपमान की कड़ियों की तरह"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.build-up",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "A family member’s own responsibility comes into view.",
+          "hi": "घरवाले की अपनी जिम्मेदारी भी सामने आती है।"
+        },
+        {
+          "en": "He has little power in the household.",
+          "hi": "घर में उसकी स्थिति कमजोर है।"
+        },
+        {
+          "en": "As stages in a pattern of increasing humiliation",
+          "hi": "गहरे होते अपमान की कड़ियों की तरह"
+        },
+        {
+          "en": "The event concerns school rules.",
+          "hi": "घटना का संबंध विद्यालय के नियमों से है।"
+        }
+      ],
+      "q": {
+        "en": "What does telling the story from inside the household allow?",
+        "hi": "घर के सदस्य की दृष्टि से कही गई कथा का खास असर क्या है?"
+      },
+      "solution": {
+        "en": "A family member’s own responsibility comes into view.",
+        "hi": "घरवाले की अपनी जिम्मेदारी भी सामने आती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.point-of-view",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "The dignity of a child who does domestic work",
+          "hi": "घरेलू काम करने वाले बच्चे की गरिमा का सवाल"
+        },
+        {
+          "en": "Mistreatment was repeated.",
+          "hi": "बुरा व्यवहार बार-बार हुआ था।"
+        },
+        {
+          "en": "Early enthusiasm for work followed by a decision to leave",
+          "hi": "पहले उत्साह से काम, बाद में घर छोड़ने का फैसला"
+        },
+        {
+          "en": "The name the household uses for the main character",
+          "hi": "मुख्य पात्र को घर में दिए गए नाम से"
+        }
+      ],
+      "q": {
+        "en": "What social question does the treatment of the boy raise?",
+        "hi": "बालक के साथ व्यवहार से कहानी कौन-सा सामाजिक सवाल उठाती है?"
+      },
+      "solution": {
+        "en": "The dignity of a child who does domestic work",
+        "hi": "घरेलू काम करने वाले बच्चे की गरिमा का सवाल"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.theme",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "The dignity of a child who does domestic work",
+          "hi": "घरेलू काम करने वाले बच्चे की गरिमा का सवाल"
+        },
+        {
+          "en": "Mistreatment was repeated.",
+          "hi": "बुरा व्यवहार बार-बार हुआ था।"
+        },
+        {
+          "en": "Early enthusiasm for work followed by a decision to leave",
+          "hi": "पहले उत्साह से काम, बाद में घर छोड़ने का फैसला"
+        },
+        {
+          "en": "The name the household uses for the main character",
+          "hi": "मुख्य पात्र को घर में दिए गए नाम से"
+        }
+      ],
+      "q": {
+        "en": "What becomes clear when the earlier minor incidents are considered together?",
+        "hi": "पहले की छोटी-छोटी घटनाएँ जोड़ने से क्या साफ होता है?"
+      },
+      "solution": {
+        "en": "Mistreatment was repeated.",
+        "hi": "बुरा व्यवहार बार-बार हुआ था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.minor-events",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mistreatment was repeated.",
+          "hi": "बुरा व्यवहार बार-बार हुआ था।"
+        },
+        {
+          "en": "The dignity of a child who does domestic work",
+          "hi": "घरेलू काम करने वाले बच्चे की गरिमा का सवाल"
+        },
+        {
+          "en": "The name the household uses for the main character",
+          "hi": "मुख्य पात्र को घर में दिए गए नाम से"
+        },
+        {
+          "en": "Early enthusiasm for work followed by a decision to leave",
+          "hi": "पहले उत्साह से काम, बाद में घर छोड़ने का फैसला"
+        }
+      ],
+      "q": {
+        "en": "What is the title’s most direct reference?",
+        "hi": "शीर्षक का सीधा संबंध किससे है?"
+      },
+      "solution": {
+        "en": "The name the household uses for the main character",
+        "hi": "मुख्य पात्र को घर में दिए गए नाम से"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.title",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "The dignity of a child who does domestic work",
+          "hi": "घरेलू काम करने वाले बच्चे की गरिमा का सवाल"
+        },
+        {
+          "en": "Mistreatment was repeated.",
+          "hi": "बुरा व्यवहार बार-बार हुआ था।"
+        },
+        {
+          "en": "The name the household uses for the main character",
+          "hi": "मुख्य पात्र को घर में दिए गए नाम से"
+        },
+        {
+          "en": "Early enthusiasm for work followed by a decision to leave",
+          "hi": "पहले उत्साह से काम, बाद में घर छोड़ने का फैसला"
+        }
+      ],
+      "q": {
+        "en": "How does Bahadur’s early manner contrast with his later action?",
+        "hi": "बहादुर के आरंभिक स्वभाव और बाद के व्यवहार में फर्क कैसे दिखता है?"
+      },
+      "solution": {
+        "en": "Early enthusiasm for work followed by a decision to leave",
+        "hi": "पहले उत्साह से काम, बाद में घर छोड़ने का फैसला"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.contrast",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Treat suspicion as proof",
+          "hi": "संदेह को ही प्रमाण मानना"
+        },
+        {
+          "en": "Check the facts before blaming anyone.",
+          "hi": "दोष लगाने से पहले तथ्य जाँचना"
+        },
+        {
+          "en": "Punish the least powerful person first",
+          "hi": "पहले कमजोर व्यक्ति को सजा देना"
+        },
+        {
+          "en": "Refuse to hear the child’s account",
+          "hi": "बच्चे की बात सुनने से मना करना"
+        }
+      ],
+      "q": {
+        "en": "What would have been a fair response to the missing money?",
+        "hi": "रुपये खोने पर जिम्मेदार प्रतिक्रिया क्या होती?"
+      },
+      "solution": {
+        "en": "Check the facts before blaming anyone.",
+        "hi": "दोष लगाने से पहले तथ्य जाँचना"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.fairness",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "cleaning and other daily tasks that maintain a home",
+          "hi": "घर की सफाई और रोज़ की देखभाल के काम"
+        },
+        {
+          "en": "hurting someone’s dignity",
+          "hi": "किसी की गरिमा को ठेस पहुँचाना"
+        },
+        {
+          "en": "free of deceit and pretence",
+          "hi": "छल और दिखावे से रहित"
+        },
+        {
+          "en": "doubt about something",
+          "hi": "किसी बात पर शक"
+        }
+      ],
+      "q": {
+        "en": "What does ‘घरेलू काम’ (Housework) mean in the lesson?",
+        "hi": "पाठ में ‘घरेलू काम’ का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "‘Housework’ means ‘cleaning and other daily tasks that maintain a home’.",
+        "hi": "घरेलू काम का अर्थ है ‘घर की सफाई और रोज़ की देखभाल के काम’।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.housework",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Remorse",
+          "hi": "पछतावा"
+        },
+        {
+          "en": "Guileless",
+          "hi": "निश्छल"
+        },
+        {
+          "en": "Suspicion",
+          "hi": "संदेह"
+        },
+        {
+          "en": "Humiliation",
+          "hi": "अपमान"
+        }
+      ],
+      "q": {
+        "en": "Which term in the lesson means ‘free of deceit and pretence’?",
+        "hi": "‘छल और दिखावे से रहित’ के लिए पाठ का उपयुक्त शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "‘Guileless’ means ‘free of deceit and pretence’.",
+        "hi": "निश्छल का अर्थ है ‘छल और दिखावे से रहित’।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.innocence",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Outcome",
+          "hi": "परिणति"
+        },
+        {
+          "en": "Remorse",
+          "hi": "पछतावा"
+        },
+        {
+          "en": "Humiliation",
+          "hi": "अपमान"
+        },
+        {
+          "en": "Suspicion",
+          "hi": "संदेह"
+        }
+      ],
+      "q": {
+        "en": "Which term in the lesson means ‘doubt about something’?",
+        "hi": "‘किसी बात पर शक’ के लिए पाठ का उपयुक्त शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "‘Suspicion’ means ‘doubt about something’.",
+        "hi": "संदेह का अर्थ है ‘किसी बात पर शक’।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.suspicion",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "sorrow felt later over one’s own mistake",
+          "hi": "अपनी गलती पर बाद में हुआ दुख"
+        },
+        {
+          "en": "cleaning and other daily tasks that maintain a home",
+          "hi": "घर की सफाई और रोज़ की देखभाल के काम"
+        },
+        {
+          "en": "hurting someone’s dignity",
+          "hi": "किसी की गरिमा को ठेस पहुँचाना"
+        },
+        {
+          "en": "the eventual result of events",
+          "hi": "घटनाओं का अंतिम परिणाम"
+        }
+      ],
+      "q": {
+        "en": "What does ‘अपमान’ (Humiliation) mean in the lesson?",
+        "hi": "पाठ में ‘अपमान’ का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "‘Humiliation’ means ‘hurting someone’s dignity’.",
+        "hi": "अपमान का अर्थ है ‘किसी की गरिमा को ठेस पहुँचाना’।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.dignity",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Housework",
+          "hi": "घरेलू काम"
+        },
+        {
+          "en": "Outcome",
+          "hi": "परिणति"
+        },
+        {
+          "en": "Remorse",
+          "hi": "पछतावा"
+        },
+        {
+          "en": "Guileless",
+          "hi": "निश्छल"
+        }
+      ],
+      "q": {
+        "en": "Which term in the lesson means ‘sorrow felt later over one’s own mistake’?",
+        "hi": "‘अपनी गलती पर बाद में हुआ दुख’ के लिए पाठ का उपयुक्त शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "‘Remorse’ means ‘sorrow felt later over one’s own mistake’.",
+        "hi": "पछतावा का अर्थ है ‘अपनी गलती पर बाद में हुआ दुख’।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.remorse",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH06-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Outcome",
+          "hi": "परिणति"
+        },
+        {
+          "en": "Housework",
+          "hi": "घरेलू काम"
+        },
+        {
+          "en": "Guileless",
+          "hi": "निश्छल"
+        },
+        {
+          "en": "Suspicion",
+          "hi": "संदेह"
+        }
+      ],
+      "q": {
+        "en": "Which term in the lesson means ‘the eventual result of events’?",
+        "hi": "‘घटनाओं का अंतिम परिणाम’ के लिए पाठ का उपयुक्त शब्द कौन-सा है?"
+      },
+      "solution": {
+        "en": "‘Outcome’ means ‘the eventual result of events’.",
+        "hi": "परिणति का अर्थ है ‘घटनाओं का अंतिम परिणाम’।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH06.outcome",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Bahadur",
+    "hi": "बहादुर"
+  },
+  "version": "1.0"
+}

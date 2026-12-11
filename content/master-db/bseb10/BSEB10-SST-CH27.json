@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH27",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "A natural event without disaster-level disruption",
+          "hi": "प्राकृतिक घटना जिसमें आपदा जैसा व्यवधान नहीं हुआ"
+        },
+        {
+          "en": "A national disaster under all circumstances",
+          "hi": "हर परिस्थिति में राष्ट्रीय आपदा"
+        },
+        {
+          "en": "Long-term rehabilitation",
+          "hi": "दीर्घकालिक पुनर्वास"
+        },
+        {
+          "en": "Only a human-caused hazard",
+          "hi": "सिर्फ मानवजनित खतरा"
+        }
+      ],
+      "q": {
+        "en": "A mild earthquake in an uninhabited area causes no serious damage. How should it be understood?",
+        "hi": "निर्जन क्षेत्र में हल्का भूकंप हुआ और कोई गंभीर क्षति नहीं हुई। इसे कैसे समझेंगे?"
+      },
+      "solution": {
+        "en": "Damage and serious disruption are important in determining whether an event becomes a disaster.",
+        "hi": "घटना को आपदा बनाने में हानि और गंभीर व्यवधान महत्त्वपूर्ण हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.hazard-disaster",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rehabilitation",
+          "hi": "पुनर्वास"
+        },
+        {
+          "en": "Relief distribution",
+          "hi": "राहत वितरण"
+        },
+        {
+          "en": "Preparedness",
+          "hi": "तैयारी"
+        },
+        {
+          "en": "Damage assessment",
+          "hi": "क्षति मूल्यांकन"
+        }
+      ],
+      "q": {
+        "en": "Which phase includes practising evacuation before a flood?",
+        "hi": "बाढ़ से पहले निकासी का अभ्यास किस चरण में है?"
+      },
+      "solution": {
+        "en": "A drill is part of preparing before a disaster.",
+        "hi": "अभ्यास आपदा से पहले की तैयारी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.preparedness",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Block emergency routes",
+          "hi": "आपात मार्ग अवरुद्ध करना"
+        },
+        {
+          "en": "Stop sending warnings",
+          "hi": "चेतावनी सूचना बंद करना"
+        },
+        {
+          "en": "Place heavy objects high on weak walls",
+          "hi": "कमजोर दीवारों पर ऊँचे भारी सामान रखना"
+        },
+        {
+          "en": "Build to safety standards",
+          "hi": "मानक के अनुसार सुरक्षित भवन निर्माण"
+        }
+      ],
+      "q": {
+        "en": "Which measure reduces earthquake vulnerability?",
+        "hi": "कौन-सा उपाय भूकंप की संवेदनशीलता घटाता है?"
+      },
+      "solution": {
+        "en": "Safer construction can reduce the possibility of collapse.",
+        "hi": "सुरक्षित निर्माण से ढहने की आशंका घट सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.vulnerability",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Drought",
+          "hi": "सूखा"
+        },
+        {
+          "en": "Local landslide",
+          "hi": "स्थानीय भूस्खलन"
+        },
+        {
+          "en": "Earthquake",
+          "hi": "भूकंप"
+        },
+        {
+          "en": "Flash flood",
+          "hi": "अचानक बाढ़"
+        }
+      ],
+      "q": {
+        "en": "Which natural disaster usually develops gradually?",
+        "hi": "कौन-सी प्राकृतिक आपदा सामान्यतः धीरे विकसित होती है?"
+      },
+      "solution": {
+        "en": "A rainfall deficit or water shortage accumulates over time.",
+        "hi": "लगातार कम वर्षा या पानी की कमी जमा होती जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.slow-onset",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Planning next year's reconstruction",
+          "hi": "अगले वर्ष पुनर्निर्माण की योजना"
+        },
+        {
+          "en": "Setting building standards",
+          "hi": "भवन मानक तय करना"
+        },
+        {
+          "en": "A trained team rescuing trapped people",
+          "hi": "फँसे लोगों का प्रशिक्षित दल द्वारा बचाव"
+        },
+        {
+          "en": "Mapping routes beforehand",
+          "hi": "पहले से रास्ते का मानचित्र बनाना"
+        }
+      ],
+      "q": {
+        "en": "Which is an example of disaster response?",
+        "hi": "प्रतिक्रिया का उदाहरण क्या है?"
+      },
+      "solution": {
+        "en": "Rescue is an immediate activity after a disaster.",
+        "hi": "बचाव आपदा के तत्काल बाद का काम है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.response",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Early warning",
+          "hi": "प्रारंभिक चेतावनी"
+        },
+        {
+          "en": "Disaster event",
+          "hi": "आपदा घटना"
+        },
+        {
+          "en": "Recovery",
+          "hi": "पुनर्प्राप्ति"
+        },
+        {
+          "en": "Only relief distribution",
+          "hi": "केवल राहत वितरण"
+        }
+      ],
+      "q": {
+        "en": "Which phase includes safer rebuilding?",
+        "hi": "अधिक सुरक्षित पुनर्निर्माण किस चरण में आता है?"
+      },
+      "solution": {
+        "en": "Recovery restores homes and services in a safer way.",
+        "hi": "पुनर्प्राप्ति में सेवाओं और घरों को सुरक्षित तरीके से फिर खड़ा करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.recovery",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Community capacity",
+          "hi": "सामुदायिक क्षमता"
+        },
+        {
+          "en": "Hazard",
+          "hi": "खतरा"
+        },
+        {
+          "en": "Exposure",
+          "hi": "खतरे से संपर्क"
+        },
+        {
+          "en": "Disaster",
+          "hi": "आपदा"
+        }
+      ],
+      "q": {
+        "en": "A forecast cyclone is still offshore but could cause damage. What does it represent?",
+        "hi": "पूर्वानुमानित चक्रवात अभी तट से दूर है, पर नुकसान पहुँचा सकता है। यह किसका उदाहरण है?"
+      },
+      "solution": {
+        "en": "A situation with potential to cause harm is a hazard.",
+        "hi": "नुकसान की संभावना किसी स्थिति को खतरा बनाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.hazard",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Community capacity",
+          "hi": "सामुदायिक क्षमता"
+        },
+        {
+          "en": "Disaster",
+          "hi": "आपदा"
+        },
+        {
+          "en": "Hazard",
+          "hi": "खतरा"
+        },
+        {
+          "en": "Exposure",
+          "hi": "खतरे से संपर्क"
+        }
+      ],
+      "q": {
+        "en": "A cyclone destroys homes and services and overwhelms local resources. What has it become?",
+        "hi": "चक्रवात ने घर और सेवाएँ तबाह कर दीं और स्थानीय साधन कम पड़ गए। स्थिति क्या बन गई?"
+      },
+      "solution": {
+        "en": "Severe loss and disruption characterize a disaster.",
+        "hi": "गंभीर हानि और व्यवधान आपदा की पहचान हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.disaster",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Exposure",
+          "hi": "खतरे से संपर्क"
+        },
+        {
+          "en": "Disaster",
+          "hi": "आपदा"
+        },
+        {
+          "en": "Hazard",
+          "hi": "खतरा"
+        },
+        {
+          "en": "Vulnerability",
+          "hi": "संवेदनशीलता"
+        }
+      ],
+      "q": {
+        "en": "Hundreds of homes are located in an area the river can flood. What does their location illustrate?",
+        "hi": "नदी से लगे डूब क्षेत्र में सैकड़ों मकान स्थित हैं। मकानों की स्थिति किस घटक को दिखाती है?"
+      },
+      "solution": {
+        "en": "Exposure means being within a potential impact area.",
+        "hi": "संपर्क का अर्थ संभावित प्रभाव क्षेत्र में होना है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.exposure",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Disaster",
+          "hi": "आपदा"
+        },
+        {
+          "en": "Hazard",
+          "hi": "खतरा"
+        },
+        {
+          "en": "Vulnerability",
+          "hi": "संवेदनशीलता"
+        },
+        {
+          "en": "Exposure",
+          "hi": "खतरे से संपर्क"
+        }
+      ],
+      "q": {
+        "en": "A house in a storm path has a very weak roof. Which factor does that weakness increase?",
+        "hi": "तूफान के रास्ते में एक घर की छत बहुत कमजोर है। छत की दशा किस घटक को बढ़ाती है?"
+      },
+      "solution": {
+        "en": "Structural weakness makes damage more likely.",
+        "hi": "निर्माण की कमजोरी से क्षति की आशंका बढ़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.roof-weakness",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Disaster",
+          "hi": "आपदा"
+        },
+        {
+          "en": "Community capacity",
+          "hi": "सामुदायिक क्षमता"
+        },
+        {
+          "en": "Hazard",
+          "hi": "खतरा"
+        },
+        {
+          "en": "Vulnerability",
+          "hi": "संवेदनशीलता"
+        }
+      ],
+      "q": {
+        "en": "What do several trained teams and working health centres increase?",
+        "hi": "कई प्रशिक्षित दल और चालू स्वास्थ्य केंद्र होने से क्या बढ़ता है?"
+      },
+      "solution": {
+        "en": "Available personnel and services increase community capacity.",
+        "hi": "लोगों और सेवाओं की तैयारी समुदाय की क्षमता बढ़ाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.capacity",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Recovery",
+          "hi": "पुनर्प्राप्ति"
+        },
+        {
+          "en": "Disaster preparedness",
+          "hi": "आपदा तैयारी"
+        },
+        {
+          "en": "Immediate response",
+          "hi": "तात्कालिक प्रतिक्रिया"
+        },
+        {
+          "en": "Risk reduction",
+          "hi": "जोखिम न्यूनीकरण"
+        }
+      ],
+      "q": {
+        "en": "What is illustrated by preventing new construction in a repeatedly inundated field?",
+        "hi": "बार-बार डूबने वाले मैदान में नए भवनों पर रोक किस उद्देश्य का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Keeping new buildings outside the hazard area reduces future loss.",
+        "hi": "भवनों को जोखिम क्षेत्र से दूर रखकर भविष्य की हानि घटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.land-use",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Risk reduction",
+          "hi": "जोखिम न्यूनीकरण"
+        },
+        {
+          "en": "Recovery",
+          "hi": "पुनर्प्राप्ति"
+        },
+        {
+          "en": "Disaster preparedness",
+          "hi": "आपदा तैयारी"
+        },
+        {
+          "en": "Immediate response",
+          "hi": "तात्कालिक प्रतिक्रिया"
+        }
+      ],
+      "q": {
+        "en": "A settlement assigns evacuation routes and shelters before any event. Which phase does this belong to?",
+        "hi": "घटना से पहले बस्ती ने निकासी मार्ग और आश्रय तय किए। यह किस चरण का काम है?"
+      },
+      "solution": {
+        "en": "Setting routes and shelters prepares residents to act.",
+        "hi": "मार्ग और आश्रय तय करना कार्रवाई की अग्रिम तैयारी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.evacuation-plan",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Immediate response",
+          "hi": "तात्कालिक प्रतिक्रिया"
+        },
+        {
+          "en": "Disaster preparedness",
+          "hi": "आपदा तैयारी"
+        },
+        {
+          "en": "Hazard assessment",
+          "hi": "खतरे का आकलन"
+        },
+        {
+          "en": "Risk reduction",
+          "hi": "जोखिम न्यूनीकरण"
+        }
+      ],
+      "q": {
+        "en": "A medical team reaches the affected site immediately following an event. What phase does this belong to?",
+        "hi": "घटना होते ही चिकित्सक दल प्रभावित स्थल पहुँचा। यह किस चरण का काम है?"
+      },
+      "solution": {
+        "en": "Immediate medical assistance after an event is part of response.",
+        "hi": "घटना के तुरंत बाद चिकित्सा सहायता प्रतिक्रिया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.medical-relief",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Disaster preparedness",
+          "hi": "आपदा तैयारी"
+        },
+        {
+          "en": "Immediate response",
+          "hi": "तात्कालिक प्रतिक्रिया"
+        },
+        {
+          "en": "Risk reduction",
+          "hi": "जोखिम न्यूनीकरण"
+        },
+        {
+          "en": "Recovery",
+          "hi": "पुनर्प्राप्ति"
+        }
+      ],
+      "q": {
+        "en": "After a disaster, the permanent water supply and schools are restored. What phase is this?",
+        "hi": "आपदा के बाद स्थायी जलापूर्ति और स्कूल फिर चालू किए गए। यह किस चरण का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Restoring regular services is part of recovery.",
+        "hi": "सेवाओं को नियमित रूप से बहाल करना पुनर्प्राप्ति का भाग है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.service-restoration",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Recovery",
+          "hi": "पुनर्प्राप्ति"
+        },
+        {
+          "en": "Risk reduction",
+          "hi": "जोखिम न्यूनीकरण"
+        },
+        {
+          "en": "Immediate response",
+          "hi": "तात्कालिक प्रतिक्रिया"
+        },
+        {
+          "en": "Hazard assessment",
+          "hi": "खतरे का आकलन"
+        }
+      ],
+      "q": {
+        "en": "A local team lists the natural hazards that could occur in the area. What is this activity?",
+        "hi": "स्थानीय दल ने यह सूची बनाई कि कौन-से प्राकृतिक खतरे इलाके में घट सकते हैं। यह क्या है?"
+      },
+      "solution": {
+        "en": "Hazard assessment identifies possible sources of harm.",
+        "hi": "खतरे का आकलन संभावित स्रोतों को पहचानता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.hazard-review",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Landslide",
+          "hi": "भूस्खलन"
+        },
+        {
+          "en": "Drought",
+          "hi": "सूखा"
+        },
+        {
+          "en": "River flooding",
+          "hi": "नदी बाढ़"
+        },
+        {
+          "en": "Earthquake",
+          "hi": "भूकंप"
+        }
+      ],
+      "q": {
+        "en": "Soil and rock slide downhill from a slope. Which event occurred?",
+        "hi": "पहाड़ी ढाल से मिट्टी और चट्टान का हिस्सा नीचे खिसका। कौन-सी घटना हुई?"
+      },
+      "solution": {
+        "en": "A landslide is downhill movement of slope material.",
+        "hi": "ढाल की सामग्री का नीचे खिसकना भूस्खलन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.hill-hazard",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "River flooding",
+          "hi": "नदी बाढ़"
+        },
+        {
+          "en": "Cyclone",
+          "hi": "चक्रवात"
+        },
+        {
+          "en": "Drought",
+          "hi": "सूखा"
+        },
+        {
+          "en": "Landslide",
+          "hi": "भूस्खलन"
+        }
+      ],
+      "q": {
+        "en": "A coastal alert reports a powerful rotating storm formed over the sea. What hazard is this?",
+        "hi": "तटीय चेतावनी में समुद्र पर बना तेज घूमता तूफान बताया गया। किस खतरे की बात है?"
+      },
+      "solution": {
+        "en": "A cyclone is a rotating storm system.",
+        "hi": "चक्रवात एक घूमता तूफानी तंत्र है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.coastal-hazard",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "River flooding",
+          "hi": "नदी बाढ़"
+        },
+        {
+          "en": "Cyclone",
+          "hi": "चक्रवात"
+        },
+        {
+          "en": "Drought",
+          "hi": "सूखा"
+        },
+        {
+          "en": "Landslide",
+          "hi": "भूस्खलन"
+        }
+      ],
+      "q": {
+        "en": "A swollen river overtops its banks and spreads into fields. Which hazard is this?",
+        "hi": "मैदान में उफनती नदी का पानी किनारों से खेतों तक फैला। किस खतरे का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Water spilling from a river can inundate the plain.",
+        "hi": "नदी के बाहर फैलता पानी मैदानी भूमि को डुबो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.plain-hazard",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Landslide",
+          "hi": "भूस्खलन"
+        },
+        {
+          "en": "Earthquake",
+          "hi": "भूकंप"
+        },
+        {
+          "en": "River flooding",
+          "hi": "नदी बाढ़"
+        },
+        {
+          "en": "Drought",
+          "hi": "सूखा"
+        }
+      ],
+      "q": {
+        "en": "The ground suddenly shakes and nearby buildings move. Which event is this?",
+        "hi": "पृथ्वी की सतह अचानक काँपी और आसपास के भवन हिले। कौन-सी घटना है?"
+      },
+      "solution": {
+        "en": "Sudden ground shaking is an effect of an earthquake.",
+        "hi": "जमीन का अचानक काँपना भूकंप का प्रभाव है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.shaking-hazard",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Landslide",
+          "hi": "भूस्खलन"
+        },
+        {
+          "en": "Earthquake",
+          "hi": "भूकंप"
+        },
+        {
+          "en": "River flooding",
+          "hi": "नदी बाढ़"
+        },
+        {
+          "en": "Drought",
+          "hi": "सूखा"
+        }
+      ],
+      "q": {
+        "en": "A prolonged water shortage strains farming and drinking-water supplies. Which hazard is this?",
+        "hi": "लंबे समय की जल कमी से खेती और पेयजल पर दबाव आया। कौन-सा खतरा है?"
+      },
+      "solution": {
+        "en": "Persistent water shortage is associated with drought.",
+        "hi": "पानी की बनी रहने वाली कमी सूखे से जुड़ी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.shortage-hazard",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Accessible transport",
+          "hi": "सुलभ परिवहन"
+        },
+        {
+          "en": "Timely, reliable early warning",
+          "hi": "समय पर विश्वसनीय पूर्व चेतावनी"
+        },
+        {
+          "en": "Safe evacuation route",
+          "hi": "सुरक्षित निकासी मार्ग"
+        },
+        {
+          "en": "Elevated community shelter",
+          "hi": "ऊँचा सामुदायिक आश्रय"
+        }
+      ],
+      "q": {
+        "en": "A river is rising. What gives residents time to prepare by informing them before danger reaches them?",
+        "hi": "नदी बढ़ रही है। कौन-सी व्यवस्था लोगों को खतरा पहुँचने से पहले सूचना देकर तैयारी का समय देती है?"
+      },
+      "solution": {
+        "en": "Early warning gives people time to act in advance.",
+        "hi": "पूर्व चेतावनी लोगों को पहले से कार्रवाई का समय देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.early-warning",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Timely, reliable early warning",
+          "hi": "समय पर विश्वसनीय पूर्व चेतावनी"
+        },
+        {
+          "en": "Accessible transport",
+          "hi": "सुलभ परिवहन"
+        },
+        {
+          "en": "Trained rescue team",
+          "hi": "प्रशिक्षित बचाव दल"
+        },
+        {
+          "en": "Safe evacuation route",
+          "hi": "सुरक्षित निकासी मार्ग"
+        }
+      ],
+      "q": {
+        "en": "What guides residents to a shelter while avoiding streets likely to flood?",
+        "hi": "लोगों को डूबने वाली गलियों से बचते हुए आश्रय तक किससे दिशा मिलेगी?"
+      },
+      "solution": {
+        "en": "A safe route leads to shelter without passing through hazardous areas.",
+        "hi": "सुरक्षित मार्ग खतरनाक हिस्सों को पार किए बिना आश्रय तक ले जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.routes",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Accessible transport",
+          "hi": "सुलभ परिवहन"
+        },
+        {
+          "en": "Elevated community shelter",
+          "hi": "ऊँचा सामुदायिक आश्रय"
+        },
+        {
+          "en": "Trained rescue team",
+          "hi": "प्रशिक्षित बचाव दल"
+        },
+        {
+          "en": "Timely, reliable early warning",
+          "hi": "समय पर विश्वसनीय पूर्व चेतावनी"
+        }
+      ],
+      "q": {
+        "en": "Where can evacuees from low ground stay above floodwater?",
+        "hi": "निचली बस्ती से निकले परिवारों के लिए पानी से ऊपर टिकने की जगह कौन-सी है?"
+      },
+      "solution": {
+        "en": "An elevated shelter provides a temporary safe place to stay.",
+        "hi": "ऊँचा आश्रय अस्थायी सुरक्षित ठहराव देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.shelter",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Elevated community shelter",
+          "hi": "ऊँचा सामुदायिक आश्रय"
+        },
+        {
+          "en": "Timely, reliable early warning",
+          "hi": "समय पर विश्वसनीय पूर्व चेतावनी"
+        },
+        {
+          "en": "Trained rescue team",
+          "hi": "प्रशिक्षित बचाव दल"
+        },
+        {
+          "en": "Accessible transport",
+          "hi": "सुलभ परिवहन"
+        }
+      ],
+      "q": {
+        "en": "What capacity is needed to free people from rubble using specialized equipment?",
+        "hi": "विशेष उपकरण से लोगों को मलबे से निकालने के लिए कौन-सी क्षमता चाहिए?"
+      },
+      "solution": {
+        "en": "The operation requires a trained rescue team.",
+        "hi": "इस काम के लिए प्रशिक्षित दल की जरूरत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.rescue-capacity",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Timely, reliable early warning",
+          "hi": "समय पर विश्वसनीय पूर्व चेतावनी"
+        },
+        {
+          "en": "Safe evacuation route",
+          "hi": "सुरक्षित निकासी मार्ग"
+        },
+        {
+          "en": "Elevated community shelter",
+          "hi": "ऊँचा सामुदायिक आश्रय"
+        },
+        {
+          "en": "Accessible transport",
+          "hi": "सुलभ परिवहन"
+        }
+      ],
+      "q": {
+        "en": "What directly helps a resident with limited mobility reach a shelter?",
+        "hi": "कम चल पाने वाले निवासी के लिए आश्रय तक पहुँचने की सीधी व्यवस्था क्या है?"
+      },
+      "solution": {
+        "en": "Accessible transport helps the resident reach a safe place.",
+        "hi": "सुलभ वाहन से वह निवासी सुरक्षित स्थान तक पहुँच सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.access-support",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Condition of construction",
+          "hi": "निर्माण की दशा"
+        },
+        {
+          "en": "Number of people in the hazard area",
+          "hi": "खतरे वाले क्षेत्र में लोगों की संख्या"
+        },
+        {
+          "en": "Availability of health services",
+          "hi": "स्वास्थ्य सेवा की उपलब्धता"
+        },
+        {
+          "en": "Ground elevation",
+          "hi": "जमीन की ऊँचाई"
+        }
+      ],
+      "q": {
+        "en": "A weak wall and a strong wall react differently to the same shaking. What specific factor explains the difference?",
+        "hi": "समान झटके में कमजोर दीवार और मजबूत दीवार अलग प्रतिक्रिया देती हैं। फर्क किस खास कारण से है?"
+      },
+      "solution": {
+        "en": "Construction quality affects damage from shaking.",
+        "hi": "निर्माण की दशा झटकों से होने वाली क्षति को बदलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.local-construction",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Availability of health services",
+          "hi": "स्वास्थ्य सेवा की उपलब्धता"
+        },
+        {
+          "en": "Number of people in the hazard area",
+          "hi": "खतरे वाले क्षेत्र में लोगों की संख्या"
+        },
+        {
+          "en": "Condition of construction",
+          "hi": "निर्माण की दशा"
+        },
+        {
+          "en": "Ground elevation",
+          "hi": "जमीन की ऊँचाई"
+        }
+      ],
+      "q": {
+        "en": "Two areas have the same hazard and land area. What shows the difference in population potentially affected?",
+        "hi": "समान खतरे और समान क्षेत्रफल वाले दो इलाकों में संभावित प्रभावित आबादी का अंतर किससे पता चलेगा?"
+      },
+      "solution": {
+        "en": "People within the impact area are directly exposed.",
+        "hi": "जो लोग प्रभाव क्षेत्र के अंदर हैं, वही सीधे संपर्क में हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.people-exposed",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Availability of health services",
+          "hi": "स्वास्थ्य सेवा की उपलब्धता"
+        },
+        {
+          "en": "Condition of construction",
+          "hi": "निर्माण की दशा"
+        },
+        {
+          "en": "Ground elevation",
+          "hi": "जमीन की ऊँचाई"
+        },
+        {
+          "en": "Number of people in the hazard area",
+          "hi": "खतरे वाले क्षेत्र में लोगों की संख्या"
+        }
+      ],
+      "q": {
+        "en": "Water collects on one street, while another runs along a nearby rise. What feature directly explains the difference?",
+        "hi": "एक सड़क में पानी जमता है और पास की दूसरी सड़क ऊँचे टीले पर है। कौन-सी विशेषता सीधे फर्क समझाती है?"
+      },
+      "solution": {
+        "en": "Elevation affects where water spreads and accumulates.",
+        "hi": "जमीन की ऊँचाई पानी के फैलने और जमा होने को प्रभावित करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.elevation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH27-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Condition of construction",
+          "hi": "निर्माण की दशा"
+        },
+        {
+          "en": "Number of people in the hazard area",
+          "hi": "खतरे वाले क्षेत्र में लोगों की संख्या"
+        },
+        {
+          "en": "Ground elevation",
+          "hi": "जमीन की ऊँचाई"
+        },
+        {
+          "en": "Availability of health services",
+          "hi": "स्वास्थ्य सेवा की उपलब्धता"
+        }
+      ],
+      "q": {
+        "en": "Which local capacity determines whether an injured person can receive treatment nearby during a disaster?",
+        "hi": "आपदा के दौरान घायल को नजदीक इलाज मिल सकेगा या नहीं, यह किस स्थानीय क्षमता पर निर्भर है?"
+      },
+      "solution": {
+        "en": "Working health services provide care to injured people.",
+        "hi": "चालू स्वास्थ्य सेवाएँ घायलों तक उपचार पहुँचाती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH27.health-capacity",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Natural Disasters: An Introduction",
+    "hi": "प्राकृतिक आपदा : एक परिचय"
+  },
+  "version": "1.0"
+}

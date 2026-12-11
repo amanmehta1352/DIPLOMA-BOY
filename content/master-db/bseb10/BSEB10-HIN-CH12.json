@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH12",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mahatma Gandhi",
+          "hi": "महात्मा गाँधी"
+        },
+        {
+          "en": "Yatindra Mishra",
+          "hi": "यतींद्र मिश्र"
+        },
+        {
+          "en": "Ashok Vajpeyi",
+          "hi": "अशोक वाजपेयी"
+        },
+        {
+          "en": "Vinod Kumar Shukla",
+          "hi": "विनोद कुमार शुक्ल"
+        }
+      ],
+      "q": {
+        "en": "Who wrote Education and Culture?",
+        "hi": "शिक्षा और संस्कृति पाठ के लेखक कौन हैं?"
+      },
+      "solution": {
+        "en": "The text presents Gandhi’s educational ideas.",
+        "hi": "यह पाठ गाँधीजी के शैक्षिक विचार प्रस्तुत करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.writer",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only body and wealth",
+          "hi": "केवल शरीर और धन"
+        },
+        {
+          "en": "Only memory and marks",
+          "hi": "केवल स्मृति और अंक"
+        },
+        {
+          "en": "Body, intellect and character",
+          "hi": "शरीर, बुद्धि और चरित्र"
+        },
+        {
+          "en": "Only entertainment",
+          "hi": "केवल मनोरंजन"
+        }
+      ],
+      "q": {
+        "en": "Which aspects does Gandhi want education to develop in balance?",
+        "hi": "गाँधीजी शिक्षा में किन पक्षों का संतुलित विकास चाहते हैं?"
+      },
+      "solution": {
+        "en": "The aim is holistic development.",
+        "hi": "शिक्षा का लक्ष्य सर्वांगीण विकास है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.objective",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rote learning without understanding",
+          "hi": "बिना समझे रटना"
+        },
+        {
+          "en": "Competition alone",
+          "hi": "केवल प्रतियोगिता"
+        },
+        {
+          "en": "Taking examinations alone",
+          "hi": "केवल परीक्षा देना"
+        },
+        {
+          "en": "Useful manual skills",
+          "hi": "उपयोगी हस्तकौशल"
+        }
+      ],
+      "q": {
+        "en": "What kind of work has special importance in Gandhi’s educational approach?",
+        "hi": "किस प्रकार का काम गाँधीजी की शिक्षा-पद्धति में विशेष महत्व रखता है?"
+      },
+      "solution": {
+        "en": "Manual work develops skill and understanding of labour.",
+        "hi": "हाथ से काम करने से कौशल और श्रम की समझ विकसित होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.method",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Collecting books alone",
+          "hi": "केवल पुस्तक संग्रह"
+        },
+        {
+          "en": "Avoiding work",
+          "hi": "श्रम से बचना"
+        },
+        {
+          "en": "Oral examinations alone",
+          "hi": "केवल मौखिक परीक्षा"
+        },
+        {
+          "en": "Cleanliness and physical training",
+          "hi": "स्वच्छता और शारीरिक प्रशिक्षण"
+        }
+      ],
+      "q": {
+        "en": "What is emphasized for physical development in the text?",
+        "hi": "शरीर के विकास के लिए पाठ में किस पर बल दिया गया है?"
+      },
+      "solution": {
+        "en": "Cleanliness and physical training are parts of education.",
+        "hi": "स्वच्छता और शारीरिक प्रशिक्षण शिक्षा के अंग हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.health",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only a foreign language",
+          "hi": "केवल विदेशी भाषा"
+        },
+        {
+          "en": "Mother tongue",
+          "hi": "मातृभाषा"
+        },
+        {
+          "en": "Only symbolic notation",
+          "hi": "सांकेतिक लिपि मात्र"
+        },
+        {
+          "en": "No language at all",
+          "hi": "कोई भी भाषा नहीं"
+        }
+      ],
+      "q": {
+        "en": "Which language does Gandhi favour as a natural medium of learning?",
+        "hi": "गाँधीजी सीखने के सहज माध्यम के रूप में किस भाषा को प्राथमिकता देते हैं?"
+      },
+      "solution": {
+        "en": "In the mother tongue, students connect ideas with experience.",
+        "hi": "मातृभाषा में विद्यार्थी अपने अनुभव से विचार जोड़ पाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.language",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Foreign tourism",
+          "hi": "विदेशी पर्यटन"
+        },
+        {
+          "en": "Village-industry-based education",
+          "hi": "ग्रामोद्योग आधारित शिक्षा"
+        },
+        {
+          "en": "Military training",
+          "hi": "सैनिक प्रशिक्षण"
+        },
+        {
+          "en": "Urban transport",
+          "hi": "शहरी यातायात"
+        }
+      ],
+      "q": {
+        "en": "Spinning and carding exemplify what in the text?",
+        "hi": "कताई और धुनाई पाठ में किसके उदाहरण हैं?"
+      },
+      "solution": {
+        "en": "These are activities associated with manual skills and village industries.",
+        "hi": "ये हस्तकौशल और ग्रामोद्योग से जुड़ी गतिविधियाँ हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.method",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dependence",
+          "hi": "पराधीनता"
+        },
+        {
+          "en": "Self-reliance",
+          "hi": "स्वावलंबन"
+        },
+        {
+          "en": "Neglect",
+          "hi": "उपेक्षा"
+        },
+        {
+          "en": "Arrogance",
+          "hi": "अहंकार"
+        }
+      ],
+      "q": {
+        "en": "What is the idea of depending on one’s own efforts and abilities called?",
+        "hi": "अपनी मेहनत और क्षमता के सहारे रहने का भाव क्या कहलाता है?"
+      },
+      "solution": {
+        "en": "Self-reliance means relying on one’s own abilities.",
+        "hi": "स्वावलंबन अपनी क्षमता पर निर्भरता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Metropolitan transport",
+          "hi": "महानगरीय परिवहन"
+        },
+        {
+          "en": "Foreign tourism",
+          "hi": "विदेशी पर्यटन"
+        },
+        {
+          "en": "Village industry",
+          "hi": "ग्रामोद्योग"
+        },
+        {
+          "en": "Judicial service",
+          "hi": "न्यायिक सेवा"
+        }
+      ],
+      "q": {
+        "en": "What is an industry in a village based on local resources called?",
+        "hi": "स्थानीय साधनों से गाँव में चलने वाले उद्योग को क्या कहते हैं?"
+      },
+      "solution": {
+        "en": "Village industry is linked to rural resources and labour.",
+        "hi": "ग्रामोद्योग ग्रामीण साधनों और श्रम से जुड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Foreign language",
+          "hi": "विदेशी भाषा"
+        },
+        {
+          "en": "Mother tongue",
+          "hi": "मातृभाषा"
+        },
+        {
+          "en": "Symbolic formula",
+          "hi": "सांकेतिक सूत्र"
+        },
+        {
+          "en": "Technical glossary",
+          "hi": "पारिभाषिक सूची"
+        }
+      ],
+      "q": {
+        "en": "What is the first language learned in childhood from family and surroundings called?",
+        "hi": "बचपन में परिवार और परिवेश से सीखी पहली भाषा क्या कहलाती है?"
+      },
+      "solution": {
+        "en": "The mother tongue is the naturally acquired first language.",
+        "hi": "मातृभाषा स्वाभाविक शुरुआती भाषा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Editing alone",
+          "hi": "संपादन मात्र"
+        },
+        {
+          "en": "Translation",
+          "hi": "अनुवाद"
+        },
+        {
+          "en": "Calculation",
+          "hi": "गणना"
+        },
+        {
+          "en": "Illustration",
+          "hi": "चित्रांकन"
+        }
+      ],
+      "q": {
+        "en": "What is the process of conveying a text’s meaning in another language?",
+        "hi": "मूल रचना का अर्थ दूसरी भाषा में व्यक्त करने की प्रक्रिया क्या है?"
+      },
+      "solution": {
+        "en": "Translation conveys the original meaning in another language.",
+        "hi": "अनुवाद मूल अर्थ को दूसरी भाषा में पहुँचाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Trade or profit",
+          "hi": "व्यापार या लाभ"
+        },
+        {
+          "en": "Travel or rest",
+          "hi": "यात्रा या विश्राम"
+        },
+        {
+          "en": "Education or training",
+          "hi": "शिक्षा या प्रशिक्षण"
+        },
+        {
+          "en": "Punishment or dispute",
+          "hi": "दंड या विवाद"
+        }
+      ],
+      "q": {
+        "en": "What is the closest meaning of taleem?",
+        "hi": "तालीम का निकटतम अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Taleem means education or training.",
+        "hi": "तालीम का अर्थ शिक्षा अथवा प्रशिक्षण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "A narrow-minded person",
+          "hi": "कूपमंडूक"
+        },
+        {
+          "en": "A self-reliant person",
+          "hi": "स्वावलंबी"
+        },
+        {
+          "en": "Translator",
+          "hi": "अनुवादक"
+        },
+        {
+          "en": "Trainer",
+          "hi": "प्रशिक्षक"
+        }
+      ],
+      "q": {
+        "en": "What is a person who treats a narrow experience as the whole world called?",
+        "hi": "सीमित अनुभव को ही संपूर्ण संसार समझने वाला व्यक्ति क्या कहलाता है?"
+      },
+      "solution": {
+        "en": "The word denotes a person with a narrow outlook.",
+        "hi": "कूपमंडूक संकीर्ण दृष्टि रखने वाले व्यक्ति का बोध कराता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Completely hostile",
+          "hi": "पूर्णतः विरोधी"
+        },
+        {
+          "en": "Indifferent",
+          "hi": "उदासीन"
+        },
+        {
+          "en": "Vindictive",
+          "hi": "प्रतिशोधपूर्ण"
+        },
+        {
+          "en": "Open and receptive",
+          "hi": "खुला और ग्रहणशील"
+        }
+      ],
+      "q": {
+        "en": "What is Gandhi’s attitude towards other cultures?",
+        "hi": "अन्य संस्कृतियों के प्रति गाँधीजी का दृष्टिकोण कैसा है?"
+      },
+      "solution": {
+        "en": "He advocates openness to other cultural experiences.",
+        "hi": "वे दूसरे सांस्कृतिक अनुभवों के लिए खुले रहने की बात करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.culture",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Inferiority",
+          "hi": "हीनभावना"
+        },
+        {
+          "en": "Complete abandonment",
+          "hi": "पूर्ण त्याग"
+        },
+        {
+          "en": "Confidence and respect",
+          "hi": "आत्मविश्वास और सम्मान"
+        },
+        {
+          "en": "Compulsory isolation",
+          "hi": "अनिवार्य अलगाव"
+        }
+      ],
+      "q": {
+        "en": "What attitude towards one’s own culture does the text encourage?",
+        "hi": "अपनी संस्कृति के प्रति पाठ किस भावना को बढ़ावा देता है?"
+      },
+      "solution": {
+        "en": "Contact with other cultures can coexist with confidence in one’s own.",
+        "hi": "दूसरी संस्कृतियों से संपर्क के साथ अपनी संस्कृति पर विश्वास आवश्यक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.culture",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Keeping every window permanently shut",
+          "hi": "सभी खिड़कियाँ हमेशा बंद रखना"
+        },
+        {
+          "en": "Setting the price of a house",
+          "hi": "घर की कीमत निर्धारित करना"
+        },
+        {
+          "en": "Measuring building height",
+          "hi": "इमारत की ऊँचाई नापना"
+        },
+        {
+          "en": "Maintaining identity while remaining culturally open",
+          "hi": "सांस्कृतिक खुलेपन के साथ अपनी पहचान बनाए रखना"
+        }
+      ],
+      "q": {
+        "en": "What idea is illustrated by the image of a house and windows?",
+        "hi": "घर और खिड़कियों की कल्पना किस विचार को समझाती है?"
+      },
+      "solution": {
+        "en": "The image shows a balance between openness and one’s roots.",
+        "hi": "यह कल्पना खुले संपर्क और अपनी जड़ों के बीच संतुलन दिखाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.metaphor",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Knowledge reaches more readers.",
+          "hi": "ज्ञान अधिक पाठकों तक पहुँचता है।"
+        },
+        {
+          "en": "The original meaning is always destroyed.",
+          "hi": "मूल अर्थ हमेशा नष्ट हो जाता है।"
+        },
+        {
+          "en": "Reading becomes unnecessary.",
+          "hi": "पढ़ना अनावश्यक हो जाता है।"
+        },
+        {
+          "en": "Languages disappear.",
+          "hi": "भाषाएँ समाप्त हो जाती हैं।"
+        }
+      ],
+      "q": {
+        "en": "What is the chief benefit of translating excellent literature from other languages?",
+        "hi": "श्रेष्ठ विदेशी साहित्य के अनुवाद का प्रमुख लाभ क्या है?"
+      },
+      "solution": {
+        "en": "Translation gives access to readers unfamiliar with the original language.",
+        "hi": "अनुवाद मूल भाषा न जानने वालों को भी साहित्य तक पहुँच देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.translation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only pride in status",
+          "hi": "केवल पद का अहंकार"
+        },
+        {
+          "en": "Hatred of work",
+          "hi": "काम से घृणा"
+        },
+        {
+          "en": "Only examination fear",
+          "hi": "सिर्फ परीक्षा का डर"
+        },
+        {
+          "en": "Understanding of labour and work processes",
+          "hi": "श्रम और कार्य-प्रक्रिया की समझ"
+        }
+      ],
+      "q": {
+        "en": "What can a child develop through manual work?",
+        "hi": "हाथ से काम करने के दौरान बच्चा किसकी समझ विकसित कर सकता है?"
+      },
+      "solution": {
+        "en": "Manual skills help students understand actual work processes.",
+        "hi": "हस्तकौशल से विद्यार्थी काम की वास्तविक प्रक्रिया समझता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.method",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "By demeaning workers",
+          "hi": "श्रम करने वालों को नीचा दिखाकर"
+        },
+        {
+          "en": "By banning all skills",
+          "hi": "सभी कौशलों को निषिद्ध करके"
+        },
+        {
+          "en": "By teaching the dignity of labour",
+          "hi": "श्रम की गरिमा समझाकर"
+        },
+        {
+          "en": "By educating only the wealthy",
+          "hi": "केवल अमीरों को शिक्षा देकर"
+        }
+      ],
+      "q": {
+        "en": "How can work-based education relate to social justice?",
+        "hi": "श्रम आधारित शिक्षा सामाजिक न्याय से कैसे जुड़ सकती है?"
+      },
+      "solution": {
+        "en": "Respect for useful labour supports social justice.",
+        "hi": "उपयोगी श्रम का सम्मान सामाजिक न्याय की भावना को समर्थन देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.justice",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Prohibiting manual work",
+          "hi": "हाथ के काम को रोकना"
+        },
+        {
+          "en": "Memorizing marks alone",
+          "hi": "सिर्फ अंक याद करना"
+        },
+        {
+          "en": "Removing physical training",
+          "hi": "शारीरिक प्रशिक्षण हटाना"
+        },
+        {
+          "en": "Learning a useful craft alongside studies",
+          "hi": "पढ़ाई के साथ उपयोगी हस्तकला सीखना"
+        }
+      ],
+      "q": {
+        "en": "Which school activity aligns with Gandhi’s educational vision?",
+        "hi": "कौन-सी विद्यालय गतिविधि गाँधीजी की शिक्षा-दृष्टि से मेल खाती है?"
+      },
+      "solution": {
+        "en": "Combining crafts and intellectual study supports balanced development.",
+        "hi": "हस्तकला और बौद्धिक अध्ययन का संयोजन संतुलित विकास में सहायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Language- and experience-based learning",
+          "hi": "भाषा और अनुभव आधारित सीखना"
+        },
+        {
+          "en": "Memorizing without meaning",
+          "hi": "बिना अर्थ रटना"
+        },
+        {
+          "en": "Withdrawal from education",
+          "hi": "शिक्षा से दूरी"
+        },
+        {
+          "en": "Cultural isolation",
+          "hi": "सांस्कृतिक अलगाव"
+        }
+      ],
+      "q": {
+        "en": "A student understands science in their own language and connects it to an experiment. What does this illustrate?",
+        "hi": "विद्यार्थी अपनी भाषा में विज्ञान समझकर उसे प्रयोग से जोड़ता है। यह किस विचार का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The mother tongue helps link knowledge with experience.",
+        "hi": "मातृभाषा अनुभव से ज्ञान जोड़ने में सहायक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rejecting every outside idea",
+          "hi": "हर बाहरी विचार को ठुकराना"
+        },
+        {
+          "en": "Despising one’s language",
+          "hi": "अपनी भाषा को तुच्छ मानना"
+        },
+        {
+          "en": "Insisting all cultures become identical",
+          "hi": "सभी संस्कृतियों को एक जैसा बनाने पर जोर देना"
+        },
+        {
+          "en": "Learning other traditions and respecting one’s identity",
+          "hi": "दूसरी परंपराएँ सीखना और अपनी पहचान का सम्मान करना"
+        }
+      ],
+      "q": {
+        "en": "Which behaviour reflects healthy cultural openness?",
+        "hi": "किस व्यवहार से संस्कृति के प्रति स्वस्थ खुलापन दिखाई देता है?"
+      },
+      "solution": {
+        "en": "Openness and self-respect can coexist.",
+        "hi": "खुलापन और आत्मसम्मान दोनों साथ रह सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Having others do every task",
+          "hi": "हर काम दूसरों से करवाना"
+        },
+        {
+          "en": "Learning to make useful objects from local materials",
+          "hi": "स्थानीय सामग्री से उपयोगी वस्तु बनाना सीखना"
+        },
+        {
+          "en": "Wasting resources",
+          "hi": "संसाधनों को बेकार करना"
+        },
+        {
+          "en": "Refusing to learn skills",
+          "hi": "कौशल सीखने से इनकार करना"
+        }
+      ],
+      "q": {
+        "en": "Which project can strengthen self-reliance?",
+        "hi": "किस परियोजना से स्वावलंबन बढ़ सकता है?"
+      },
+      "solution": {
+        "en": "Learning useful work develops one’s own capabilities.",
+        "hi": "स्वयं उपयोगी काम सीखना अपनी क्षमता बढ़ाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Marks are never useful.",
+          "hi": "अंक का कोई उपयोग कभी नहीं होता।"
+        },
+        {
+          "en": "Intellectual development is unnecessary.",
+          "hi": "बुद्धि का विकास आवश्यक नहीं है।"
+        },
+        {
+          "en": "It overlooks physical and character development.",
+          "hi": "इससे शरीर और चरित्र का विकास नहीं आँका जाता।"
+        },
+        {
+          "en": "Students should never take exams.",
+          "hi": "विद्यार्थी को कभी परीक्षा नहीं देनी चाहिए।"
+        }
+      ],
+      "q": {
+        "en": "Why is judging education solely by high examination marks incomplete?",
+        "hi": "सिर्फ उच्च परीक्षा-अंक को शिक्षा की सफलता मानना क्यों अधूरा है?"
+      },
+      "solution": {
+        "en": "Gandhi emphasizes balance among multiple aspects of education.",
+        "hi": "गाँधीजी शिक्षा के अनेक पक्षों के संतुलन पर बल देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gandhi supports good translations and cultural contact.",
+          "hi": "गाँधीजी अच्छे अनुवाद और सांस्कृतिक संपर्क का समर्थन करते हैं।"
+        },
+        {
+          "en": "He opposes studying all languages.",
+          "hi": "वे सभी भाषाओं के अध्ययन का विरोध करते हैं।"
+        },
+        {
+          "en": "He regards silence alone as education.",
+          "hi": "वे केवल मौन को शिक्षा मानते हैं।"
+        },
+        {
+          "en": "He wants to stop reading literature.",
+          "hi": "वे साहित्य पढ़ना रोकना चाहते हैं।"
+        }
+      ],
+      "q": {
+        "en": "Why does valuing the mother tongue not mean rejecting other languages?",
+        "hi": "मातृभाषा का महत्व अन्य भाषाओं को नकारना क्यों नहीं है?"
+      },
+      "solution": {
+        "en": "Mother-tongue education and knowledge of other languages are compatible.",
+        "hi": "मातृभाषा में शिक्षा और अन्य भाषाओं का ज्ञान परस्पर विरोधी नहीं हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Developing responsible and ethical conduct",
+          "hi": "जिम्मेदार और नैतिक व्यवहार विकसित करना"
+        },
+        {
+          "en": "Only earning more money",
+          "hi": "केवल अधिक धन कमाना"
+        },
+        {
+          "en": "Breaking all rules",
+          "hi": "सभी नियम तोड़ना"
+        },
+        {
+          "en": "Insulting others",
+          "hi": "दूसरों को अपमानित करना"
+        }
+      ],
+      "q": {
+        "en": "Which objective is consistent with character development in education?",
+        "hi": "शिक्षा में चरित्र का विकास किस उद्देश्य से मेल खाता है?"
+      },
+      "solution": {
+        "en": "Character reflects the ethical dimension of education.",
+        "hi": "चरित्र शिक्षा के नैतिक पक्ष को दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "To stop children from learning",
+          "hi": "बच्चों को सीखने से रोकने के लिए"
+        },
+        {
+          "en": "Only to sell foreign goods",
+          "hi": "केवल विदेशी माल बेचने के लिए"
+        },
+        {
+          "en": "To connect practical skills with life and surroundings",
+          "hi": "काम के कौशल को जीवन और परिवेश से जोड़ने के लिए"
+        },
+        {
+          "en": "To remove every book",
+          "hi": "सभी किताबें हटाने के लिए"
+        }
+      ],
+      "q": {
+        "en": "Why were village industries used in Gandhi’s educational plan?",
+        "hi": "गाँधीजी के समय के ग्रामोद्योगों का शिक्षा में उपयोग क्यों था?"
+      },
+      "solution": {
+        "en": "Village industries demonstrate links between useful work and local life.",
+        "hi": "ग्रामोद्योग उपयोगी काम और स्थानीय जीवन के संबंध को दिखाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.method",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Memorization alone",
+          "hi": "केवल स्मरण"
+        },
+        {
+          "en": "Rigid cultural isolation",
+          "hi": "कठोर सांस्कृतिक अलगाव"
+        },
+        {
+          "en": "Opposition to translation",
+          "hi": "अनुवाद-विरोध"
+        },
+        {
+          "en": "Holistic development",
+          "hi": "सर्वांगीण विकास"
+        }
+      ],
+      "q": {
+        "en": "Neglecting physical training contradicts which educational principle?",
+        "hi": "शारीरिक प्रशिक्षण की उपेक्षा किस शैक्षिक सिद्धांत के विरुद्ध है?"
+      },
+      "solution": {
+        "en": "Physical development is part of education’s balanced aim.",
+        "hi": "शरीर का विकास शिक्षा के संतुलित लक्ष्य का भाग है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.health",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Making them memorize it without meaning",
+          "hi": "बिना अर्थ पाठ याद कराना"
+        },
+        {
+          "en": "Providing a reliable translation",
+          "hi": "विश्वसनीय अनुवाद उपलब्ध कराना"
+        },
+        {
+          "en": "Preventing them from reading it",
+          "hi": "रचना को पढ़ने से रोकना"
+        },
+        {
+          "en": "Giving only the author’s name",
+          "hi": "सिर्फ लेखक का नाम देना"
+        }
+      ],
+      "q": {
+        "en": "What is the best way to give a student access to a foreign work if they do not know the original language?",
+        "hi": "मूल भाषा न जानने वाले विद्यार्थी को विदेशी रचना पढ़ाने का सबसे उपयुक्त उपाय क्या है?"
+      },
+      "solution": {
+        "en": "Good translation reduces the language barrier.",
+        "hi": "अच्छा अनुवाद भाषा की बाधा कम करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.translation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Through practical work, health, language and character development",
+          "hi": "व्यावहारिक काम, स्वास्थ्य, भाषा और चरित्र के विकास से"
+        },
+        {
+          "en": "Through examinations and certificates alone",
+          "hi": "केवल परीक्षा और प्रमाणपत्र से"
+        },
+        {
+          "en": "Through entertainment alone",
+          "hi": "केवल मनोरंजन से"
+        },
+        {
+          "en": "By ignoring surroundings",
+          "hi": "परिवेश की उपेक्षा से"
+        }
+      ],
+      "q": {
+        "en": "How does Gandhi connect education to life?",
+        "hi": "गाँधीजी शिक्षा को जीवन से कैसे जोड़ते हैं?"
+      },
+      "solution": {
+        "en": "Education is connected with many aspects of life.",
+        "hi": "शिक्षा जीवन के अनेक पक्षों से जुड़ी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.central",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH12-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Avoiding work and rejecting cultural links",
+          "hi": "श्रम से बचना और संस्कृति से कटना"
+        },
+        {
+          "en": "Marks and competition alone",
+          "hi": "सिर्फ अंक और प्रतिस्पर्धा"
+        },
+        {
+          "en": "Holistic education and confident cultural openness",
+          "hi": "समग्र शिक्षा और आत्मविश्वासी सांस्कृतिक खुलापन"
+        },
+        {
+          "en": "Banning every other idea",
+          "hi": "हर दूसरे विचार पर प्रतिबंध"
+        }
+      ],
+      "q": {
+        "en": "Which option expresses the text’s overall message?",
+        "hi": "पाठ का समग्र संदेश किस विकल्प में व्यक्त होता है?"
+      },
+      "solution": {
+        "en": "Gandhi emphasizes balanced development, self-reliance and open cultural contact.",
+        "hi": "गाँधीजी संतुलित विकास, स्वावलंबन और खुले सांस्कृतिक संपर्क पर बल देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH12.central",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Education and Culture",
+    "hi": "शिक्षा और संस्कृति"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH20",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Tertiary",
+          "hi": "तृतीयक"
+        },
+        {
+          "en": "Primary",
+          "hi": "प्राथमिक"
+        },
+        {
+          "en": "Financial only",
+          "hi": "केवल वित्तीय"
+        },
+        {
+          "en": "Secondary",
+          "hi": "द्वितीयक"
+        }
+      ],
+      "q": {
+        "en": "Which sector includes fishing?",
+        "hi": "मत्स्य पालन किस क्षेत्र में है?"
+      },
+      "solution": {
+        "en": "Fishing obtains output directly from natural resources.",
+        "hi": "यह प्राकृतिक संसाधन से सीधे उत्पादन प्राप्त करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.primary-fisheries",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Primary",
+          "hi": "प्राथमिक"
+        },
+        {
+          "en": "Secondary",
+          "hi": "द्वितीयक"
+        },
+        {
+          "en": "Public only",
+          "hi": "केवल सार्वजनिक"
+        },
+        {
+          "en": "Tertiary",
+          "hi": "तृतीयक"
+        }
+      ],
+      "q": {
+        "en": "Which sector turns paddy into rice in a mill?",
+        "hi": "धान को मिल में चावल में बदलना किस क्षेत्र का काम है?"
+      },
+      "solution": {
+        "en": "Processing raw materials belongs to the secondary sector.",
+        "hi": "कच्चे माल का प्रसंस्करण द्वितीयक क्षेत्र है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.secondary-milling",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mining",
+          "hi": "खनन"
+        },
+        {
+          "en": "Secondary",
+          "hi": "द्वितीयक"
+        },
+        {
+          "en": "Primary",
+          "hi": "प्राथमिक"
+        },
+        {
+          "en": "Tertiary",
+          "hi": "तृतीयक"
+        }
+      ],
+      "q": {
+        "en": "Which economic sector includes banking?",
+        "hi": "बैंकिंग किस आर्थिक क्षेत्र का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Banking provides services to households and businesses.",
+        "hi": "बैंकिंग उपभोक्ताओं और उद्यमों को सेवा देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.tertiary-banking",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Purely subsistence economy",
+          "hi": "शुद्ध निर्वाह अर्थव्यवस्था"
+        },
+        {
+          "en": "Exclusively socialist economy",
+          "hi": "केवल समाजवादी अर्थव्यवस्था"
+        },
+        {
+          "en": "Barter",
+          "hi": "वस्तु विनिमय"
+        },
+        {
+          "en": "Mixed economy",
+          "hi": "मिश्रित अर्थव्यवस्था"
+        }
+      ],
+      "q": {
+        "en": "Which system has both public and private production?",
+        "hi": "सरकारी और निजी उत्पादन साथ चलें तो कौन-सी व्यवस्था है?"
+      },
+      "solution": {
+        "en": "Both the state and markets play a role.",
+        "hi": "राज्य और बाजार दोनों की भूमिका होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.mixed-economy",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Improvement in income, health and education",
+          "hi": "आय, स्वास्थ्य और शिक्षा में सुधार"
+        },
+        {
+          "en": "A rise in imports alone",
+          "hi": "केवल आयात का बढ़ना"
+        },
+        {
+          "en": "A rise in prices alone",
+          "hi": "केवल चीजों के दाम बढ़ना"
+        },
+        {
+          "en": "Population growth alone",
+          "hi": "केवल जनसंख्या बढ़ना"
+        }
+      ],
+      "q": {
+        "en": "Which shows a broad measure of economic development?",
+        "hi": "आर्थिक विकास का व्यापक माप किसमें दिखेगा?"
+      },
+      "solution": {
+        "en": "Development includes people’s living conditions and opportunities.",
+        "hi": "विकास लोगों के जीवन और अवसरों को भी देखता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.development-indicators",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "1947",
+          "hi": "1947"
+        },
+        {
+          "en": "1950",
+          "hi": "1950"
+        },
+        {
+          "en": "1991",
+          "hi": "1991"
+        },
+        {
+          "en": "1975",
+          "hi": "1975"
+        }
+      ],
+      "q": {
+        "en": "In which year did major liberalization reforms begin in India?",
+        "hi": "भारत में उदारीकरण से जुड़े व्यापक सुधार किस वर्ष शुरू हुए?"
+      },
+      "solution": {
+        "en": "From 1991, a balance-of-payments crisis prompted several policy changes.",
+        "hi": "भुगतान संकट के दौर में 1991 से कई नीतियों में बदलाव हुए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.1991-reforms",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Distribution, exchange and consumption",
+          "hi": "वितरण, विनिमय और उपभोग"
+        },
+        {
+          "en": "Employment and voting alone",
+          "hi": "केवल रोजगार और मतदान"
+        },
+        {
+          "en": "Storage and exports alone",
+          "hi": "केवल भंडारण और निर्यात"
+        },
+        {
+          "en": "Taxes and census-taking alone",
+          "hi": "केवल कर और जनगणना"
+        }
+      ],
+      "q": {
+        "en": "Which processes accompany production in an economy?",
+        "hi": "अर्थव्यवस्था में उत्पादन के साथ कौन-सी प्रक्रियाएँ होती हैं?"
+      },
+      "solution": {
+        "en": "Goods and services produced are distributed, exchanged and consumed.",
+        "hi": "उत्पादित वस्तुएँ और सेवाएँ वितरित, विनिमय और उपभोग की जाती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.economic-processes",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "A foreign trade agreement",
+          "hi": "विदेशी व्यापार समझौता"
+        },
+        {
+          "en": "The power to set tax rules",
+          "hi": "कर नियम बनाने की शक्ति"
+        },
+        {
+          "en": "Public ownership",
+          "hi": "सरकारी स्वामित्व"
+        },
+        {
+          "en": "Labour",
+          "hi": "श्रम"
+        }
+      ],
+      "q": {
+        "en": "A household member works in a mill. What does that worker provide to the economy?",
+        "hi": "परिवार का सदस्य मिल में काम करता है। इससे वह अर्थव्यवस्था को क्या देता है?"
+      },
+      "solution": {
+        "en": "Household members supply labour and earn income through work.",
+        "hi": "काम करके परिवार श्रम देता है और आय प्राप्त करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.household-labour",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Consumption and creating demand",
+          "hi": "उपभोग और माँग पैदा करना"
+        },
+        {
+          "en": "Setting a tax rate",
+          "hi": "कर की दर तय करना"
+        },
+        {
+          "en": "Authorizing imports",
+          "hi": "आयात की अनुमति देना"
+        },
+        {
+          "en": "Industrial production of raw material",
+          "hi": "कच्चे माल का औद्योगिक उत्पादन"
+        }
+      ],
+      "q": {
+        "en": "A household buys food at a market. Which role does this illustrate?",
+        "hi": "परिवार बाजार से भोजन खरीदता है। किस आर्थिक भूमिका का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Household purchases are consumption and create market demand.",
+        "hi": "परिवार की खरीद उपभोग है और बाजार में माँग बनाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.household-demand",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Conducting the official census",
+          "hi": "आधिकारिक जनगणना"
+        },
+        {
+          "en": "Making national law",
+          "hi": "देश का कानून बनाना"
+        },
+        {
+          "en": "Amending the Constitution",
+          "hi": "संविधान में संशोधन"
+        },
+        {
+          "en": "Producing goods and services",
+          "hi": "वस्तुओं और सेवाओं का उत्पादन"
+        }
+      ],
+      "q": {
+        "en": "What is the main economic role of enterprises in the chapter?",
+        "hi": "पाठ के अनुसार उद्यमों की मुख्य आर्थिक भूमिका क्या है?"
+      },
+      "solution": {
+        "en": "Enterprises make goods or provide services.",
+        "hi": "उद्यम वस्तुएँ बनाते या सेवाएँ प्रदान करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.enterprises",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Household meals alone",
+          "hi": "केवल परिवारों का भोजन"
+        },
+        {
+          "en": "Laws, public services and taxes",
+          "hi": "कानून, सार्वजनिक सेवाएँ और कर"
+        },
+        {
+          "en": "Only private shop names",
+          "hi": "केवल निजी दुकानों के नाम"
+        },
+        {
+          "en": "Urban population alone",
+          "hi": "केवल नगरों की आबादी"
+        }
+      ],
+      "q": {
+        "en": "By what means does government influence economic activity?",
+        "hi": "सरकार आर्थिक गतिविधियों को किन साधनों से प्रभावित करती है?"
+      },
+      "solution": {
+        "en": "Government can shape conditions for economic activity through rules, services and taxation.",
+        "hi": "सरकार नियम, सेवाएँ और कर देकर आर्थिक गतिविधियों की परिस्थितियाँ बदल सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.government-role",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mining only makes finished cloth.",
+          "hi": "खनन केवल तैयार कपड़ा बनाता है।"
+        },
+        {
+          "en": "Ore comes directly from a natural source.",
+          "hi": "अयस्क सीधे प्राकृतिक स्रोत से मिलता है।"
+        },
+        {
+          "en": "All mines are publicly owned.",
+          "hi": "सभी खदानें सरकार चलाती है।"
+        },
+        {
+          "en": "Extracting ore is a banking service.",
+          "hi": "अयस्क निकालना बैंकिंग सेवा है।"
+        }
+      ],
+      "q": {
+        "en": "Why is extracting ore classified as primary production?",
+        "hi": "खदान से अयस्क निकालने को प्राथमिक उत्पादन क्यों कहते हैं?"
+      },
+      "solution": {
+        "en": "The primary sector obtains output directly from nature.",
+        "hi": "प्राथमिक क्षेत्र प्रकृति से सीधे उत्पादन प्राप्त करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.primary-mining",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Public only",
+          "hi": "केवल सरकारी"
+        },
+        {
+          "en": "Tertiary",
+          "hi": "तृतीयक"
+        },
+        {
+          "en": "Primary",
+          "hi": "प्राथमिक"
+        },
+        {
+          "en": "Secondary",
+          "hi": "द्वितीयक"
+        }
+      ],
+      "q": {
+        "en": "Cotton is grown on a farm and then made into cloth in a factory. Which sector performs the second activity?",
+        "hi": "कपास खेत में उगाने के बाद कारखाने में कपड़ा बनाया जाता है। दूसरा काम किस क्षेत्र में है?"
+      },
+      "solution": {
+        "en": "Turning raw cotton into cloth is processing.",
+        "hi": "कच्चे कपास को कपड़े में बदलना प्रसंस्करण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.secondary-textiles",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Teaching, health care and transport",
+          "hi": "शिक्षण, स्वास्थ्य सेवा और परिवहन"
+        },
+        {
+          "en": "Textile manufacture, sugar manufacture and rice milling",
+          "hi": "कपड़ा बनाना, चीनी बनाना और चावल मिलिंग"
+        },
+        {
+          "en": "Fishing, rice milling and banking",
+          "hi": "मछली पकड़ना, चावल मिलिंग और बैंकिंग"
+        },
+        {
+          "en": "Farming, mining and fishing",
+          "hi": "खेती, खनन और मत्स्य पालन"
+        }
+      ],
+      "q": {
+        "en": "Which set consists only of tertiary activities?",
+        "hi": "किस समूह में केवल तृतीयक गतिविधियाँ हैं?"
+      },
+      "solution": {
+        "en": "Education, health care and transport are services.",
+        "hi": "शिक्षा, स्वास्थ्य और ढुलाई सेवाएँ हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.services",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Primary → tertiary → secondary",
+          "hi": "प्राथमिक → तृतीयक → द्वितीयक"
+        },
+        {
+          "en": "Tertiary → primary → secondary",
+          "hi": "तृतीयक → प्राथमिक → द्वितीयक"
+        },
+        {
+          "en": "Primary → secondary → tertiary",
+          "hi": "प्राथमिक → द्वितीयक → तृतीयक"
+        },
+        {
+          "en": "Secondary → tertiary → primary",
+          "hi": "द्वितीयक → तृतीयक → प्राथमिक"
+        }
+      ],
+      "q": {
+        "en": "What is the sector sequence for growing paddy, milling rice and hauling it to market?",
+        "hi": "धान की खेती, चावल मिलिंग और मंडी तक ढुलाई का क्षेत्रीय क्रम क्या है?"
+      },
+      "solution": {
+        "en": "Farming supplies output, mills process it and transport moves it.",
+        "hi": "खेती उत्पादन देती है, मिल रूप बदलती है और ढुलाई सेवा देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.sector-sequence",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Secondary production relying on a tertiary service",
+          "hi": "द्वितीयक उत्पादन की तृतीयक सेवा पर निर्भरता"
+        },
+        {
+          "en": "A tertiary service relying on primary mining",
+          "hi": "तृतीयक सेवा की प्राथमिक खनन पर निर्भरता"
+        },
+        {
+          "en": "A link between two primary activities alone",
+          "hi": "केवल दो प्राथमिक कामों का संबंध"
+        },
+        {
+          "en": "Production having no dependence on services",
+          "hi": "उत्पादन की सेवा से कोई निर्भरता नहीं"
+        }
+      ],
+      "q": {
+        "en": "If a rice mill borrows from a bank for wages and materials, what dependency is illustrated?",
+        "hi": "यदि चावल मिल मजदूरी और सामग्री के लिए बैंक से ऋण लेती है, तो किस तरह की निर्भरता है?"
+      },
+      "solution": {
+        "en": "The mill processes goods, and the bank provides a financial service.",
+        "hi": "मिल प्रसंस्करण करती है और बैंक वित्तीय सेवा देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.interdependence",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Freight transport",
+          "hi": "माल ढुलाई"
+        },
+        {
+          "en": "Making yarn from cotton",
+          "hi": "कपास से धागा बनाना"
+        },
+        {
+          "en": "Ore extraction",
+          "hi": "अयस्क निकालना"
+        },
+        {
+          "en": "Growing paddy",
+          "hi": "धान उगाना"
+        }
+      ],
+      "q": {
+        "en": "Which service may face greater demand when farm and mill output rises?",
+        "hi": "खेती और मिलों का उत्पादन बढ़ने से कौन-सी सेवा अधिक माँग में आ सकती है?"
+      },
+      "solution": {
+        "en": "More output needs transport to factories and markets.",
+        "hi": "बढ़े हुए माल को कारखानों और बाजारों तक ले जाने के लिए ढुलाई चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.service-demand",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Social ownership alone",
+          "hi": "केवल सामाजिक स्वामित्व"
+        },
+        {
+          "en": "Private ownership and markets",
+          "hi": "निजी स्वामित्व और बाजार"
+        },
+        {
+          "en": "A ban on all private markets",
+          "hi": "सभी निजी बाजारों पर रोक"
+        },
+        {
+          "en": "Production exclusively for household use",
+          "hi": "सिर्फ घर के उपयोग का उत्पादन"
+        }
+      ],
+      "q": {
+        "en": "What plays a major role in a capitalist economy as described in the chapter?",
+        "hi": "पाठ के अनुसार पूँजीवादी अर्थव्यवस्था में किसकी बड़ी भूमिका होती है?"
+      },
+      "solution": {
+        "en": "Private ownership and markets are key features of capitalism.",
+        "hi": "निजी स्वामित्व और बाजार पूँजीवादी व्यवस्था की प्रमुख विशेषताएँ हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.capitalist-economy",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Exclusive private ownership in every sector",
+          "hi": "हर क्षेत्र पर केवल निजी स्वामित्व"
+        },
+        {
+          "en": "Household consumption outside the economy",
+          "hi": "अर्थव्यवस्था के बाहर घरेलू उपभोग"
+        },
+        {
+          "en": "A ban on taxes and public services",
+          "hi": "कर और सार्वजनिक सेवाओं पर रोक"
+        },
+        {
+          "en": "Social or state control",
+          "hi": "सामाजिक या राज्य नियंत्रण"
+        }
+      ],
+      "q": {
+        "en": "What does a socialist system emphasize in production and distribution?",
+        "hi": "समाजवादी व्यवस्था उत्पादन और वितरण में किस पर जोर देती है?"
+      },
+      "solution": {
+        "en": "The system emphasizes social or state control over production and distribution.",
+        "hi": "इस व्यवस्था में उत्पादन और वितरण पर सामाजिक या राज्य नियंत्रण को महत्व दिया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.socialist-economy",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Two government ministries",
+          "hi": "दो सरकारी मंत्रालय"
+        },
+        {
+          "en": "A public railway service and a government hospital",
+          "hi": "एक सरकारी रेल सेवा और एक सरकारी अस्पताल"
+        },
+        {
+          "en": "Two privately owned companies alone",
+          "hi": "केवल दो निजी कंपनियाँ"
+        },
+        {
+          "en": "A government hospital and a privately owned shop",
+          "hi": "सरकारी अस्पताल और निजी दुकान"
+        }
+      ],
+      "q": {
+        "en": "Which pairing correctly illustrates India’s public and private sectors?",
+        "hi": "भारत में सार्वजनिक और निजी क्षेत्र का सही उदाहरण कौन-सा है?"
+      },
+      "solution": {
+        "en": "The hospital is public, while the privately owned shop is a private-sector activity.",
+        "hi": "अस्पताल सार्वजनिक सेवा है और निजी दुकान निजी कारोबारी गतिविधि है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.public-and-private",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Private schools’ interests alone",
+          "hi": "निजी विद्यालयों के हित मात्र"
+        },
+        {
+          "en": "Elected plans of independent India",
+          "hi": "स्वतंत्र भारत की निर्वाचित योजनाएँ"
+        },
+        {
+          "en": "British colonial interests",
+          "hi": "ब्रिटिश औपनिवेशिक हित"
+        },
+        {
+          "en": "Local consumer cooperatives alone",
+          "hi": "सिर्फ स्थानीय उपभोक्ता सहकारिताएँ"
+        }
+      ],
+      "q": {
+        "en": "Whose interests chiefly shaped trade and revenue in colonial India?",
+        "hi": "औपनिवेशिक काल में भारत का व्यापार और राजस्व मुख्यतः किन हितों से संचालित था?"
+      },
+      "solution": {
+        "en": "The chapter links colonial trade and revenue to British interests.",
+        "hi": "पाठ औपनिवेशिक व्यापार व राजस्व को ब्रिटिश हितों से जोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.colonial-interests",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Equal facilities across all regions",
+          "hi": "सभी क्षेत्रों में समान सुविधाएँ"
+        },
+        {
+          "en": "A weak industrial base and rural poverty",
+          "hi": "कमजोर औद्योगिक आधार और ग्रामीण गरीबी"
+        },
+        {
+          "en": "Excessive public investment and prosperous rural industry",
+          "hi": "अत्यधिक सार्वजनिक निवेश और समृद्ध ग्रामीण उद्योग"
+        },
+        {
+          "en": "Full employment and prosperity in every village",
+          "hi": "हर गाँव में पूर्ण रोजगार और समृद्धि"
+        }
+      ],
+      "q": {
+        "en": "Which economic difficulties did independent India inherit from colonial rule?",
+        "hi": "स्वतंत्र भारत को औपनिवेशिक दौर से कौन-सी आर्थिक कठिनाइयाँ मिलीं?"
+      },
+      "solution": {
+        "en": "The chapter identifies rural poverty and a weak industrial base as colonial legacies.",
+        "hi": "पाठ ग्रामीण गरीबी और कमजोर औद्योगिक आधार को औपनिवेशिक विरासत बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.colonial-legacy",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ending irrigation and removing public institutions",
+          "hi": "सिंचाई बंद करना और सार्वजनिक संस्थाएँ हटाना"
+        },
+        {
+          "en": "Planning, irrigation, basic industries and public investment",
+          "hi": "नियोजन, सिंचाई, बुनियादी उद्योग और सार्वजनिक निवेश"
+        },
+        {
+          "en": "Restoring colonial control of revenue",
+          "hi": "औपनिवेशिक राजस्व नियंत्रण फिर शुरू करना"
+        },
+        {
+          "en": "Relying solely on imported finished goods",
+          "hi": "केवल विदेशी तैयार माल पर निर्भर होना"
+        }
+      ],
+      "q": {
+        "en": "Which activities did economic policy emphasize after independence?",
+        "hi": "स्वतंत्रता के बाद आर्थिक नीति ने किन कामों पर जोर दिया?"
+      },
+      "solution": {
+        "en": "These priorities sought to build productive capacity and public facilities.",
+        "hi": "इन प्राथमिकताओं ने उत्पादन क्षमता और सार्वजनिक सुविधाएँ बढ़ाने की कोशिश की।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.post-independence",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rules cutting off foreign contact",
+          "hi": "विदेश से संपर्क काटने के नियम"
+        },
+        {
+          "en": "Subsistence farming alone",
+          "hi": "केवल निर्वाह खेती"
+        },
+        {
+          "en": "Trade, investment and competition",
+          "hi": "व्यापार, निवेश और प्रतियोगिता"
+        },
+        {
+          "en": "Domestic barter alone",
+          "hi": "केवल घरेलू वस्तु विनिमय"
+        }
+      ],
+      "q": {
+        "en": "What does the chapter say widened after the 1991 reforms?",
+        "hi": "1991 के सुधारों के बाद किसका दायरा बढ़ने का वर्णन है?"
+      },
+      "solution": {
+        "en": "Liberalization expanded links between many sectors and the world economy.",
+        "hi": "उदारीकरण के साथ अनेक आर्थिक क्षेत्रों के विश्व अर्थव्यवस्था से संबंध बढ़े।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.liberalization-effects",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Farming, processing, trade and services",
+          "hi": "खेती, प्रसंस्करण, व्यापार और सेवाएँ"
+        },
+        {
+          "en": "Mountain mining alone",
+          "hi": "केवल पर्वतीय खनन"
+        },
+        {
+          "en": "Currency printing alone",
+          "hi": "केवल मुद्रा छपाई"
+        },
+        {
+          "en": "Maritime trade alone",
+          "hi": "केवल समुद्री व्यापार"
+        }
+      ],
+      "q": {
+        "en": "Which set does the chapter identify as important to livelihoods in Bihar?",
+        "hi": "बिहार में आजीविका के महत्त्वपूर्ण आधारों का कौन-सा समूह पाठ में है?"
+      },
+      "solution": {
+        "en": "In Bihar, work from farming through processing and services supports livelihoods.",
+        "hi": "बिहार में कृषि से लेकर प्रसंस्करण और सेवाओं तक कई काम आजीविका देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.bihar-livelihoods",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Equality of income distribution",
+          "hi": "आय वितरण का समान होना"
+        },
+        {
+          "en": "Barter",
+          "hi": "वस्तु विनिमय"
+        },
+        {
+          "en": "Economic growth",
+          "hi": "आर्थिक वृद्धि"
+        },
+        {
+          "en": "A shutdown of production",
+          "hi": "उत्पादन बंद होना"
+        }
+      ],
+      "q": {
+        "en": "What is an increase in output or real income called?",
+        "hi": "उत्पादन या वास्तविक आय के बढ़ने को क्या कहते हैं?"
+      },
+      "solution": {
+        "en": "Economic growth is an increase in output or real income.",
+        "hi": "आर्थिक वृद्धि में उत्पादन या वास्तविक आय में बढ़त देखी जाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.growth-definition",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Better health care",
+          "hi": "स्वास्थ्य में सुधार"
+        },
+        {
+          "en": "Equal distribution of income",
+          "hi": "आय समान बँटना"
+        },
+        {
+          "en": "Economic growth",
+          "hi": "आर्थिक वृद्धि"
+        },
+        {
+          "en": "Wider access to education",
+          "hi": "शिक्षा की पहुँच बढ़ना"
+        }
+      ],
+      "q": {
+        "en": "Real output rose while access to health and education stayed the same. What change is confirmed?",
+        "hi": "वास्तविक उत्पादन बढ़ा, पर स्वास्थ्य और शिक्षा की उपलब्धता पहले जैसी है। किस बदलाव की पुष्टि होती है?"
+      },
+      "solution": {
+        "en": "Higher real output indicates growth. Better education or health would need separate evidence.",
+        "hi": "वास्तविक उत्पादन बढ़ना वृद्धि है। शिक्षा और स्वास्थ्य में सुधार की जानकारी अलग चाहिए।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.growth-scenario",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "The words used to name the three sectors",
+          "hi": "तीन क्षेत्रों के लिए उपयोग किए गए शब्द"
+        },
+        {
+          "en": "The size of the administrative building alone",
+          "hi": "केवल प्रशासनिक भवन का आकार"
+        },
+        {
+          "en": "Which groups benefited from the increased income",
+          "hi": "बढ़ी आय का लाभ किन समूहों तक पहुँचा"
+        },
+        {
+          "en": "The length of the names of both places",
+          "hi": "दोनों के नाम की लंबाई"
+        }
+      ],
+      "q": {
+        "en": "Two places had the same increase in income. What information helps compare the quality of that development?",
+        "hi": "दो इलाकों की आय बराबर बढ़ी। विकास की गुणवत्ता की तुलना में कौन-सी जानकारी चाहिए?"
+      },
+      "solution": {
+        "en": "Who received the gains reveals how the benefits of development were distributed.",
+        "hi": "आय किसके पास पहुँची, इससे विकास के लाभों का बँटवारा समझ आता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.distribution",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Real output doubled.",
+          "hi": "वास्तविक उत्पादन दोगुना हुआ।"
+        },
+        {
+          "en": "Everyone received equal income.",
+          "hi": "सभी को समान आय मिली।"
+        },
+        {
+          "en": "Employment automatically rose.",
+          "hi": "रोजगार अपने आप बढ़ा।"
+        },
+        {
+          "en": "Real output did not increase.",
+          "hi": "वास्तविक उत्पादन में बढ़त नहीं हुई।"
+        }
+      ],
+      "q": {
+        "en": "Prices rise while real output stays the same. What is true about output growth?",
+        "hi": "सिर्फ दाम बढ़ें और वास्तविक उत्पादन उतना ही रहे, तो उत्पादन में वृद्धि का कौन-सा निष्कर्ष सही है?"
+      },
+      "solution": {
+        "en": "Higher prices do not by themselves show that more was produced.",
+        "hi": "बढ़ी कीमतें अपने आप ज्यादा मात्रा में उत्पादन सिद्ध नहीं करतीं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.real-versus-price",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH20-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only a list of crops",
+          "hi": "सिर्फ फसलों की सूची"
+        },
+        {
+          "en": "The retail price of one item alone",
+          "hi": "केवल किसी वस्तु की खुदरा कीमत"
+        },
+        {
+          "en": "Employment and access to education and health care",
+          "hi": "रोजगार, शिक्षा और स्वास्थ्य तक पहुँच"
+        },
+        {
+          "en": "Only the names of markets",
+          "hi": "सिर्फ खुले बाजारों के नाम"
+        }
+      ],
+      "q": {
+        "en": "What indicators should be considered together to judge a policy’s effect on work and life opportunities?",
+        "hi": "किसी नीति का काम और जीवन के अवसरों पर असर जानने के लिए कौन-से संकेतक साथ देखें?"
+      },
+      "solution": {
+        "en": "Employment and social opportunities help assess broader development.",
+        "hi": "रोजगार और सामाजिक अवसर व्यापक विकास को समझने में मदद करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH20.economic-assessment",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "The Economy and the History of Its Development",
+    "hi": "अर्थव्यवस्था एवं इसके विकास का इतिहास"
+  },
+  "version": "1.0"
+}

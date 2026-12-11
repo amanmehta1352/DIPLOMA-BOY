@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH12",
+  "questions": [
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Road",
+          "hi": "सड़क"
+        },
+        {
+          "en": "Oil pipeline",
+          "hi": "तेल पाइपलाइन"
+        },
+        {
+          "en": "Ocean ship",
+          "hi": "समुद्री जहाज"
+        },
+        {
+          "en": "International flight",
+          "hi": "अंतरराष्ट्रीय विमान"
+        }
+      ],
+      "q": {
+        "en": "Which mode is suitable for taking vegetables from a village to a nearby market?",
+        "hi": "गाँव से नजदीकी मंडी तक सब्जी ले जाने में कौन-सा माध्यम उपयुक्त है?"
+      },
+      "solution": {
+        "en": "A road can link a farm directly to a nearby market.",
+        "hi": "सड़क छोटे मार्ग पर सीधे खेत और मंडी को जोड़ सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.road-access",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Postal service",
+          "hi": "डाक सेवा"
+        },
+        {
+          "en": "Pipeline",
+          "hi": "पाइपलाइन"
+        },
+        {
+          "en": "Satellite broadcasting",
+          "hi": "उपग्रह प्रसारण"
+        },
+        {
+          "en": "Passenger train",
+          "hi": "यात्री रेल"
+        }
+      ],
+      "q": {
+        "en": "Which means is suitable for transporting crude oil continuously?",
+        "hi": "कच्चे तेल की सतत ढुलाई के लिए कौन-सा साधन उपयुक्त है?"
+      },
+      "solution": {
+        "en": "A pipeline can carry liquids continuously.",
+        "hi": "तरल पदार्थ नियमित रूप से पाइप से भेजे जा सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.pipeline",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "A weather bulletin on the radio",
+          "hi": "रेडियो पर मौसम बुलेटिन"
+        },
+        {
+          "en": "Carrying goods by hand",
+          "hi": "हाथ से सामान ले जाना"
+        },
+        {
+          "en": "A private letter to one person",
+          "hi": "एक व्यक्ति को निजी पत्र"
+        },
+        {
+          "en": "A phone conversation between two people",
+          "hi": "दो लोगों की फोन वार्ता"
+        }
+      ],
+      "q": {
+        "en": "Which is an example of mass communication?",
+        "hi": "कौन-सा जनसंचार का उदाहरण है?"
+      },
+      "solution": {
+        "en": "One broadcast can reach a large population.",
+        "hi": "एक प्रसारण बड़ी आबादी तक पहुँचता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.mass-communication",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Importing",
+          "hi": "आयात"
+        },
+        {
+          "en": "Exporting",
+          "hi": "निर्यात"
+        },
+        {
+          "en": "Interstate trade",
+          "hi": "अंतःराज्यीय व्यापार"
+        },
+        {
+          "en": "Storage",
+          "hi": "भंडारण"
+        }
+      ],
+      "q": {
+        "en": "What is selling medicines abroad called?",
+        "hi": "विदेश को दवा बेचना क्या कहलाता है?"
+      },
+      "solution": {
+        "en": "Sales outside one’s country are exports.",
+        "hi": "देश से बाहर बिक्री निर्यात है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.exports",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "A surplus of 20 crore",
+          "hi": "20 करोड़ का अधिशेष"
+        },
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "A deficit of 160 crore",
+          "hi": "160 करोड़ का घाटा"
+        },
+        {
+          "en": "A deficit of 20 crore",
+          "hi": "20 करोड़ का घाटा"
+        }
+      ],
+      "q": {
+        "en": "Goods exports are 70 crore and imports are 90 crore. What is the goods trade balance?",
+        "hi": "निर्यात 70 और आयात 90 करोड़ है। वस्तु व्यापार संतुलन क्या है?"
+      },
+      "solution": {
+        "en": "70 minus 90 gives minus 20 crore.",
+        "hi": "70 − 90 = −20 करोड़।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.trade-deficit",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Private car",
+          "hi": "निजी कार"
+        },
+        {
+          "en": "Water transport",
+          "hi": "जल परिवहन"
+        },
+        {
+          "en": "Air transport",
+          "hi": "वायु परिवहन"
+        },
+        {
+          "en": "Speed post",
+          "hi": "स्पीड पोस्ट"
+        }
+      ],
+      "q": {
+        "en": "If a river route is available, what is often economical for a large quantity of heavy goods?",
+        "hi": "नदी मार्ग उपलब्ध हो तो बड़ी मात्रा में भारी माल के लिए कौन-सा विकल्प अक्सर किफायती है?"
+      },
+      "solution": {
+        "en": "Waterways often have a low transport cost per unit of heavy cargo.",
+        "hi": "भारी माल की प्रति इकाई ढुलाई लागत जलमार्ग पर अक्सर कम होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.water-transport",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Translating a message",
+          "hi": "संदेश का अनुवाद करना"
+        },
+        {
+          "en": "Setting the price of goods",
+          "hi": "वस्तुओं की कीमत तय करना"
+        },
+        {
+          "en": "Making new goods in factories",
+          "hi": "कारखानों में नया माल बनाना"
+        },
+        {
+          "en": "Moving people and goods from one place to another",
+          "hi": "लोगों और वस्तुओं को एक जगह से दूसरी जगह पहुँचाना"
+        }
+      ],
+      "q": {
+        "en": "What is the primary function of transport?",
+        "hi": "परिवहन का सबसे सीधा काम क्या है?"
+      },
+      "solution": {
+        "en": "Transport makes physical movement possible.",
+        "hi": "परिवहन भौतिक आवाजाही संभव करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.transport-purpose",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Private car",
+          "hi": "निजी कार"
+        },
+        {
+          "en": "Passenger rail",
+          "hi": "यात्री रेल"
+        },
+        {
+          "en": "Two-wheeler",
+          "hi": "दोपहिया वाहन"
+        },
+        {
+          "en": "Oil pipeline",
+          "hi": "तेल पाइपलाइन"
+        }
+      ],
+      "q": {
+        "en": "Which form of land transport can carry many passengers together over long distances?",
+        "hi": "बहुत से यात्रियों को लंबी दूरी पर एक साथ ले जाने के लिए कौन-सा स्थल परिवहन उपयुक्त है?"
+      },
+      "solution": {
+        "en": "A train can carry a large number of passengers over a long distance.",
+        "hi": "एक रेलगाड़ी लंबी दूरी पर बड़ी संख्या में यात्रियों को ले जा सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.rail-capacity",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Ocean cargo ship",
+          "hi": "समुद्री मालवाहक जहाज"
+        },
+        {
+          "en": "River barge",
+          "hi": "नदी का बजरा"
+        },
+        {
+          "en": "Air transport",
+          "hi": "वायु परिवहन"
+        },
+        {
+          "en": "Oil pipeline",
+          "hi": "तेल पाइपलाइन"
+        }
+      ],
+      "q": {
+        "en": "Medicine must reach a distant city the same day, and time takes priority over cost. Which mode offers the clearest advantage?",
+        "hi": "खर्च से पहले समय महत्वपूर्ण है और दवा दूर के शहर में उसी दिन पहुँचानी है। किस साधन का लाभ सबसे सीधा है?"
+      },
+      "solution": {
+        "en": "Air transport can move time-sensitive goods quickly over a long distance.",
+        "hi": "वायु परिवहन समय-संवेदी माल को लंबी दूरी तक जल्दी ले जा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.air-speed",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only shops within a single market",
+          "hi": "केवल एक बाजार की अलग दुकानें"
+        },
+        {
+          "en": "Only footpaths within two fields",
+          "hi": "केवल दो खेतों के अंदर की पगडंडियाँ"
+        },
+        {
+          "en": "States and major cities",
+          "hi": "राज्य और बड़े शहर"
+        },
+        {
+          "en": "Only docks within one port",
+          "hi": "सिर्फ बंदरगाह की अलग गोदियाँ"
+        }
+      ],
+      "q": {
+        "en": "What do national highways primarily connect?",
+        "hi": "राष्ट्रीय राजमार्गों का मुख्य संपर्क किसके बीच होता है?"
+      },
+      "solution": {
+        "en": "The national highway network provides road links between states and major cities.",
+        "hi": "राष्ट्रीय राजमार्गों का नेटवर्क राज्यों और प्रमुख शहरों के बीच सड़क संपर्क देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.highways",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "A level station site beside an existing track",
+          "hi": "पहले से बनी पटरी के किनारे का समतल स्टेशन"
+        },
+        {
+          "en": "Open, level plains",
+          "hi": "खुले, समतल मैदान"
+        },
+        {
+          "en": "A level industrial site",
+          "hi": "समतल औद्योगिक परिसर"
+        },
+        {
+          "en": "Mountainous terrain",
+          "hi": "पहाड़ी इलाके"
+        }
+      ],
+      "q": {
+        "en": "Where may building a railway require more bridges and tunnels?",
+        "hi": "किस इलाके में रेल मार्ग बनाने के लिए पुल और सुरंगों की अधिक जरूरत पड़ सकती है?"
+      },
+      "solution": {
+        "en": "Mountain routes may need bridges and tunnels to cross steep slopes and valleys.",
+        "hi": "तीखी ढाल और घाटियों को पार करने के लिए पहाड़ी मार्गों पर पुल और सुरंगें बन सकती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.rail-terrain",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Gas and water",
+          "hi": "गैस और पानी"
+        },
+        {
+          "en": "Cloth and paper",
+          "hi": "कपड़ा और कागज"
+        },
+        {
+          "en": "Canned fruit and furniture",
+          "hi": "डिब्बाबंद फल और फर्नीचर"
+        },
+        {
+          "en": "Passengers and vehicles",
+          "hi": "यात्री और वाहन"
+        }
+      ],
+      "q": {
+        "en": "Besides oil, what does the chapter name as suitable for continuous pipeline transport?",
+        "hi": "तेल के अलावा पाइपलाइन से सतत ढुलाई के लिए पाठ में किन वस्तुओं का उल्लेख है?"
+      },
+      "solution": {
+        "en": "Pipelines can carry gas or water as well as oil.",
+        "hi": "पाइपलाइन तेल के साथ गैस या पानी जैसी सामग्री भी ले जा सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.pipeline-uses",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "By broadcasting private messages",
+          "hi": "निजी संदेश प्रसारित करके"
+        },
+        {
+          "en": "By enabling loading and unloading of international cargo on ships",
+          "hi": "समुद्री जहाजों पर अंतरराष्ट्रीय माल चढ़ाने और उतारने की सुविधा देकर"
+        },
+        {
+          "en": "By carrying passengers by bus within one city",
+          "hi": "केवल शहर के भीतर यात्रियों को बस से पहुँचाकर"
+        },
+        {
+          "en": "By calculating the national trade balance",
+          "hi": "राष्ट्रीय व्यापार शेष की गणना करके"
+        }
+      ],
+      "q": {
+        "en": "How do seaports support foreign trade?",
+        "hi": "समुद्री बंदरगाह विदेशी व्यापार का समर्थन कैसे करते हैं?"
+      },
+      "solution": {
+        "en": "Seaports give cargo ships a place to load and unload goods for foreign trade.",
+        "hi": "बंदरगाह समुद्री मालवाहक जहाजों को विदेशी व्यापार का माल चढ़ाने-उतारने की जगह देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.ports",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rail freight only through mountain tunnels",
+          "hi": "सिर्फ पहाड़ी सुरंगों के अंदर रेल ढुलाई"
+        },
+        {
+          "en": "Delivery of private mail to homes",
+          "hi": "घर तक निजी डाक वितरण"
+        },
+        {
+          "en": "Inland movement of goods by water",
+          "hi": "देश के भीतर जलमार्गों से माल ढुलाई"
+        },
+        {
+          "en": "International air freight alone",
+          "hi": "सिर्फ अंतरराष्ट्रीय हवाई ढुलाई"
+        }
+      ],
+      "q": {
+        "en": "What type of freight movement do national waterways support?",
+        "hi": "राष्ट्रीय जलमार्ग किस प्रकार की ढुलाई में मदद करते हैं?"
+      },
+      "solution": {
+        "en": "National waterways support inland water transport.",
+        "hi": "राष्ट्रीय जलमार्ग अंतर्देशीय जल परिवहन में सहायक हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.inland-waterways",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Carrying many passengers on a rail timetable",
+          "hi": "रेल समय-सारणी के अनुसार कई यात्रियों को ले जाना"
+        },
+        {
+          "en": "Delivering water directly by pipeline",
+          "hi": "सीधे पाइप से पानी भेजना"
+        },
+        {
+          "en": "Flexible routing and direct access to shops",
+          "hi": "लचीले मार्ग और दुकान तक सीधी पहुँच"
+        },
+        {
+          "en": "Moving heavy cargo across oceans",
+          "hi": "भारी माल का महासागर पार करना"
+        }
+      ],
+      "q": {
+        "en": "What advantage does road transport have for the final delivery of small loads from a station to different shops?",
+        "hi": "रेल स्टेशन से अलग-अलग दुकानों तक छोटे माल की आखिरी ढुलाई में सड़क का क्या लाभ है?"
+      },
+      "solution": {
+        "en": "Roads can connect a long-distance rail route to final local destinations.",
+        "hi": "सड़क दूर के रेल मार्ग को अंतिम स्थानीय गंतव्यों से जोड़ सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.road-flexibility",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "It is impossible to use over long distances.",
+          "hi": "उससे लंबी दूरी तय करना असंभव है।"
+        },
+        {
+          "en": "It cannot carry perishable goods at all.",
+          "hi": "वह जल्दी खराब होने वाले सामान को ले ही नहीं सकता।"
+        },
+        {
+          "en": "Its shipping costs can be relatively high.",
+          "hi": "उसकी ढुलाई लागत अपेक्षाकृत अधिक हो सकती है।"
+        },
+        {
+          "en": "It can only operate on rivers.",
+          "hi": "उसे केवल नदियों पर चलाया जा सकता है।"
+        }
+      ],
+      "q": {
+        "en": "Why is air, despite its speed, often not the first choice for heavy, less time-sensitive goods?",
+        "hi": "वायु परिवहन तेज होने के बावजूद भारी और कम समय-संवेदी माल के लिए अक्सर पहली पसंद क्यों नहीं होता?"
+      },
+      "solution": {
+        "en": "When speed is less important, the higher cost of air transport can make it less economical.",
+        "hi": "जब गति जरूरी न हो, तो वायु परिवहन का अधिक खर्च कम किफायती पड़ सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.air-cost",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Information is sent and received.",
+          "hi": "सूचना भेजी और प्राप्त की जाती है।"
+        },
+        {
+          "en": "A tax rate is set.",
+          "hi": "कर की दर निर्धारित होती है।"
+        },
+        {
+          "en": "Raw material is made into a finished product.",
+          "hi": "कच्चा माल तैयार वस्तु में बदलता है।"
+        },
+        {
+          "en": "People and goods are physically moved.",
+          "hi": "यात्री और माल भौतिक रूप से स्थान बदलते हैं।"
+        }
+      ],
+      "q": {
+        "en": "What happens in the process of communication?",
+        "hi": "संचार की प्रक्रिया में मूल रूप से क्या होता है?"
+      },
+      "solution": {
+        "en": "Communication is an exchange of information.",
+        "hi": "संचार सूचना का आदान-प्रदान है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.communication-purpose",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mass communication",
+          "hi": "जनसंचार"
+        },
+        {
+          "en": "Physical freight movement",
+          "hi": "भौतिक माल ढुलाई"
+        },
+        {
+          "en": "Public broadcasting",
+          "hi": "सार्वजनिक प्रसारण"
+        },
+        {
+          "en": "Personal communication",
+          "hi": "व्यक्तिगत संचार"
+        }
+      ],
+      "q": {
+        "en": "A buyer emails a single supplier. What sort of communication is this?",
+        "hi": "एक खरीदार किसी एक आपूर्तिकर्ता को ईमेल भेजता है। यह किस प्रकार का संचार है?"
+      },
+      "solution": {
+        "en": "A message between particular individuals is personal communication.",
+        "hi": "एक व्यक्ति से दूसरे निश्चित व्यक्ति तक संदेश व्यक्तिगत संचार है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.personal-media",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Whether every message includes a photo",
+          "hi": "हर संदेश में तस्वीर का होना"
+        },
+        {
+          "en": "A mandatory difference in message language",
+          "hi": "संदेश की भाषा हमेशा अलग होना"
+        },
+        {
+          "en": "Whether every message is free",
+          "hi": "संदेश का हमेशा मुफ्त होना"
+        },
+        {
+          "en": "The size and scope of the audience",
+          "hi": "संदेश पाने वाले लोगों का दायरा"
+        }
+      ],
+      "q": {
+        "en": "What is the most direct difference between personal and mass communication?",
+        "hi": "व्यक्तिगत संचार और जनसंचार के बीच सबसे सीधा अंतर क्या है?"
+      },
+      "solution": {
+        "en": "Personal communication is among a limited set of people. Mass communication can reach a large population.",
+        "hi": "व्यक्तिगत संचार सीमित लोगों के बीच है। जनसंचार का संदेश बड़ी आबादी तक जा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.audience",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Getting information, finding goods and making payments",
+          "hi": "सूचना प्राप्त करना, माल खोजना और भुगतान"
+        },
+        {
+          "en": "Only digging new railway tunnels",
+          "hi": "केवल नई रेल सुरंगें खोदना"
+        },
+        {
+          "en": "Only increasing the physical speed of ships",
+          "hi": "केवल समुद्री जहाजों की भौतिक गति बढ़ाना"
+        },
+        {
+          "en": "Only producing raw materials for factories",
+          "hi": "सिर्फ कारखाने का कच्चा माल बनाना"
+        }
+      ],
+      "q": {
+        "en": "Which trade-related activities has the internet sped up?",
+        "hi": "इंटरनेट ने व्यापार से जुड़े कौन-से कामों को तेज किया?"
+      },
+      "solution": {
+        "en": "Online search, payments and messages can save time in transactions.",
+        "hi": "ऑनलाइन खोज, भुगतान और संदेश लेन-देन में समय बचाते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.digital-commerce",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "The availability of communication networks varies by region.",
+          "hi": "संचार नेटवर्क की उपलब्धता क्षेत्रवार बदलती है।"
+        },
+        {
+          "en": "Road length directly determines internet speed everywhere.",
+          "hi": "सड़क की लंबाई सीधे हर इलाके में इंटरनेट की गति तय करती है।"
+        },
+        {
+          "en": "Networks and devices are exactly the same in all regions.",
+          "hi": "हर क्षेत्र में नेटवर्क और उपकरण बिल्कुल समान हैं।"
+        },
+        {
+          "en": "Online trade does not use information.",
+          "hi": "ऑनलाइन व्यापार में सूचना का उपयोग नहीं होता।"
+        }
+      ],
+      "q": {
+        "en": "Why might online trading be less accessible in some regions than in others?",
+        "hi": "अलग-अलग क्षेत्रों में ऑनलाइन व्यापार की सुविधा समान क्यों नहीं हो सकती?"
+      },
+      "solution": {
+        "en": "Limited network access can make online information and payments harder to use.",
+        "hi": "नेटवर्क तक कम पहुँच से ऑनलाइन सूचना और भुगतान उपयोग करना कठिन हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.network-access",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Physical goods alone",
+          "hi": "केवल ठोस वस्तुएँ"
+        },
+        {
+          "en": "Unprocessed farm produce alone",
+          "hi": "केवल कच्ची कृषि उपज"
+        },
+        {
+          "en": "Private messages alone",
+          "hi": "केवल व्यक्तिगत संदेश"
+        },
+        {
+          "en": "Goods and services",
+          "hi": "वस्तुएँ और सेवाएँ"
+        }
+      ],
+      "q": {
+        "en": "What kinds of things are bought and sold under the definition of trade?",
+        "hi": "व्यापार की परिभाषा में किनकी खरीद-बिक्री शामिल है?"
+      },
+      "solution": {
+        "en": "Trade includes buying and selling services as well as goods.",
+        "hi": "व्यापार में वस्तुओं के साथ सेवाओं की भी खरीद-बिक्री होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.trade-definition",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "International trade",
+          "hi": "अंतरराष्ट्रीय व्यापार"
+        },
+        {
+          "en": "Foreign import",
+          "hi": "विदेशी आयात"
+        },
+        {
+          "en": "Foreign export",
+          "hi": "विदेशी निर्यात"
+        },
+        {
+          "en": "Internal trade",
+          "hi": "आंतरिक व्यापार"
+        }
+      ],
+      "q": {
+        "en": "A merchant in Bihar buys cloth from Maharashtra. What kind of trade is this?",
+        "hi": "बिहार का व्यापारी महाराष्ट्र से कपड़ा खरीदता है। यह किस प्रकार का व्यापार है?"
+      },
+      "solution": {
+        "en": "Both states are within one country, so this is internal trade.",
+        "hi": "दोनों राज्य एक ही देश में हैं। इसलिए लेन-देन आंतरिक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.internal-trade",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "A family buys goods at a shop in its own city.",
+          "hi": "एक परिवार अपने शहर में दुकान से सामान खरीदता है।"
+        },
+        {
+          "en": "A farmer stores produce in a warehouse on the farm.",
+          "hi": "एक किसान अपनी उपज अपने खेत के गोदाम में रखता है।"
+        },
+        {
+          "en": "A shopkeeper places inventory in another branch of the same shop.",
+          "hi": "एक दुकानदार अपनी दूसरी शाखा में माल रखता है।"
+        },
+        {
+          "en": "A company in one country buys machines from another country.",
+          "hi": "एक देश की कंपनी दूसरे देश से मशीनें खरीदती है।"
+        }
+      ],
+      "q": {
+        "en": "Which transaction involves international trade?",
+        "hi": "किस लेन-देन में अंतरराष्ट्रीय व्यापार होता है?"
+      },
+      "solution": {
+        "en": "International trade involves buyers and sellers in different countries.",
+        "hi": "अंतरराष्ट्रीय व्यापार के खरीदार और विक्रेता अलग देशों में होते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.international-trade",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Warehousing",
+          "hi": "भंडारण"
+        },
+        {
+          "en": "Intrastate trade",
+          "hi": "राज्य के भीतर का व्यापार"
+        },
+        {
+          "en": "An import",
+          "hi": "आयात"
+        },
+        {
+          "en": "An export",
+          "hi": "निर्यात"
+        }
+      ],
+      "q": {
+        "en": "A mill in India buys yarn from a seller abroad. What is this from India’s perspective?",
+        "hi": "भारत की कोई मिल विदेश के विक्रेता से धागा खरीदती है। भारत के लिए यह क्या है?"
+      },
+      "solution": {
+        "en": "A purchase from a seller abroad is an import.",
+        "hi": "किसी विदेशी विक्रेता से वस्तु खरीदना आयात है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.import-perspective",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "65 crore",
+          "hi": "65 करोड़"
+        },
+        {
+          "en": "80 crore",
+          "hi": "80 करोड़"
+        },
+        {
+          "en": "95 crore",
+          "hi": "95 करोड़"
+        },
+        {
+          "en": "15 crore",
+          "hi": "15 करोड़"
+        }
+      ],
+      "q": {
+        "en": "Goods imports are 80 crore and the trade surplus is 15 crore. What is the value of goods exports?",
+        "hi": "वस्तु आयात 80 करोड़ और अधिशेष 15 करोड़ है। वस्तु निर्यात कितना है?"
+      },
+      "solution": {
+        "en": "Exports are 15 crore above imports, so add 15 to 80.",
+        "hi": "निर्यात आयात से 15 करोड़ अधिक है, इसलिए 80 में 15 जोड़ते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.trade-surplus",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "A deficit of 140 crore",
+          "hi": "140 करोड़ का घाटा"
+        },
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "A surplus of 280 crore",
+          "hi": "280 करोड़ का अधिशेष"
+        },
+        {
+          "en": "A surplus of 140 crore",
+          "hi": "140 करोड़ का अधिशेष"
+        }
+      ],
+      "q": {
+        "en": "If goods exports and imports are both 140 crore, what is the trade balance?",
+        "hi": "यदि वस्तु आयात और निर्यात दोनों 140 करोड़ हैं, तो संतुलन क्या है?"
+      },
+      "solution": {
+        "en": "The difference between equal values is zero.",
+        "hi": "समान मूल्यों का अंतर शून्य होता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.balanced-trade",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Choosing a suitable market and reducing the risk of waste",
+          "hi": "उपयुक्त बाजार चुनना और बर्बादी का जोखिम घटाना"
+        },
+        {
+          "en": "Selling crops without harvesting them",
+          "hi": "अपनी उपज की कटाई के बिना बिक्री करना"
+        },
+        {
+          "en": "Eliminating spoilage risk in every circumstance",
+          "hi": "खराब होने का जोखिम हर स्थिति में खत्म होना"
+        },
+        {
+          "en": "Eliminating the need for a vehicle",
+          "hi": "वाहन की जरूरत पूरी तरह खत्म होना"
+        }
+      ],
+      "q": {
+        "en": "What is the benefit of checking demand and prices in different markets before shipping vegetables?",
+        "hi": "सब्जियाँ भेजने से पहले अलग-अलग मंडियों की माँग और कीमत जानने का फायदा क्या हो सकता है?"
+      },
+      "solution": {
+        "en": "Timely information helps plan delivery to a suitable market.",
+        "hi": "समय पर जानकारी माल को उपयुक्त बाजार तक पहुँचाने की योजना में मदद करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.market-information",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "The balance rises by 20 crore.",
+          "hi": "संतुलन 20 करोड़ बढ़ेगा।"
+        },
+        {
+          "en": "The balance stays the same.",
+          "hi": "संतुलन पहले जैसा रहेगा।"
+        },
+        {
+          "en": "The balance rises by 10 crore.",
+          "hi": "संतुलन 10 करोड़ बढ़ेगा।"
+        },
+        {
+          "en": "The balance falls by 10 crore.",
+          "hi": "संतुलन 10 करोड़ घटेगा।"
+        }
+      ],
+      "q": {
+        "en": "If goods exports and imports both increase by 10 crore, how does the trade balance change?",
+        "hi": "वस्तु निर्यात और आयात दोनों 10 करोड़ बढ़ जाएँ, तो व्यापार संतुलन में क्या बदलाव होगा?"
+      },
+      "solution": {
+        "en": "Equal increases on both sides leave the difference between exports and imports unchanged.",
+        "hi": "दोनों पक्ष बराबर बढ़ें तो निर्यात और आयात के बीच का अंतर नहीं बदलता।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.trade-balance-change",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH12-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "An import automatically becomes an export.",
+          "hi": "माल का आयात अपने आप निर्यात बन जाता है।"
+        },
+        {
+          "en": "Transport from the warehouse to the port is no longer needed.",
+          "hi": "गोदाम से बंदरगाह तक ढुलाई की जरूरत नहीं रहती।"
+        },
+        {
+          "en": "Dispatch from the warehouse can be coordinated with the ship.",
+          "hi": "गोदाम से माल भेजने का समय जहाज से मिलाया जा सकता है।"
+        },
+        {
+          "en": "The buyer’s payment automatically doubles.",
+          "hi": "खरीदार का भुगतान अपने आप दोगुना हो जाता है।"
+        }
+      ],
+      "q": {
+        "en": "What is a practical benefit of checking the ship’s departure time before sending freight to a port?",
+        "hi": "बंदरगाह पर माल पहुँचने से पहले जहाज का समय पता करने का व्यावहारिक लाभ क्या है?"
+      },
+      "solution": {
+        "en": "Schedule information can reduce waiting between transport stages.",
+        "hi": "सही समय की सूचना से परिवहन चरणों के बीच इंतजार कम हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH12.trade-coordination",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Transport, Communication and Trade",
+    "hi": "परिवहन, संचार एवं व्यापार"
+  },
+  "version": "1.0"
+}

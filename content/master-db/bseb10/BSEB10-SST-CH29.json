@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH29",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Catchment",
+          "hi": "जलग्रहण"
+        },
+        {
+          "en": "Contour interval",
+          "hi": "समोच्च अंतराल"
+        },
+        {
+          "en": "Magnitude",
+          "hi": "परिमाण"
+        },
+        {
+          "en": "Epicentre",
+          "hi": "अधिकेंद्र"
+        }
+      ],
+      "q": {
+        "en": "What is the surface point directly above the focus called?",
+        "hi": "उद्गम केंद्र के ठीक ऊपर धरातल का स्थान क्या है?"
+      },
+      "solution": {
+        "en": "The epicentre is on the surface and the focus is underground.",
+        "hi": "अधिकेंद्र धरातल पर होता है और उद्गम केंद्र भीतर।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.epicentre",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Radio frequency",
+          "hi": "रेडियो आवृत्ति"
+        },
+        {
+          "en": "The single magnitude of the event",
+          "hi": "घटना का एकल परिमाण"
+        },
+        {
+          "en": "River length",
+          "hi": "नदी की लंबाई"
+        },
+        {
+          "en": "Local intensity",
+          "hi": "स्थानीय तीव्रता"
+        }
+      ],
+      "q": {
+        "en": "The same earthquake affects two towns differently. Which measure shows that difference?",
+        "hi": "एक ही भूकंप का असर दो नगरों में अलग हो सकता है। किस माप में यह फर्क दिखेगा?"
+      },
+      "solution": {
+        "en": "Local soil, distance and buildings alter the effects of shaking.",
+        "hi": "स्थानीय मिट्टी, दूरी और भवन झटके के असर को बदलते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.intensity",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Jump out of a window",
+          "hi": "खिड़की से कूदें"
+        },
+        {
+          "en": "Drop, cover your head and hold on to the table",
+          "hi": "नीचे झुककर सिर ढकें और मेज को पकड़ें"
+        },
+        {
+          "en": "Take the lift",
+          "hi": "लिफ्ट में जाएँ"
+        },
+        {
+          "en": "Stand near glass",
+          "hi": "काँच के पास खड़े हों"
+        }
+      ],
+      "q": {
+        "en": "What should you do while shaking continues indoors if a sturdy table is nearby?",
+        "hi": "कमरे में झटके जारी हों और पास मजबूत मेज हो तो क्या करें?"
+      },
+      "solution": {
+        "en": "Protecting the head and neck from falling objects is a priority.",
+        "hi": "गिरती वस्तुओं से सिर व गर्दन की सुरक्षा प्राथमिक है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.indoor-response",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Seasonal heat",
+          "hi": "मौसमी गरमी"
+        },
+        {
+          "en": "Dew on a plain",
+          "hi": "मैदान में ओस पड़ना"
+        },
+        {
+          "en": "Light rain over a pond",
+          "hi": "तालाब में हल्की बारिश"
+        },
+        {
+          "en": "Large, sudden displacement of the seabed",
+          "hi": "समुद्र तल पर अचानक बड़ा विस्थापन"
+        }
+      ],
+      "q": {
+        "en": "What can cause a tsunami?",
+        "hi": "सुनामी के लिए कौन-सी स्थिति कारक हो सकती है?"
+      },
+      "solution": {
+        "en": "Major displacement can generate long waves in the water.",
+        "hi": "बड़े विस्थापन से पानी की लंबी तरंगें बन सकती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.seafloor",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Return after the first wave",
+          "hi": "पहली लहर के बाद लौट आएँ"
+        },
+        {
+          "en": "Move to the designated safe high ground",
+          "hi": "निर्धारित ऊँचे सुरक्षित क्षेत्र की ओर जाएँ"
+        },
+        {
+          "en": "Run to sea to retrieve a boat",
+          "hi": "समुद्र में नाव लेने दौड़ें"
+        },
+        {
+          "en": "Go to the shore to watch the waves",
+          "hi": "लहर देखने के लिए तट पर जाएँ"
+        }
+      ],
+      "q": {
+        "en": "What should you do after receiving a tsunami warning on the coast?",
+        "hi": "तटीय क्षेत्र में सुनामी चेतावनी मिले तो क्या करें?"
+      },
+      "solution": {
+        "en": "There can be more than one wave, so wait for official clearance.",
+        "hi": "तरंगें एक से अधिक हो सकती हैं, इसलिए अधिकृत सूचना की प्रतीक्षा करें।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.tsunami-evacuation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Secure a heavy cupboard to the wall",
+          "hi": "भारी अलमारी को सुरक्षित ढंग से दीवार से बाँधना"
+        },
+        {
+          "en": "Pile belongings by the exit",
+          "hi": "निकास पर सामान जमा करना"
+        },
+        {
+          "en": "Put heavy objects above the bed",
+          "hi": "भारी वस्तु बिस्तर के ऊपर रखना"
+        },
+        {
+          "en": "Ignore a weak wall by the roof",
+          "hi": "छत की कमजोर दीवार को अनदेखा करना"
+        }
+      ],
+      "q": {
+        "en": "What helps make a home safer before an earthquake?",
+        "hi": "भूकंप से पहले घर में कौन-सा उपाय उपयोगी है?"
+      },
+      "solution": {
+        "en": "Securing heavy objects reduces the chance of their falling.",
+        "hi": "भारी वस्तु गिरने की आशंका कम होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.home-preparation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Focus",
+          "hi": "उद्गम केंद्र"
+        },
+        {
+          "en": "Fault",
+          "hi": "भ्रंश"
+        },
+        {
+          "en": "Seismic waves",
+          "hi": "भूकंपीय तरंगें"
+        },
+        {
+          "en": "Magnitude",
+          "hi": "परिमाण"
+        }
+      ],
+      "q": {
+        "en": "A scientist identifies the point within the crust where rupture began. What is it?",
+        "hi": "वैज्ञानिक ने पर्पटी के अंदर उस बिंदु को पहचाना जहाँ टूटन शुरू हुई। वह क्या है?"
+      },
+      "solution": {
+        "en": "The focus is the starting point of the rupture.",
+        "hi": "उद्गम केंद्र टूटन का आरंभिक बिंदु है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.focus",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Seismic waves",
+          "hi": "भूकंपीय तरंगें"
+        },
+        {
+          "en": "Focus",
+          "hi": "उद्गम केंद्र"
+        },
+        {
+          "en": "Fault",
+          "hi": "भ्रंश"
+        },
+        {
+          "en": "Magnitude",
+          "hi": "परिमाण"
+        }
+      ],
+      "q": {
+        "en": "Along what kind of fracture can rock movement produce an earthquake?",
+        "hi": "पर्पटी में किस टूटन के साथ चट्टानों का खिसकना भूकंप पैदा कर सकता है?"
+      },
+      "solution": {
+        "en": "A sudden slip along a fault can release accumulated stress.",
+        "hi": "भ्रंश के साथ अचानक खिसकने पर तनाव मुक्त हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.fault",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Seismic waves",
+          "hi": "भूकंपीय तरंगें"
+        },
+        {
+          "en": "Magnitude",
+          "hi": "परिमाण"
+        },
+        {
+          "en": "Focus",
+          "hi": "उद्गम केंद्र"
+        },
+        {
+          "en": "Fault",
+          "hi": "भ्रंश"
+        }
+      ],
+      "q": {
+        "en": "In what form does energy released at a fault travel through surrounding rock?",
+        "hi": "भ्रंश पर अचानक मुक्त ऊर्जा आसपास की चट्टानों से किस रूप में गुजरती है?"
+      },
+      "solution": {
+        "en": "Released energy propagates as seismic waves.",
+        "hi": "मुक्त ऊर्जा भूकंपीय तरंगों के रूप में फैलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.seismic-waves",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Seismic waves",
+          "hi": "भूकंपीय तरंगें"
+        },
+        {
+          "en": "Focus",
+          "hi": "उद्गम केंद्र"
+        },
+        {
+          "en": "Magnitude",
+          "hi": "परिमाण"
+        },
+        {
+          "en": "Fault",
+          "hi": "भ्रंश"
+        }
+      ],
+      "q": {
+        "en": "A report gives one number for the size of an earthquake. What is that measure?",
+        "hi": "समाचार में एक भूकंप का आकार एक संख्या से बताया गया। वह संख्या किस माप की है?"
+      },
+      "solution": {
+        "en": "Magnitude describes the size of the event as a whole.",
+        "hi": "परिमाण पूरी घटना का आकार दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.magnitude",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Local soil conditions",
+          "hi": "स्थानीय मिट्टी की दशा"
+        },
+        {
+          "en": "Seismic zonation map",
+          "hi": "भूकंपीय क्षेत्र मानचित्र"
+        },
+        {
+          "en": "Earthquake-resistant construction standards",
+          "hi": "भूकंपरोधी निर्माण मानक"
+        },
+        {
+          "en": "Geological activity in the Himalayas",
+          "hi": "हिमालय की भूगर्भीय सक्रियता"
+        }
+      ],
+      "q": {
+        "en": "What is the geological reason for higher earthquake hazard around the Himalayas?",
+        "hi": "हिमालय के आसपास कई क्षेत्रों में भूकंप जोखिम अधिक होने का भूगर्भीय कारण क्या है?"
+      },
+      "solution": {
+        "en": "Ongoing geological activity raises seismic hazard in the Himalayan region.",
+        "hi": "हिमालयी क्षेत्र की भूगर्भीय हलचल भूकंपीय जोखिम बढ़ाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.regional-risk",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Geological activity in the Himalayas",
+          "hi": "हिमालय की भूगर्भीय सक्रियता"
+        },
+        {
+          "en": "Earthquake-resistant construction standards",
+          "hi": "भूकंपरोधी निर्माण मानक"
+        },
+        {
+          "en": "Local soil conditions",
+          "hi": "स्थानीय मिट्टी की दशा"
+        },
+        {
+          "en": "Seismic zonation map",
+          "hi": "भूकंपीय क्षेत्र मानचित्र"
+        }
+      ],
+      "q": {
+        "en": "What site feature helps explain how ground responds in two neighbourhoods equally far away?",
+        "hi": "समान दूरी पर बसे दो इलाकों की जमीन की प्रतिक्रिया समझने के लिए कौन-सी स्थल विशेषता देखें?"
+      },
+      "solution": {
+        "en": "Soil conditions can modify local shaking.",
+        "hi": "मिट्टी की दशा स्थानीय झटकों को बदल सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.site-effects",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Geological activity in the Himalayas",
+          "hi": "हिमालय की भूगर्भीय सक्रियता"
+        },
+        {
+          "en": "Local soil conditions",
+          "hi": "स्थानीय मिट्टी की दशा"
+        },
+        {
+          "en": "Earthquake-resistant construction standards",
+          "hi": "भूकंपरोधी निर्माण मानक"
+        },
+        {
+          "en": "Seismic zonation map",
+          "hi": "भूकंपीय क्षेत्र मानचित्र"
+        }
+      ],
+      "q": {
+        "en": "Which source helps identify a district’s broad seismic zone before planning a building?",
+        "hi": "भवन की योजना से पहले किसी जिले का व्यापक भूकंपीय क्षेत्र किस स्रोत से जाना जा सकता है?"
+      },
+      "solution": {
+        "en": "The zonation map shows seismic classifications for different areas.",
+        "hi": "क्षेत्र मानचित्र विभिन्न इलाकों का भूकंपीय वर्ग दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.risk-map",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Seismic zonation map",
+          "hi": "भूकंपीय क्षेत्र मानचित्र"
+        },
+        {
+          "en": "Local soil conditions",
+          "hi": "स्थानीय मिट्टी की दशा"
+        },
+        {
+          "en": "Geological activity in the Himalayas",
+          "hi": "हिमालय की भूगर्भीय सक्रियता"
+        },
+        {
+          "en": "Earthquake-resistant construction standards",
+          "hi": "भूकंपरोधी निर्माण मानक"
+        }
+      ],
+      "q": {
+        "en": "What should a new school building follow to reduce structural damage during shaking?",
+        "hi": "विद्यालय की नई इमारत में भूकंप के समय संरचनात्मक क्षति घटाने के लिए किसका पालन करें?"
+      },
+      "solution": {
+        "en": "Construction standards help a structure withstand seismic loads.",
+        "hi": "निर्माण मानक संरचना को भूकंपीय भार सहने योग्य बनाने में मदद करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.construction",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Designated meeting point",
+          "hi": "निर्धारित मिलन स्थल"
+        },
+        {
+          "en": "Open ground away from buildings and overhead wires",
+          "hi": "भवनों और ऊपर के तारों से दूर खुली जगह"
+        },
+        {
+          "en": "Evacuation practice",
+          "hi": "सुरक्षित निकास का अभ्यास"
+        },
+        {
+          "en": "Sturdy shelter nearby indoors",
+          "hi": "कमरे में पास का मजबूत आसरा"
+        }
+      ],
+      "q": {
+        "en": "You are already outdoors when shaking starts. Which place keeps you clear of falling objects?",
+        "hi": "भूकंप शुरू होने पर आप पहले से बाहर हैं। कौन-सी जगह गिरती वस्तुओं से दूर है?"
+      },
+      "solution": {
+        "en": "Distance from buildings and wires reduces outdoor falling-object hazards.",
+        "hi": "इमारतों और तारों से दूरी बाहर गिरने वाली वस्तुओं का जोखिम घटाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.outdoor-response",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Open ground away from buildings and overhead wires",
+          "hi": "भवनों और ऊपर के तारों से दूर खुली जगह"
+        },
+        {
+          "en": "Evacuation practice",
+          "hi": "सुरक्षित निकास का अभ्यास"
+        },
+        {
+          "en": "Designated meeting point",
+          "hi": "निर्धारित मिलन स्थल"
+        },
+        {
+          "en": "Sturdy shelter nearby indoors",
+          "hi": "कमरे में पास का मजबूत आसरा"
+        }
+      ],
+      "q": {
+        "en": "Where should evacuated family members reunite after shaking subsides?",
+        "hi": "झटके थमने के बाद बाहर निकले परिवार के सदस्य कहाँ दोबारा मिलें?"
+      },
+      "solution": {
+        "en": "Everyone knows where to go if a meeting point was agreed beforehand.",
+        "hi": "पहले से तय स्थल से सभी को एक समान गंतव्य पता रहता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.reunion",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Evacuation practice",
+          "hi": "सुरक्षित निकास का अभ्यास"
+        },
+        {
+          "en": "Sturdy shelter nearby indoors",
+          "hi": "कमरे में पास का मजबूत आसरा"
+        },
+        {
+          "en": "Open ground away from buildings and overhead wires",
+          "hi": "भवनों और ऊपर के तारों से दूर खुली जगह"
+        },
+        {
+          "en": "Designated meeting point",
+          "hi": "निर्धारित मिलन स्थल"
+        }
+      ],
+      "q": {
+        "en": "What should pupils identify in advance so they can cover their heads during shaking?",
+        "hi": "कक्षा की तैयारी में विद्यार्थियों को किस स्थान की पहचान कराएँ ताकि झटकों में सिर ढक सकें?"
+      },
+      "solution": {
+        "en": "Sturdy shelter nearby protects against falling objects.",
+        "hi": "पास का मजबूत आसरा गिरती वस्तुओं से बचाव देता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.indoor-hazard",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Designated meeting point",
+          "hi": "निर्धारित मिलन स्थल"
+        },
+        {
+          "en": "Sturdy shelter nearby indoors",
+          "hi": "कमरे में पास का मजबूत आसरा"
+        },
+        {
+          "en": "Open ground away from buildings and overhead wires",
+          "hi": "भवनों और ऊपर के तारों से दूर खुली जगह"
+        },
+        {
+          "en": "Evacuation practice",
+          "hi": "सुरक्षित निकास का अभ्यास"
+        }
+      ],
+      "q": {
+        "en": "How can pupils learn the route they should use after shaking ends?",
+        "hi": "झटके थमने के बाद किस रास्ते से निकलना है, इसकी याद कैसे पक्की करें?"
+      },
+      "solution": {
+        "en": "Practice reinforces the route and sequence of evacuation.",
+        "hi": "अभ्यास से निकास का रास्ता और क्रम याद रहता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.readiness",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Coastal inundation",
+          "hi": "तटीय जलप्लावन"
+        },
+        {
+          "en": "Official clearance to return",
+          "hi": "अधिकृत वापसी अनुमति"
+        },
+        {
+          "en": "Long or strong shaking on the coast",
+          "hi": "तट पर लंबे या तेज झटके"
+        },
+        {
+          "en": "Unusual retreat of the sea",
+          "hi": "समुद्र का असामान्य पीछे हटना"
+        }
+      ],
+      "q": {
+        "en": "Water quickly pulls back, exposing more seabed than usual. Which warning sign is this?",
+        "hi": "तट पर पानी तेजी से पीछे गया और सामान्य से अधिक समुद्री तल दिखने लगा। यह किस संकेत का उदाहरण है?"
+      },
+      "solution": {
+        "en": "Unusual retreat of the sea can be a natural tsunami warning.",
+        "hi": "समुद्र का असामान्य हटना संभावित सुनामी का प्राकृतिक संकेत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.sea-warning",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Official clearance to return",
+          "hi": "अधिकृत वापसी अनुमति"
+        },
+        {
+          "en": "Coastal inundation",
+          "hi": "तटीय जलप्लावन"
+        },
+        {
+          "en": "Unusual retreat of the sea",
+          "hi": "समुद्र का असामान्य पीछे हटना"
+        },
+        {
+          "en": "Long or strong shaking on the coast",
+          "hi": "तट पर लंबे या तेज झटके"
+        }
+      ],
+      "q": {
+        "en": "What indication should evacuees wait for before returning to the coast?",
+        "hi": "तट से निकाले गए लोगों को केवल किस संकेत के बाद वापस लौटना चाहिए?"
+      },
+      "solution": {
+        "en": "Wait for official clearance because further waves may still arrive.",
+        "hi": "अधिकृत अनुमति मिलने तक अगली लहर का खतरा मानें।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.return-clearance",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Long or strong shaking on the coast",
+          "hi": "तट पर लंबे या तेज झटके"
+        },
+        {
+          "en": "Official clearance to return",
+          "hi": "अधिकृत वापसी अनुमति"
+        },
+        {
+          "en": "Coastal inundation",
+          "hi": "तटीय जलप्लावन"
+        },
+        {
+          "en": "Unusual retreat of the sea",
+          "hi": "समुद्र का असामान्य पीछे हटना"
+        }
+      ],
+      "q": {
+        "en": "What can signal possible tsunami danger before any visible change in the water on the coast?",
+        "hi": "तट पर पानी में कोई बदलाव दिखने से पहले भी सुनामी की आशंका किस अनुभव से समझें?"
+      },
+      "solution": {
+        "en": "Strong or prolonged coastal shaking can be a natural warning.",
+        "hi": "तट पर प्रबल या लंबे झटके प्राकृतिक चेतावनी हो सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.coastal-shaking",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Official clearance to return",
+          "hi": "अधिकृत वापसी अनुमति"
+        },
+        {
+          "en": "Coastal inundation",
+          "hi": "तटीय जलप्लावन"
+        },
+        {
+          "en": "Unusual retreat of the sea",
+          "hi": "समुद्र का असामान्य पीछे हटना"
+        },
+        {
+          "en": "Long or strong shaking on the coast",
+          "hi": "तट पर लंबे या तेज झटके"
+        }
+      ],
+      "q": {
+        "en": "A tsunami wave sends seawater into streets and homes. What is this effect called?",
+        "hi": "सुनामी की लहर से समुद्री पानी बस्ती की सड़कों और घरों तक फैल गया। इस प्रभाव को क्या कहेंगे?"
+      },
+      "solution": {
+        "en": "Seawater can flood land that is normally dry.",
+        "hi": "समुद्र का पानी सामान्यतः सूखी जमीन को डुबो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.inundation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Time needed to reach safety",
+          "hi": "सुरक्षित स्थल तक पहुँचने का समय"
+        },
+        {
+          "en": "Clearing objects from exits",
+          "hi": "निकास में रखा सामान हटाना"
+        },
+        {
+          "en": "Possibility of aftershocks",
+          "hi": "बाद के झटकों की संभावना"
+        },
+        {
+          "en": "Building assessment by a local engineer",
+          "hi": "स्थानीय अभियंता से भवन का आकलन"
+        }
+      ],
+      "q": {
+        "en": "What direct timing measure helps evaluate a route during a coastal evacuation drill?",
+        "hi": "तटीय निकासी अभ्यास में मार्ग की उपयोगिता जाँचने का सीधा समय-आधारित माप क्या है?"
+      },
+      "solution": {
+        "en": "Travel time shows how long evacuees took to reach safety.",
+        "hi": "सुरक्षित स्थल तक का समय बताता है कि लोगों को निकलने में कितनी देर लगी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.route-review",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Clearing objects from exits",
+          "hi": "निकास में रखा सामान हटाना"
+        },
+        {
+          "en": "Possibility of aftershocks",
+          "hi": "बाद के झटकों की संभावना"
+        },
+        {
+          "en": "Building assessment by a local engineer",
+          "hi": "स्थानीय अभियंता से भवन का आकलन"
+        },
+        {
+          "en": "Time needed to reach safety",
+          "hi": "सुरक्षित स्थल तक पहुँचने का समय"
+        }
+      ],
+      "q": {
+        "en": "The strength of older walls is uncertain. What should precede a construction decision?",
+        "hi": "पुरानी दीवारों की मजबूती पर संदेह है। निर्माण संबंधी निर्णय लेने से पहले क्या कराएँ?"
+      },
+      "solution": {
+        "en": "A trained engineer can assess the existing structure.",
+        "hi": "प्रशिक्षित अभियंता मौजूदा ढाँचे की दशा जाँच सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.building-review",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Time needed to reach safety",
+          "hi": "सुरक्षित स्थल तक पहुँचने का समय"
+        },
+        {
+          "en": "Clearing objects from exits",
+          "hi": "निकास में रखा सामान हटाना"
+        },
+        {
+          "en": "Possibility of aftershocks",
+          "hi": "बाद के झटकों की संभावना"
+        },
+        {
+          "en": "Building assessment by a local engineer",
+          "hi": "स्थानीय अभियंता से भवन का आकलन"
+        }
+      ],
+      "q": {
+        "en": "The main shaking has stopped. What seismic reason calls for continued alertness?",
+        "hi": "मुख्य भूकंप के झटके थम गए। बाद में भी सतर्क रहने का भूकंपीय कारण क्या है?"
+      },
+      "solution": {
+        "en": "Further shaking can follow the main earthquake.",
+        "hi": "मुख्य भूकंप के बाद अतिरिक्त झटके आ सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.aftershocks",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Time needed to reach safety",
+          "hi": "सुरक्षित स्थल तक पहुँचने का समय"
+        },
+        {
+          "en": "Clearing objects from exits",
+          "hi": "निकास में रखा सामान हटाना"
+        },
+        {
+          "en": "Building assessment by a local engineer",
+          "hi": "स्थानीय अभियंता से भवन का आकलन"
+        },
+        {
+          "en": "Possibility of aftershocks",
+          "hi": "बाद के झटकों की संभावना"
+        }
+      ],
+      "q": {
+        "en": "Boxes block access to a door during a drill. What is the direct improvement?",
+        "hi": "अभ्यास में दरवाजे तक पहुँचने का रास्ता बक्सों से रुक गया। सबसे सीधा सुधार क्या है?"
+      },
+      "solution": {
+        "en": "Keeping the route clear removes an obstacle to evacuation.",
+        "hi": "रास्ता खुला रखने से सुरक्षित निकासी में रुकावट घटती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.clear-exit",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Signs showing designated evacuation directions",
+          "hi": "निर्धारित निकासी दिशा के चिह्न"
+        },
+        {
+          "en": "Follow local instructions after shaking stops",
+          "hi": "झटकों के बाद स्थानीय निर्देश मानना"
+        },
+        {
+          "en": "Move inland to a designated safe area",
+          "hi": "तट से अंदर की सुरक्षित जगह तक जाना"
+        },
+        {
+          "en": "Keep away from glass",
+          "hi": "काँच से दूरी रखना"
+        }
+      ],
+      "q": {
+        "en": "After shaking ends near a damaged building, what should guide the timing and direction of evacuation?",
+        "hi": "झटके थमते ही क्षतिग्रस्त भवन के पास निकलने का सही समय और रास्ता किस आधार पर तय करें?"
+      },
+      "solution": {
+        "en": "Local instructions account for routes and remaining hazards.",
+        "hi": "स्थानीय निर्देश मार्ग की दशा और बाकी खतरों को ध्यान में रखते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.after-shaking",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Signs showing designated evacuation directions",
+          "hi": "निर्धारित निकासी दिशा के चिह्न"
+        },
+        {
+          "en": "Keep away from glass",
+          "hi": "काँच से दूरी रखना"
+        },
+        {
+          "en": "Move inland to a designated safe area",
+          "hi": "तट से अंदर की सुरक्षित जगह तक जाना"
+        },
+        {
+          "en": "Follow local instructions after shaking stops",
+          "hi": "झटकों के बाद स्थानीय निर्देश मानना"
+        }
+      ],
+      "q": {
+        "en": "No safe high ground is available on the marked tsunami route, but authorities have designated a safe inland area. Where should people go?",
+        "hi": "चिह्नित सुनामी मार्ग पर सुरक्षित ऊँचाई उपलब्ध नहीं है, पर प्रशासन ने भीतर सुरक्षित क्षेत्र तय किया है। कहाँ जाएँ?"
+      },
+      "solution": {
+        "en": "The designated inland area is an established evacuation destination.",
+        "hi": "तट से अंदर निर्धारित सुरक्षित क्षेत्र एक स्वीकृत निकासी गंतव्य है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.inland-option",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Signs showing designated evacuation directions",
+          "hi": "निर्धारित निकासी दिशा के चिह्न"
+        },
+        {
+          "en": "Move inland to a designated safe area",
+          "hi": "तट से अंदर की सुरक्षित जगह तक जाना"
+        },
+        {
+          "en": "Keep away from glass",
+          "hi": "काँच से दूरी रखना"
+        },
+        {
+          "en": "Follow local instructions after shaking stops",
+          "hi": "झटकों के बाद स्थानीय निर्देश मानना"
+        }
+      ],
+      "q": {
+        "en": "What helps visitors unfamiliar with a coastal fair identify the safe direction to evacuate?",
+        "hi": "तटीय मेले में अनजान आगंतुकों को सुरक्षित दिशा पहचानने में कौन-सी व्यवस्था मदद करती है?"
+      },
+      "solution": {
+        "en": "Route signs indicate the evacuation direction at paths and junctions.",
+        "hi": "मार्ग संकेत मोड़ों और रास्तों पर निकासी की दिशा बताते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.route-signs",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH29-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Keep away from glass",
+          "hi": "काँच से दूरी रखना"
+        },
+        {
+          "en": "Follow local instructions after shaking stops",
+          "hi": "झटकों के बाद स्थानीय निर्देश मानना"
+        },
+        {
+          "en": "Signs showing designated evacuation directions",
+          "hi": "निर्धारित निकासी दिशा के चिह्न"
+        },
+        {
+          "en": "Move inland to a designated safe area",
+          "hi": "तट से अंदर की सुरक्षित जगह तक जाना"
+        }
+      ],
+      "q": {
+        "en": "What precaution should a drill emphasize in a room lined with glass panels?",
+        "hi": "काँच के पैनल वाले कमरे में भूकंप अभ्यास के दौरान किस विशेष खतरे से बचाव सिखाएँ?"
+      },
+      "solution": {
+        "en": "Shaking can shatter glass and cause cuts.",
+        "hi": "झटकों में काँच टूटकर चोट पहुँचा सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH29.glass-hazard",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Natural Disasters and Management – Earthquakes and Tsunamis",
+    "hi": "प्राकृतिक आपदा एवं प्रबंधन – भूकंप एवं सुनामी"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH30",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Retroflex",
+          "hi": "मूर्धा"
+        },
+        {
+          "en": "Dental",
+          "hi": "दाँत"
+        },
+        {
+          "en": "Velar (throat)",
+          "hi": "कंठ"
+        },
+        {
+          "en": "Labial",
+          "hi": "होंठ"
+        }
+      ],
+      "q": {
+        "en": "What is the traditional place of articulation of “kh”?",
+        "hi": "‘ख’ का परंपरागत उच्चारण-स्थान क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “kh” is Velar (throat).",
+        "hi": "‘ख’ का सही उत्तर कंठ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.articulation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dental",
+          "hi": "दाँत"
+        },
+        {
+          "en": "Palatal",
+          "hi": "तालु"
+        },
+        {
+          "en": "Velar (throat)",
+          "hi": "कंठ"
+        },
+        {
+          "en": "Retroflex",
+          "hi": "मूर्धा"
+        }
+      ],
+      "q": {
+        "en": "What is the traditional place of articulation of “g”?",
+        "hi": "‘ग’ का परंपरागत उच्चारण-स्थान क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “g” is Velar (throat).",
+        "hi": "‘ग’ का सही उत्तर कंठ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.articulation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Velar (throat)",
+          "hi": "कंठ"
+        },
+        {
+          "en": "Dental",
+          "hi": "दाँत"
+        },
+        {
+          "en": "Palatal",
+          "hi": "तालु"
+        },
+        {
+          "en": "Retroflex",
+          "hi": "मूर्धा"
+        }
+      ],
+      "q": {
+        "en": "What is the traditional place of articulation of “chh”?",
+        "hi": "‘छ’ का परंपरागत उच्चारण-स्थान क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “chh” is Palatal.",
+        "hi": "‘छ’ का सही उत्तर तालु है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.articulation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Velar (throat)",
+          "hi": "कंठ"
+        },
+        {
+          "en": "Labial",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Retroflex",
+          "hi": "मूर्धा"
+        },
+        {
+          "en": "Palatal",
+          "hi": "तालु"
+        }
+      ],
+      "q": {
+        "en": "What is the traditional place of articulation of “j”?",
+        "hi": "‘ज’ का परंपरागत उच्चारण-स्थान क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “j” is Palatal.",
+        "hi": "‘ज’ का सही उत्तर तालु है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.articulation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Palatal",
+          "hi": "तालु"
+        },
+        {
+          "en": "Labial",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Dental",
+          "hi": "दाँत"
+        },
+        {
+          "en": "Retroflex",
+          "hi": "मूर्धा"
+        }
+      ],
+      "q": {
+        "en": "What is the traditional place of articulation of “th (retroflex)”?",
+        "hi": "‘ठ’ का परंपरागत उच्चारण-स्थान क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “th (retroflex)” is Retroflex.",
+        "hi": "‘ठ’ का सही उत्तर मूर्धा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.articulation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Velar (throat)",
+          "hi": "कंठ"
+        },
+        {
+          "en": "Retroflex",
+          "hi": "मूर्धा"
+        },
+        {
+          "en": "Labial",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Dental",
+          "hi": "दाँत"
+        }
+      ],
+      "q": {
+        "en": "What is the traditional place of articulation of “d (retroflex)”?",
+        "hi": "‘ड’ का परंपरागत उच्चारण-स्थान क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “d (retroflex)” is Retroflex.",
+        "hi": "‘ड’ का सही उत्तर मूर्धा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.articulation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Velar (throat)",
+          "hi": "कंठ"
+        },
+        {
+          "en": "Palatal",
+          "hi": "तालु"
+        },
+        {
+          "en": "Labial",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Dental",
+          "hi": "दाँत"
+        }
+      ],
+      "q": {
+        "en": "What is the traditional place of articulation of “th (dental)”?",
+        "hi": "‘थ’ का परंपरागत उच्चारण-स्थान क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “th (dental)” is Dental.",
+        "hi": "‘थ’ का सही उत्तर दाँत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.articulation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Palatal",
+          "hi": "तालु"
+        },
+        {
+          "en": "Velar (throat)",
+          "hi": "कंठ"
+        },
+        {
+          "en": "Dental",
+          "hi": "दाँत"
+        },
+        {
+          "en": "Retroflex",
+          "hi": "मूर्धा"
+        }
+      ],
+      "q": {
+        "en": "What is the traditional place of articulation of “d (dental)”?",
+        "hi": "‘द’ का परंपरागत उच्चारण-स्थान क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “d (dental)” is Dental.",
+        "hi": "‘द’ का सही उत्तर दाँत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.articulation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dental",
+          "hi": "दाँत"
+        },
+        {
+          "en": "Labial",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Velar (throat)",
+          "hi": "कंठ"
+        },
+        {
+          "en": "Retroflex",
+          "hi": "मूर्धा"
+        }
+      ],
+      "q": {
+        "en": "What is the traditional place of articulation of “ph”?",
+        "hi": "‘फ’ का परंपरागत उच्चारण-स्थान क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “ph” is Labial.",
+        "hi": "‘फ’ का सही उत्तर होंठ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.articulation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Labial",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Palatal",
+          "hi": "तालु"
+        },
+        {
+          "en": "Dental",
+          "hi": "दाँत"
+        },
+        {
+          "en": "Retroflex",
+          "hi": "मूर्धा"
+        }
+      ],
+      "q": {
+        "en": "What is the traditional place of articulation of “b”?",
+        "hi": "‘ब’ का परंपरागत उच्चारण-स्थान क्या है?"
+      },
+      "solution": {
+        "en": "The correct answer for “b” is Labial.",
+        "hi": "‘ब’ का सही उत्तर होंठ है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.articulation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Consonant",
+          "hi": "व्यंजन"
+        },
+        {
+          "en": "Numeral",
+          "hi": "अंक"
+        },
+        {
+          "en": "Punctuation mark",
+          "hi": "विराम-चिह्न"
+        },
+        {
+          "en": "Vowel",
+          "hi": "स्वर"
+        }
+      ],
+      "q": {
+        "en": "What kind of sound is “i”?",
+        "hi": "‘इ’ किस प्रकार का वर्ण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “i” is Vowel.",
+        "hi": "‘इ’ का सही उत्तर स्वर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.sound",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Numeral",
+          "hi": "अंक"
+        },
+        {
+          "en": "Punctuation mark",
+          "hi": "विराम-चिह्न"
+        },
+        {
+          "en": "Consonant",
+          "hi": "व्यंजन"
+        },
+        {
+          "en": "Vowel",
+          "hi": "स्वर"
+        }
+      ],
+      "q": {
+        "en": "What kind of sound is “uu”?",
+        "hi": "‘ऊ’ किस प्रकार का वर्ण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “uu” is Vowel.",
+        "hi": "‘ऊ’ का सही उत्तर स्वर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.sound",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Punctuation mark",
+          "hi": "विराम-चिह्न"
+        },
+        {
+          "en": "Consonant",
+          "hi": "व्यंजन"
+        },
+        {
+          "en": "Numeral",
+          "hi": "अंक"
+        },
+        {
+          "en": "Vowel",
+          "hi": "स्वर"
+        }
+      ],
+      "q": {
+        "en": "What kind of sound is “e”?",
+        "hi": "‘ए’ किस प्रकार का वर्ण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “e” is Vowel.",
+        "hi": "‘ए’ का सही उत्तर स्वर है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.sound",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vowel",
+          "hi": "स्वर"
+        },
+        {
+          "en": "Consonant",
+          "hi": "व्यंजन"
+        },
+        {
+          "en": "Punctuation mark",
+          "hi": "विराम-चिह्न"
+        },
+        {
+          "en": "Numeral",
+          "hi": "अंक"
+        }
+      ],
+      "q": {
+        "en": "What kind of sound is “k”?",
+        "hi": "‘क’ किस प्रकार का वर्ण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “k” is Consonant.",
+        "hi": "‘क’ का सही उत्तर व्यंजन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.sound",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Punctuation mark",
+          "hi": "विराम-चिह्न"
+        },
+        {
+          "en": "Consonant",
+          "hi": "व्यंजन"
+        },
+        {
+          "en": "Vowel",
+          "hi": "स्वर"
+        },
+        {
+          "en": "Numeral",
+          "hi": "अंक"
+        }
+      ],
+      "q": {
+        "en": "What kind of sound is “m”?",
+        "hi": "‘म’ किस प्रकार का वर्ण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “m” is Consonant.",
+        "hi": "‘म’ का सही उत्तर व्यंजन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.sound",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vowel",
+          "hi": "स्वर"
+        },
+        {
+          "en": "Numeral",
+          "hi": "अंक"
+        },
+        {
+          "en": "Consonant",
+          "hi": "व्यंजन"
+        },
+        {
+          "en": "Punctuation mark",
+          "hi": "विराम-चिह्न"
+        }
+      ],
+      "q": {
+        "en": "What kind of sound is “l”?",
+        "hi": "‘ल’ किस प्रकार का वर्ण है?"
+      },
+      "solution": {
+        "en": "The correct answer for “l” is Consonant.",
+        "hi": "‘ल’ का सही उत्तर व्यंजन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.sound",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vowel sign for aw",
+          "hi": "ऑ की मात्रा"
+        },
+        {
+          "en": "Nukta",
+          "hi": "नुक्ता"
+        },
+        {
+          "en": "Chandrabindu",
+          "hi": "चंद्रबिंदु"
+        },
+        {
+          "en": "Anusvara",
+          "hi": "अनुस्वार"
+        }
+      ],
+      "q": {
+        "en": "Name the specified special mark in “chaand (ँ)”.",
+        "hi": "‘चाँद (ँ)’ में रेखांकित नहीं, बल्कि निर्दिष्ट विशेष चिह्न का नाम क्या है?"
+      },
+      "solution": {
+        "en": "Chandrabindu indicates nasalization of the vowel.",
+        "hi": "चंद्रबिंदु स्वर के अनुनासिक उच्चारण को दर्शाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.notation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Anusvara",
+          "hi": "अनुस्वार"
+        },
+        {
+          "en": "Nukta",
+          "hi": "नुक्ता"
+        },
+        {
+          "en": "Vowel sign for aw",
+          "hi": "ऑ की मात्रा"
+        },
+        {
+          "en": "Chandrabindu",
+          "hi": "चंद्रबिंदु"
+        }
+      ],
+      "q": {
+        "en": "Name the specified special mark in “sang (ं)”.",
+        "hi": "‘संग (ं)’ में रेखांकित नहीं, बल्कि निर्दिष्ट विशेष चिह्न का नाम क्या है?"
+      },
+      "solution": {
+        "en": "The dot here marks a nasal sound associated with the next consonant.",
+        "hi": "बिंदु यहाँ अगले व्यंजन से जुड़ी नासिक्य ध्वनि दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.notation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Nukta",
+          "hi": "नुक्ता"
+        },
+        {
+          "en": "Chandrabindu",
+          "hi": "चंद्रबिंदु"
+        },
+        {
+          "en": "Anusvara",
+          "hi": "अनुस्वार"
+        },
+        {
+          "en": "Vowel sign for aw",
+          "hi": "ऑ की मात्रा"
+        }
+      ],
+      "q": {
+        "en": "Name the specified special mark in “phone (़)”.",
+        "hi": "‘फ़ोन (़)’ में रेखांकित नहीं, बल्कि निर्दिष्ट विशेष चिह्न का नाम क्या है?"
+      },
+      "solution": {
+        "en": "The dot below is called a nukta.",
+        "hi": "नीचे का बिंदु नुक्ता कहलाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.notation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Vowel sign for aw",
+          "hi": "ऑ की मात्रा"
+        },
+        {
+          "en": "Nukta",
+          "hi": "नुक्ता"
+        },
+        {
+          "en": "Anusvara",
+          "hi": "अनुस्वार"
+        },
+        {
+          "en": "Chandrabindu",
+          "hi": "चंद्रबिंदु"
+        }
+      ],
+      "q": {
+        "en": "Name the specified special mark in “doctor (ॉ)”.",
+        "hi": "‘डॉक्टर (ॉ)’ में रेखांकित नहीं, बल्कि निर्दिष्ट विशेष चिह्न का नाम क्या है?"
+      },
+      "solution": {
+        "en": "This is the vowel sign for the aw sound.",
+        "hi": "यह चिह्न ‘ऑ’ स्वर की मात्रा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.notation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Quotation marks",
+          "hi": "उद्धरण-चिह्न"
+        },
+        {
+          "en": "Question mark",
+          "hi": "प्रश्न-चिह्न"
+        },
+        {
+          "en": "Exclamation mark",
+          "hi": "विस्मयादिबोधक चिह्न"
+        },
+        {
+          "en": "Comma",
+          "hi": "अल्पविराम"
+        }
+      ],
+      "q": {
+        "en": "Which punctuation mark is used in “Where do you live?”?",
+        "hi": "‘तुम कहाँ रहते हो?’ में कौन-सा विराम-चिह्न प्रयोग हुआ है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Where do you live?” is Question mark.",
+        "hi": "‘तुम कहाँ रहते हो?’ का सही उत्तर प्रश्न-चिह्न है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.punctuation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Full stop",
+          "hi": "पूर्णविराम"
+        },
+        {
+          "en": "Hyphen",
+          "hi": "योजक चिह्न"
+        },
+        {
+          "en": "Quotation marks",
+          "hi": "उद्धरण-चिह्न"
+        },
+        {
+          "en": "Question mark",
+          "hi": "प्रश्न-चिह्न"
+        }
+      ],
+      "q": {
+        "en": "Which punctuation mark is used in “I went home. (।)”?",
+        "hi": "‘मैं घर गया।’ में कौन-सा विराम-चिह्न प्रयोग हुआ है?"
+      },
+      "solution": {
+        "en": "The correct answer for “I went home. (।)” is Full stop.",
+        "hi": "‘मैं घर गया।’ का सही उत्तर पूर्णविराम है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.punctuation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Question mark",
+          "hi": "प्रश्न-चिह्न"
+        },
+        {
+          "en": "Quotation marks",
+          "hi": "उद्धरण-चिह्न"
+        },
+        {
+          "en": "Exclamation mark",
+          "hi": "विस्मयादिबोधक चिह्न"
+        },
+        {
+          "en": "Hyphen",
+          "hi": "योजक चिह्न"
+        }
+      ],
+      "q": {
+        "en": "Which punctuation mark is used in “Oh!”?",
+        "hi": "‘अरे!’ में कौन-सा विराम-चिह्न प्रयोग हुआ है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Oh!” is Exclamation mark.",
+        "hi": "‘अरे!’ का सही उत्तर विस्मयादिबोधक चिह्न है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.punctuation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Comma",
+          "hi": "अल्पविराम"
+        },
+        {
+          "en": "Question mark",
+          "hi": "प्रश्न-चिह्न"
+        },
+        {
+          "en": "Hyphen",
+          "hi": "योजक चिह्न"
+        },
+        {
+          "en": "Full stop",
+          "hi": "पूर्णविराम"
+        }
+      ],
+      "q": {
+        "en": "Which punctuation mark is used in “Ravi, Seema and Aman”?",
+        "hi": "‘रवि, सीमा और अमन’ में कौन-सा विराम-चिह्न प्रयोग हुआ है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Ravi, Seema and Aman” is Comma.",
+        "hi": "‘रवि, सीमा और अमन’ का सही उत्तर अल्पविराम है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.punctuation",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Full stop",
+          "hi": "पूर्णविराम"
+        },
+        {
+          "en": "Exclamation mark",
+          "hi": "विस्मयादिबोधक चिह्न"
+        },
+        {
+          "en": "Quotation marks",
+          "hi": "उद्धरण-चिह्न"
+        },
+        {
+          "en": "Comma",
+          "hi": "अल्पविराम"
+        }
+      ],
+      "q": {
+        "en": "Which punctuation mark is used in ““Welcome””?",
+        "hi": "‘“स्वागत है”’ में कौन-सा विराम-चिह्न प्रयोग हुआ है?"
+      },
+      "solution": {
+        "en": "The correct answer for ““Welcome”” is Quotation marks.",
+        "hi": "‘“स्वागत है”’ का सही उत्तर उद्धरण-चिह्न है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.punctuation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Hyphen",
+          "hi": "योजक चिह्न"
+        },
+        {
+          "en": "Full stop",
+          "hi": "पूर्णविराम"
+        },
+        {
+          "en": "Exclamation mark",
+          "hi": "विस्मयादिबोधक चिह्न"
+        },
+        {
+          "en": "Question mark",
+          "hi": "प्रश्न-चिह्न"
+        }
+      ],
+      "q": {
+        "en": "Which punctuation mark is used in “Again and again (बार-बार)”?",
+        "hi": "‘बार-बार’ में कौन-सा विराम-चिह्न प्रयोग हुआ है?"
+      },
+      "solution": {
+        "en": "The correct answer for “Again and again (बार-बार)” is Hyphen.",
+        "hi": "‘बार-बार’ का सही उत्तर योजक चिह्न है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.punctuation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "It consists only of conjuncts",
+          "hi": "उसमें केवल संयुक्ताक्षर होते हैं"
+        },
+        {
+          "en": "It is a numeral",
+          "hi": "वह अंक है"
+        },
+        {
+          "en": "It marks a pause",
+          "hi": "वह विराम दिखाता है"
+        },
+        {
+          "en": "It needs no other vowel",
+          "hi": "उसे किसी अन्य स्वर की सहायता नहीं चाहिए"
+        }
+      ],
+      "q": {
+        "en": "Why can a vowel be pronounced independently?",
+        "hi": "स्वर का स्वतंत्र उच्चारण संभव क्यों है?"
+      },
+      "solution": {
+        "en": "A vowel can be uttered without another vowel.",
+        "hi": "स्वर बिना अन्य स्वर की सहायता के बोला जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.phonetics",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Roman",
+          "hi": "रोमन"
+        },
+        {
+          "en": "Devanagari",
+          "hi": "देवनागरी"
+        },
+        {
+          "en": "Bengali",
+          "hi": "बंगला"
+        },
+        {
+          "en": "Gurmukhi",
+          "hi": "गुरुमुखी"
+        }
+      ],
+      "q": {
+        "en": "In which script is standard Hindi written?",
+        "hi": "मानक हिंदी किस लिपि में लिखी जाती है?"
+      },
+      "solution": {
+        "en": "Devanagari is the standard script for Hindi.",
+        "hi": "हिंदी की मानक लिपि देवनागरी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.script",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Question mark",
+          "hi": "प्रश्न-चिह्न"
+        },
+        {
+          "en": "Quotation marks",
+          "hi": "उद्धरण-चिह्न"
+        },
+        {
+          "en": "Hyphen",
+          "hi": "योजक"
+        },
+        {
+          "en": "Full stop alone",
+          "hi": "पूर्णविराम अकेला"
+        }
+      ],
+      "q": {
+        "en": "What marks set off directly spoken words?",
+        "hi": "सीधे बोले गए शब्दों को अलग दिखाने के लिए क्या लगाएँ?"
+      },
+      "solution": {
+        "en": "Quotation marks delimit direct speech.",
+        "hi": "उद्धरण-चिह्न सीधे कथन को सीमांकित करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.punctuation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH30-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "kamal",
+          "hi": "कमल"
+        },
+        {
+          "en": "haan",
+          "hi": "हाँ"
+        },
+        {
+          "en": "kalam",
+          "hi": "कलम"
+        },
+        {
+          "en": "ghar",
+          "hi": "घर"
+        }
+      ],
+      "q": {
+        "en": "Which word shows vowel nasalization with chandrabindu?",
+        "hi": "किस शब्द में स्वर का अनुनासिक उच्चारण चंद्रबिंदु से दिखता है?"
+      },
+      "solution": {
+        "en": "Haan contains chandrabindu.",
+        "hi": "‘हाँ’ में चंद्रबिंदु है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH30.notation",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Sounds, Pronunciation, Script and Punctuation",
+    "hi": "वर्ण, उच्चारण, लिपि और विराम-चिह्न"
+  },
+  "version": "1.0"
+}

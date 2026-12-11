@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.HIN.CH25",
+  "questions": [
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Satkodi Hota",
+          "hi": "सातकोड़ी होता"
+        },
+        {
+          "en": "Ishwar Petlikar",
+          "hi": "ईश्वर पेटलीकर"
+        },
+        {
+          "en": "Srinivas",
+          "hi": "श्रीनिवास"
+        },
+        {
+          "en": "Sujatha",
+          "hi": "सुजाता"
+        }
+      ],
+      "q": {
+        "en": "Who wrote Mangamma the Curd Seller?",
+        "hi": "दही वाली मंगम्मा के लेखक कौन हैं?"
+      },
+      "solution": {
+        "en": "The story is by Srinivas.",
+        "hi": "पाठ श्रीनिवास की रचना है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.writer",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Odia",
+          "hi": "उड़िया"
+        },
+        {
+          "en": "Kannada",
+          "hi": "कन्नड़"
+        },
+        {
+          "en": "Gujarati",
+          "hi": "गुजराती"
+        },
+        {
+          "en": "Tamil",
+          "hi": "तमिल"
+        }
+      ],
+      "q": {
+        "en": "From which language was the story translated into Hindi?",
+        "hi": "कहानी किस भाषा से हिंदी में आई है?"
+      },
+      "solution": {
+        "en": "The original is in Kannada.",
+        "hi": "मूल रचना कन्नड़ में है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.language",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "K. A. Jamuna",
+          "hi": "के. ए. जमुना"
+        },
+        {
+          "en": "Sanwar Daiya",
+          "hi": "साँवर दइया"
+        },
+        {
+          "en": "B. R. Narayan",
+          "hi": "बी. आर. नारायण"
+        },
+        {
+          "en": "Mahatma Gandhi",
+          "hi": "महात्मा गाँधी"
+        }
+      ],
+      "q": {
+        "en": "Who translated the story into Hindi?",
+        "hi": "हिंदी अनुवादक कौन हैं?"
+      },
+      "solution": {
+        "en": "B. R. Narayan translated it into Hindi.",
+        "hi": "हिंदी अनुवाद बी. आर. नारायण ने किया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.translator",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Nanjamma",
+          "hi": "नंजम्मा"
+        },
+        {
+          "en": "Rangappa",
+          "hi": "रंगप्पा"
+        },
+        {
+          "en": "Grandson",
+          "hi": "पोता"
+        },
+        {
+          "en": "Mangamma",
+          "hi": "मंगम्मा"
+        }
+      ],
+      "q": {
+        "en": "Who is the main character who sells curd?",
+        "hi": "कहानी की दही बेचने वाली मुख्य पात्र कौन है?"
+      },
+      "solution": {
+        "en": "Mangamma sells curd.",
+        "hi": "मंगम्मा दही बेचती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Nanjamma",
+          "hi": "नंजम्मा"
+        },
+        {
+          "en": "Mangamma",
+          "hi": "मंगम्मा"
+        },
+        {
+          "en": "Rangappa",
+          "hi": "रंगप्पा"
+        },
+        {
+          "en": "Grandson",
+          "hi": "पोता"
+        }
+      ],
+      "q": {
+        "en": "What is Mangamma’s daughter-in-law’s name?",
+        "hi": "मंगम्मा की बहू का नाम क्या है?"
+      },
+      "solution": {
+        "en": "Nanjamma is her daughter-in-law.",
+        "hi": "नंजम्मा उसकी बहू है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mangamma",
+          "hi": "मंगम्मा"
+        },
+        {
+          "en": "Nanjamma",
+          "hi": "नंजम्मा"
+        },
+        {
+          "en": "Grandson",
+          "hi": "पोता"
+        },
+        {
+          "en": "Rangappa",
+          "hi": "रंगप्पा"
+        }
+      ],
+      "q": {
+        "en": "Who has an eye on Mangamma’s savings?",
+        "hi": "मंगम्मा की बचत पर किसकी नजर है?"
+      },
+      "solution": {
+        "en": "Rangappa is interested in her savings.",
+        "hi": "रंगप्पा उसकी बचत में रुचि रखता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mangamma",
+          "hi": "मंगम्मा"
+        },
+        {
+          "en": "Nanjamma",
+          "hi": "नंजम्मा"
+        },
+        {
+          "en": "Rangappa",
+          "hi": "रंगप्पा"
+        },
+        {
+          "en": "Grandson",
+          "hi": "पोता"
+        }
+      ],
+      "q": {
+        "en": "Who reconnects the grandmother and daughter-in-law?",
+        "hi": "दादी और बहू के बीच संपर्क जोड़ने वाला कौन है?"
+      },
+      "solution": {
+        "en": "The grandson visits his grandmother.",
+        "hi": "पोता दादी के पास जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.character",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Stitching clothes",
+          "hi": "कपड़े सिलना"
+        },
+        {
+          "en": "Selling curd",
+          "hi": "दही बेचना"
+        },
+        {
+          "en": "Farming",
+          "hi": "कृषि करना"
+        },
+        {
+          "en": "Teaching music",
+          "hi": "संगीत सिखाना"
+        }
+      ],
+      "q": {
+        "en": "How does Mangamma earn her living?",
+        "hi": "मंगम्मा का आजीविका का साधन क्या है?"
+      },
+      "solution": {
+        "en": "She earns by selling curd.",
+        "hi": "वह दही बेचकर आय अर्जित करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.occupation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Small earthen pot",
+          "hi": "मिट्टी का छोटा घड़ा"
+        },
+        {
+          "en": "Close acquaintance or intimacy",
+          "hi": "गहरा परिचय या निकटता"
+        },
+        {
+          "en": "Money saved from income",
+          "hi": "आय से बचाकर रखी राशि"
+        },
+        {
+          "en": "Regular delivery with later payment",
+          "hi": "नियमित सामान देकर बाद में भुगतान लेना"
+        }
+      ],
+      "q": {
+        "en": "What does baari mean in this text?",
+        "hi": "बारी का पाठ में क्या अर्थ है?"
+      },
+      "solution": {
+        "en": "It refers to regular delivery with deferred payment.",
+        "hi": "यह उधार के नियमित लेन-देन का चलन है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Small earthen pot",
+          "hi": "मिट्टी का छोटा घड़ा"
+        },
+        {
+          "en": "Regular delivery with later payment",
+          "hi": "नियमित सामान देकर बाद में भुगतान लेना"
+        },
+        {
+          "en": "Close acquaintance or intimacy",
+          "hi": "गहरा परिचय या निकटता"
+        },
+        {
+          "en": "Son’s son",
+          "hi": "बेटे का बेटा"
+        }
+      ],
+      "q": {
+        "en": "What is a matki?",
+        "hi": "मटकी का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "A matki is a small earthen pot.",
+        "hi": "मटकी मिट्टी का छोटा घड़ा है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Close acquaintance or intimacy",
+          "hi": "गहरा परिचय या निकटता"
+        },
+        {
+          "en": "Small earthen pot",
+          "hi": "मिट्टी का छोटा घड़ा"
+        },
+        {
+          "en": "Son’s son",
+          "hi": "बेटे का बेटा"
+        },
+        {
+          "en": "Money saved from income",
+          "hi": "आय से बचाकर रखी राशि"
+        }
+      ],
+      "q": {
+        "en": "What kind of relationship does closeness denote?",
+        "hi": "घनिष्ठता किस संबंध का संकेत है?"
+      },
+      "solution": {
+        "en": "Closeness denotes intimate acquaintance.",
+        "hi": "घनिष्ठता गहरे परिचय और निकटता को बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Close acquaintance or intimacy",
+          "hi": "गहरा परिचय या निकटता"
+        },
+        {
+          "en": "Small earthen pot",
+          "hi": "मिट्टी का छोटा घड़ा"
+        },
+        {
+          "en": "Son’s son",
+          "hi": "बेटे का बेटा"
+        },
+        {
+          "en": "Money saved from income",
+          "hi": "आय से बचाकर रखी राशि"
+        }
+      ],
+      "q": {
+        "en": "Which family relation is called a grandson here?",
+        "hi": "पोता किस पारिवारिक संबंध को कहते हैं?"
+      },
+      "solution": {
+        "en": "A son’s son is a grandson.",
+        "hi": "बेटे का बेटा पोता कहलाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Regular delivery with later payment",
+          "hi": "नियमित सामान देकर बाद में भुगतान लेना"
+        },
+        {
+          "en": "Small earthen pot",
+          "hi": "मिट्टी का छोटा घड़ा"
+        },
+        {
+          "en": "Reconciliation after a dispute",
+          "hi": "झगड़े के बाद मेल"
+        },
+        {
+          "en": "Money saved from income",
+          "hi": "आय से बचाकर रखी राशि"
+        }
+      ],
+      "q": {
+        "en": "What are savings?",
+        "hi": "बचत का अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Savings are money set aside from income.",
+        "hi": "आय में से अलग रखी राशि बचत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Regular delivery with later payment",
+          "hi": "नियमित सामान देकर बाद में भुगतान लेना"
+        },
+        {
+          "en": "Close acquaintance or intimacy",
+          "hi": "गहरा परिचय या निकटता"
+        },
+        {
+          "en": "Reconciliation after a dispute",
+          "hi": "झगड़े के बाद मेल"
+        },
+        {
+          "en": "Money saved from income",
+          "hi": "आय से बचाकर रखी राशि"
+        }
+      ],
+      "q": {
+        "en": "What does reconciliation mean?",
+        "hi": "सुलह का सही अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "Reconciliation means restoring harmony after a dispute.",
+        "hi": "सुलह विवाद के बाद मेल होना है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.vocabulary",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Dispute over the price of curd",
+          "hi": "दही के दाम का विवाद"
+        },
+        {
+          "en": "Dispute over scolding and hitting the grandson",
+          "hi": "पोते को डाँटने-मारने पर विवाद"
+        },
+        {
+          "en": "Boundary dispute over land",
+          "hi": "जमीन की सीमा का विवाद"
+        },
+        {
+          "en": "School admission dispute",
+          "hi": "विद्यालय के प्रवेश का विवाद"
+        }
+      ],
+      "q": {
+        "en": "What caused the quarrel between Mangamma and Nanjamma?",
+        "hi": "मंगम्मा और नंजम्मा के झगड़े का कारण क्या था?"
+      },
+      "solution": {
+        "en": "Mangamma objects to the grandson being scolded and hit.",
+        "hi": "मंगम्मा पोते को डाँटने-मारने से नाराज होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Taking the daughter-in-law’s side",
+          "hi": "बहू का पक्ष लेना"
+        },
+        {
+          "en": "Taking the mother’s side and sending the wife away",
+          "hi": "माँ का पक्ष लेकर बहू को भेज देना"
+        },
+        {
+          "en": "Leaving the market",
+          "hi": "बाजार छोड़ देना"
+        },
+        {
+          "en": "Requesting a loan",
+          "hi": "ऋण माँगना"
+        }
+      ],
+      "q": {
+        "en": "What does Mangamma’s son do during the dispute?",
+        "hi": "झगड़े के समय मंगम्मा का बेटा क्या करता है?"
+      },
+      "solution": {
+        "en": "The son takes his wife’s side.",
+        "hi": "बेटा अपनी पत्नी का पक्ष लेता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "Leaving the market",
+          "hi": "बाजार छोड़ देना"
+        },
+        {
+          "en": "Distributing curd for free",
+          "hi": "दही मुफ्त बाँटना"
+        },
+        {
+          "en": "Crossing a river",
+          "hi": "नदी पार करना"
+        },
+        {
+          "en": "Beginning to live separately",
+          "hi": "अलग रहने लगना"
+        }
+      ],
+      "q": {
+        "en": "What does Mangamma do after her son’s response?",
+        "hi": "बेटे की प्रतिक्रिया के बाद मंगम्मा क्या करती है?"
+      },
+      "solution": {
+        "en": "She begins living separately.",
+        "hi": "वह अलग रहने लगती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Eyeing the savings",
+          "hi": "बचत पर नजर रखना"
+        },
+        {
+          "en": "Reconnecting the family",
+          "hi": "परिवार को फिर जोड़ना"
+        },
+        {
+          "en": "Opening a school",
+          "hi": "विद्यालय खोलना"
+        },
+        {
+          "en": "Crossing a river",
+          "hi": "नदी पार करना"
+        }
+      ],
+      "q": {
+        "en": "What is Rangappa’s behaviour connected with?",
+        "hi": "रंगप्पा का व्यवहार किस बात से जुड़ा है?"
+      },
+      "solution": {
+        "en": "He shows interest in Mangamma’s money.",
+        "hi": "वह मंगम्मा के पैसे में रुचि दिखाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Distributing curd for free",
+          "hi": "दही मुफ्त बाँटना"
+        },
+        {
+          "en": "Opening a school",
+          "hi": "विद्यालय खोलना"
+        },
+        {
+          "en": "Requesting a loan",
+          "hi": "ऋण माँगना"
+        },
+        {
+          "en": "Crossing a river",
+          "hi": "नदी पार करना"
+        }
+      ],
+      "q": {
+        "en": "How does Rangappa’s financial interest emerge?",
+        "hi": "रंगप्पा की आर्थिक इच्छा किस रूप में सामने आती है?"
+      },
+      "solution": {
+        "en": "He asks Mangamma for a loan.",
+        "hi": "वह मंगम्मा से ऋण माँगता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Nanjamma",
+          "hi": "नंजम्मा"
+        },
+        {
+          "en": "Mangamma",
+          "hi": "मंगम्मा"
+        },
+        {
+          "en": "Rangappa",
+          "hi": "रंगप्पा"
+        },
+        {
+          "en": "Grandson",
+          "hi": "पोता"
+        }
+      ],
+      "q": {
+        "en": "Who told the grandson to visit his grandmother?",
+        "hi": "पोते को दादी के पास जाने के लिए किसने कहा?"
+      },
+      "solution": {
+        "en": "Nanjamma later reveals this.",
+        "hi": "नंजम्मा बाद में यह बात बताती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Eyeing the savings",
+          "hi": "बचत पर नजर रखना"
+        },
+        {
+          "en": "Reconnecting the family",
+          "hi": "परिवार को फिर जोड़ना"
+        },
+        {
+          "en": "Beginning to live separately",
+          "hi": "अलग रहने लगना"
+        },
+        {
+          "en": "Leaving the market",
+          "hi": "बाजार छोड़ देना"
+        }
+      ],
+      "q": {
+        "en": "What effect does the grandson’s visit have?",
+        "hi": "पोते के आने का कहानी में क्या प्रभाव है?"
+      },
+      "solution": {
+        "en": "He helps reconnect the family.",
+        "hi": "वह परिवार को दोबारा जोड़ने का माध्यम है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.plot",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Desire only to accumulate wealth",
+          "hi": "अकेले धन संचय की लालसा"
+        },
+        {
+          "en": "Permanent distance from all relationships",
+          "hi": "सभी रिश्तों से स्थायी दूरी"
+        },
+        {
+          "en": "Economic independence and emotional belonging",
+          "hi": "आर्थिक स्वतंत्रता और भावनात्मक अपनापन"
+        },
+        {
+          "en": "Royal splendour",
+          "hi": "राजसी वैभव"
+        }
+      ],
+      "q": {
+        "en": "Which two aspects coexist in Mangamma’s character?",
+        "hi": "मंगम्मा के चरित्र में कौन-से दो पक्ष साथ हैं?"
+      },
+      "solution": {
+        "en": "Despite earning independently, she needs familial affection.",
+        "hi": "आमदनी के साथ उसे परिवार के अपनत्व की जरूरत है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "A royal decree",
+          "hi": "राजकीय आदेश"
+        },
+        {
+          "en": "The voice of a familiar woman",
+          "hi": "परिचित स्त्री की आवाज"
+        },
+        {
+          "en": "A scientific report",
+          "hi": "वैज्ञानिक रिपोर्ट"
+        },
+        {
+          "en": "A news bulletin",
+          "hi": "समाचार बुलेटिन"
+        }
+      ],
+      "q": {
+        "en": "Through whose voice is the story narrated?",
+        "hi": "कथा किसके स्वर में कही गई है?"
+      },
+      "solution": {
+        "en": "Events are presented through a familiar woman’s narration.",
+        "hi": "परिचित स्त्री के कथन से घटनाएँ सामने आती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.style",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Curd, courtyard, betel and conversation",
+          "hi": "दही, आँगन, पान और बातचीत"
+        },
+        {
+          "en": "Throne, army and war",
+          "hi": "सिंहासन, सेना और युद्ध"
+        },
+        {
+          "en": "River, monastery and stones",
+          "hi": "नदी, मठ और पत्थर"
+        },
+        {
+          "en": "Book, examination and marks",
+          "hi": "पुस्तक, परीक्षा और अंक"
+        }
+      ],
+      "q": {
+        "en": "Which details make the domestic setting believable?",
+        "hi": "घरेलू वातावरण को विश्वसनीय बनाने वाले विवरण कौन-से हैं?"
+      },
+      "solution": {
+        "en": "Curd, courtyard and everyday conversation bring domestic life alive.",
+        "hi": "दही, आँगन और रोज की बातचीत जीवन को सजीव करते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.style",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Desire only to accumulate wealth",
+          "hi": "अकेले धन संचय की लालसा"
+        },
+        {
+          "en": "Economic independence and emotional belonging",
+          "hi": "आर्थिक स्वतंत्रता और भावनात्मक अपनापन"
+        },
+        {
+          "en": "Permanent distance from all relationships",
+          "hi": "सभी रिश्तों से स्थायी दूरी"
+        },
+        {
+          "en": "Royal splendour",
+          "hi": "राजसी वैभव"
+        }
+      ],
+      "q": {
+        "en": "What explains Mangamma’s continued need for family while living apart?",
+        "hi": "अलग रहते हुए भी मंगम्मा को परिवार की आवश्यकता किस भाव से समझ आती है?"
+      },
+      "solution": {
+        "en": "Economic independence does not eliminate emotional needs.",
+        "hi": "आर्थिक स्वतंत्रता भावनात्मक जरूरतों को समाप्त नहीं करती।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Reconciliation after a dispute",
+          "hi": "झगड़े के बाद मेल"
+        },
+        {
+          "en": "Money saved from income",
+          "hi": "आय से बचाकर रखी राशि"
+        },
+        {
+          "en": "Son’s son",
+          "hi": "बेटे का बेटा"
+        },
+        {
+          "en": "Small earthen pot",
+          "hi": "मिट्टी का छोटा घड़ा"
+        }
+      ],
+      "q": {
+        "en": "What is restoring closeness through conversation after a dispute called?",
+        "hi": "रिश्तों में विवाद के बाद बातचीत से फिर निकटता बनाना क्या कहलाता है?"
+      },
+      "solution": {
+        "en": "This is reconciliation.",
+        "hi": "यह सुलह की प्रक्रिया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.application",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Reconnecting the family",
+          "hi": "परिवार को फिर जोड़ना"
+        },
+        {
+          "en": "Distributing curd for free",
+          "hi": "दही मुफ्त बाँटना"
+        },
+        {
+          "en": "Eyeing the savings",
+          "hi": "बचत पर नजर रखना"
+        },
+        {
+          "en": "Opening a school",
+          "hi": "विद्यालय खोलना"
+        }
+      ],
+      "q": {
+        "en": "What problem of Mangamma is revealed by Rangappa’s interest in savings?",
+        "hi": "बचत के प्रति रंगप्पा का रुख मंगम्मा की किस समस्या को दिखाता है?"
+      },
+      "solution": {
+        "en": "Another person’s interest threatens her financial security.",
+        "hi": "दूसरे की नजर उसकी आर्थिक सुरक्षा के लिए चुनौती बनती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Beginning to live separately",
+          "hi": "अलग रहने लगना"
+        },
+        {
+          "en": "Leaving the market",
+          "hi": "बाजार छोड़ देना"
+        },
+        {
+          "en": "Eyeing the savings",
+          "hi": "बचत पर नजर रखना"
+        },
+        {
+          "en": "Reconnecting the family",
+          "hi": "परिवार को फिर जोड़ना"
+        }
+      ],
+      "q": {
+        "en": "What is the practical significance of Nanjamma sending the child?",
+        "hi": "नंजम्मा द्वारा बच्चे को भेजने का व्यावहारिक अर्थ क्या है?"
+      },
+      "solution": {
+        "en": "She opens a path towards reconciliation.",
+        "hi": "वह परिवार में मेल की राह खोलती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.interpretation",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Permanent distance from all relationships",
+          "hi": "सभी रिश्तों से स्थायी दूरी"
+        },
+        {
+          "en": "Reconnecting the family",
+          "hi": "परिवार को फिर जोड़ना"
+        },
+        {
+          "en": "Desire only to accumulate wealth",
+          "hi": "अकेले धन संचय की लालसा"
+        },
+        {
+          "en": "Royal splendour",
+          "hi": "राजसी वैभव"
+        }
+      ],
+      "q": {
+        "en": "What direction does the ending take?",
+        "hi": "कहानी का अंत किस दिशा में जाता है?"
+      },
+      "solution": {
+        "en": "The possibility of family reconciliation emerges.",
+        "hi": "परिवार में मेल की संभावना सामने आती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.central",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-HIN-CH25-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Royal splendour",
+          "hi": "राजसी वैभव"
+        },
+        {
+          "en": "Economic independence and emotional belonging",
+          "hi": "आर्थिक स्वतंत्रता और भावनात्मक अपनापन"
+        },
+        {
+          "en": "Desire only to accumulate wealth",
+          "hi": "अकेले धन संचय की लालसा"
+        },
+        {
+          "en": "Permanent distance from all relationships",
+          "hi": "सभी रिश्तों से स्थायी दूरी"
+        }
+      ],
+      "q": {
+        "en": "What theme accompanies family relationships in the story?",
+        "hi": "कहानी में घरेलू रिश्तों के साथ कौन-सा विषय प्रमुख है?"
+      },
+      "solution": {
+        "en": "Income, savings and emotional needs coexist.",
+        "hi": "कमाई, बचत और भावनात्मक जरूरतें साथ चलती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.HIN.CH25.central",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Mangamma the Curd Seller",
+    "hi": "दही वाली मंगम्मा"
+  },
+  "version": "1.0"
+}

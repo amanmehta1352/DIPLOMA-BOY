@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH13",
+  "questions": [
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Mustard",
+          "hi": "सरसों"
+        },
+        {
+          "en": "Rice",
+          "hi": "धान"
+        },
+        {
+          "en": "Wheat",
+          "hi": "गेहूँ"
+        },
+        {
+          "en": "Chickpea",
+          "hi": "चना"
+        }
+      ],
+      "q": {
+        "en": "Which crop is principally associated with Aghani in Bihar?",
+        "hi": "बिहार में अगहनी से प्रमुखतः कौन-सी फसल जुड़ी है?"
+      },
+      "solution": {
+        "en": "The main monsoon rice crop is generally harvested in Aghani.",
+        "hi": "मुख्य मानसूनी धान की कटाई सामान्यतः अगहनी मौसम में होती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.aghani",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Saffron",
+          "hi": "केसर"
+        },
+        {
+          "en": "Lychee",
+          "hi": "लीची"
+        },
+        {
+          "en": "Date",
+          "hi": "खजूर"
+        },
+        {
+          "en": "Apple",
+          "hi": "सेब"
+        }
+      ],
+      "q": {
+        "en": "Which fruit is Muzaffarpur famous for?",
+        "hi": "मुजफ्फरपुर किस फल के लिए प्रसिद्ध है?"
+      },
+      "solution": {
+        "en": "Lychee supports the livelihoods of local growers and traders.",
+        "hi": "लीची कई स्थानीय उत्पादकों और व्यापारियों की आजीविका से जुड़ी है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.muzaffarpur-lychee",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bhagalpur",
+          "hi": "भागलपुर"
+        },
+        {
+          "en": "West Champaran",
+          "hi": "पश्चिम चंपारण"
+        },
+        {
+          "en": "Gaya",
+          "hi": "गया"
+        },
+        {
+          "en": "Patna",
+          "hi": "पटना"
+        }
+      ],
+      "q": {
+        "en": "In which district is the Valmiki area?",
+        "hi": "वाल्मीकि क्षेत्र किस जिले में है?"
+      },
+      "solution": {
+        "en": "The forest area is in West Champaran near the Nepal border.",
+        "hi": "यह नेपाल सीमा के पास पश्चिम चंपारण का वन क्षेत्र है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.valmiki-district",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "Making railway tracks",
+          "hi": "रेल की पटरियाँ बनाना"
+        },
+        {
+          "en": "Smelting copper",
+          "hi": "ताँबे का प्रगलन"
+        },
+        {
+          "en": "Making sugar from sugarcane",
+          "hi": "गन्ने से चीनी बनाना"
+        },
+        {
+          "en": "Refining crude oil",
+          "hi": "कच्चे तेल का शोधन"
+        }
+      ],
+      "q": {
+        "en": "What is an example of a local agro-based industry?",
+        "hi": "कृषि आधारित उद्योग का स्थानीय उदाहरण क्या है?"
+      },
+      "solution": {
+        "en": "The mill’s raw material is grown on farms.",
+        "hi": "मिल का कच्चा माल खेत में उगाया जाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.sugar-processing",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Keeping spoiled produce in water",
+          "hi": "खराब फसल को पानी में रखना"
+        },
+        {
+          "en": "Closing all warehouses",
+          "hi": "सभी गोदाम बंद करना"
+        },
+        {
+          "en": "Safe storage and processing",
+          "hi": "सुरक्षित भंडारण और प्रसंस्करण"
+        },
+        {
+          "en": "Blocking market information",
+          "hi": "बाजार की सूचना रोकना"
+        }
+      ],
+      "q": {
+        "en": "Which measure gives farmers more choice about when to sell their crop?",
+        "hi": "किस उपाय से किसान फसल बेचने के समय में अधिक विकल्प पा सकता है?"
+      },
+      "solution": {
+        "en": "Adequate storage reduces pressure to sell immediately.",
+        "hi": "सही भंडारण तुरंत बिक्री का दबाव घटाता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.storage-and-sales",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Total annual rainfall",
+          "hi": "साल भर की कुल वर्षा"
+        },
+        {
+          "en": "The number of people per unit of area",
+          "hi": "प्रति इकाई क्षेत्र में रहने वालों की संख्या"
+        },
+        {
+          "en": "The number of hospitals in a city",
+          "hi": "शहर के अस्पतालों की संख्या"
+        },
+        {
+          "en": "The total population of a state alone",
+          "hi": "केवल किसी राज्य की कुल आबादी"
+        }
+      ],
+      "q": {
+        "en": "What does population density tell us?",
+        "hi": "जनसंख्या घनत्व क्या बताता है?"
+      },
+      "solution": {
+        "en": "Population per unit of area lets us compare settlement concentration.",
+        "hi": "समान क्षेत्रफल के आधार पर बस्तियों की तुलना की जा सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.population-density",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Alluvial soil and seasonal rainfall",
+          "hi": "जलोढ़ मिट्टी और मौसमी वर्षा"
+        },
+        {
+          "en": "Sand dunes and lack of rain",
+          "hi": "रेतीले टीले और वर्षा का अभाव"
+        },
+        {
+          "en": "Sea salts and tidal water",
+          "hi": "समुद्री लवण और ज्वारीय पानी"
+        },
+        {
+          "en": "Permanent snow and slopes",
+          "hi": "स्थायी बर्फ और ढाल"
+        }
+      ],
+      "q": {
+        "en": "What natural features support agriculture in Bihar’s Ganga plain?",
+        "hi": "बिहार के गंगा मैदान में खेती का प्राकृतिक आधार कौन-सा है?"
+      },
+      "solution": {
+        "en": "River-deposited soil and seasonal rainfall support farming.",
+        "hi": "नदी निक्षेपों की मिट्टी और मौसमी वर्षा खेती को सहारा देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.agricultural-base",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Maize and early-maturing crops",
+          "hi": "मक्का और जल्दी पकने वाली फसलें"
+        },
+        {
+          "en": "Only wheat and rabi pulses",
+          "hi": "सिर्फ गेहूँ और रबी दलहन"
+        },
+        {
+          "en": "Only irrigated summer rice",
+          "hi": "केवल सिंचित गर्मी का धान"
+        },
+        {
+          "en": "Only the late-harvested main monsoon rice crop",
+          "hi": "केवल देर से कटने वाला मुख्य मानसूनी धान"
+        }
+      ],
+      "q": {
+        "en": "What kind of crops may be grown in Bihar’s Bhadai season?",
+        "hi": "बिहार के भदई मौसम में किस तरह की फसलें ली जा सकती हैं?"
+      },
+      "solution": {
+        "en": "Bhadai is associated with early seasonal and early-maturing crops.",
+        "hi": "भदई से शुरुआती मौसमी और जल्दी पकने वाली फसलें जुड़ी हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.bhadai",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Main monsoon rice and jute",
+          "hi": "मुख्य मानसूनी धान और जूट"
+        },
+        {
+          "en": "Irrigated summer rice and summer vegetables",
+          "hi": "सिंचित गर्मी का धान और गर्मी की सब्जियाँ"
+        },
+        {
+          "en": "Maize and early seasonal crops",
+          "hi": "मक्का और जल्दी पकने वाली मौसमी फसलें"
+        },
+        {
+          "en": "Wheat and pulses",
+          "hi": "गेहूँ और दलहन"
+        }
+      ],
+      "q": {
+        "en": "Which crop group does the chapter give for Bihar’s rabi season?",
+        "hi": "बिहार के रबी मौसम के लिए कौन-सा फसल समूह पाठ में दिया है?"
+      },
+      "solution": {
+        "en": "The chapter links rabi with wheat and pulses.",
+        "hi": "पाठ रबी को गेहूँ और दलहन से जोड़ता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.rabi-bihar",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bhadai",
+          "hi": "भदई"
+        },
+        {
+          "en": "Aghani",
+          "hi": "अगहनी"
+        },
+        {
+          "en": "Garma",
+          "hi": "गरमा"
+        },
+        {
+          "en": "Rabi",
+          "hi": "रबी"
+        }
+      ],
+      "q": {
+        "en": "What is the Bihar season for growing irrigated rice or vegetables in summer called?",
+        "hi": "गर्मी में सिंचाई से धान या सब्जी उगाई जाए तो बिहार में उस मौसम को क्या कहते हैं?"
+      },
+      "solution": {
+        "en": "Irrigated summer crops can be grown during Garma.",
+        "hi": "गरमा में सिंचित गर्मी की फसलें ली जा सकती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.garma",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Oil, gas and steel",
+          "hi": "तेल, गैस और इस्पात"
+        },
+        {
+          "en": "Cloth, machinery and cement",
+          "hi": "कपड़ा, मशीन और सीमेंट"
+        },
+        {
+          "en": "Iron ore, coal and stone",
+          "hi": "लौह अयस्क, कोयला और पत्थर"
+        },
+        {
+          "en": "Sugarcane, jute and fruit",
+          "hi": "गन्ना, जूट और फल"
+        }
+      ],
+      "q": {
+        "en": "Which group does the chapter identify as sources of commercial farm income in Bihar?",
+        "hi": "बिहार में व्यावसायिक कृषि आय देने वाले उत्पादों का कौन-सा समूह पाठ में है?"
+      },
+      "solution": {
+        "en": "Selling these crops and fruits can generate income.",
+        "hi": "इन फसलों और फलों की बाजार में बिक्री आय देती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.commercial-crops",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Refined petroleum",
+          "hi": "परिष्कृत पेट्रोलियम"
+        },
+        {
+          "en": "Makhana",
+          "hi": "मखाना"
+        },
+        {
+          "en": "Limestone",
+          "hi": "चूना पत्थर"
+        },
+        {
+          "en": "Iron and steel",
+          "hi": "लौह-इस्पात"
+        }
+      ],
+      "q": {
+        "en": "Which local product is associated with Mithila?",
+        "hi": "मिथिला के साथ कौन-सा स्थानीय उत्पाद जुड़ा है?"
+      },
+      "solution": {
+        "en": "The chapter identifies makhana as a speciality of Mithila.",
+        "hi": "पाठ मिथिला का विशेष उत्पाद मखाना बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.mithila-makhana",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "Canals, roads, tube wells and rail",
+          "hi": "नहरें, सड़कें, नलकूप और रेल"
+        },
+        {
+          "en": "Canals, wells, tube wells and ponds",
+          "hi": "नहरें, कुएँ, नलकूप और तालाब"
+        },
+        {
+          "en": "Wells, warehouses, ponds and sugar mills",
+          "hi": "कुएँ, गोदाम, तालाब और चीनी मिलें"
+        },
+        {
+          "en": "Ponds and ports alone",
+          "hi": "केवल तालाब और बंदरगाह"
+        }
+      ],
+      "q": {
+        "en": "Which group consists of irrigation sources used by Bihar’s farms?",
+        "hi": "बिहार में खेतों की सिंचाई के साधनों का सही समूह कौन-सा है?"
+      },
+      "solution": {
+        "en": "Irrigation can use canals, groundwater sources and local ponds.",
+        "hi": "सिंचाई नहर और भूजल स्रोतों के साथ स्थानीय तालाबों से भी की जा सकती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.irrigation-sources",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "Only the northern edge of Mithila",
+          "hi": "केवल मिथिला का उत्तरी किनारा"
+        },
+        {
+          "en": "Southwestern Bihar",
+          "hi": "दक्षिण-पश्चिम बिहार"
+        },
+        {
+          "en": "Only the West Champaran Terai",
+          "hi": "केवल पश्चिम चंपारण की तराई"
+        },
+        {
+          "en": "Only urban Bhagalpur",
+          "hi": "केवल भागलपुर का शहरी क्षेत्र"
+        }
+      ],
+      "q": {
+        "en": "Which part of Bihar’s agriculture has benefited from the Son canal system?",
+        "hi": "सोन नहर व्यवस्था का महत्त्व बिहार के किस हिस्से की खेती से जुड़ा है?"
+      },
+      "solution": {
+        "en": "The Son canal system has been important for irrigation in southwestern Bihar.",
+        "hi": "सोन नहर व्यवस्था दक्षिण-पश्चिम बिहार की सिंचाई में महत्वपूर्ण रही है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.son-canal",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Permanent snow in the north and coastal floods in the south",
+          "hi": "उत्तर में स्थायी बर्फ और दक्षिण में समुद्री बाढ़"
+        },
+        {
+          "en": "Exactly the same rainfall and hazards in all areas",
+          "hi": "सभी क्षेत्रों में हमेशा समान वर्षा और समान जोखिम"
+        },
+        {
+          "en": "Sea tides in the north and avalanches in the south",
+          "hi": "उत्तर में समुद्री ज्वार और दक्षिण में हिमस्खलन"
+        },
+        {
+          "en": "Flooding in the north and insufficient rain in some southern areas",
+          "hi": "उत्तर में बाढ़ और कुछ दक्षिणी इलाकों में वर्षा की कमी"
+        }
+      ],
+      "q": {
+        "en": "Which pairing correctly matches Bihar’s agricultural water risks with regions?",
+        "hi": "बिहार में क्षेत्र के अनुसार कृषि जल-जोखिमों का सही मिलान कौन-सा है?"
+      },
+      "solution": {
+        "en": "River flooding in the north and rainfall shortages in some southern areas pose different risks.",
+        "hi": "उत्तर में नदियों की बाढ़ और कुछ दक्षिणी इलाकों में कम वर्षा अलग समस्याएँ हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.flood-and-rainfall",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Keeping the weather the same all year",
+          "hi": "मौसम को सालभर समान करना"
+        },
+        {
+          "en": "Fixing the crop price permanently",
+          "hi": "फसल की कीमत हमेशा निश्चित करना"
+        },
+        {
+          "en": "Directly changing a river’s water level",
+          "hi": "नदी का जलस्तर सीधे बदलना"
+        },
+        {
+          "en": "Planning the timing of sowing, harvesting or irrigation",
+          "hi": "बुआई, कटाई या सिंचाई का समय तय करना"
+        }
+      ],
+      "q": {
+        "en": "How can timely flood warnings or rainfall forecasts help a farmer?",
+        "hi": "बाढ़ की चेतावनी या बारिश का अनुमान समय पर मिलने से किसान को क्या मदद मिलती है?"
+      },
+      "solution": {
+        "en": "Weather information can help farmers plan field work and reduce risk.",
+        "hi": "मौसम सूचना खेत के काम की योजना बनाने और जोखिम घटाने में मदद करती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.weather-information",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "There is no longer a need for market access.",
+          "hi": "बाजार तक पहुँच की जरूरत समाप्त हो जाती है।"
+        },
+        {
+          "en": "Flood risk disappears from every field.",
+          "hi": "सभी खेतों में बाढ़ की संभावना खत्म होती है।"
+        },
+        {
+          "en": "Income is less dependent on whether a single crop fails.",
+          "hi": "एक फसल की हानि पर पूरी आय की निर्भरता घटती है।"
+        },
+        {
+          "en": "All crops need the same amount of water.",
+          "hi": "हर फसल को एक जैसा पानी चाहिए।"
+        }
+      ],
+      "q": {
+        "en": "How can growing a mix of crops support income where floods or droughts are possible?",
+        "hi": "बाढ़ या सूखे का जोखिम रहने पर अलग-अलग फसलें चुनना आय को कैसे सहारा दे सकता है?"
+      },
+      "solution": {
+        "en": "Diversifying crops can spread risk.",
+        "hi": "विविध फसलें जोखिम को बाँट सकती हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.crop-diversity",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "Kaimur and the southern plateau areas",
+          "hi": "कैमूर और दक्षिणी पठारी भाग"
+        },
+        {
+          "en": "Only the Barauni refinery grounds",
+          "hi": "केवल बरौनी का तेल शोधन परिसर"
+        },
+        {
+          "en": "Only Patna’s administrative district",
+          "hi": "केवल पटना का प्रशासनिक परिसर"
+        },
+        {
+          "en": "Only the main urban markets",
+          "hi": "केवल शहरों के प्रमुख बाजार"
+        }
+      ],
+      "q": {
+        "en": "Aside from the Valmiki area, which parts of Bihar does the chapter identify as forested?",
+        "hi": "वाल्मीकि क्षेत्र के अलावा बिहार के किन भागों में वन पाए जाते हैं, जैसा पाठ बताता है?"
+      },
+      "solution": {
+        "en": "Forests are also found in Kaimur and the southern plateau areas.",
+        "hi": "कैमूर और दक्षिणी पठारी भागों में भी वन हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.forest-regions",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Rerouting rivers",
+          "hi": "नदी का रास्ता बदलने में"
+        },
+        {
+          "en": "Building major railway tunnels",
+          "hi": "बड़ी रेल सुरंगें बनाने में"
+        },
+        {
+          "en": "Redrawing state boundaries",
+          "hi": "राज्य की सीमा बदलने में"
+        },
+        {
+          "en": "Their livelihoods",
+          "hi": "आजीविका में"
+        }
+      ],
+      "q": {
+        "en": "What do non-timber forest products contribute to for local families?",
+        "hi": "वनों से स्थानीय परिवारों को मिलने वाले गैर-काष्ठ उत्पाद किसमें योगदान देते हैं?"
+      },
+      "solution": {
+        "en": "Non-timber forest products support some families’ livelihoods.",
+        "hi": "वन से मिलने वाले गैर-काष्ठ उत्पाद कुछ परिवारों की आजीविका में सहायक होते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.forest-livelihood",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "By protecting the watershed and soil",
+          "hi": "जलागम और मिट्टी की रक्षा करके"
+        },
+        {
+          "en": "By removing all irrigation sources",
+          "hi": "सिंचाई के सभी साधन हटाकर"
+        },
+        {
+          "en": "By covering all farmland with forest",
+          "hi": "सारी खेती की जमीन पर वन फैलाकर"
+        },
+        {
+          "en": "By filling all canals with more sediment",
+          "hi": "हर नहर में अधिक मिट्टी भरकर"
+        }
+      ],
+      "q": {
+        "en": "How can upland forests indirectly benefit farming downstream?",
+        "hi": "ऊपरी इलाके के वन नीचे की खेती को किस तरह अप्रत्यक्ष लाभ देते हैं?"
+      },
+      "solution": {
+        "en": "Soil and water conservation can also benefit agricultural areas nearby and downstream.",
+        "hi": "मिट्टी और जल संरक्षण का लाभ आसपास व नीचे के कृषि इलाकों को भी मिलता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.forest-farming",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Wildlife protection and restrictions on uncontrolled grazing",
+          "hi": "वन्यजीव संरक्षण और अनियंत्रित चराई पर रोक"
+        },
+        {
+          "en": "Soil conservation and watershed protection",
+          "hi": "मिट्टी संरक्षण और जलागम सुरक्षा"
+        },
+        {
+          "en": "Local participation and sustainable collection",
+          "hi": "स्थानीय भागीदारी और टिकाऊ संग्रह"
+        },
+        {
+          "en": "Felling, fires and uncontrolled grazing",
+          "hi": "कटाई, आग और अनियंत्रित चराई"
+        }
+      ],
+      "q": {
+        "en": "What threats are useful to control when conserving Bihar’s forests?",
+        "hi": "बिहार के वन संरक्षण में किन खतरों को नियंत्रित करना उपयोगी है?"
+      },
+      "solution": {
+        "en": "Felling, fires and excessive grazing can damage forests.",
+        "hi": "कटाई, आग और ज्यादा चराई से वन को नुकसान हो सकता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.forest-threats",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "Open every protected area to felling.",
+          "hi": "वन के सभी सुरक्षित हिस्सों को कटाई के लिए खोलना"
+        },
+        {
+          "en": "Exhaust every product in one season.",
+          "hi": "हर उत्पाद को एक ही मौसम में पूरी तरह निकालना"
+        },
+        {
+          "en": "Set and follow rules for sustainable collection.",
+          "hi": "सतत संग्रह के नियम बनाकर उनका पालन करना"
+        },
+        {
+          "en": "Stop protecting water and soil.",
+          "hi": "जल और मिट्टी की रक्षा रोक देना"
+        }
+      ],
+      "q": {
+        "en": "What can a local group do to keep forest products available over time?",
+        "hi": "लंबे समय तक वन उत्पाद उपलब्ध रहें, इसके लिए स्थानीय समूह का कौन-सा कदम उपयुक्त है?"
+      },
+      "solution": {
+        "en": "Local participation and sustainable collection can help conserve forest resources.",
+        "hi": "स्थानीय भागीदारी और टिकाऊ संग्रह से संसाधन सुरक्षित रह सकते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.community-forestry",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "Limestone",
+          "hi": "चूना पत्थर"
+        },
+        {
+          "en": "Diamond",
+          "hi": "हीरा"
+        },
+        {
+          "en": "Gold",
+          "hi": "सोना"
+        },
+        {
+          "en": "Mica",
+          "hi": "अभ्रक"
+        }
+      ],
+      "q": {
+        "en": "Which mineral does the chapter name in the Rohtas area?",
+        "hi": "रोहतास क्षेत्र के किस खनिज का उदाहरण पाठ में है?"
+      },
+      "solution": {
+        "en": "The chapter names limestone as a mineral resource of the Rohtas area.",
+        "hi": "रोहतास के खनिज संसाधन के रूप में चूना पत्थर का उल्लेख है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.rohtas-limestone",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "Solar energy can only be used in oil refining.",
+          "hi": "सौर ऊर्जा का उपयोग केवल तेल शोधन से होता है।"
+        },
+        {
+          "en": "Farm crops are the sole fuel source for both.",
+          "hi": "दोनों के लिए खेत की फसल ही एकमात्र ईंधन है।"
+        },
+        {
+          "en": "Thermal power uses fuel. Solar energy is renewable.",
+          "hi": "ताप विद्युत में ईंधन का उपयोग होता है। सौर ऊर्जा नवीकरणीय है।"
+        },
+        {
+          "en": "Thermal power comes only from sunlight. Solar energy burns coal.",
+          "hi": "ताप विद्युत केवल धूप से बनती है। सौर ऊर्जा में कोयला जलता है।"
+        }
+      ],
+      "q": {
+        "en": "Which distinction between thermal power and solar energy is correct?",
+        "hi": "ताप विद्युत और सौर ऊर्जा के बीच कौन-सा अंतर सही है?"
+      },
+      "solution": {
+        "en": "Fuel-based thermal power and renewable solar energy use different sources.",
+        "hi": "ईंधन-आधारित ताप विद्युत और नवीकरणीय सौर ऊर्जा अलग स्रोत हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.energy-sources",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "Iron ore mining",
+          "hi": "लौह अयस्क का खनन"
+        },
+        {
+          "en": "Crude-oil refining",
+          "hi": "कच्चे तेल का शोधन"
+        },
+        {
+          "en": "Rice milling and dairy processing",
+          "hi": "चावल मिलिंग और दुग्ध प्रसंस्करण"
+        },
+        {
+          "en": "Cement production",
+          "hi": "सीमेंट उत्पादन"
+        }
+      ],
+      "q": {
+        "en": "Besides sugar mills, which is an example of farm-linked processing in Bihar?",
+        "hi": "चीनी मिलों के अलावा बिहार में खेती से जुड़े प्रसंस्करण का उदाहरण कौन-सा है?"
+      },
+      "solution": {
+        "en": "Farm products such as rice and milk supply raw material to local processors.",
+        "hi": "चावल और दूध जैसे कृषि उत्पाद स्थानीय प्रसंस्करण उद्योगों को कच्चा माल देते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.dairy-processing",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "Oil refining",
+          "hi": "तेल शोधन"
+        },
+        {
+          "en": "Makhana cultivation",
+          "hi": "मखाना उत्पादन"
+        },
+        {
+          "en": "Lychee growing",
+          "hi": "लीची की बागवानी"
+        },
+        {
+          "en": "Wildlife conservation",
+          "hi": "वन्यजीव संरक्षण"
+        }
+      ],
+      "q": {
+        "en": "Which industrial activity is illustrated by Barauni?",
+        "hi": "बरौनी किस औद्योगिक गतिविधि का उदाहरण है?"
+      },
+      "solution": {
+        "en": "The Barauni refinery is an example of Bihar’s industrial variety.",
+        "hi": "बरौनी का तेल शोधन उद्योग बिहार की औद्योगिक विविधता का उदाहरण है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.barauni-refinery",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Inland water transport",
+          "hi": "अंतर्देशीय जल परिवहन"
+        },
+        {
+          "en": "Air freight",
+          "hi": "हवाई माल ढुलाई"
+        },
+        {
+          "en": "Gas pipeline transport",
+          "hi": "गैस की पाइपलाइन"
+        },
+        {
+          "en": "Underground rail transport",
+          "hi": "भूमिगत रेल परिवहन"
+        }
+      ],
+      "q": {
+        "en": "What transport role does the Ganga play in Bihar?",
+        "hi": "बिहार में गंगा का ढुलाई से जुड़ा उपयोग कौन-सा है?"
+      },
+      "solution": {
+        "en": "The Ganga plays a role in transport by inland waterway.",
+        "hi": "गंगा राज्य के भीतर जलमार्ग से आवाजाही में भूमिका निभाती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.ganga-transport",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Terai wildlife conservation alone",
+          "hi": "केवल तराई का वन्यजीव संरक्षण"
+        },
+        {
+          "en": "Limestone mining alone",
+          "hi": "केवल चूना पत्थर खनन"
+        },
+        {
+          "en": "Summer rice farming alone",
+          "hi": "केवल गर्मी के धान की खेती"
+        },
+        {
+          "en": "Administration, education, services and trade",
+          "hi": "प्रशासन, शिक्षा, सेवाएँ और व्यापार"
+        }
+      ],
+      "q": {
+        "en": "Patna is a major centre for which activities?",
+        "hi": "पटना किन गतिविधियों का बड़ा केंद्र है?"
+      },
+      "solution": {
+        "en": "The chapter identifies Patna as a major administrative, educational, service and trading centre.",
+        "hi": "पाठ पटना को एक प्रमुख प्रशासनिक, शैक्षिक, सेवा और व्यापार केंद्र बताता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.patna-services",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "Fertile land, water and transport",
+          "hi": "उपजाऊ भूमि, पानी और परिवहन"
+        },
+        {
+          "en": "Permanent snow, dry land and closed routes",
+          "hi": "स्थायी बर्फ, सूखी जमीन और बंद मार्ग"
+        },
+        {
+          "en": "Mountain snow and no farming",
+          "hi": "पहाड़ी बर्फ और खेती का अभाव"
+        },
+        {
+          "en": "Sea tides and salt water",
+          "hi": "समुद्री ज्वार और लवणीय पानी"
+        }
+      ],
+      "q": {
+        "en": "What helps explain dense settlement in many parts of the Ganga plain?",
+        "hi": "गंगा के मैदान के कई भागों में घनी बसावट किन सुविधाओं से जुड़ी है?"
+      },
+      "solution": {
+        "en": "Fertile land, water and transport links support livelihoods and settlement.",
+        "hi": "उपजाऊ भूमि, पानी और संपर्क से आजीविका और बसावट के अवसर बढ़ते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.dense-settlement",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH13-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Four times as high",
+          "hi": "चार गुना"
+        },
+        {
+          "en": "Twice as high",
+          "hi": "दोगुना"
+        },
+        {
+          "en": "The same",
+          "hi": "बराबर"
+        },
+        {
+          "en": "Half as high",
+          "hi": "आधा"
+        }
+      ],
+      "q": {
+        "en": "Two areas each have 8,000 people. The first covers 20 square kilometres and the second 40. How does the first area’s density compare?",
+        "hi": "दो क्षेत्रों में 8,000-8,000 लोग रहते हैं। पहले का क्षेत्रफल 20 और दूसरे का 40 वर्ग किमी है। पहले का घनत्व दूसरे की तुलना में कितना है?"
+      },
+      "solution": {
+        "en": "The densities are 400 and 200 people per square kilometre respectively.",
+        "hi": "दोनों घनत्व 400 और 200 व्यक्ति प्रति वर्ग किमी हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH13.density-comparison",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Bihar: Agriculture and Forest Resources",
+    "hi": "बिहार : कृषि एवं वन संसाधन"
+  },
+  "version": "1.0"
+}

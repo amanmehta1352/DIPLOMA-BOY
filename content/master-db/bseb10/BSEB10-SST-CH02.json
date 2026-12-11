@@ -1,0 +1,1090 @@
+{
+  "chapter_id": "BSEB10.SST.CH02",
+  "questions": [
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P001",
+      "level": "core",
+      "options": [
+        {
+          "en": "Tsar Nicholas II",
+          "hi": "जार निकोलस द्वितीय"
+        },
+        {
+          "en": "Cavour",
+          "hi": "कावूर"
+        },
+        {
+          "en": "Bismarck",
+          "hi": "बिस्मार्क"
+        },
+        {
+          "en": "Robert Owen",
+          "hi": "रॉबर्ट ओवेन"
+        }
+      ],
+      "q": {
+        "en": "Who is associated with experiments in cooperative communities?",
+        "hi": "सहकारी समुदायों के प्रयोग किससे जुड़े हैं?"
+      },
+      "solution": {
+        "en": "Owen worked to improve workers’ welfare through cooperation.",
+        "hi": "ओवेन ने श्रमिक कल्याण और सहकारिता पर काम किया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.owen",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P002",
+      "level": "core",
+      "options": [
+        {
+          "en": "Geographical boundaries",
+          "hi": "भौगोलिक सीमाएँ"
+        },
+        {
+          "en": "Hereditary monarchy",
+          "hi": "वंशानुगत राजतंत्र"
+        },
+        {
+          "en": "Class struggle",
+          "hi": "वर्ग-संघर्ष"
+        },
+        {
+          "en": "Military alliances",
+          "hi": "सैन्य गठबंधन"
+        }
+      ],
+      "q": {
+        "en": "What did Marx emphasize in explaining social change?",
+        "hi": "मार्क्स ने सामाजिक परिवर्तन की व्याख्या में किस पर जोर दिया?"
+      },
+      "solution": {
+        "en": "Ownership of the means of production leads to conflicting class interests.",
+        "hi": "उत्पादन के साधनों के स्वामित्व से वर्गों के हित टकराते हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.class-conflict",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P003",
+      "level": "core",
+      "options": [
+        {
+          "en": "Italy",
+          "hi": "इटली"
+        },
+        {
+          "en": "Russia",
+          "hi": "रूस"
+        },
+        {
+          "en": "France",
+          "hi": "फ्रांस"
+        },
+        {
+          "en": "Britain",
+          "hi": "ब्रिटेन"
+        }
+      ],
+      "q": {
+        "en": "Which country had the Duma as a representative body?",
+        "hi": "ड्यूमा किस देश की प्रतिनिधि संस्था थी?"
+      },
+      "solution": {
+        "en": "The Duma came into being in Russia after the crisis of 1905.",
+        "hi": "1905 के संकट के बाद रूस में ड्यूमा अस्तित्व में आई।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.duma",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P004",
+      "level": "core",
+      "options": [
+        {
+          "en": "The Soviet Union was established.",
+          "hi": "सोवियत संघ बना"
+        },
+        {
+          "en": "Agricultural collectivization began.",
+          "hi": "जमीनों का सामूहिकीकरण शुरू हुआ"
+        },
+        {
+          "en": "The New Economic Policy was introduced.",
+          "hi": "नई आर्थिक नीति आई"
+        },
+        {
+          "en": "A provisional government was formed.",
+          "hi": "अस्थायी सरकार बनी"
+        }
+      ],
+      "q": {
+        "en": "What changed immediately after the February Revolution of 1917?",
+        "hi": "फरवरी 1917 के बाद तत्काल कौन-सा बदलाव हुआ?"
+      },
+      "solution": {
+        "en": "A provisional government was formed after the tsar abdicated.",
+        "hi": "जार के पदत्याग के बाद अस्थायी सरकार बनाई गई।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.february-revolution",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P005",
+      "level": "core",
+      "options": [
+        {
+          "en": "Councils of workers and soldiers",
+          "hi": "मजदूरों और सैनिकों की परिषदें"
+        },
+        {
+          "en": "The tsar’s private courts",
+          "hi": "जार के निजी न्यायालय"
+        },
+        {
+          "en": "Associations of factory owners",
+          "hi": "कारखाना मालिकों के संघ"
+        },
+        {
+          "en": "Foreign embassies",
+          "hi": "विदेशी दूतावास"
+        }
+      ],
+      "q": {
+        "en": "What were the soviets of 1917?",
+        "hi": "1917 के ‘सोवियत’ क्या थे?"
+      },
+      "solution": {
+        "en": "These councils represented workers and soldiers.",
+        "hi": "इन परिषदों में श्रमिकों और सैनिकों का प्रतिनिधित्व था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.soviets",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P006",
+      "level": "core",
+      "options": [
+        {
+          "en": "Lenin",
+          "hi": "लेनिन"
+        },
+        {
+          "en": "Owen",
+          "hi": "ओवेन"
+        },
+        {
+          "en": "Friedrich Engels",
+          "hi": "फ्रेडरिक एंगेल्स"
+        },
+        {
+          "en": "Nicholas II",
+          "hi": "निकोलस द्वितीय"
+        }
+      ],
+      "q": {
+        "en": "Who was associated with the Bolshevik leadership of the October Revolution?",
+        "hi": "अक्टूबर क्रांति के बोल्शेविक नेतृत्व से कौन जुड़ा था?"
+      },
+      "solution": {
+        "en": "Lenin led the Bolshevik party and played a leading role in the revolution.",
+        "hi": "लेनिन ने बोल्शेविक दल और क्रांति को नेतृत्व दिया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.bolsheviks",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P007",
+      "level": "core",
+      "options": [
+        {
+          "en": "Restoration of tsarist rule",
+          "hi": "जारशाही लौटा दी गई"
+        },
+        {
+          "en": "Russia’s entry into the world war",
+          "hi": "रूस ने विश्वयुद्ध में प्रवेश किया"
+        },
+        {
+          "en": "Permission for limited private trade",
+          "hi": "सीमित निजी व्यापार की अनुमति दी गई"
+        },
+        {
+          "en": "The first establishment of the Duma",
+          "hi": "ड्यूमा पहली बार बनी"
+        }
+      ],
+      "q": {
+        "en": "What did the New Economic Policy of 1921 introduce?",
+        "hi": "1921 की नई आर्थिक नीति में क्या किया गया?"
+      },
+      "solution": {
+        "en": "Some market activity was permitted to revive production and trade after the civil war.",
+        "hi": "गृहयुद्ध के बाद उत्पादन और व्यापार सुधारने के लिए कुछ बाजार गतिविधियों की छूट मिली।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.new-economic-policy",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P008",
+      "level": "core",
+      "options": [
+        {
+          "en": "Worker ownership of factories",
+          "hi": "श्रमिकों का कारखानों पर स्वामित्व"
+        },
+        {
+          "en": "Low wages, long hours and unsafe working conditions",
+          "hi": "कम मजदूरी, लंबे घंटे और काम के दौरान असुरक्षा"
+        },
+        {
+          "en": "An equal distribution of resources",
+          "hi": "संसाधनों का समान बँटवारा"
+        },
+        {
+          "en": "Short hours, high wages and regular holidays",
+          "hi": "कम घंटे, अधिक मजदूरी और नियमित छुट्टियाँ"
+        }
+      ],
+      "q": {
+        "en": "Which conditions made life harder for industrial workers?",
+        "hi": "औद्योगिक कारखानों में किन परिस्थितियों ने श्रमिकों की मुश्किलें बढ़ाईं?"
+      },
+      "solution": {
+        "en": "Workers received low pay for long hours in unsafe conditions.",
+        "hi": "श्रमिकों को कम भुगतान मिलता था और उन्हें असुरक्षित परिस्थितियों में लंबे समय तक काम करना पड़ता था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.industrial-labour",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P009",
+      "level": "core",
+      "options": [
+        {
+          "en": "Households buying grain",
+          "hi": "खाद्यान्न खरीदने वाले परिवारों को"
+        },
+        {
+          "en": "Factory owners",
+          "hi": "कारखाना मालिकों को"
+        },
+        {
+          "en": "Soldiers’ councils",
+          "hi": "सैनिक परिषदों को"
+        },
+        {
+          "en": "All agricultural labourers",
+          "hi": "सभी कृषि मजदूरों को"
+        }
+      ],
+      "q": {
+        "en": "Who benefited directly from owning factories and machinery in the industrial system?",
+        "hi": "औद्योगिक व्यवस्था में कारखाने और मशीनें अपने पास होने का सीधा लाभ किसे मिलता था?"
+      },
+      "solution": {
+        "en": "Factory owners benefited from owning the means of production.",
+        "hi": "उत्पादन के साधनों के स्वामित्व से कारखाना मालिकों को लाभ मिलता था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.factory-ownership",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P010",
+      "level": "core",
+      "options": [
+        {
+          "en": "Preventing workers from organizing",
+          "hi": "श्रमिकों को संगठित होने से रोकना"
+        },
+        {
+          "en": "Longer working hours in factories",
+          "hi": "कारखानों में काम के घंटे बढ़ाना"
+        },
+        {
+          "en": "Workers’ rights and a more equitable distribution of resources",
+          "hi": "श्रमिकों के अधिकार और संसाधनों का अधिक समान बँटवारा"
+        },
+        {
+          "en": "Giving all the benefits of production to owners",
+          "hi": "उत्पादन के लाभ केवल मालिकों को देना"
+        }
+      ],
+      "q": {
+        "en": "Which demand was shared by workers’ organizations and socialist thinkers?",
+        "hi": "श्रमिक संगठनों और समाजवादी विचारकों की साझा माँग कौन-सी थी?"
+      },
+      "solution": {
+        "en": "Both stressed the rights of workers and a more equitable distribution of resources.",
+        "hi": "दोनों ने उत्पादन करने वालों के अधिकारों और संसाधनों के अधिक समान बँटवारे पर जोर दिया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.resource-sharing",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P011",
+      "level": "core",
+      "options": [
+        {
+          "en": "Giving priority to social welfare when organizing production and distribution",
+          "hi": "उत्पादन और वितरण की योजना बनाते समय सामाजिक हित को प्राथमिकता देना"
+        },
+        {
+          "en": "Leaving wage decisions entirely to military officers",
+          "hi": "मजदूरी का फैसला केवल सैन्य अधिकारियों को सौंपना"
+        },
+        {
+          "en": "Exempting factories from responsibility for workers’ safety",
+          "hi": "कारखानों को श्रमिकों की सुरक्षा से मुक्त करना"
+        },
+        {
+          "en": "Stopping production and relying entirely on imports",
+          "hi": "उत्पादन बंद करके केवल आयात पर निर्भर रहना"
+        }
+      ],
+      "q": {
+        "en": "Which decision best illustrates the socialist aim described in the chapter?",
+        "hi": "कौन-सा निर्णय पाठ में दिए समाजवादी उद्देश्य को सबसे अच्छी तरह दर्शाता है?"
+      },
+      "solution": {
+        "en": "The socialist view connects the organization of production and distribution to social welfare.",
+        "hi": "समाजवादी दृष्टि उत्पादन और वितरण को सामाजिक हित से जोड़ती है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.socialist-goals",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P012",
+      "level": "core",
+      "options": [
+        {
+          "en": "Two local branches of the same workers’ council",
+          "hi": "एक ही मजदूर परिषद की दो स्थानीय शाखाओं के"
+        },
+        {
+          "en": "Two factory owners who pay workers the same wages",
+          "hi": "दो ऐसे कारखाना मालिकों के जो श्रमिकों को समान वेतन देते हैं"
+        },
+        {
+          "en": "Two foreign embassies",
+          "hi": "दो विदेशी दूतावासों के"
+        },
+        {
+          "en": "Workers and owners of the means of production",
+          "hi": "मजदूरों और उत्पादन के साधनों के मालिकों के"
+        }
+      ],
+      "q": {
+        "en": "In Marx and Engels’s analysis, whose interests clash under capitalism?",
+        "hi": "मार्क्स और एंगेल्स के विश्लेषण में पूँजीवादी व्यवस्था के भीतर किन समूहों के हित टकराते हैं?"
+      },
+      "solution": {
+        "en": "In this account, one class owns the means of production while the other supplies labour.",
+        "hi": "इस विश्लेषण में एक वर्ग उत्पादन के साधनों का मालिक है और दूसरा अपनी मेहनत से काम करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.class-interests",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P013",
+      "level": "core",
+      "options": [
+        {
+          "en": "A society under hereditary monarchy",
+          "hi": "वंशानुगत राजतंत्र वाला समाज"
+        },
+        {
+          "en": "A society permanently divided into ruling and working classes",
+          "hi": "शासक और श्रमिक वर्ग के स्थायी विभाजन वाला समाज"
+        },
+        {
+          "en": "A society that assigns political rights according to wealth",
+          "hi": "संपत्ति के आधार पर राजनीतिक अधिकार बाँटने वाला समाज"
+        },
+        {
+          "en": "A classless society",
+          "hi": "वर्गहीन समाज"
+        }
+      ],
+      "q": {
+        "en": "What kind of society is the communist ideal in the Marxist tradition?",
+        "hi": "मार्क्सवादी परंपरा में साम्यवाद का आदर्श कैसा समाज है?"
+      },
+      "solution": {
+        "en": "The chapter identifies a society without classes as the communist ideal.",
+        "hi": "पाठ में साम्यवाद का आदर्श वर्गों से मुक्त समाज बताया गया है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.communist-ideal",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P014",
+      "level": "core",
+      "options": [
+        {
+          "en": "In the hands of an autocratic tsar",
+          "hi": "निरंकुश जार के हाथ में"
+        },
+        {
+          "en": "In the hands of independent trade unions",
+          "hi": "स्वतंत्र मजदूर संघों के हाथ में"
+        },
+        {
+          "en": "In the hands of a foreign parliament",
+          "hi": "विदेशी संसद के हाथ में"
+        },
+        {
+          "en": "In the hands of elected village councils",
+          "hi": "गाँवों की निर्वाचित परिषदों के हाथ में"
+        }
+      ],
+      "q": {
+        "en": "Where was political power concentrated in Russia before the revolution?",
+        "hi": "क्रांति से पहले रूस में राजनीतिक सत्ता का केंद्रीकरण कहाँ था?"
+      },
+      "solution": {
+        "en": "The tsar held extensive powers and representative institutions had a limited role.",
+        "hi": "जारशाही में शासक की सत्ता बहुत व्यापक थी और प्रतिनिधि संस्थाओं की भूमिका सीमित थी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.tsarist-russia",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P015",
+      "level": "core",
+      "options": [
+        {
+          "en": "Government employment",
+          "hi": "सरकारी नौकरियों पर"
+        },
+        {
+          "en": "Foreign trade",
+          "hi": "विदेशी व्यापार पर"
+        },
+        {
+          "en": "Agriculture",
+          "hi": "खेती पर"
+        },
+        {
+          "en": "Factory ownership",
+          "hi": "कारखानों के स्वामित्व पर"
+        }
+      ],
+      "q": {
+        "en": "What did most people in pre-revolutionary Russia depend on for a living?",
+        "hi": "क्रांति से पहले रूस की अधिकांश आबादी की आजीविका किस पर निर्भर थी?"
+      },
+      "solution": {
+        "en": "The chapter states that most Russians depended on agriculture.",
+        "hi": "पाठ के अनुसार अधिकांश रूसी लोग खेती पर निर्भर थे।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.agrarian-russia",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P016",
+      "level": "core",
+      "options": [
+        {
+          "en": "Advertising for new factories",
+          "hi": "नई फैक्ट्रियों के विज्ञापन"
+        },
+        {
+          "en": "The distribution of farmland",
+          "hi": "खेती की जमीन का बँटवारा"
+        },
+        {
+          "en": "The location of the parliament building",
+          "hi": "संसद की इमारत का स्थान"
+        },
+        {
+          "en": "The colour of military uniforms",
+          "hi": "सैनिक वर्दी का रंग"
+        }
+      ],
+      "q": {
+        "en": "Which issue directly contributed to peasant discontent in rural Russia?",
+        "hi": "ग्रामीण रूस में किसानों के असंतोष से कौन-सा प्रश्न सीधे जुड़ा था?"
+      },
+      "solution": {
+        "en": "Peasants were dissatisfied with the way farmland was distributed.",
+        "hi": "किसानों में खेती की जमीन के बँटवारे को लेकर असंतोष था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.land-grievance",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P017",
+      "level": "core",
+      "options": [
+        {
+          "en": "The founding of the Soviet Union",
+          "hi": "सोवियत संघ की स्थापना"
+        },
+        {
+          "en": "The October Revolution",
+          "hi": "अक्टूबर क्रांति"
+        },
+        {
+          "en": "Bloody Sunday",
+          "hi": "खूनी रविवार"
+        },
+        {
+          "en": "The announcement of the New Economic Policy",
+          "hi": "नई आर्थिक नीति की घोषणा"
+        }
+      ],
+      "q": {
+        "en": "Which event in 1905 was followed by an increase in protests and strikes in Russia?",
+        "hi": "1905 की किस घटना के बाद रूस में विरोध और हड़तालें तेज हुईं?"
+      },
+      "solution": {
+        "en": "On Bloody Sunday, troops fired on demonstrators who had come to present a petition, and protests grew afterward.",
+        "hi": "खूनी रविवार को याचिका देने आए प्रदर्शनकारियों पर गोली चली, जिसके बाद विरोध बढ़ा।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.bloody-sunday",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P018",
+      "level": "core",
+      "options": [
+        {
+          "en": "The tsar abdicated immediately.",
+          "hi": "जार ने उसी समय गद्दी छोड़ दी।"
+        },
+        {
+          "en": "The tsar retained his influence.",
+          "hi": "जार का प्रभाव बना रहा।"
+        },
+        {
+          "en": "Russia immediately became the Soviet Union.",
+          "hi": "रूस तत्काल सोवियत संघ बन गया।"
+        },
+        {
+          "en": "All power passed to workers’ councils.",
+          "hi": "सारी सत्ता मजदूर परिषदों के पास चली गई।"
+        }
+      ],
+      "q": {
+        "en": "Which statement about the tsar’s power after the creation of the Duma is correct?",
+        "hi": "ड्यूमा बनने के बाद जार की सत्ता के बारे में कौन-सा कथन सही है?"
+      },
+      "solution": {
+        "en": "The tsar retained political influence after the creation of a representative body.",
+        "hi": "प्रतिनिधि संस्था बनने के बाद भी जार का राजनीतिक प्रभाव कायम था।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.duma",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P019",
+      "level": "core",
+      "options": [
+        {
+          "en": "Military losses, inflation and food shortages",
+          "hi": "सैन्य हानि, महँगाई और खाद्यान्न की कमी"
+        },
+        {
+          "en": "Lower military spending, cheaper grain and rising wages",
+          "hi": "कम सैन्य खर्च, सस्ता अनाज और बढ़ती मजदूरी"
+        },
+        {
+          "en": "Abundant harvests, lower taxes and industrial peace",
+          "hi": "भरपूर फसल, कर में कमी और औद्योगिक शांति"
+        },
+        {
+          "en": "Military victories, rising supplies and falling prices",
+          "hi": "सैन्य विजय, बढ़ती आपूर्ति और घटती कीमतें"
+        }
+      ],
+      "q": {
+        "en": "Which combination deepened Russia’s crisis during the First World War?",
+        "hi": "किस परिस्थिति-समूह ने प्रथम विश्वयुद्ध के दौरान रूस का संकट गहरा किया?"
+      },
+      "solution": {
+        "en": "Wartime losses and everyday economic hardship increased dissatisfaction with the government.",
+        "hi": "युद्ध के नुकसान और रोजमर्रा की आर्थिक कठिनाइयों ने शासन के प्रति असंतोष बढ़ाया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.world-war",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P020",
+      "level": "core",
+      "options": [
+        {
+          "en": "Foreign ambassadors alone",
+          "hi": "केवल विदेशी दूतों के बीच"
+        },
+        {
+          "en": "Members of the royal family alone",
+          "hi": "केवल राजपरिवार के सदस्यों के बीच"
+        },
+        {
+          "en": "Large factory owners alone",
+          "hi": "केवल बड़े कारखाना मालिकों के बीच"
+        },
+        {
+          "en": "Soldiers and urban workers",
+          "hi": "सैनिकों और शहरी मजदूरों के बीच"
+        }
+      ],
+      "q": {
+        "en": "Among which groups did support for the Russian government also weaken during the war crisis?",
+        "hi": "विश्वयुद्ध के संकट में किन समूहों के बीच भी रूसी शासन का समर्थन कमजोर पड़ा?"
+      },
+      "solution": {
+        "en": "The chapter describes declining support for the government among soldiers and urban workers during the war.",
+        "hi": "पाठ युद्धकाल में सेना और शहरी श्रमिकों का शासन से समर्थन घटने का उल्लेख करता है।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.wartime-discontent",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P021",
+      "level": "core",
+      "options": [
+        {
+          "en": "Victor Emmanuel II",
+          "hi": "विक्टर इमैनुएल द्वितीय"
+        },
+        {
+          "en": "Louis Philippe",
+          "hi": "लुई फिलिप"
+        },
+        {
+          "en": "William I",
+          "hi": "विलियम प्रथम"
+        },
+        {
+          "en": "Nicholas II",
+          "hi": "निकोलस द्वितीय"
+        }
+      ],
+      "q": {
+        "en": "Which Russian tsar abdicated during the February Revolution?",
+        "hi": "फरवरी क्रांति के दौरान गद्दी छोड़ने वाले रूसी जार कौन थे?"
+      },
+      "solution": {
+        "en": "Nicholas II abdicated during the February Revolution.",
+        "hi": "फरवरी क्रांति के दौरान निकोलस द्वितीय ने गद्दी छोड़ी।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.abdication",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P022",
+      "level": "core",
+      "options": [
+        {
+          "en": "End the war and give land to the peasants.",
+          "hi": "युद्ध खत्म हो और जमीन किसानों को मिले।"
+        },
+        {
+          "en": "Start a new war and clear people from farmland.",
+          "hi": "नया युद्ध शुरू हो और खेती की जमीन खाली कराई जाए।"
+        },
+        {
+          "en": "Continue the war and give all land to the tsar.",
+          "hi": "युद्ध जारी रहे और सारी जमीन जार को मिले।"
+        },
+        {
+          "en": "Expand the war and give the land to foreign companies.",
+          "hi": "युद्ध बढ़ाया जाए और जमीन विदेशी कंपनियों को दी जाए।"
+        }
+      ],
+      "q": {
+        "en": "What did Lenin demand on war and land in 1917?",
+        "hi": "1917 में युद्ध और भूमि के सवालों पर लेनिन की माँगें क्या थीं?"
+      },
+      "solution": {
+        "en": "Lenin called for peace and land for the peasants.",
+        "hi": "लेनिन ने शांति और किसानों को जमीन देने की माँग उठाई।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.bolshevik-demands",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P023",
+      "level": "core",
+      "options": [
+        {
+          "en": "To the tsar’s court",
+          "hi": "जार के दरबार को"
+        },
+        {
+          "en": "To major landowners",
+          "hi": "बड़े भूस्वामियों को"
+        },
+        {
+          "en": "To foreign embassies",
+          "hi": "विदेशी दूतावासों को"
+        },
+        {
+          "en": "To the soviets",
+          "hi": "सोवियतों को"
+        }
+      ],
+      "q": {
+        "en": "To whom did Lenin want power transferred in 1917?",
+        "hi": "1917 में लेनिन किसे सत्ता सौंपना चाहते थे?"
+      },
+      "solution": {
+        "en": "Lenin called for power to be transferred to the councils of workers and soldiers.",
+        "hi": "लेनिन ने मजदूरों और सैनिकों की परिषदों को सत्ता देने की माँग की।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.soviet-power",
+      "type": "mcq"
+    },
+    {
+      "answer": "A",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P024",
+      "level": "core",
+      "options": [
+        {
+          "en": "The Provisional Government",
+          "hi": "अस्थायी सरकार"
+        },
+        {
+          "en": "The tsarist government of Nicholas II",
+          "hi": "निकोलस द्वितीय की जारशाही"
+        },
+        {
+          "en": "The Austro-Hungarian government",
+          "hi": "ऑस्ट्रो-हंगेरियन सरकार"
+        },
+        {
+          "en": "The Soviet Union formed in 1922",
+          "hi": "1922 में बना सोवियत संघ"
+        }
+      ],
+      "q": {
+        "en": "Which government did the Bolsheviks remove from power in October 1917?",
+        "hi": "अक्टूबर 1917 में बोल्शेविकों ने किस सरकार को सत्ता से हटाया?"
+      },
+      "solution": {
+        "en": "The Bolsheviks removed the provisional government that had been formed in February.",
+        "hi": "फरवरी में बनी अस्थायी सरकार को अक्टूबर में बोल्शेविकों ने हटाया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.october-revolution",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P025",
+      "level": "core",
+      "options": [
+        {
+          "en": "They were named after Bolshevik journals.",
+          "hi": "बोल्शेविक पत्रिकाओं के नामों के आधार पर"
+        },
+        {
+          "en": "They refer to months in the calendar then used in Russia.",
+          "hi": "उस समय रूस में प्रचलित कैलेंडर के महीनों के आधार पर"
+        },
+        {
+          "en": "They were named after two Russian cities.",
+          "hi": "दो रूसी शहरों के नामों के आधार पर"
+        },
+        {
+          "en": "They were named after countries fighting in the war.",
+          "hi": "युद्ध में शामिल देशों के नामों के आधार पर"
+        }
+      ],
+      "q": {
+        "en": "Why are the two Russian revolutions of 1917 called the February and October revolutions?",
+        "hi": "1917 की दोनों रूसी क्रांतियों के नाम ‘फरवरी’ और ‘अक्टूबर’ किस आधार पर पड़े?"
+      },
+      "solution": {
+        "en": "The labels come from the months in which the events occurred under the Russian calendar then in use.",
+        "hi": "दोनों नाम घटनाओं की तारीखों के तत्कालीन रूसी कैलेंडर वाले महीनों से आए हैं।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.russian-calendar",
+      "type": "mcq"
+    },
+    {
+      "answer": "B",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P026",
+      "level": "core",
+      "options": [
+        {
+          "en": "The French army",
+          "hi": "फ्रांसीसी सेना"
+        },
+        {
+          "en": "The Red Army",
+          "hi": "लाल सेना"
+        },
+        {
+          "en": "The Prussian army",
+          "hi": "प्रशा की सेना"
+        },
+        {
+          "en": "The Sardinian army",
+          "hi": "सार्दीनिया की सेना"
+        }
+      ],
+      "q": {
+        "en": "Which army fought on the Bolshevik side in the Russian Civil War?",
+        "hi": "रूसी गृहयुद्ध में बोल्शेविक पक्ष की सेना कौन-सी थी?"
+      },
+      "solution": {
+        "en": "The Bolsheviks’ Red Army fought their opponents during the civil war.",
+        "hi": "गृहयुद्ध में बोल्शेविकों की लाल सेना ने उनके विरोधियों का मुकाबला किया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.civil-war",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P027",
+      "level": "core",
+      "options": [
+        {
+          "en": "Bloody Sunday took place.",
+          "hi": "खूनी रविवार की घटना हुई।"
+        },
+        {
+          "en": "The February Revolution occurred.",
+          "hi": "फरवरी क्रांति हुई।"
+        },
+        {
+          "en": "The Soviet Union was formed.",
+          "hi": "सोवियत संघ बना।"
+        },
+        {
+          "en": "The tsar abdicated.",
+          "hi": "जार ने गद्दी छोड़ी।"
+        }
+      ],
+      "q": {
+        "en": "Which major development took place the year after the New Economic Policy began?",
+        "hi": "नई आर्थिक नीति शुरू होने के अगले वर्ष कौन-सी प्रमुख घटना घटी?"
+      },
+      "solution": {
+        "en": "The New Economic Policy began in 1921 and the Soviet Union was formed in 1922.",
+        "hi": "नई आर्थिक नीति 1921 में शुरू हुई और सोवियत संघ 1922 में बना।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.soviet-union",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P028",
+      "level": "core",
+      "options": [
+        {
+          "en": "Toward returning farmland to former landowners",
+          "hi": "जमीन पुराने भूस्वामियों को सौंपने की ओर"
+        },
+        {
+          "en": "Toward ending all agricultural activity",
+          "hi": "खेती को पूरी तरह बंद करने की ओर"
+        },
+        {
+          "en": "Toward organizing farming collectively",
+          "hi": "खेती को सामूहिक रूप से संगठित करने की ओर"
+        },
+        {
+          "en": "Toward placing all farms under foreign administration",
+          "hi": "सभी खेत विदेशी प्रशासन को देने की ओर"
+        }
+      ],
+      "q": {
+        "en": "In which direction did Soviet agricultural policy later develop?",
+        "hi": "बाद में सोवियत कृषि नीति किस दिशा में बढ़ी?"
+      },
+      "solution": {
+        "en": "Agriculture was collectivized in the later period.",
+        "hi": "बाद के दौर में कृषि का सामूहिकीकरण किया गया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.collectivization",
+      "type": "mcq"
+    },
+    {
+      "answer": "D",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P029",
+      "level": "core",
+      "options": [
+        {
+          "en": "By decree of a foreign tsar",
+          "hi": "विदेशी जार के आदेश से"
+        },
+        {
+          "en": "Solely through local decisions by peasant councils",
+          "hi": "सिर्फ किसान परिषदों के स्थानीय निर्णयों से"
+        },
+        {
+          "en": "By closing every factory",
+          "hi": "सभी कारखाने बंद करके"
+        },
+        {
+          "en": "Through state planning",
+          "hi": "राज्य की योजनाओं के तहत"
+        }
+      ],
+      "q": {
+        "en": "How was industrialization advanced during the later Soviet period?",
+        "hi": "सोवियत संघ के बाद के दौर में औद्योगीकरण कैसे आगे बढ़ाया गया?"
+      },
+      "solution": {
+        "en": "The state used planning to expand industry.",
+        "hi": "राज्य ने योजनाबद्ध ढंग से उद्योगों का विस्तार किया।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.planned-industry",
+      "type": "mcq"
+    },
+    {
+      "answer": "C",
+      "check_status": "ok",
+      "copyright": "original",
+      "id": "BSEB10-SST-CH02-P030",
+      "level": "core",
+      "options": [
+        {
+          "en": "Foreign diplomats",
+          "hi": "विदेशी राजदूतों पर"
+        },
+        {
+          "en": "French factory owners",
+          "hi": "फ्रांसीसी कारखाना मालिकों पर"
+        },
+        {
+          "en": "Peasants",
+          "hi": "किसानों पर"
+        },
+        {
+          "en": "Sardinian traders",
+          "hi": "सार्डीनिया के व्यापारियों पर"
+        }
+      ],
+      "q": {
+        "en": "Who was seriously affected when later Soviet agricultural policies were imposed by force?",
+        "hi": "बाद के सोवियत दौर में खेती से जुड़ी नीतियाँ बलपूर्वक लागू करने का गंभीर असर किस पर पड़ा?"
+      },
+      "solution": {
+        "en": "The coercive implementation of agricultural policies had serious effects on peasants’ lives.",
+        "hi": "बलपूर्वक लागू की गई कृषि नीतियों ने किसानों के जीवन पर गंभीर प्रभाव डाला।"
+      },
+      "source": "practice",
+      "topic": "BSEB10.SST.CH02.coercion",
+      "type": "mcq"
+    }
+  ],
+  "title": {
+    "en": "Socialism and Communism",
+    "hi": "समाजवाद एवं साम्यवाद"
+  },
+  "version": "1.0"
+}
