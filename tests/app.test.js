@@ -326,13 +326,13 @@ const watchdog = setTimeout(() => {
         await toggle.click();
         for (const width of [360, 393]) {
           await school.setViewportSize({ width, height: 844 });
-          check(`Class 10 at ${width}px: shelf is under the subject row, 3 filter icons in one row without scroll`, await school.evaluate(() => {
+          check(`Class 10 at ${width}px: shelf is under the subject row, subject chips horizontal, 2 filter icons in one row`, await school.evaluate(() => {
             const btns = [...document.querySelectorAll('.c10-fbtn')];
             const cards = [...document.querySelectorAll('.c10-card:not(.c10-compact) .book-cover')];
             return document.querySelector('.app-icon.sel').closest('.lib-subjects').nextElementSibling.id === 'chapterList' &&
-              btns.length === 3 && new Set(btns.map(b => b.offsetTop)).size === 1 &&
+              btns.length === 2 && new Set(btns.map(b => b.offsetTop)).size === 1 &&
               btns.every(b => b.getBoundingClientRect().right <= innerWidth) &&
-              !document.querySelector('.c10-chips') &&
+              document.querySelectorAll('.c10-subchip').length === 7 && new Set([...document.querySelectorAll('.c10-subchip')].map(c => c.offsetTop)).size === 1 &&
               new Set(cards.map(card => card.offsetWidth + 'x' + card.offsetHeight)).size === 1 &&
               document.getElementById('library-view').scrollWidth <= innerWidth;
           }));

@@ -428,9 +428,11 @@ const GradoviaClass10 = (() => {
     const list = views.filter(v => v.subj.id === state.subject &&
       (state.cat === 'all' || v.cat.id === state.cat) && (state.series === 'all' || v.ser.id === state.series));
     const sel = views.find(v => v.id === state.selected);
-    // 12 Dec 2026: the long horizontal chips row became 3 parallel filter
-    // icon buttons (Subject / Series / Category); each opens a bottom sheet
-    // with its options + counts. Selected value shows on the button itself.
+    // 12 Dec 2026 (AMAN correction): Subject stays a horizontal chips row
+    // (Maths / Science / Social Science / Hindi ...). Only the other two
+    // filters are icon buttons: Series (Champion / Rank Booster ...) and
+    // Category (Guide / Question Bank ...). Icon click opens a bottom
+    // sheet; picking an option closes it. Selected value shows on button.
     const ICONS = {
       subject: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
       series: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg>',
@@ -444,8 +446,6 @@ const GradoviaClass10 = (() => {
     const serSel = SERIES.find(x => x.id === state.series);
     const catSel = CATS.find(x => x.id === state.cat);
     const FILTERS = [
-      { id: 'subject', label: L('विषय', 'Subject'), value: L(subjSel.hi, subjSel.label),
-        options: SUBJECTS.map(x => ({ id: x.id, label: L(x.hi, x.label), count: countFor('subject', x.id) })) },
       { id: 'series', label: L('सीरीज़', 'Series'), value: serSel ? serSel.name : L('सभी सीरीज़', 'All Series'),
         options: [{ id: 'all', label: L('सभी सीरीज़', 'All Series'), count: countFor('series', 'all') },
           ...SERIES.map(x => ({ id: x.id, label: x.name, count: countFor('series', x.id) }))] },
@@ -462,12 +462,15 @@ const GradoviaClass10 = (() => {
     </div>`).join('');
     let h = `<div class="c10-head"><b>📚 ${L('बिहार बोर्ड कक्षा 10 की किताबें', 'Bihar Board Class 10 books')}</b>
       <small class="c10-mine">⭐ ${L('मेरी पसंद', 'Following')} · ${followed.length}</small></div>
-      <div class="c10-filters" role="group" aria-label="${L('विषय, सीरीज़ और किताब का प्रकार', 'Subject, series and book category')}">
-        ${FILTERS.map(f => `<button class="c10-fbtn${state.openFilter === f.id || (f.id !== 'subject' && state[f.id] !== 'all') ? ' on' : ''}" data-c10-filter="${f.id}" aria-haspopup="dialog" aria-expanded="${state.openFilter === f.id}">
+      <div class="c10-subjects" role="group" aria-label="${L('विषय', 'Subject')}">
+        ${SUBJECTS.map(x => `<button class="lib-chip c10-subchip${state.subject === x.id ? ' on' : ''}" data-c10-subject="${x.id}" aria-pressed="${state.subject === x.id}">${esc(L(x.hi, x.label))}</button>`).join('')}
+      </div>
+      <div class="c10-filters" role="group" aria-label="${L('सीरीज़ और किताब का प्रकार', 'Series and book category')}">
+        ${FILTERS.map(f => `<button class="c10-fbtn${state.openFilter === f.id || state[f.id] !== 'all' ? ' on' : ''}" data-c10-filter="${f.id}" aria-haspopup="dialog" aria-expanded="${state.openFilter === f.id}">
           <span class="c10-fbtn-top">${ICONS[f.id]}<span>${esc(f.label)}</span></span>
           <span class="c10-fbtn-value">${esc(f.value)}</span></button>`).join('')}
       </div>
-      <div class="c10-fsummary"><span>${esc(FILTERS[0].value)} · ${esc(FILTERS[1].value)} · ${esc(FILTERS[2].value)} · ${list.length} ${L('किताबें', 'books')}</span>
+      <div class="c10-fsummary"><span>${esc(L(subjSel.hi, subjSel.label))} · ${esc(FILTERS[0].value)} · ${esc(FILTERS[1].value)} · ${list.length} ${L('किताबें', 'books')}</span>
         <button class="c10-reset" data-c10-reset>${L('रीसेट', 'Reset')}</button></div>`;
     if (sel) {
       h += `<div class="c10-detail" data-c10-detail><b>${esc(sel.name)}</b><small>${esc(statusText(sel))}</small>`;

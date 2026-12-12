@@ -429,8 +429,9 @@ button.gb-act{cursor:pointer}
 /* GRADOVIA CLASS 10 SERIES COVERS: 4 series x 5 categories, approved prototype design */
 .c10-note{margin:2px 22px 10px;border:1px solid #e8c766;border-radius:12px;padding:10px 12px;font-size:12.5px;font-weight:700;line-height:1.5;background:rgba(232,199,102,.1)}
 .c10-head{padding:2px 22px 10px}.c10-head b{display:block;font-size:16px}.c10-head small{display:block;color:var(--muted);font-size:12px;margin-top:2px}.c10-mine{font-weight:800;color:#e8c766!important}
-/* 12 Dec 2026: 3 parallel filter icon buttons + bottom sheet (book-shelf.js) */
-.c10-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0 22px 8px}
+/* 12 Dec 2026: subject horizontal chips + 2 filter icon buttons (Series/Category) + bottom sheet */
+.c10-subjects{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;padding:0 22px 10px;scrollbar-width:none}.c10-subjects::-webkit-scrollbar{display:none}.c10-subchip{min-height:44px;padding:8px 18px;border-radius:22px;font-size:14px}
+.c10-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:0 22px 8px}
 .c10-fbtn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:58px;padding:8px 10px;border-radius:14px;border:1px solid var(--line2);background:rgba(255,255,255,.05);color:var(--text);font:inherit;cursor:pointer;text-align:left;min-width:0}
 .c10-fbtn.on{border-color:var(--accent);background:rgba(255,255,255,.1)}
 .c10-fbtn-top{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:900;color:var(--muted)}
@@ -600,7 +601,7 @@ button.gb-act{cursor:pointer}
   #chapterList{padding:var(--library-section-gap) 0 100px!important}
   #appGrid #chapterList{padding:0 0 calc(112px + env(safe-area-inset-bottom))!important;min-width:0}
   #appGrid #chapterList .empty-note{padding-block:12px}
-  #appGrid #chapterList :is(.gb-shelf,.c10-grid,.xi-shelf,.ed-shelf,.gb-tools,.gb-chips,.c10-filters,.c10-fsummary,.gb-actions,.gb-search,.gb-listhead,.gb-empty,.ed-head,.xi-head,.c10-head){padding-inline:0}
+  #appGrid #chapterList :is(.gb-shelf,.c10-grid,.xi-shelf,.ed-shelf,.gb-tools,.gb-chips,.c10-subjects,.c10-filters,.c10-fsummary,.gb-actions,.gb-search,.gb-listhead,.gb-empty,.ed-head,.xi-head,.c10-head){padding-inline:0}
   #appGrid #chapterList :is(.gb-continue,.gb-chrow,.gb-bookhead,.gb-openwhole,.c10-detail,.c10-toggle){width:100%;margin-inline:0}
   #appGrid #chapterList .c10-note{margin-inline:0}
   #chapterList :is(.gb-shelf,.c10-grid,.xi-shelf,.ed-shelf){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;padding-bottom:var(--library-section-gap)}
