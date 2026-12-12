@@ -229,7 +229,13 @@ const GradoviaBooks = (() => {
       </div>`;
     if (!g.whole) {
       h += `<div class="gb-search"><input data-gb-search value="${esc(state.q)}" placeholder="${L('Chapter खोजो — जैसे Light, रोग, 08', 'Search chapter — e.g. Light, 08')}"></div>`;
-      if (g.meta && g.meta.examFilter) h += `<div class="gb-chips">${(profile ? [['', 'आपके स्तर के प्रश्न', 'Your level'], ...EXAM_CHIPS] : EXAM_CHIPS).map(([k, hi, en]) =>
+      // strict level rule: a student with chosen exams sees only their own exams' chips (no "सभी", no other exams)
+      const mine = (CTX.examKeys || []).filter(k => EXAM_CHIPS.some(([key]) => key === k));
+      if (g.meta && g.meta.examFilter && mine.length) {
+        if (!mine.includes(state.exam)) state.exam = mine[0];
+        h += `<div class="gb-chips">${EXAM_CHIPS.filter(([k]) => mine.includes(k)).map(([k, hi, en]) =>
+          `<button class="lib-chip${state.exam === k ? ' on' : ''}" data-gb-exam="${k}">${esc(L(hi, en))}</button>`).join('')}</div>`;
+      } else if (g.meta && g.meta.examFilter) h += `<div class="gb-chips">${(profile ? [['', 'आपके स्तर के प्रश्न', 'Your level'], ...EXAM_CHIPS] : EXAM_CHIPS).map(([k, hi, en]) =>
         `<button class="lib-chip${(state.exam ?? (profile ? '' : 'ALL')) === k ? ' on' : ''}" data-gb-exam="${k}">${esc(L(hi, en))}</button>`).join('')}</div>`;
       h += `<div class="gb-listhead"><b>${L('अध्याय सूची', 'Chapters')}</b><span>${rows.length}/${g.chapters.length}</span></div>` +
         (rows.length ? rows.map(c => `<button class="gb-chrow" data-gb-open="${esc(c.e.file)}">

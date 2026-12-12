@@ -1158,7 +1158,9 @@ function railwayMathsBooks(book){
 }
 /* how many books the shelf really shows (chapter files of one subject are one book) */
 function shelfBookCount(b){ return new Set(railwayMathsBooks(b).map(e=>GradoviaBooks._classify(e).key)).size; }
-function gbCtx(){ return {L,esc,profile:libraryProfile(),streak:()=>streakDays(),
+function gbCtx(){ const q=DB.setup&&DB.setup.qual?setupQual(DB.setup.qual):null;
+  const examKeys=q?[...new Set((DB.setup.exams||[]).map(t=>RailwayExamFilter.chipKey(RailwayMaths.target(t,q))).filter(Boolean))]:[];   // only the student's own exams' filter chips
+  return {L,esc,profile:libraryProfile(),examKeys,streak:()=>streakDays(),
   open:(file,title,exam,filter)=>{ const host=BOOKS.find(x=>x.id===LIB.sel)||BOOKS.find(x=>x.owned);
     if(host) openRailwayBook(host.id,file,title,exam,filter);
     else window.open(RailwayMaths.root+RailwayExamFilter.selection(file,exam,filter),'_blank'); }}; }
@@ -1176,6 +1178,7 @@ function railwayMathsPanel(book){
    profile has no General Science subject shelf (e.g. Diploma): the subject-wise
    science books are appended under the chosen subject instead of being hidden. */
 function scienceDiscoverPanel(selBook){
+  if(DB.setup&&DB.setup.qual) return '';   // strict level rule: a set-up student gets science books only through a picked exam's Science shelf
   if(!DB.level||String(DB.level).startsWith('class_')) return '';
   if(selBook&&selBook.subject&&selBook.subject.slug==='general-science') return '';
   const exam=RailwayMaths.examFor(selBook,DB.setup,DB.exam,LIB.exam);
@@ -2129,6 +2132,8 @@ const STATE_WISE=['state-je','state-ae','state-ssc','state-psc','state-tet','sta
 function curState(){ const m=document.getElementById('setupModal'); return (m&&m.classList.contains('active'))?W.state:((DB.setup||{}).state||null); }
 function stateInfo(c){ return STATES.find(x=>x.c===c)||null; }
 function examForState(t,st){ return !(t==='state-psc'&&st&&Object.values(FAMILY_STATE).includes(st)); }   // 'other state PSC' is not needed when the state's own PSC is listed
+/* graduate-level technical exams share 'govt_technical' with Diploma JE/ITI exams in the DB; their content must not be JE/ITI content */
+const LEVEL_OF={gate:'tech_higher',ese:'tech_higher'};
 const TECH_SUBJECTS=['mechanical-engineering','civil-engineering','electrical-engineering','electronics-engineering','computer-engineering','trade-theory'];
 /* exams without a section table: which parts of a subject the exam really asks */
 const TARGET_UNITS={'jee-main':{'general-science':['physics','chemistry']},'jee-advanced':{'general-science':['physics','chemistry']},'neet-ug':{'general-science':['physics','chemistry','biology']}};
@@ -2163,7 +2168,7 @@ function setupPlan(s){
     const subs=f.subjects&&f.subjects.length?f.subjects:['*'];
     subs.forEach(tok=>{ let [sj,u]=String(tok).split(':');
       const slug=sj==='branch-engineering'?BRANCH_SUBJ[q.branch]:sj==='branch-or-trade'?(q.cat==='iti'?'trade-theory':BRANCH_SUBJ[q.branch]):sj; if(!slug) return;
-      raw.push({level:f.level,subj:slug,units:u?u.split('+'):null,tag:name,rank:1+i,branch:q.branch,tu:TARGET_UNITS[t]||null,cat:f.cat}); }); });
+      raw.push({level:LEVEL_OF[t]||f.level,subj:slug,units:u?u.split('+'):null,tag:name,rank:1+i,branch:q.branch,tu:TARGET_UNITS[t]||null,cat:f.cat}); }); });
   const out=[], by={};
   raw.forEach(r=>{ const k=r.subj==='*'?'*'+r.level:r.subj;   // one shelf per subject; the first goal decides its depth
     if(by[k]){ const o=by[k]; if(!o.tags.some(t=>t.en===r.tag.en)) o.tags.push(r.tag);
@@ -2226,7 +2231,7 @@ async function loadBooksSetup(){
     out.filter(b=>b.only).forEach(b=>b.chapters.forEach(c=>{ const nk=chKey(b.id,c.n), ok=chKey('s:'+b.level+':'+b.subject.slug,c.n);
       if(DB.chapters[ok]&&!DB.chapters[nk]) DB.chapters[nk]=DB.chapters[ok]; }));
     if(JSON.stringify(DB.setup)!==stamp) return;
-    const cb=courseBooks(q,syl,cats[q&&q.level]||[]), cur=String(s.stage||''); attachSchool(cb,school);
+    const cur=String(s.stage||''), cb=courseBooks(q,syl,cats[q&&q.level]||[]).filter(b=>!cur||b.stage===cur||b.stage==='all'); attachSchool(cb,school);   // strict level rule: only the student's own semester/year
     // an exam shelf whose chapters are all inside a course book of this semester is the same book twice: keep the course book, give it the exam's tag
     const rest=out.filter(b=>{ if(b.kind!=='atoms') return true; const ids=b.chapters.map(c=>c.n);
       const hosts=cb.filter(h=>h.kind==='atoms'&&h.level===b.level&&(h.stage===cur||h.stage==='all')&&ids.every(id=>h.only.includes(id))); if(!hosts.length) return true;

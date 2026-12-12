@@ -6,6 +6,10 @@ const RailwayExamFilter = (() => {
     higher: ['rrb-ntpc-graduate', 'rrb-je', 'rrb-sse', 'rrb-section-controller', 'rpf-si'],
   };
   const level = target => Object.keys(profiles).find(key => profiles[key].includes(target));
+  /* the in-book filter chip that belongs to one exam (EXAM_LIST keys of the science books) */
+  const chipKeys = { 'rrb-group-d': 'GROUPD', 'rrb-ntpc': 'NTPC', 'rrb-ntpc-graduate': 'NTPC', 'rrb-ntpc-undergraduate': 'NTPC',
+    'rrb-je': 'JE', 'rrb-sse': 'SSE', 'rrb-alp': 'ALP', 'rrb-technician': 'ALP', 'rpf-constable': 'RPF', 'rpf-si': 'RPF' };
+  const chipKey = target => chipKeys[target];
   const sourcePatterns = {
     matric: /\b(?:group[\s\-–—]*d|rpf\s+constable)\b/i,
     intermediate: /\b(?:ntpc[\s\-–—]+(?:undergraduate|ug)|alp)\b/i,
@@ -58,19 +62,31 @@ const RailwayExamFilter = (() => {
     if (!profile && (!explicit || !Object.hasOwn(lists, explicit))) return draw;
     const total = lists.ALL.length;
     const originalChapterCounts = chapters.map(chapter => chapter.n);
+    let only = null;   // strict level rule: the one filter a student of this exam may use
     if (profile) {
       const levels = questionLevels(pages, questionPages);
       lists.PROFILE = lists.ALL.filter(number => levels[number] === profile);
       labels.PROFILE = 'आपके स्तर के प्रश्न';
+      // the student's own exam: its own chip, cut to their level where one chip covers two levels (NTPC UG/Graduate, RPF Constable/SI)
+      const key = chipKey(params.get('exam'));
+      if (key && Object.hasOwn(lists, key)) {
+        lists.MINE = lists[key].filter(number => !levels[number] || levels[number] === profile);
+        labels.MINE = (labels[key] || key) + ' · आपकी परीक्षा';
+      }
+      only = lists.MINE && lists.MINE.length ? 'MINE' : 'PROFILE';
       const chip = document.createElement('button');
       chip.type = 'button';
       chip.className = 'yflt';
-      chip.dataset.f = 'PROFILE';
-      chip.textContent = `${labels.PROFILE} (${lists.PROFILE.length})`;
-      chip.addEventListener('click', () => window.setFilter('PROFILE'));
+      chip.dataset.f = only;
+      chip.textContent = `${labels[only]} (${lists[only].length})`;
+      chip.addEventListener('click', () => window.setFilter(only));
       strip.prepend(chip);
+      // other exams' chips (and "सभी") are not this student's level: hide them
+      const css = document.createElement('style');
+      css.textContent = `.yflt[data-f]:not([data-f="${only}"]){display:none!important}`;
+      document.head.appendChild(css);
     }
-    state.flt = explicit && Object.hasOwn(lists, explicit) ? explicit : profile ? 'PROFILE' : 'ALL';
+    state.flt = only || (explicit && Object.hasOwn(lists, explicit) ? explicit : 'ALL');
     const jump = window.jumpTo;
     window.jumpTo = page => {
       const number = questionsAt[page] ?? solutionsAt[page];
@@ -82,10 +98,15 @@ const RailwayExamFilter = (() => {
     const select = window.setFilter;
     window.setFilter = key => {
       if (!Object.hasOwn(lists, key)) return;
+      if (only && key !== only) key = only;
       if (lists[key].length) return select(key);
       state.flt = key;
       window.jumpTo(contents);
     };
+    if (only && typeof window.resetFilters === 'function') {
+      const reset = window.resetFilters;
+      window.resetFilters = () => { reset(); window.setFilter(only); };
+    }
     return () => {
       const allowed = lists[state.flt];
       const current = questionsAt[state.pg] ?? solutionsAt[state.pg];
@@ -143,7 +164,7 @@ const RailwayExamFilter = (() => {
     panel.append(note, all);
     document.body.prepend(panel);
   }
-  return { level, questionLevels, selection, science, maths };
+  return { level, chipKey, questionLevels, selection, science, maths };
 })();
 
 if (typeof module === 'object') module.exports = RailwayExamFilter;
