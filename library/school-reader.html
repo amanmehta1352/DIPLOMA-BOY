@@ -56,10 +56,9 @@ body{display:flex;flex-direction:column}
     return markup;
   };
   try{
-    // chapters listed here have a newer theory book in ./theory/; the other four books stay as they are
-    const NEW_THEORY=['xi-phy-02','xi-phy-03','xi-phy-04','xi-phy-05','xi-phy-06','xi-phy-07','xi-phy-08','xi-phy-09','xi-phy-10','xi-phy-11','xi-phy-12','xi-phy-13','xi-phy-14','xi-phy-15'];
+    // a newer theory book, when one exists, is ./theory/<chapter>.html (no hand-kept list: the file itself is the source)
     const base=key.replace(/-v\d+$/,'');
-    const extra=NEW_THEORY.includes(base)?fetch('theory/'+base+'.html').then(r=>r.ok?r.text():null).catch(()=>null):Promise.resolve(null);
+    const theoryP=/^xi-[a-z]+-\d+$/.test(base)?fetch('theory/'+base+'.html').then(r=>r.ok?r.text():null).catch(()=>null):Promise.resolve(null);   // chapters only, fetched alongside the chapter
     const d=await asset(key);
     if(!d||!d.html) throw new Error('Content missing');
     document.title=(d.title_en||d.title_hi||'Class XI')+' · Gradovia Academy';
@@ -67,17 +66,30 @@ body{display:flex;flex-direction:column}
     let markup=await unpack(d);
     // chapter files built on the five-book engine: skip their own cover and book list, open the chosen book,
     // and let the strip above switch books (the file's own content and design stay as they are)
+    /* The chapter files run sandboxed (no access to the app), so their own localStorage
+       saves (chapters done, self-checks, best scores) were silently lost on every close.
+       They now get a small storage that this page keeps on the phone, per chapter
+       (key without its -vN, so progress survives a new content version). */
+    const STORE='ga_xi_store:'+base, load=k=>{ try{ return JSON.parse(localStorage.getItem(k)||'{}')||{}; }catch(e){ return {}; } };
+    addEventListener('message',e=>{ const m=e.data; if(!m||!m.gaStore||typeof m.gaStore.ns!=='string') return;
+      const k=STORE+(m.gaStore.ns?':'+m.gaStore.ns:''), all=load(k);
+      if(m.gaStore.v==null) delete all[m.gaStore.k]; else all[m.gaStore.k]=String(m.gaStore.v);
+      try{ localStorage.setItem(k,JSON.stringify(all)); }catch(x){} });
+    const withStore=(m,ns)=>{ const seed=JSON.stringify(load(STORE+(ns?':'+ns:''))).replace(/</g,'\\u003c');
+      const shim='<script>(function(){var d='+seed+',ns='+JSON.stringify(ns)+';function mk(save){return{getItem:function(k){k=String(k);return Object.prototype.hasOwnProperty.call(d,k)?d[k]:null},setItem:function(k,v){k=String(k);d[k]=String(v);if(save)parent.postMessage({gaStore:{ns:ns,k:k,v:String(v)}},"*")},removeItem:function(k){k=String(k);delete d[k];if(save)parent.postMessage({gaStore:{ns:ns,k:k,v:null}},"*")},clear:function(){for(var k in d)this.removeItem(k)},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}}}'
+        +'var ls=mk(true),ss=mk(false);try{Object.defineProperty(window,"localStorage",{configurable:true,get:function(){return ls}});Object.defineProperty(window,"sessionStorage",{configurable:true,get:function(){return ss}})}catch(e){}})();<\/script>';
+      const h=m.search(/<head(\s[^>]*)?>/i); if(h<0) return shim+m; const at=m.indexOf('>',h)+1; return m.slice(0,at)+shim+m.slice(at); };
     const isEngine=m=>m.includes('id="cvb"')&&m.includes('id="bhome"')&&m.includes("data-act")&&m.lastIndexOf('</body>')>0;
     const engine=isEngine(markup);
     if(engine){
-      let theory=await extra; if(theory&&!isEngine(theory)) theory=null;
-      const withBridge=(m,start)=>{ const bridge='<script>(function(){var $=function(i){return document.getElementById(i)};var cv=$("cvb");if(cv)cv.click();var hb=$("bhome");if(hb)hb.style.display="none";'
+      let theory=await theoryP; if(theory&&!isEngine(theory)) theory=null;
+      const withBridge=(m,start,ns)=>{ m=withStore(m,ns||''); const bridge='<script>(function(){var $=function(i){return document.getElementById(i)};var cv=$("cvb");if(cv)cv.click();var hb=$("bhome");if(hb)hb.style.display="none";'
         +'function open(i){var pg=$("pg");if(!pg)return;if(hb&&hb.onclick)hb.onclick();var b=document.createElement("button");b.setAttribute("data-act","book");b.setAttribute("data-b",String(i));b.style.display="none";pg.appendChild(b);b.click();if(b.parentNode)b.parentNode.removeChild(b);}'
         +'open('+start+');addEventListener("message",function(e){var d=e.data;if(d&&d.gaBook!=null)open(+d.gaBook)});})();<\/script>';
         const at=m.lastIndexOf('</body>'); return m.slice(0,at)+bridge+m.slice(at); };
-      markup=withBridge(markup,cur);
+      markup=withBridge(markup,cur,'');
       const tframe=document.getElementById('theory');
-      if(theory) tframe.srcdoc=withBridge(theory,0);
+      if(theory) tframe.srcdoc=withBridge(theory,0,'theory');
       const show=()=>{ const t=!!theory&&cur===0; tframe.hidden=!t; frame.hidden=t; };
       show();
       const tabs=document.getElementById('tabs');
@@ -93,7 +105,20 @@ body{display:flex;flex-direction:column}
       document.getElementById('head').hidden=false; mark();
     }
     status.textContent='';
-    frame.srcdoc=markup;
+    frame.srcdoc=engine?markup:withStore(markup,'');
+    /* AMAN 12 Dec 2026: once a student opens one chapter, the whole subject is saved on the phone in the
+       background (one chapter at a time), so every chapter of it opens later without internet. */
+    setTimeout(async()=>{ try{
+      if(!navigator.onLine||!(navigator.serviceWorker&&navigator.serviceWorker.controller)) return;
+      const h={headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Accept-Profile':'mtb'}};
+      let items=null;
+      for(const lv of [d.level||'class_11_12_sci']){ const cat=await (await fetch(SB.url+'/rest/v1/rpc/get_school_catalog?p_level='+encodeURIComponent(lv),h)).json();
+        const subj=(cat||[]).find(s=>(s.items||[]).some(i=>i.key===key)); if(subj) items=subj.items; }
+      for(const it of (items||[]).filter(i=>i.available&&i.key&&i.key!==key)){
+        try{ const r=await fetch(SB.url+'/rest/v1/rpc/get_school_asset?p_asset_key='+encodeURIComponent(it.key),h); if(r.ok) await r.blob(); }catch(x){}
+        const b=it.key.replace(/-v\d+$/,''); if(/^xi-[a-z]+-\d+$/.test(b)){ try{ await fetch('theory/'+b+'.html').then(r=>r.ok&&r.blob()); }catch(x){} }
+      }
+    }catch(e){} },3000);
   }catch(e){status.textContent='सामग्री नहीं खुली। इंटरनेट जाँचें। / Could not open. Check your internet.';}
 })();
 </script>

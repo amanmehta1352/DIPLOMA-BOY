@@ -896,7 +896,10 @@ function showReward(html){
 // Gradovia Academy: everything below is real. Books and formulas come from the server (Supabase, schema mtb);
 // time, reading and quiz history are measured on this phone. Nothing is invented.
 const SB={url:'https://wobmtlcpszcntczkebtt.supabase.co', key:'sb_publishable_7ZZEUDULfYaMHSeLIxfluQ_fZWSCi8R'}; // publishable key
-async function sbGet(path){ const r=await fetch(SB.url+'/rest/v1/'+path,{headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Accept-Profile':'mtb'}}); if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }
+async function sbGet(path){ const go=()=>fetch(SB.url+'/rest/v1/'+path,{headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Accept-Profile':'mtb'}});
+  let r; try{ r=await go(); }catch(e){ await new Promise(x=>setTimeout(x,1200)); r=await go(); }   // one quiet retry when the network drops a request
+  if(r.status>=500){ await new Promise(x=>setTimeout(x,1200)); r=await go(); }
+  if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }
 
 const QUOTES=[
   {text:'सपने वो नहीं जो सोते हुए आएं, सपने वो हैं जो सोने न दें।',en:'Dreams are not what you see in sleep, but what keeps you from sleeping.',author:'APJ Abdul Kalam',authorHi:'ए.पी.जे. अब्दुल कलाम'},
@@ -2050,7 +2053,7 @@ function renderOffline(){
 }
 async function offAction(a){
   Sound.tap();
-  if(a === 'clear'){ offClear(); if('caches' in window){ try { for(const k of await caches.keys()) if(k.startsWith('data-')) await caches.delete(k); } catch(e){} } renderOffline(); showReward(T('फोन की copy हट गई', 'Phone copy removed')); return; }
+  if(a === 'clear'){ offClear(); if('caches' in window){ try { for(const k of await caches.keys()) if(k.startsWith('data-')||k.startsWith('books-')) await caches.delete(k); } catch(e){} } renderOffline(); showReward(T('फोन की copy हट गई', 'Phone copy removed')); return; }
   if(a === 'warm'){ await warmOfflinePack(false); return; }
 }
 async function warmOfflinePack(quiet){
@@ -2144,7 +2147,13 @@ const BRANCH_SUBJECTS=['mechanical-engineering','civil-engineering','electrical-
 const SUBJ_ORDER=['branch','mechanical-engineering','civil-engineering','electrical-engineering','reasoning','maths','general-science','general-awareness','computer-basics','environment'];
 const CATS=[{id:'school',hi:'स्कूल (कक्षा 6–12, 10वीं/12वीं पास)',en:'School (Class 6–12, 10th/12th pass)',icon:'🏫'},{id:'iti',hi:'आईटीआई (ट्रेड)',en:'ITI (trade)',icon:'🔧'},{id:'diploma',hi:'डिप्लोमा (पॉलिटेक्निक, फ़ार्मेसी, नर्सिंग, डी.एल.एड.)',en:'Diploma (Polytechnic, Pharmacy, Nursing, D.El.Ed.)',icon:'🛠️'},
   {id:'graduation',hi:'स्नातक (B.Tech, B.Sc, B.Com, B.A., B.Ed, LLB, MBBS…)',en:'Graduation (B.Tech, B.Sc, B.Com, B.A., B.Ed, LLB, MBBS…)',icon:'🎓'},{id:'postgrad',hi:'स्नातकोत्तर / शोध (M.Sc, MBA, MCA, PhD…)',en:'Postgraduate / Research (M.Sc, MBA, MCA, PhD…)',icon:'🔬'}];
-async function loadSetupCfg(){ if(SETUP_CFG) return SETUP_CFG; try{ SETUP_CFG=RailwayMaths.configure(await sbGet('rpc/get_setup_config')); }catch(e){ SETUP_CFG=null; } return SETUP_CFG; }
+async function loadSetupCfg(){ if(SETUP_CFG) return SETUP_CFG;
+  // a weak signal / VPN can drop one request: try 3 times before giving up (12 Dec 2026: "सूची नहीं आ सकी" on a phone)
+  for(const wait of [0,1500,4000]){ if(wait) await new Promise(r=>setTimeout(r,wait));
+    try{ SETUP_CFG=RailwayMaths.configure(await sbGet('rpc/get_setup_config')); return SETUP_CFG; }catch(e){ SETUP_CFG=null; } }
+  return SETUP_CFG; }
+function retrySetupCfg(){ document.getElementById('setupBody').innerHTML=`<div class="empty-note">${L('लोड हो रहा है…','Loading…')}</div>`;
+  loadSetupCfg().then(()=>{ W.exams=new Set([...W.exams].map(t=>RailwayMaths.target(t,setupQual(W.qual)))); renderSetup(); }); }
 function setupQual(slug){ return ((SETUP_CFG||{}).quals||[]).find(q=>q.slug===slug)||null; }
 function targetName(q,t,state=curState()){ if(t==='police-constable'&&state==='BR') return {hi:'बिहार पुलिस कांस्टेबल',en:'Bihar Police Constable'};
   const x=(q.exams||[]).find(e=>e.target===t)||{}; if(x.hi) return {hi:x.hi,en:x.en};
@@ -2307,7 +2316,7 @@ function setupCanNext(){ const k=setupSteps()[W.step], q=setupQual(W.qual);
 function opt(on,html,attrs){ return `<button class="qual-item${on?' on':''}" ${attrs}><span>${html}</span><small>${on?'✓':''}</small></button>`; }
 function renderSetup(){
   const box=document.getElementById('setupBody'), cfg=SETUP_CFG;
-  if(!cfg){ box.innerHTML=`<div class="empty-note">${L('सर्वर से सूची नहीं आ सकी। इंटरनेट जाँचकर फिर खोलें।','Could not load the list. Check your internet and try again.')}</div>`; return; }
+  if(!cfg){ box.innerHTML=`<div class="empty-note">${L('सर्वर से सूची नहीं आ सकी। इंटरनेट जाँचें।','Could not load the list. Check your internet.')}<br><button class="btn" style="margin-top:14px" onclick="retrySetupCfg()">↻ ${L('फिर कोशिश करें','Try again')}</button></div>`; return; }
   const st=setupSteps(), k=st[W.step], q=setupQual(W.qual);
   const dots=st.slice(0,-1).map((_,i)=>`<span class="su-dot${i<=W.step?' on':''}"></span>`).join('');
   let h='';

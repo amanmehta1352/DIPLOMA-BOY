@@ -469,6 +469,34 @@ const watchdog = setTimeout(() => {
     check('whole Maths book: bar shows the question number, not the page number', /प्रश्न 1 \/ \d+/.test(await reader.locator('#pind').innerText()));
     await reader.close();
   }
+  checkpoint('answer record and Reset');
+  { // every book: answers survive reopening, one named Reset that keeps the attempt in history
+    const r = await b.newPage({ viewport: { width: 390, height: 700 } });
+    await r.goto(URL + 'library/railway-maths/rrb-group-d-maths-cbt-complete-book.html');
+    for (let i = 0; i < 30 && !(await r.$('#pg .yopt')); i++) { await r.click('#bnext'); await r.waitForTimeout(60); }
+    await r.click('#pg .yopt >> nth=0'); await r.waitForTimeout(150); await r.reload(); await r.waitForTimeout(900);
+    check('whole Maths book keeps answers after reopening', (await r.evaluate(() => GradoviaRecord.record().done)) === 1);
+    check('Reset button sits in the top bar', !!(await r.$('#top #nfreset')));
+    await r.click('#nfreset'); await r.click('#gaResetSheet [data-r]'); await r.click('#gaResetSheet [data-r]'); await r.waitForTimeout(1200);
+    check('Reset clears answers and keeps the attempt in history', await r.evaluate(() => GradoviaRecord.record().done === 0 &&
+      JSON.parse(localStorage.getItem('gradovia-history-' + GradoviaRecord.scope) || '[]').length === 1));
+    await r.close();
+  }
+  checkpoint('Class XI progress is kept');
+  { // the sandboxed Class XI chapter used to lose every save (chapters done, page, language) on close
+    const xi = await b.newPage({ viewport: { width: 392, height: 780 } });
+    await xi.goto(URL + 'library/school-reader.html?asset=xi-phy-03-v3&book=1&ui=hi');
+    const ok = await xi.waitForFunction(() => document.getElementById('book').srcdoc.length > 1000, null, { timeout: 30000 }).then(() => true).catch(() => false);
+    if (ok) {
+      await xi.waitForTimeout(800);
+      const inner = xi.frames().find(f => f.parentFrame() === xi.mainFrame());
+      await inner.evaluate(() => localStorage.setItem('probe', '42'));
+      await xi.waitForTimeout(200); await xi.reload(); await xi.waitForTimeout(2500);
+      const again = xi.frames().find(f => f.parentFrame() === xi.mainFrame());
+      check('Class XI chapter keeps its own saves after reopening', await again.evaluate(() => localStorage.getItem('probe')) === '42');
+    } else check('Class XI chapter opens (network)', false);
+    await xi.close();
+  }
   checkpoint('standalone Quick Jump');
   // Check the real Quick Jump contents in the standalone reader, including a repeated-source question.
   {
