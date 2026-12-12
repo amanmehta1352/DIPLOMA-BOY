@@ -201,7 +201,11 @@ const watchdog = setTimeout(() => {
     // the course syllabus itself has a basic-electrical lab, so check the exam shelves' subjects, not the text
     const shelfSubj = await ps2.evaluate(() => BOOKS.filter(b => !b.course && b.subject).map(b => b.subject.slug));
     check('mechanical shown subject-wise, no civil / electrical', /थर्मल इंजीनियरिंग/.test(lib) && !shelfSubj.some(x => x === 'civil-engineering' || x === 'electrical-engineering'));
-    check('my course: semester 3 subjects shown, locked ones marked', lib.includes('मेरा कोर्स') && /सेमेस्टर 3/.test(lib) && await ps2.isVisible('[data-stg="6"]'));
+    // strict level rule (12 Dec 2026): a semester-3 student sees only semester 3 — no chips/books for other semesters
+    check('my course: only semester 3 subjects shown, locked ones marked', lib.includes('मेरा कोर्स') && /सेमेस्टर 3/.test(lib) && !(await ps2.$('[data-stg]')) &&
+      await ps2.evaluate(() => BOOKS.filter(b => b.course).every(b => b.stage === '3' || b.stage === 'all')));
+    check('strict level: Diploma student gets no Railway Science discovery shelf or other-exam books', await ps2.evaluate(() =>
+      scienceDiscoverPanel(BOOKS.find(b => !b.course)) === '' && BOOKS.every(b => RailwayMaths.books(b, DB.setup, DB.exam).every(x => x.own))));
     await ps2.click('[data-exf="RRB Group D"]'); await ps2.waitForTimeout(600);
     check('exam filter shows only that exam\'s subjects', !(await ps2.innerText('#appGrid')).includes('थर्मल इंजीनियरिंग'));
     await ps2.click('[data-exf=""]'); await ps2.waitForTimeout(400); await ps2.locator('.app-icon', { hasText: 'थर्मल' }).first().click(); await ps2.waitForTimeout(600);
@@ -373,9 +377,9 @@ const watchdog = setTimeout(() => {
     await page.click('.nav-item[data-view=library]');
     await page.locator('#appGrid [data-book]').filter({ hasText: 'गणित' }).first().click();
     const maths = await page.locator('[data-gb-book^="whole:"]').evaluateAll(cards => cards.map(card => card.dataset.gbBook));
-    check('Group D maths shelf offers only its exam and the same-level RPF Constable book',
-      maths.some(key => key.includes('group-d')) && maths.some(key => key.includes('rpf-constable')) &&
-      maths.every(key => /group-d|rpf-constable/.test(key)));
+    // strict level rule (12 Dec 2026): only the picked exam's own book, no "same level" books of other exams
+    check('Group D maths shelf offers only its own exam\'s book',
+      maths.some(key => key.includes('group-d')) && maths.every(key => /group-d/.test(key)));
     const mathsBook = page.locator('[data-gb-book*="rrb-group-d-maths"]').first();
     check('Maths cards have covers and expose download details', await mathsBook.locator('.book-cover').isVisible() &&
       await page.locator('[data-gb-detail*="rrb-group-d-maths"]').isVisible());
@@ -391,11 +395,12 @@ const watchdog = setTimeout(() => {
     const file = 'rrb-science-phys-01-unit-measurement.html';
     const entry = await page.evaluate(f => RailwayMaths.catalog().find(book => book.file === f), file);
     const chapter = page.locator(`.gb-chrow[data-gb-open="${file}"]`).first();
-    check('science chapter row shows the same filtered count', (await chapter.innerText()).includes(`${entry.examCounts.matric} प्रश्न`));
+    check('science book shows only the student\'s own exam chip', JSON.stringify(await page.locator('.gb-chips .lib-chip').allTextContents()) === '["Group D"]');
+    check('science chapter row shows the own-exam count', (await chapter.innerText()).includes(`${entry.examCounts.GROUPD} प्रश्न`));
     await chapter.click();
     const frameEl = await page.waitForSelector('iframe[src*="exam=rrb-group-d"]');
     const reader = await frameEl.contentFrame();
-    await reader.waitForSelector('[data-f=PROFILE].on');
+    await reader.waitForSelector('[data-f=MINE].on');
     const first = await reader.evaluate(() => {
       window.gotoQ(1);
       return Array.from({ length: 50 }, () => {
@@ -407,9 +412,8 @@ const watchdog = setTimeout(() => {
     });
     check('first 50 Group D reader questions are distinct and at the right level', new Set(first.map(x => x[0])).size === 50 &&
       first.every(([, tag]) => /group[ –-]*d|rpf constable/i.test(tag) && !/(?:JE|SSE|NTPC)/i.test(tag)));
-    await reader.click('[data-f=ALL]');
-    await reader.evaluate(() => window.gotoQ(1));
-    check('All chip restores the original exam mix', /NTPC/.test(await reader.locator('.ysrc').innerText()));
+    check('reader hides "सभी" and other exams\' chips for a Group D student', await reader.evaluate(() =>
+      [...document.querySelectorAll('.yflt[data-f]')].filter(x => getComputedStyle(x).display !== 'none').map(x => x.dataset.f).join() === 'MINE'));
     await page.reload();
     await page.waitForFunction(() => SERVER_OK && BOOKS.length);
     await page.click('.nav-item[data-view=library]');
@@ -433,7 +437,7 @@ const watchdog = setTimeout(() => {
     }, file), 15_000, 'Caching the science chapter');
     await gd.setOffline(true);
     await page.goto(URL + 'library/railway-maths/' + file + '?exam=rrb-group-d', { waitUntil: 'domcontentloaded' });
-    check('downloaded science book opens with the same filter offline', await page.waitForSelector('[data-f=PROFILE].on').then(Boolean));
+    check('downloaded science book opens with the same filter offline', await page.waitForSelector('[data-f=MINE].on').then(Boolean));
     await gd.close();
   }
   checkpoint('standalone Quick Jump');

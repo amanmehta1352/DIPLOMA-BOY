@@ -122,14 +122,16 @@ const RailwayMaths = (() => {
       const targets = [...new Set((subject.forTags || [])
         .filter(tag => !examFilter || tag.en === examFilter).map(tag => tag.target))];
       const levels = targets.map(t => families[t]?.level).filter(level => level && !isSchool(level));
+      // Strict level rule (AMAN, 12 Dec 2026): a student sees only the books made for an exam they picked.
+      // Books of other exams — even at the "same level" — are not shown (no RRB JE/ALP book for a GATE student,
+      // no NTPC-Graduate/RPF-SI book for a Diploma JE student).
+      void levels;
       return shelf.map(book => {
         const own = bookTargets(book).find(t => targets.includes(t));
-        const recognized = targets.map(RailwayExamFilter.level).filter(Boolean);
-        const sameLevel = bookTargets(book).find(t => recognized.includes(RailwayExamFilter.level(t)));
-        const same = recognized.length ? !!sameLevel : bookLevels(book).some(level => levels.includes(level));
-        const exam = book.examCounts ? preferred : (own || sameLevel);
-        return own || same ? { ...book, own: !!own, exam } : null;
-      }).filter(Boolean).sort((a, b) => b.own - a.own);
+        if (!own) return null;
+        const exam = book.examCounts ? (preferred || own) : own;
+        return { ...book, own: true, exam };
+      }).filter(Boolean);
     }
     const legacyTarget = (legacyExam || '').startsWith('exam:') ? legacyExam.slice(5) : '';
     return shelf.filter(book => bookTargets(book).some(t => t === legacyTarget ||
