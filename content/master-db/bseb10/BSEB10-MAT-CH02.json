@@ -30,8 +30,8 @@
         "hi": "p(x)=2x²+6x-56 के लिए p(3) क्या है?"
       },
       "solution": {
-        "en": "Substitute the given value for x and simplify.\np(3) = 2×3²+(6)×3+(-56) = -20",
-        "hi": "चर x के स्थान पर दिया गया मान रखें और सरल करें।\np(3) = 2×3²+(6)×3+(-56) = -20"
+        "hi": "विधि: चर x के स्थान पर दिया गया मान रखें और सरल करें।\nचरण 1: p(3) = 2×3²+(6)×3+(-56) = -20\nसत्यापन: गणना का अंतिम मान -20 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) -20\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Substitute the given value for x and simplify.\nStep 1: p(3) = 2×3²+(6)×3+(-56) = -20\nVerification: the final computed value -20 matches the correct option (c).\nFinal answer: (c) -20\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.evaluation",
@@ -66,8 +66,8 @@
         "hi": "p(x)=6x²+42x-720 के लिए p(7) क्या है?"
       },
       "solution": {
-        "en": "Substitute the given value for x and simplify.\np(7) = 6×7²+(42)×7+(-720) = -132",
-        "hi": "चर x के स्थान पर दिया गया मान रखें और सरल करें।\np(7) = 6×7²+(42)×7+(-720) = -132"
+        "hi": "विधि: चर x के स्थान पर दिया गया मान रखें और सरल करें।\nचरण 1: p(7) = 6×7²+(42)×7+(-720) = -132\nसत्यापन: गणना का अंतिम मान -132 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) -132\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Substitute the given value for x and simplify.\nStep 1: p(7) = 6×7²+(42)×7+(-720) = -132\nVerification: the final computed value -132 matches the correct option (c).\nFinal answer: (c) -132\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.evaluation",
@@ -102,8 +102,8 @@
         "hi": "5x²+30x-455 का धनात्मक शून्यक क्या है?"
       },
       "solution": {
-        "en": "Factorise, set each factor to zero, and select the positive value.\n5x²+30x-455 = 5(x−7)(x+13)\nx = 7 or -13",
-        "hi": "गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\n5x²+30x-455 = 5(x−7)(x+13)\nx = 7 or -13"
+        "hi": "विधि: गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\nचरण 1: 5x²+30x-455 = 5(x−7)(x+13)\nचरण 2: x = 7 or -13\nअंतिम उत्तर: (d) 7\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Factorise, set each factor to zero, and select the positive value.\nStep 1: 5x²+30x-455 = 5(x−7)(x+13)\nStep 2: x = 7 or -13\nFinal answer: (d) 7\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.zeroes",
@@ -138,8 +138,8 @@
         "hi": "3x²+12x-135 के शून्यकों का गुणनफल कितना है?"
       },
       "solution": {
-        "en": "Apply the product formula c/a.\nc/a = -135/3 = -45",
-        "hi": "शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nc/a = -135/3 = -45"
+        "hi": "विधि: शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nचरण 1: c/a = -135/3 = -45\nसत्यापन: गणना का अंतिम मान -45 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) -45\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Apply the product formula c/a.\nStep 1: c/a = -135/3 = -45\nVerification: the final computed value -45 matches the correct option (b).\nFinal answer: (b) -45\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.product-of-zeroes",
@@ -174,8 +174,8 @@
         "hi": "11 और 14 शून्यक वाले एकक अग्र गुणांक के द्विघात बहुपद को चुनें।"
       },
       "solution": {
-        "en": "Substitute the sum and product in x²−(α+β)x+αβ.\nα+β = 25; αβ = 154\np(x) = x²-25x+154",
-        "hi": "योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nα+β = 25; αβ = 154\np(x) = x²-25x+154"
+        "hi": "विधि: योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nचरण 1: α+β = 25\nचरण 2: αβ = 154\nचरण 3: p(x) = x²-25x+154\nसत्यापन: गणना का अंतिम मान x²-25x+154 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) x²-25x+154\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Substitute the sum and product in x²−(α+β)x+αβ.\nStep 1: α+β = 25\nStep 2: αβ = 154\nStep 3: p(x) = x²-25x+154\nVerification: the final computed value x²-25x+154 matches the correct option (a).\nFinal answer: (a) x²-25x+154\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.polynomial-from-zeroes",
@@ -210,8 +210,8 @@
         "hi": "4x²+20x-264 के शून्यकों का गुणनफल कितना है?"
       },
       "solution": {
-        "en": "Apply the product formula c/a.\nc/a = -264/4 = -66",
-        "hi": "शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nc/a = -264/4 = -66"
+        "hi": "विधि: शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nचरण 1: c/a = -264/4 = -66\nसत्यापन: गणना का अंतिम मान -66 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) -66\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Apply the product formula c/a.\nStep 1: c/a = -264/4 = -66\nVerification: the final computed value -66 matches the correct option (b).\nFinal answer: (b) -66\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.product-of-zeroes",
@@ -246,8 +246,8 @@
         "hi": "3x²+12x-135 के शून्यकों का योग ज्ञात करें।"
       },
       "solution": {
-        "en": "For a quadratic polynomial the sum of zeroes is −b/a.\n−b/a = −(12)/3 = -4",
-        "hi": "द्विघात बहुपद में शून्यकों का योग −b/a है।\n−b/a = −(12)/3 = -4"
+        "hi": "विधि: द्विघात बहुपद में शून्यकों का योग −b/a है।\nचरण 1: −b/a = −(12)/3 = -4\nसत्यापन: गणना का अंतिम मान -4 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) -4\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: For a quadratic polynomial the sum of zeroes is −b/a.\nStep 1: −b/a = −(12)/3 = -4\nVerification: the final computed value -4 matches the correct option (b).\nFinal answer: (b) -4\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.sum-of-zeroes",
@@ -282,8 +282,8 @@
         "hi": "3x²+12x-135 का धनात्मक शून्यक क्या है?"
       },
       "solution": {
-        "en": "Factorise, set each factor to zero, and select the positive value.\n3x²+12x-135 = 3(x−5)(x+9)\nx = 5 or -9",
-        "hi": "गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\n3x²+12x-135 = 3(x−5)(x+9)\nx = 5 or -9"
+        "hi": "विधि: गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\nचरण 1: 3x²+12x-135 = 3(x−5)(x+9)\nचरण 2: x = 5 or -9\nअंतिम उत्तर: (d) 5\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Factorise, set each factor to zero, and select the positive value.\nStep 1: 3x²+12x-135 = 3(x−5)(x+9)\nStep 2: x = 5 or -9\nFinal answer: (d) 5\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.zeroes",
@@ -318,8 +318,8 @@
         "hi": "10 और 13 शून्यक वाले एकक अग्र गुणांक के द्विघात बहुपद को चुनें।"
       },
       "solution": {
-        "en": "Substitute the sum and product in x²−(α+β)x+αβ.\nα+β = 23; αβ = 130\np(x) = x²-23x+130",
-        "hi": "योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nα+β = 23; αβ = 130\np(x) = x²-23x+130"
+        "hi": "विधि: योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nचरण 1: α+β = 23\nचरण 2: αβ = 130\nचरण 3: p(x) = x²-23x+130\nसत्यापन: गणना का अंतिम मान x²-23x+130 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) x²-23x+130\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Substitute the sum and product in x²−(α+β)x+αβ.\nStep 1: α+β = 23\nStep 2: αβ = 130\nStep 3: p(x) = x²-23x+130\nVerification: the final computed value x²-23x+130 matches the correct option (d).\nFinal answer: (d) x²-23x+130\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.polynomial-from-zeroes",
@@ -354,8 +354,8 @@
         "hi": "p(x)=3x²+12x-135 के लिए p(4) क्या है?"
       },
       "solution": {
-        "en": "Substitute the given value for x and simplify.\np(4) = 3×4²+(12)×4+(-135) = -39",
-        "hi": "चर x के स्थान पर दिया गया मान रखें और सरल करें।\np(4) = 3×4²+(12)×4+(-135) = -39"
+        "hi": "विधि: चर x के स्थान पर दिया गया मान रखें और सरल करें।\nचरण 1: p(4) = 3×4²+(12)×4+(-135) = -39\nसत्यापन: गणना का अंतिम मान -39 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) -39\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Substitute the given value for x and simplify.\nStep 1: p(4) = 3×4²+(12)×4+(-135) = -39\nVerification: the final computed value -39 matches the correct option (b).\nFinal answer: (b) -39\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.evaluation",
@@ -390,8 +390,8 @@
         "hi": "2x²+6x-56 के शून्यकों का गुणनफल कितना है?"
       },
       "solution": {
-        "en": "Apply the product formula c/a.\nc/a = -56/2 = -28",
-        "hi": "शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nc/a = -56/2 = -28"
+        "hi": "विधि: शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nचरण 1: c/a = -56/2 = -28\nसत्यापन: गणना का अंतिम मान -28 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) -28\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Apply the product formula c/a.\nStep 1: c/a = -56/2 = -28\nVerification: the final computed value -28 matches the correct option (d).\nFinal answer: (d) -28\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.product-of-zeroes",
@@ -426,8 +426,8 @@
         "hi": "2x^4 + 5x² − 9 की घात क्या है?"
       },
       "solution": {
-        "en": "Choose the largest exponent with a nonzero coefficient.\ndegree = 4",
-        "hi": "अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\ndegree = 4"
+        "hi": "विधि: अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\nचरण 1: degree = 4\nसत्यापन: गणना का अंतिम मान 4 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 4\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Choose the largest exponent with a nonzero coefficient.\nStep 1: degree = 4\nVerification: the final computed value 4 matches the correct option (a).\nFinal answer: (a) 4\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.degree",
@@ -462,8 +462,8 @@
         "hi": "8 और 11 शून्यक वाले एकक अग्र गुणांक के द्विघात बहुपद को चुनें।"
       },
       "solution": {
-        "en": "Substitute the sum and product in x²−(α+β)x+αβ.\nα+β = 19; αβ = 88\np(x) = x²-19x+88",
-        "hi": "योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nα+β = 19; αβ = 88\np(x) = x²-19x+88"
+        "hi": "विधि: योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nचरण 1: α+β = 19\nचरण 2: αβ = 88\nचरण 3: p(x) = x²-19x+88\nसत्यापन: गणना का अंतिम मान x²-19x+88 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) x²-19x+88\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Substitute the sum and product in x²−(α+β)x+αβ.\nStep 1: α+β = 19\nStep 2: αβ = 88\nStep 3: p(x) = x²-19x+88\nVerification: the final computed value x²-19x+88 matches the correct option (c).\nFinal answer: (c) x²-19x+88\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.polynomial-from-zeroes",
@@ -498,8 +498,8 @@
         "hi": "3x^5 + 6x² − 9 की घात क्या है?"
       },
       "solution": {
-        "en": "Choose the largest exponent with a nonzero coefficient.\ndegree = 5",
-        "hi": "अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\ndegree = 5"
+        "hi": "विधि: अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\nचरण 1: degree = 5\nसत्यापन: गणना का अंतिम मान 5 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 5\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Choose the largest exponent with a nonzero coefficient.\nStep 1: degree = 5\nVerification: the final computed value 5 matches the correct option (c).\nFinal answer: (c) 5\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.degree",
@@ -534,8 +534,8 @@
         "hi": "6x^8 + 9x² − 9 की घात क्या है?"
       },
       "solution": {
-        "en": "Choose the largest exponent with a nonzero coefficient.\ndegree = 8",
-        "hi": "अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\ndegree = 8"
+        "hi": "विधि: अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\nचरण 1: degree = 8\nसत्यापन: गणना का अंतिम मान 8 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 8\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Choose the largest exponent with a nonzero coefficient.\nStep 1: degree = 8\nVerification: the final computed value 8 matches the correct option (b).\nFinal answer: (b) 8\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.degree",
@@ -570,8 +570,8 @@
         "hi": "p(x)=4x²+20x-264 के लिए p(5) क्या है?"
       },
       "solution": {
-        "en": "Substitute the given value for x and simplify.\np(5) = 4×5²+(20)×5+(-264) = -64",
-        "hi": "चर x के स्थान पर दिया गया मान रखें और सरल करें।\np(5) = 4×5²+(20)×5+(-264) = -64"
+        "hi": "विधि: चर x के स्थान पर दिया गया मान रखें और सरल करें।\nचरण 1: p(5) = 4×5²+(20)×5+(-264) = -64\nसत्यापन: गणना का अंतिम मान -64 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) -64\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Substitute the given value for x and simplify.\nStep 1: p(5) = 4×5²+(20)×5+(-264) = -64\nVerification: the final computed value -64 matches the correct option (d).\nFinal answer: (d) -64\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.evaluation",
@@ -606,8 +606,8 @@
         "hi": "4x²+20x-264 के शून्यकों का योग ज्ञात करें।"
       },
       "solution": {
-        "en": "For a quadratic polynomial the sum of zeroes is −b/a.\n−b/a = −(20)/4 = -5",
-        "hi": "द्विघात बहुपद में शून्यकों का योग −b/a है।\n−b/a = −(20)/4 = -5"
+        "hi": "विधि: द्विघात बहुपद में शून्यकों का योग −b/a है।\nचरण 1: −b/a = −(20)/4 = -5\nसत्यापन: गणना का अंतिम मान -5 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) -5\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: For a quadratic polynomial the sum of zeroes is −b/a.\nStep 1: −b/a = −(20)/4 = -5\nVerification: the final computed value -5 matches the correct option (b).\nFinal answer: (b) -5\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.sum-of-zeroes",
@@ -642,8 +642,8 @@
         "hi": "5x²+30x-455 के शून्यकों का गुणनफल कितना है?"
       },
       "solution": {
-        "en": "Apply the product formula c/a.\nc/a = -455/5 = -91",
-        "hi": "शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nc/a = -455/5 = -91"
+        "hi": "विधि: शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nचरण 1: c/a = -455/5 = -91\nसत्यापन: गणना का अंतिम मान -91 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) -91\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Apply the product formula c/a.\nStep 1: c/a = -455/5 = -91\nVerification: the final computed value -91 matches the correct option (c).\nFinal answer: (c) -91\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.product-of-zeroes",
@@ -678,8 +678,8 @@
         "hi": "6x²+42x-720 के शून्यकों का गुणनफल कितना है?"
       },
       "solution": {
-        "en": "Apply the product formula c/a.\nc/a = -720/6 = -120",
-        "hi": "शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nc/a = -720/6 = -120"
+        "hi": "विधि: शून्यकों के गुणनफल का सूत्र c/a लगाएँ।\nचरण 1: c/a = -720/6 = -120\nसत्यापन: गणना का अंतिम मान -120 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) -120\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Apply the product formula c/a.\nStep 1: c/a = -720/6 = -120\nVerification: the final computed value -120 matches the correct option (c).\nFinal answer: (c) -120\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.product-of-zeroes",
@@ -714,8 +714,8 @@
         "hi": "6x²+42x-720 के शून्यकों का योग ज्ञात करें।"
       },
       "solution": {
-        "en": "For a quadratic polynomial the sum of zeroes is −b/a.\n−b/a = −(42)/6 = -7",
-        "hi": "द्विघात बहुपद में शून्यकों का योग −b/a है।\n−b/a = −(42)/6 = -7"
+        "hi": "विधि: द्विघात बहुपद में शून्यकों का योग −b/a है।\nचरण 1: −b/a = −(42)/6 = -7\nसत्यापन: गणना का अंतिम मान -7 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) -7\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: For a quadratic polynomial the sum of zeroes is −b/a.\nStep 1: −b/a = −(42)/6 = -7\nVerification: the final computed value -7 matches the correct option (a).\nFinal answer: (a) -7\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.sum-of-zeroes",
@@ -750,8 +750,8 @@
         "hi": "4x^6 + 7x² − 9 की घात क्या है?"
       },
       "solution": {
-        "en": "Choose the largest exponent with a nonzero coefficient.\ndegree = 6",
-        "hi": "अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\ndegree = 6"
+        "hi": "विधि: अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\nचरण 1: degree = 6\nसत्यापन: गणना का अंतिम मान 6 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 6\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Choose the largest exponent with a nonzero coefficient.\nStep 1: degree = 6\nVerification: the final computed value 6 matches the correct option (c).\nFinal answer: (c) 6\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.degree",
@@ -786,8 +786,8 @@
         "hi": "2x²+6x-56 के शून्यकों का योग ज्ञात करें।"
       },
       "solution": {
-        "en": "For a quadratic polynomial the sum of zeroes is −b/a.\n−b/a = −(6)/2 = -3",
-        "hi": "द्विघात बहुपद में शून्यकों का योग −b/a है।\n−b/a = −(6)/2 = -3"
+        "hi": "विधि: द्विघात बहुपद में शून्यकों का योग −b/a है।\nचरण 1: −b/a = −(6)/2 = -3\nसत्यापन: गणना का अंतिम मान -3 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) -3\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: For a quadratic polynomial the sum of zeroes is −b/a.\nStep 1: −b/a = −(6)/2 = -3\nVerification: the final computed value -3 matches the correct option (a).\nFinal answer: (a) -3\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.sum-of-zeroes",
@@ -822,8 +822,8 @@
         "hi": "6x²+42x-720 का धनात्मक शून्यक क्या है?"
       },
       "solution": {
-        "en": "Factorise, set each factor to zero, and select the positive value.\n6x²+42x-720 = 6(x−8)(x+15)\nx = 8 or -15",
-        "hi": "गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\n6x²+42x-720 = 6(x−8)(x+15)\nx = 8 or -15"
+        "hi": "विधि: गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\nचरण 1: 6x²+42x-720 = 6(x−8)(x+15)\nचरण 2: x = 8 or -15\nअंतिम उत्तर: (d) 8\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Factorise, set each factor to zero, and select the positive value.\nStep 1: 6x²+42x-720 = 6(x−8)(x+15)\nStep 2: x = 8 or -15\nFinal answer: (d) 8\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.zeroes",
@@ -858,8 +858,8 @@
         "hi": "5x^7 + 8x² − 9 की घात क्या है?"
       },
       "solution": {
-        "en": "Choose the largest exponent with a nonzero coefficient.\ndegree = 7",
-        "hi": "अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\ndegree = 7"
+        "hi": "विधि: अशून्य गुणांक वाली सबसे बड़ी घात चुनें।\nचरण 1: degree = 7\nसत्यापन: गणना का अंतिम मान 7 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 7\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Choose the largest exponent with a nonzero coefficient.\nStep 1: degree = 7\nVerification: the final computed value 7 matches the correct option (a).\nFinal answer: (a) 7\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.degree",
@@ -894,8 +894,8 @@
         "hi": "4x²+20x-264 का धनात्मक शून्यक क्या है?"
       },
       "solution": {
-        "en": "Factorise, set each factor to zero, and select the positive value.\n4x²+20x-264 = 4(x−6)(x+11)\nx = 6 or -11",
-        "hi": "गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\n4x²+20x-264 = 4(x−6)(x+11)\nx = 6 or -11"
+        "hi": "विधि: गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\nचरण 1: 4x²+20x-264 = 4(x−6)(x+11)\nचरण 2: x = 6 or -11\nअंतिम उत्तर: (a) 6\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Factorise, set each factor to zero, and select the positive value.\nStep 1: 4x²+20x-264 = 4(x−6)(x+11)\nStep 2: x = 6 or -11\nFinal answer: (a) 6\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.zeroes",
@@ -930,8 +930,8 @@
         "hi": "2x²+6x-56 का धनात्मक शून्यक क्या है?"
       },
       "solution": {
-        "en": "Factorise, set each factor to zero, and select the positive value.\n2x²+6x-56 = 2(x−4)(x+7)\nx = 4 or -7",
-        "hi": "गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\n2x²+6x-56 = 2(x−4)(x+7)\nx = 4 or -7"
+        "hi": "विधि: गुणनखंड बनाकर प्रत्येक को शून्य रखें; धनात्मक मान चुनें।\nचरण 1: 2x²+6x-56 = 2(x−4)(x+7)\nचरण 2: x = 4 or -7\nअंतिम उत्तर: (b) 4\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Factorise, set each factor to zero, and select the positive value.\nStep 1: 2x²+6x-56 = 2(x−4)(x+7)\nStep 2: x = 4 or -7\nFinal answer: (b) 4\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.zeroes",
@@ -966,8 +966,8 @@
         "hi": "p(x)=5x²+30x-455 के लिए p(6) क्या है?"
       },
       "solution": {
-        "en": "Substitute the given value for x and simplify.\np(6) = 5×6²+(30)×6+(-455) = -95",
-        "hi": "चर x के स्थान पर दिया गया मान रखें और सरल करें।\np(6) = 5×6²+(30)×6+(-455) = -95"
+        "hi": "विधि: चर x के स्थान पर दिया गया मान रखें और सरल करें।\nचरण 1: p(6) = 5×6²+(30)×6+(-455) = -95\nसत्यापन: गणना का अंतिम मान -95 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) -95\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Substitute the given value for x and simplify.\nStep 1: p(6) = 5×6²+(30)×6+(-455) = -95\nVerification: the final computed value -95 matches the correct option (b).\nFinal answer: (b) -95\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.evaluation",
@@ -1002,8 +1002,8 @@
         "hi": "12 और 15 शून्यक वाले एकक अग्र गुणांक के द्विघात बहुपद को चुनें।"
       },
       "solution": {
-        "en": "Substitute the sum and product in x²−(α+β)x+αβ.\nα+β = 27; αβ = 180\np(x) = x²-27x+180",
-        "hi": "योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nα+β = 27; αβ = 180\np(x) = x²-27x+180"
+        "hi": "विधि: योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nचरण 1: α+β = 27\nचरण 2: αβ = 180\nचरण 3: p(x) = x²-27x+180\nसत्यापन: गणना का अंतिम मान x²-27x+180 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) x²-27x+180\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Substitute the sum and product in x²−(α+β)x+αβ.\nStep 1: α+β = 27\nStep 2: αβ = 180\nStep 3: p(x) = x²-27x+180\nVerification: the final computed value x²-27x+180 matches the correct option (a).\nFinal answer: (a) x²-27x+180\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.polynomial-from-zeroes",
@@ -1038,8 +1038,8 @@
         "hi": "5x²+30x-455 के शून्यकों का योग ज्ञात करें।"
       },
       "solution": {
-        "en": "For a quadratic polynomial the sum of zeroes is −b/a.\n−b/a = −(30)/5 = -6",
-        "hi": "द्विघात बहुपद में शून्यकों का योग −b/a है।\n−b/a = −(30)/5 = -6"
+        "hi": "विधि: द्विघात बहुपद में शून्यकों का योग −b/a है।\nचरण 1: −b/a = −(30)/5 = -6\nसत्यापन: गणना का अंतिम मान -6 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) -6\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: For a quadratic polynomial the sum of zeroes is −b/a.\nStep 1: −b/a = −(30)/5 = -6\nVerification: the final computed value -6 matches the correct option (d).\nFinal answer: (d) -6\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.sum-of-zeroes",
@@ -1074,8 +1074,8 @@
         "hi": "9 और 12 शून्यक वाले एकक अग्र गुणांक के द्विघात बहुपद को चुनें।"
       },
       "solution": {
-        "en": "Substitute the sum and product in x²−(α+β)x+αβ.\nα+β = 21; αβ = 108\np(x) = x²-21x+108",
-        "hi": "योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nα+β = 21; αβ = 108\np(x) = x²-21x+108"
+        "hi": "विधि: योग और गुणनफल को x²−(α+β)x+αβ में रखें।\nचरण 1: α+β = 21\nचरण 2: αβ = 108\nचरण 3: p(x) = x²-21x+108\nसत्यापन: गणना का अंतिम मान x²-21x+108 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) x²-21x+108\nयाद रखो: ax² + bx + c के शून्यकों का योग = −b/a और गुणनफल = c/a होता है।",
+        "en": "Method: Substitute the sum and product in x²−(α+β)x+αβ.\nStep 1: α+β = 21\nStep 2: αβ = 108\nStep 3: p(x) = x²-21x+108\nVerification: the final computed value x²-21x+108 matches the correct option (c).\nFinal answer: (c) x²-21x+108\nRemember: For ax² + bx + c, sum of zeroes = −b/a and product of zeroes = c/a."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH02.polynomial-from-zeroes",

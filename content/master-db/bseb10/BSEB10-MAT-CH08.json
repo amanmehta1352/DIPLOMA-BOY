@@ -30,8 +30,8 @@
         "hi": "समकोण त्रिभुज में न्यून कोण θ के सामने की भुजा 8 और कर्ण 17 है। sin θ क्या है?"
       },
       "solution": {
-        "en": "Sine = opposite/hypotenuse.\nsin θ=8/17",
-        "hi": "ज्या = लंब/कर्ण।\nsin θ=8/17"
+        "hi": "चरण 1: ज्या = लंब/कर्ण।\nचरण 2: sin θ=8/17\nसत्यापन: गणना का अंतिम मान 8/17 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 8/17\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Sine = opposite/hypotenuse.\nStep 2: sin θ=8/17\nVerification: the final computed value 8/17 matches the correct option (b).\nFinal answer: (b) 8/17\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.sine",
@@ -66,8 +66,8 @@
         "hi": "समकोण त्रिभुज में न्यून कोण θ के सामने की भुजा 20 और कर्ण 29 है। sin θ क्या है?"
       },
       "solution": {
-        "en": "Sine = opposite/hypotenuse.\nsin θ=20/29",
-        "hi": "ज्या = लंब/कर्ण।\nsin θ=20/29"
+        "hi": "चरण 1: ज्या = लंब/कर्ण।\nचरण 2: sin θ=20/29\nसत्यापन: गणना का अंतिम मान 20/29 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 20/29\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Sine = opposite/hypotenuse.\nStep 2: sin θ=20/29\nVerification: the final computed value 20/29 matches the correct option (b).\nFinal answer: (b) 20/29\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.sine",
@@ -102,8 +102,8 @@
         "hi": "यदि cos θ=40/41 है, तो sec θ कितना है?"
       },
       "solution": {
-        "en": "Secant is the reciprocal of cosine.\nsec θ=1/cos θ=41/40",
-        "hi": "sec, cos का व्युत्क्रम है।\nsec θ=1/cos θ=41/40"
+        "hi": "विधि: sec, cos का व्युत्क्रम है।\nचरण 1: sec θ=1/cos θ=41/40\nसत्यापन: गणना का अंतिम मान 41/40 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 41/40\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Method: Secant is the reciprocal of cosine.\nStep 1: sec θ=1/cos θ=41/40\nVerification: the final computed value 41/40 matches the correct option (b).\nFinal answer: (b) 41/40\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.reciprocal",
@@ -138,8 +138,8 @@
         "hi": "यदि न्यून कोण θ के लिए sin θ=9/41 है, तो cos²θ कितना है?"
       },
       "solution": {
-        "en": "Use the fundamental identity sin²θ+cos²θ=1.\ncos²θ=1−sin²θ=1−81/1681=1600/1681",
-        "hi": "मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\ncos²θ=1−sin²θ=1−81/1681=1600/1681"
+        "hi": "चरण 1: मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\nचरण 2: cos²θ=1−sin²θ=1−81/1681=1600/1681\nसत्यापन: गणना का अंतिम मान 1600/1681 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 1600/1681\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Use the fundamental identity sin²θ+cos²θ=1.\nStep 2: cos²θ=1−sin²θ=1−81/1681=1600/1681\nVerification: the final computed value 1600/1681 matches the correct option (d).\nFinal answer: (d) 1600/1681\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.identity",
@@ -174,8 +174,8 @@
         "hi": "यदि न्यून कोण θ के लिए sin θ=5/13 है, तो cos²θ कितना है?"
       },
       "solution": {
-        "en": "Use the fundamental identity sin²θ+cos²θ=1.\ncos²θ=1−sin²θ=1−25/169=144/169",
-        "hi": "मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\ncos²θ=1−sin²θ=1−25/169=144/169"
+        "hi": "चरण 1: मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\nचरण 2: cos²θ=1−sin²θ=1−25/169=144/169\nसत्यापन: गणना का अंतिम मान 144/169 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 144/169\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Use the fundamental identity sin²θ+cos²θ=1.\nStep 2: cos²θ=1−sin²θ=1−25/169=144/169\nVerification: the final computed value 144/169 matches the correct option (a).\nFinal answer: (a) 144/169\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.identity",
@@ -210,8 +210,8 @@
         "hi": "एक समकोण त्रिभुज में न्यून कोण θ के लिए लंब 9 cm और आधार 40 cm है। tan θ क्या है?"
       },
       "solution": {
-        "en": "Tangent = opposite/adjacent.\ntan θ=9/40",
-        "hi": "स्पर्शज्या = लंब/आधार।\ntan θ=9/40"
+        "hi": "चरण 1: स्पर्शज्या = लंब/आधार।\nचरण 2: tan θ=9/40\nसत्यापन: गणना का अंतिम मान 9/40 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 9/40\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Tangent = opposite/adjacent.\nStep 2: tan θ=9/40\nVerification: the final computed value 9/40 matches the correct option (d).\nFinal answer: (d) 9/40\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.tangent",
@@ -246,8 +246,8 @@
         "hi": "समकोण त्रिभुज में न्यून कोण θ के सामने की भुजा 5 और कर्ण 13 है। sin θ क्या है?"
       },
       "solution": {
-        "en": "Sine = opposite/hypotenuse.\nsin θ=5/13",
-        "hi": "ज्या = लंब/कर्ण।\nsin θ=5/13"
+        "hi": "चरण 1: ज्या = लंब/कर्ण।\nचरण 2: sin θ=5/13\nसत्यापन: गणना का अंतिम मान 5/13 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 5/13\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Sine = opposite/hypotenuse.\nStep 2: sin θ=5/13\nVerification: the final computed value 5/13 matches the correct option (b).\nFinal answer: (b) 5/13\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.sine",
@@ -282,8 +282,8 @@
         "hi": "यदि न्यून कोण θ के लिए sin θ=8/17 है, तो cos²θ कितना है?"
       },
       "solution": {
-        "en": "Use the fundamental identity sin²θ+cos²θ=1.\ncos²θ=1−sin²θ=1−64/289=225/289",
-        "hi": "मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\ncos²θ=1−sin²θ=1−64/289=225/289"
+        "hi": "चरण 1: मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\nचरण 2: cos²θ=1−sin²θ=1−64/289=225/289\nसत्यापन: गणना का अंतिम मान 225/289 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 225/289\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Use the fundamental identity sin²θ+cos²θ=1.\nStep 2: cos²θ=1−sin²θ=1−64/289=225/289\nVerification: the final computed value 225/289 matches the correct option (d).\nFinal answer: (d) 225/289\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.identity",
@@ -318,8 +318,8 @@
         "hi": "यदि न्यून कोण θ के लिए sin θ=7/25 है, तो cos²θ कितना है?"
       },
       "solution": {
-        "en": "Use the fundamental identity sin²θ+cos²θ=1.\ncos²θ=1−sin²θ=1−49/625=576/625",
-        "hi": "मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\ncos²θ=1−sin²θ=1−49/625=576/625"
+        "hi": "चरण 1: मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\nचरण 2: cos²θ=1−sin²θ=1−49/625=576/625\nसत्यापन: गणना का अंतिम मान 576/625 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 576/625\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Use the fundamental identity sin²θ+cos²θ=1.\nStep 2: cos²θ=1−sin²θ=1−49/625=576/625\nVerification: the final computed value 576/625 matches the correct option (d).\nFinal answer: (d) 576/625\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.identity",
@@ -354,8 +354,8 @@
         "hi": "समकोण त्रिभुज में न्यून कोण θ के सामने की भुजा 9 और कर्ण 41 है। sin θ क्या है?"
       },
       "solution": {
-        "en": "Sine = opposite/hypotenuse.\nsin θ=9/41",
-        "hi": "ज्या = लंब/कर्ण।\nsin θ=9/41"
+        "hi": "चरण 1: ज्या = लंब/कर्ण।\nचरण 2: sin θ=9/41\nसत्यापन: गणना का अंतिम मान 9/41 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 9/41\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Sine = opposite/hypotenuse.\nStep 2: sin θ=9/41\nVerification: the final computed value 9/41 matches the correct option (b).\nFinal answer: (b) 9/41\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.sine",
@@ -390,8 +390,8 @@
         "hi": "sin 30° + cos 60° का सटीक मान ज्ञात करें।"
       },
       "solution": {
-        "en": "Substitute standard angle values and simplify.\n1/2+1/2=1",
-        "hi": "विशिष्ट कोणों के मान रखें और सरल करें।\n1/2+1/2=1"
+        "hi": "विधि: विशिष्ट कोणों के मान रखें और सरल करें।\nचरण 1: 1/2+1/2=1\nसत्यापन: गणना का अंतिम मान 1 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 1\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Method: Substitute standard angle values and simplify.\nStep 1: 1/2+1/2=1\nVerification: the final computed value 1 matches the correct option (a).\nFinal answer: (a) 1\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.standard-angles",
@@ -426,8 +426,8 @@
         "hi": "समकोण त्रिभुज में न्यून कोण θ की आसन्न भुजा 21 और कर्ण 29 है। cos θ क्या है?"
       },
       "solution": {
-        "en": "Cosine = adjacent/hypotenuse.\ncos θ=21/29",
-        "hi": "कोज्या = आधार/कर्ण।\ncos θ=21/29"
+        "hi": "चरण 1: कोज्या = आधार/कर्ण।\nचरण 2: cos θ=21/29\nसत्यापन: गणना का अंतिम मान 21/29 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 21/29\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Cosine = adjacent/hypotenuse.\nStep 2: cos θ=21/29\nVerification: the final computed value 21/29 matches the correct option (a).\nFinal answer: (a) 21/29\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.cosine",
@@ -462,8 +462,8 @@
         "hi": "एक समकोण त्रिभुज में न्यून कोण θ के लिए लंब 7 cm और आधार 24 cm है। tan θ क्या है?"
       },
       "solution": {
-        "en": "Tangent = opposite/adjacent.\ntan θ=7/24",
-        "hi": "स्पर्शज्या = लंब/आधार।\ntan θ=7/24"
+        "hi": "चरण 1: स्पर्शज्या = लंब/आधार।\nचरण 2: tan θ=7/24\nसत्यापन: गणना का अंतिम मान 7/24 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 7/24\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Tangent = opposite/adjacent.\nStep 2: tan θ=7/24\nVerification: the final computed value 7/24 matches the correct option (b).\nFinal answer: (b) 7/24\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.tangent",
@@ -498,8 +498,8 @@
         "hi": "एक समकोण त्रिभुज में न्यून कोण θ के लिए लंब 8 cm और आधार 15 cm है। tan θ क्या है?"
       },
       "solution": {
-        "en": "Tangent = opposite/adjacent.\ntan θ=8/15",
-        "hi": "स्पर्शज्या = लंब/आधार।\ntan θ=8/15"
+        "hi": "चरण 1: स्पर्शज्या = लंब/आधार।\nचरण 2: tan θ=8/15\nसत्यापन: गणना का अंतिम मान 8/15 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 8/15\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Tangent = opposite/adjacent.\nStep 2: tan θ=8/15\nVerification: the final computed value 8/15 matches the correct option (a).\nFinal answer: (a) 8/15\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.tangent",
@@ -534,8 +534,8 @@
         "hi": "यदि न्यून कोण θ के लिए sin θ=20/29 है, तो cos²θ कितना है?"
       },
       "solution": {
-        "en": "Use the fundamental identity sin²θ+cos²θ=1.\ncos²θ=1−sin²θ=1−400/841=441/841",
-        "hi": "मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\ncos²θ=1−sin²θ=1−400/841=441/841"
+        "hi": "चरण 1: मूल सर्वसमिका sin²θ+cos²θ=1 का उपयोग करें।\nचरण 2: cos²θ=1−sin²θ=1−400/841=441/841\nसत्यापन: गणना का अंतिम मान 441/841 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 441/841\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Use the fundamental identity sin²θ+cos²θ=1.\nStep 2: cos²θ=1−sin²θ=1−400/841=441/841\nVerification: the final computed value 441/841 matches the correct option (d).\nFinal answer: (d) 441/841\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.identity",
@@ -570,8 +570,8 @@
         "hi": "यदि cos θ=12/13 है, तो sec θ कितना है?"
       },
       "solution": {
-        "en": "Secant is the reciprocal of cosine.\nsec θ=1/cos θ=13/12",
-        "hi": "sec, cos का व्युत्क्रम है।\nsec θ=1/cos θ=13/12"
+        "hi": "विधि: sec, cos का व्युत्क्रम है।\nचरण 1: sec θ=1/cos θ=13/12\nसत्यापन: गणना का अंतिम मान 13/12 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 13/12\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Method: Secant is the reciprocal of cosine.\nStep 1: sec θ=1/cos θ=13/12\nVerification: the final computed value 13/12 matches the correct option (c).\nFinal answer: (c) 13/12\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.reciprocal",
@@ -606,8 +606,8 @@
         "hi": "समकोण त्रिभुज में न्यून कोण θ की आसन्न भुजा 24 और कर्ण 25 है। cos θ क्या है?"
       },
       "solution": {
-        "en": "Cosine = adjacent/hypotenuse.\ncos θ=24/25",
-        "hi": "कोज्या = आधार/कर्ण।\ncos θ=24/25"
+        "hi": "चरण 1: कोज्या = आधार/कर्ण।\nचरण 2: cos θ=24/25\nसत्यापन: गणना का अंतिम मान 24/25 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 24/25\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Cosine = adjacent/hypotenuse.\nStep 2: cos θ=24/25\nVerification: the final computed value 24/25 matches the correct option (a).\nFinal answer: (a) 24/25\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.cosine",
@@ -642,8 +642,8 @@
         "hi": "tan² 60° का सटीक मान ज्ञात करें।"
       },
       "solution": {
-        "en": "Substitute standard angle values and simplify.\n(√3)²=3",
-        "hi": "विशिष्ट कोणों के मान रखें और सरल करें।\n(√3)²=3"
+        "hi": "विधि: विशिष्ट कोणों के मान रखें और सरल करें।\nचरण 1: (√3)²=3\nसत्यापन: गणना का अंतिम मान 3 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 3\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Method: Substitute standard angle values and simplify.\nStep 1: (√3)²=3\nVerification: the final computed value 3 matches the correct option (a).\nFinal answer: (a) 3\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.standard-angles",
@@ -678,8 +678,8 @@
         "hi": "समकोण त्रिभुज में न्यून कोण θ की आसन्न भुजा 12 और कर्ण 13 है। cos θ क्या है?"
       },
       "solution": {
-        "en": "Cosine = adjacent/hypotenuse.\ncos θ=12/13",
-        "hi": "कोज्या = आधार/कर्ण।\ncos θ=12/13"
+        "hi": "चरण 1: कोज्या = आधार/कर्ण।\nचरण 2: cos θ=12/13\nसत्यापन: गणना का अंतिम मान 12/13 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 12/13\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Cosine = adjacent/hypotenuse.\nStep 2: cos θ=12/13\nVerification: the final computed value 12/13 matches the correct option (c).\nFinal answer: (c) 12/13\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.cosine",
@@ -714,8 +714,8 @@
         "hi": "एक समकोण त्रिभुज में न्यून कोण θ के लिए लंब 5 cm और आधार 12 cm है। tan θ क्या है?"
       },
       "solution": {
-        "en": "Tangent = opposite/adjacent.\ntan θ=5/12",
-        "hi": "स्पर्शज्या = लंब/आधार।\ntan θ=5/12"
+        "hi": "चरण 1: स्पर्शज्या = लंब/आधार।\nचरण 2: tan θ=5/12\nसत्यापन: गणना का अंतिम मान 5/12 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 5/12\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Tangent = opposite/adjacent.\nStep 2: tan θ=5/12\nVerification: the final computed value 5/12 matches the correct option (d).\nFinal answer: (d) 5/12\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.tangent",
@@ -750,8 +750,8 @@
         "hi": "यदि cos θ=21/29 है, तो sec θ कितना है?"
       },
       "solution": {
-        "en": "Secant is the reciprocal of cosine.\nsec θ=1/cos θ=29/21",
-        "hi": "sec, cos का व्युत्क्रम है।\nsec θ=1/cos θ=29/21"
+        "hi": "विधि: sec, cos का व्युत्क्रम है।\nचरण 1: sec θ=1/cos θ=29/21\nसत्यापन: गणना का अंतिम मान 29/21 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 29/21\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Method: Secant is the reciprocal of cosine.\nStep 1: sec θ=1/cos θ=29/21\nVerification: the final computed value 29/21 matches the correct option (c).\nFinal answer: (c) 29/21\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.reciprocal",
@@ -786,8 +786,8 @@
         "hi": "यदि cos θ=15/17 है, तो sec θ कितना है?"
       },
       "solution": {
-        "en": "Secant is the reciprocal of cosine.\nsec θ=1/cos θ=17/15",
-        "hi": "sec, cos का व्युत्क्रम है।\nsec θ=1/cos θ=17/15"
+        "hi": "विधि: sec, cos का व्युत्क्रम है।\nचरण 1: sec θ=1/cos θ=17/15\nसत्यापन: गणना का अंतिम मान 17/15 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 17/15\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Method: Secant is the reciprocal of cosine.\nStep 1: sec θ=1/cos θ=17/15\nVerification: the final computed value 17/15 matches the correct option (c).\nFinal answer: (c) 17/15\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.reciprocal",
@@ -822,8 +822,8 @@
         "hi": "समकोण त्रिभुज में न्यून कोण θ के सामने की भुजा 7 और कर्ण 25 है। sin θ क्या है?"
       },
       "solution": {
-        "en": "Sine = opposite/hypotenuse.\nsin θ=7/25",
-        "hi": "ज्या = लंब/कर्ण।\nsin θ=7/25"
+        "hi": "चरण 1: ज्या = लंब/कर्ण।\nचरण 2: sin θ=7/25\nसत्यापन: गणना का अंतिम मान 7/25 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 7/25\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Sine = opposite/hypotenuse.\nStep 2: sin θ=7/25\nVerification: the final computed value 7/25 matches the correct option (d).\nFinal answer: (d) 7/25\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.sine",
@@ -858,8 +858,8 @@
         "hi": "cos² 30° − sin² 30° का सटीक मान ज्ञात करें।"
       },
       "solution": {
-        "en": "Substitute standard angle values and simplify.\n3/4−1/4=1/2",
-        "hi": "विशिष्ट कोणों के मान रखें और सरल करें।\n3/4−1/4=1/2"
+        "hi": "विधि: विशिष्ट कोणों के मान रखें और सरल करें।\nचरण 1: 3/4−1/4=1/2\nसत्यापन: गणना का अंतिम मान 1/2 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 1/2\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Method: Substitute standard angle values and simplify.\nStep 1: 3/4−1/4=1/2\nVerification: the final computed value 1/2 matches the correct option (c).\nFinal answer: (c) 1/2\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.standard-angles",
@@ -894,8 +894,8 @@
         "hi": "समकोण त्रिभुज में न्यून कोण θ की आसन्न भुजा 15 और कर्ण 17 है। cos θ क्या है?"
       },
       "solution": {
-        "en": "Cosine = adjacent/hypotenuse.\ncos θ=15/17",
-        "hi": "कोज्या = आधार/कर्ण।\ncos θ=15/17"
+        "hi": "चरण 1: कोज्या = आधार/कर्ण।\nचरण 2: cos θ=15/17\nसत्यापन: गणना का अंतिम मान 15/17 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 15/17\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Cosine = adjacent/hypotenuse.\nStep 2: cos θ=15/17\nVerification: the final computed value 15/17 matches the correct option (c).\nFinal answer: (c) 15/17\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.cosine",
@@ -930,8 +930,8 @@
         "hi": "यदि cos θ=24/25 है, तो sec θ कितना है?"
       },
       "solution": {
-        "en": "Secant is the reciprocal of cosine.\nsec θ=1/cos θ=25/24",
-        "hi": "sec, cos का व्युत्क्रम है।\nsec θ=1/cos θ=25/24"
+        "hi": "विधि: sec, cos का व्युत्क्रम है।\nचरण 1: sec θ=1/cos θ=25/24\nसत्यापन: गणना का अंतिम मान 25/24 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 25/24\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Method: Secant is the reciprocal of cosine.\nStep 1: sec θ=1/cos θ=25/24\nVerification: the final computed value 25/24 matches the correct option (a).\nFinal answer: (a) 25/24\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.reciprocal",
@@ -966,8 +966,8 @@
         "hi": "tan 45° + cos 0° का सटीक मान ज्ञात करें।"
       },
       "solution": {
-        "en": "Substitute standard angle values and simplify.\n1+1=2",
-        "hi": "विशिष्ट कोणों के मान रखें और सरल करें।\n1+1=2"
+        "hi": "विधि: विशिष्ट कोणों के मान रखें और सरल करें।\nचरण 1: 1+1=2\nसत्यापन: गणना का अंतिम मान 2 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 2\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Method: Substitute standard angle values and simplify.\nStep 1: 1+1=2\nVerification: the final computed value 2 matches the correct option (c).\nFinal answer: (c) 2\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.standard-angles",
@@ -1002,8 +1002,8 @@
         "hi": "sin² 60° का सटीक मान ज्ञात करें।"
       },
       "solution": {
-        "en": "Substitute standard angle values and simplify.\n(√3/2)²=3/4",
-        "hi": "विशिष्ट कोणों के मान रखें और सरल करें।\n(√3/2)²=3/4"
+        "hi": "विधि: विशिष्ट कोणों के मान रखें और सरल करें।\nचरण 1: (√3/2)²=3/4\nसत्यापन: गणना का अंतिम मान 3/4 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 3/4\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Method: Substitute standard angle values and simplify.\nStep 1: (√3/2)²=3/4\nVerification: the final computed value 3/4 matches the correct option (d).\nFinal answer: (d) 3/4\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.standard-angles",
@@ -1038,8 +1038,8 @@
         "hi": "एक समकोण त्रिभुज में न्यून कोण θ के लिए लंब 20 cm और आधार 21 cm है। tan θ क्या है?"
       },
       "solution": {
-        "en": "Tangent = opposite/adjacent.\ntan θ=20/21",
-        "hi": "स्पर्शज्या = लंब/आधार।\ntan θ=20/21"
+        "hi": "चरण 1: स्पर्शज्या = लंब/आधार।\nचरण 2: tan θ=20/21\nसत्यापन: गणना का अंतिम मान 20/21 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 20/21\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Tangent = opposite/adjacent.\nStep 2: tan θ=20/21\nVerification: the final computed value 20/21 matches the correct option (b).\nFinal answer: (b) 20/21\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.tangent",
@@ -1074,8 +1074,8 @@
         "hi": "समकोण त्रिभुज में न्यून कोण θ की आसन्न भुजा 40 और कर्ण 41 है। cos θ क्या है?"
       },
       "solution": {
-        "en": "Cosine = adjacent/hypotenuse.\ncos θ=40/41",
-        "hi": "कोज्या = आधार/कर्ण।\ncos θ=40/41"
+        "hi": "चरण 1: कोज्या = आधार/कर्ण।\nचरण 2: cos θ=40/41\nसत्यापन: गणना का अंतिम मान 40/41 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 40/41\nयाद रखो: sin²θ + cos²θ = 1 और tanθ = sinθ/cosθ।",
+        "en": "Step 1: Cosine = adjacent/hypotenuse.\nStep 2: cos θ=40/41\nVerification: the final computed value 40/41 matches the correct option (a).\nFinal answer: (a) 40/41\nRemember: sin²θ + cos²θ = 1 and tanθ = sinθ/cosθ."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH08.cosine",

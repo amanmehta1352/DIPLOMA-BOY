@@ -326,15 +326,32 @@ const watchdog = setTimeout(() => {
         await toggle.click();
         for (const width of [360, 393]) {
           await school.setViewportSize({ width, height: 844 });
-          check(`Class 10 at ${width}px: shelf is under the subject row, filters scroll in one row`, await school.evaluate(() => {
-            const chips = document.querySelector('.c10-chips');
+          check(`Class 10 at ${width}px: shelf is under the subject row, 3 filter icons in one row without scroll`, await school.evaluate(() => {
+            const btns = [...document.querySelectorAll('.c10-fbtn')];
             const cards = [...document.querySelectorAll('.c10-card:not(.c10-compact) .book-cover')];
             return document.querySelector('.app-icon.sel').closest('.lib-subjects').nextElementSibling.id === 'chapterList' &&
-              chips.scrollWidth > chips.clientWidth && new Set([...chips.children].map(chip => chip.offsetTop)).size === 1 &&
+              btns.length === 3 && new Set(btns.map(b => b.offsetTop)).size === 1 &&
+              btns.every(b => b.getBoundingClientRect().right <= innerWidth) &&
+              !document.querySelector('.c10-chips') &&
               new Set(cards.map(card => card.offsetWidth + 'x' + card.offsetHeight)).size === 1 &&
               document.getElementById('library-view').scrollWidth <= innerWidth;
           }));
         }
+        // Filter sheet: Series icon opens options with counts, picking one
+        // filters the shelf and shows on the button; Reset restores all.
+        await school.click('[data-c10-filter=series]');
+        check('Class 10 series filter sheet lists all series with counts',
+          await school.locator('.c10-sheetopt').count() === 5 &&
+          /Champion Series/.test(await school.innerText('.c10-sheet')));
+        await school.click('[data-c10-series=rank]');
+        check('Class 10 series filter applies and shows on the icon button',
+          await school.evaluate(() => [...document.querySelectorAll('[data-c10-open]')]
+            .every(el => el.dataset.c10Open.includes('-rank-'))) &&
+          /Rank Booster/.test(await school.innerText('[data-c10-filter=series]')));
+        await school.click('[data-c10-reset]');
+        check('Class 10 filter reset restores every series',
+          await school.evaluate(() => new Set([...document.querySelectorAll('[data-c10-open]')]
+            .map(el => el.dataset.c10Open.split('-')[1])).size > 1));
       }
       await school.locator('[data-c10-open=maths-champion-guide]').click();
       check(`${entry}: Class 10 opens its Bihar Board book`, await school.waitForSelector('iframe[src*="bseb10-l1-maths"]', { state: 'attached' }).then(Boolean));
@@ -402,8 +419,9 @@ const watchdog = setTimeout(() => {
     await within(page.evaluate(async () => { await navigator.serviceWorker.register('sw.js'); }),
       15_000, 'Registering the service worker');
     await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 15_000 });
-    check('service worker installs the db-v41 app shell with reader assets', await within(page.evaluate(async () =>
-      (await caches.keys()).includes('shell-db-v41-gradovia-link') && !!await caches.match('library/railway-maths/reader-exams.js')),
+    const swVersion = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8').match(/VERSION = '([^']+)'/)[1];
+    check(`service worker installs the ${swVersion} app shell with reader assets`, await within(page.evaluate(async v =>
+      (await caches.keys()).includes('shell-' + v + '-gradovia-link') && !!await caches.match('library/railway-maths/reader-exams.js'), swVersion),
     15_000, 'Reading the offline app shell'));
     checkpoint('download and cache a science chapter');
     await within(page.evaluate(async f => {

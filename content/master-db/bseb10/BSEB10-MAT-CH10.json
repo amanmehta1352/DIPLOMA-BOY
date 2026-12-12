@@ -30,8 +30,8 @@
         "hi": "PA और PB वृत्त O की स्पर्शरेखाएँ हैं। ∠AOB=40° है। ∠APB कितना है?"
       },
       "solution": {
-        "en": "∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−40°=140°.",
-        "hi": "∠OAP=∠OBP=90°। चतुर्भुज के कोणों का योग 360° है। ∠APB=180°−40°=140°।"
+        "hi": "चरण 1: ∠OAP=∠OBP=90°।\nचरण 2: चतुर्भुज के कोणों का योग 360° है।\nचरण 3: ∠APB=180°−40°=140°।\nसत्यापन: गणना का अंतिम मान 140° सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 140°\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: ∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−40°=140°.\nVerification: the final computed value 140° matches the correct option (b).\nFinal answer: (b) 140°\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.angle_between_tangents",
@@ -66,8 +66,8 @@
         "hi": "स्पर्शरेखा और वृत्त का कितने बिंदुओं पर प्रतिच्छेद होता है?"
       },
       "solution": {
-        "en": "By definition a tangent has one common point.",
-        "hi": "स्पर्शरेखा की परिभाषा में एक साझा बिंदु होता है।"
+        "hi": "विधि: स्पर्शरेखा की परिभाषा में एक साझा बिंदु होता है।\nअंतिम उत्तर: (c) एक\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Method: By definition a tangent has one common point.\nFinal answer: (c) One\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.tangent",
@@ -102,8 +102,8 @@
         "hi": "एक वृत्त की त्रिज्या 11 सेमी है। केंद्र से स्पर्शरेखा की लंबवत दूरी कितनी है?"
       },
       "solution": {
-        "en": "The radius to the point of contact is perpendicular to the tangent. Distance = radius = 11 cm.",
-        "hi": "स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है। दूरी = त्रिज्या = 11 सेमी।"
+        "hi": "विधि: स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है।\nचरण 1: दूरी = त्रिज्या = 11 सेमी।\nसत्यापन: गणना का अंतिम मान 11 cm सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 11 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: The radius to the point of contact is perpendicular to the tangent. Distance = radius = 11 cm.\nVerification: the final computed value 11 cm matches the correct option (c).\nFinal answer: (c) 11 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.radius_perpendicular",
@@ -138,8 +138,8 @@
         "hi": "बाह्य बिंदु P से PA और PB स्पर्शरेखाएँ हैं। PA+PB=56 सेमी है। PB?"
       },
       "solution": {
-        "en": "Tangents from P are equal. 2PB=56, so PB=28 cm.",
-        "hi": "एक ही बाह्य बिंदु से PA=PB। 2PB=56 ⇒ PB=28 सेमी।"
+        "hi": "चरण 1: एक ही बाह्य बिंदु से PA=PB।\nचरण 2: 2PB=56 ⇒ PB=28 सेमी।\nसत्यापन: गणना का अंतिम मान 28 cm सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 28 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: Tangents from P are equal. 2PB=56, so PB=28 cm.\nVerification: the final computed value 28 cm matches the correct option (b).\nFinal answer: (b) 28 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.equal_tangents",
@@ -174,8 +174,8 @@
         "hi": "दो अलग बिंदुओं पर वृत्त को काटने वाली रेखा?"
       },
       "solution": {
-        "en": "A secant intersects at two distinct points.",
-        "hi": "दो प्रतिच्छेद बिंदु होने पर रेखा छेदक है।"
+        "hi": "विधि: दो प्रतिच्छेद बिंदु होने पर रेखा छेदक है।\nअंतिम उत्तर: (b) छेदक\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Method: A secant intersects at two distinct points.\nFinal answer: (b) Secant\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.secant",
@@ -210,8 +210,8 @@
         "hi": "केंद्र O वाले वृत्त की त्रिज्या 15 सेमी और बाह्य बिंदु P के लिए OP=39 सेमी है। स्पर्शरेखा PT की लंबाई?"
       },
       "solution": {
-        "en": "OT⊥PT. PT²=OP²−OT²=(39)²−(15)²=1296. PT=36 cm.",
-        "hi": "OT⊥PT। PT²=OP²−OT²=(39)²−(15)²=1296। PT=36 सेमी।"
+        "hi": "विधि: OT⊥PT।\nचरण 1: PT²=OP²−OT²=(39)²−(15)²=1296।\nचरण 2: PT=36 सेमी।\nसत्यापन: गणना का अंतिम मान 36 cm सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 36 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: OT⊥PT. PT²=OP²−OT²=(39)²−(15)²=1296. PT=36 cm.\nVerification: the final computed value 36 cm matches the correct option (a).\nFinal answer: (a) 36 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.tangent_length",
@@ -246,8 +246,8 @@
         "hi": "एक वृत्त की त्रिज्या 13 सेमी है। केंद्र से स्पर्शरेखा की लंबवत दूरी कितनी है?"
       },
       "solution": {
-        "en": "The radius to the point of contact is perpendicular to the tangent. Distance = radius = 13 cm.",
-        "hi": "स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है। दूरी = त्रिज्या = 13 सेमी।"
+        "hi": "विधि: स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है।\nचरण 1: दूरी = त्रिज्या = 13 सेमी।\nसत्यापन: गणना का अंतिम मान 13 cm सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 13 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: The radius to the point of contact is perpendicular to the tangent. Distance = radius = 13 cm.\nVerification: the final computed value 13 cm matches the correct option (c).\nFinal answer: (c) 13 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.radius_perpendicular",
@@ -282,8 +282,8 @@
         "hi": "केंद्र O वाले वृत्त की त्रिज्या 40 सेमी और बाह्य बिंदु P के लिए OP=104 सेमी है। स्पर्शरेखा PT की लंबाई?"
       },
       "solution": {
-        "en": "OT⊥PT. PT²=OP²−OT²=(104)²−(40)²=9216. PT=96 cm.",
-        "hi": "OT⊥PT। PT²=OP²−OT²=(104)²−(40)²=9216। PT=96 सेमी।"
+        "hi": "विधि: OT⊥PT।\nचरण 1: PT²=OP²−OT²=(104)²−(40)²=9216।\nचरण 2: PT=96 सेमी।\nसत्यापन: गणना का अंतिम मान 96 cm सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 96 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: OT⊥PT. PT²=OP²−OT²=(104)²−(40)²=9216. PT=96 cm.\nVerification: the final computed value 96 cm matches the correct option (d).\nFinal answer: (d) 96 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.tangent_length",
@@ -318,8 +318,8 @@
         "hi": "केंद्र O वाले वृत्त की त्रिज्या 20 सेमी और बाह्य बिंदु P के लिए OP=52 सेमी है। स्पर्शरेखा PT की लंबाई?"
       },
       "solution": {
-        "en": "OT⊥PT. PT²=OP²−OT²=(52)²−(20)²=2304. PT=48 cm.",
-        "hi": "OT⊥PT। PT²=OP²−OT²=(52)²−(20)²=2304। PT=48 सेमी।"
+        "hi": "विधि: OT⊥PT।\nचरण 1: PT²=OP²−OT²=(52)²−(20)²=2304।\nचरण 2: PT=48 सेमी।\nसत्यापन: गणना का अंतिम मान 48 cm सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 48 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: OT⊥PT. PT²=OP²−OT²=(52)²−(20)²=2304. PT=48 cm.\nVerification: the final computed value 48 cm matches the correct option (d).\nFinal answer: (d) 48 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.tangent_length",
@@ -354,8 +354,8 @@
         "hi": "केंद्र O वाले वृत्त की त्रिज्या 10 सेमी और बाह्य बिंदु P के लिए OP=26 सेमी है। स्पर्शरेखा PT की लंबाई?"
       },
       "solution": {
-        "en": "OT⊥PT. PT²=OP²−OT²=(26)²−(10)²=576. PT=24 cm.",
-        "hi": "OT⊥PT। PT²=OP²−OT²=(26)²−(10)²=576। PT=24 सेमी।"
+        "hi": "विधि: OT⊥PT।\nचरण 1: PT²=OP²−OT²=(26)²−(10)²=576।\nचरण 2: PT=24 सेमी।\nसत्यापन: गणना का अंतिम मान 24 cm सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 24 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: OT⊥PT. PT²=OP²−OT²=(26)²−(10)²=576. PT=24 cm.\nVerification: the final computed value 24 cm matches the correct option (a).\nFinal answer: (a) 24 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.tangent_length",
@@ -390,8 +390,8 @@
         "hi": "केंद्र O वाले वृत्त की त्रिज्या 30 सेमी और बाह्य बिंदु P के लिए OP=78 सेमी है। स्पर्शरेखा PT की लंबाई?"
       },
       "solution": {
-        "en": "OT⊥PT. PT²=OP²−OT²=(78)²−(30)²=5184. PT=72 cm.",
-        "hi": "OT⊥PT। PT²=OP²−OT²=(78)²−(30)²=5184। PT=72 सेमी।"
+        "hi": "विधि: OT⊥PT।\nचरण 1: PT²=OP²−OT²=(78)²−(30)²=5184।\nचरण 2: PT=72 सेमी।\nसत्यापन: गणना का अंतिम मान 72 cm सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 72 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: OT⊥PT. PT²=OP²−OT²=(78)²−(30)²=5184. PT=72 cm.\nVerification: the final computed value 72 cm matches the correct option (d).\nFinal answer: (d) 72 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.tangent_length",
@@ -426,8 +426,8 @@
         "hi": "त्रिज्या 13 सेमी वाले वृत्त के केंद्र से P की दूरी 12 सेमी है। P से कितनी स्पर्शरेखाएँ खींची जा सकती हैं?"
       },
       "solution": {
-        "en": "OP=12 < r=13. P is inside the circle; hence 0 tangents.",
-        "hi": "OP=12 < r=13। P अंदर है; अतः 0 स्पर्शरेखाएँ।"
+        "hi": "चरण 1: OP=12 < r=13।\nचरण 2: P अंदर है; अतः 0 स्पर्शरेखाएँ।\nसत्यापन: गणना का अंतिम मान 0 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 0\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: OP=12 < r=13. P is inside the circle\nStep 2: hence 0 tangents.\nVerification: the final computed value 0 matches the correct option (c).\nFinal answer: (c) 0\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.number_of_tangents",
@@ -462,8 +462,8 @@
         "hi": "एक वृत्त की त्रिज्या 17 सेमी है। केंद्र से स्पर्शरेखा की लंबवत दूरी कितनी है?"
       },
       "solution": {
-        "en": "The radius to the point of contact is perpendicular to the tangent. Distance = radius = 17 cm.",
-        "hi": "स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है। दूरी = त्रिज्या = 17 सेमी।"
+        "hi": "विधि: स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है।\nचरण 1: दूरी = त्रिज्या = 17 सेमी।\nसत्यापन: गणना का अंतिम मान 17 cm सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 17 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: The radius to the point of contact is perpendicular to the tangent. Distance = radius = 17 cm.\nVerification: the final computed value 17 cm matches the correct option (a).\nFinal answer: (a) 17 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.radius_perpendicular",
@@ -498,8 +498,8 @@
         "hi": "त्रिज्या 11 सेमी वाले वृत्त के केंद्र से P की दूरी 10 सेमी है। P से कितनी स्पर्शरेखाएँ खींची जा सकती हैं?"
       },
       "solution": {
-        "en": "OP=10 < r=11. P is inside the circle; hence 0 tangents.",
-        "hi": "OP=10 < r=11। P अंदर है; अतः 0 स्पर्शरेखाएँ।"
+        "hi": "चरण 1: OP=10 < r=11।\nचरण 2: P अंदर है; अतः 0 स्पर्शरेखाएँ।\nसत्यापन: गणना का अंतिम मान 0 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 0\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: OP=10 < r=11. P is inside the circle\nStep 2: hence 0 tangents.\nVerification: the final computed value 0 matches the correct option (b).\nFinal answer: (b) 0\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.number_of_tangents",
@@ -534,8 +534,8 @@
         "hi": "त्रिज्या 8 सेमी वाले वृत्त के केंद्र से P की दूरी 7 सेमी है। P से कितनी स्पर्शरेखाएँ खींची जा सकती हैं?"
       },
       "solution": {
-        "en": "OP=7 < r=8. P is inside the circle; hence 0 tangents.",
-        "hi": "OP=7 < r=8। P अंदर है; अतः 0 स्पर्शरेखाएँ।"
+        "hi": "चरण 1: OP=7 < r=8।\nचरण 2: P अंदर है; अतः 0 स्पर्शरेखाएँ।\nसत्यापन: गणना का अंतिम मान 0 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 0\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: OP=7 < r=8. P is inside the circle\nStep 2: hence 0 tangents.\nVerification: the final computed value 0 matches the correct option (c).\nFinal answer: (c) 0\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.number_of_tangents",
@@ -570,8 +570,8 @@
         "hi": "एक वृत्त की त्रिज्या 15 सेमी है। केंद्र से स्पर्शरेखा की लंबवत दूरी कितनी है?"
       },
       "solution": {
-        "en": "The radius to the point of contact is perpendicular to the tangent. Distance = radius = 15 cm.",
-        "hi": "स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है। दूरी = त्रिज्या = 15 सेमी।"
+        "hi": "विधि: स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है।\nचरण 1: दूरी = त्रिज्या = 15 सेमी।\nसत्यापन: गणना का अंतिम मान 15 cm सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 15 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: The radius to the point of contact is perpendicular to the tangent. Distance = radius = 15 cm.\nVerification: the final computed value 15 cm matches the correct option (a).\nFinal answer: (a) 15 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.radius_perpendicular",
@@ -606,8 +606,8 @@
         "hi": "बाह्य बिंदु P से PA और PB स्पर्शरेखाएँ हैं। PA+PB=84 सेमी है। PB?"
       },
       "solution": {
-        "en": "Tangents from P are equal. 2PB=84, so PB=42 cm.",
-        "hi": "एक ही बाह्य बिंदु से PA=PB। 2PB=84 ⇒ PB=42 सेमी।"
+        "hi": "चरण 1: एक ही बाह्य बिंदु से PA=PB।\nचरण 2: 2PB=84 ⇒ PB=42 सेमी।\nसत्यापन: गणना का अंतिम मान 42 cm सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 42 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: Tangents from P are equal. 2PB=84, so PB=42 cm.\nVerification: the final computed value 42 cm matches the correct option (b).\nFinal answer: (b) 42 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.equal_tangents",
@@ -642,8 +642,8 @@
         "hi": "एक वृत्त की त्रिज्या 12 सेमी है। केंद्र से स्पर्शरेखा की लंबवत दूरी कितनी है?"
       },
       "solution": {
-        "en": "The radius to the point of contact is perpendicular to the tangent. Distance = radius = 12 cm.",
-        "hi": "स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है। दूरी = त्रिज्या = 12 सेमी।"
+        "hi": "विधि: स्पर्शबिंदु की त्रिज्या स्पर्शरेखा पर लंब है।\nचरण 1: दूरी = त्रिज्या = 12 सेमी।\nसत्यापन: गणना का अंतिम मान 12 cm सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 12 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: The radius to the point of contact is perpendicular to the tangent. Distance = radius = 12 cm.\nVerification: the final computed value 12 cm matches the correct option (a).\nFinal answer: (a) 12 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.radius_perpendicular",
@@ -678,8 +678,8 @@
         "hi": "बाह्य बिंदु P से PA और PB स्पर्शरेखाएँ हैं। PA+PB=42 सेमी है। PB?"
       },
       "solution": {
-        "en": "Tangents from P are equal. 2PB=42, so PB=21 cm.",
-        "hi": "एक ही बाह्य बिंदु से PA=PB। 2PB=42 ⇒ PB=21 सेमी।"
+        "hi": "चरण 1: एक ही बाह्य बिंदु से PA=PB।\nचरण 2: 2PB=42 ⇒ PB=21 सेमी।\nसत्यापन: गणना का अंतिम मान 21 cm सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 21 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: Tangents from P are equal. 2PB=42, so PB=21 cm.\nVerification: the final computed value 21 cm matches the correct option (a).\nFinal answer: (a) 21 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.equal_tangents",
@@ -714,8 +714,8 @@
         "hi": "यदि OP>r हो, तो P से वृत्त की कितनी स्पर्शरेखाएँ हैं?"
       },
       "solution": {
-        "en": "P is outside the circle; two tangents can be drawn.",
-        "hi": "P वृत्त के बाहर है। बाह्य बिंदु से दो स्पर्शरेखाएँ संभव हैं।"
+        "hi": "विधि: P वृत्त के बाहर है। बाह्य बिंदु से दो स्पर्शरेखाएँ संभव हैं।\nअंतिम उत्तर: (d) 2\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Method: P is outside the circle; two tangents can be drawn.\nFinal answer: (d) 2\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.number_of_tangents",
@@ -750,8 +750,8 @@
         "hi": "त्रिज्या 7 सेमी वाले वृत्त के केंद्र से P की दूरी 6 सेमी है। P से कितनी स्पर्शरेखाएँ खींची जा सकती हैं?"
       },
       "solution": {
-        "en": "OP=6 < r=7. P is inside the circle; hence 0 tangents.",
-        "hi": "OP=6 < r=7। P अंदर है; अतः 0 स्पर्शरेखाएँ।"
+        "hi": "चरण 1: OP=6 < r=7।\nचरण 2: P अंदर है; अतः 0 स्पर्शरेखाएँ।\nसत्यापन: गणना का अंतिम मान 0 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 0\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: OP=6 < r=7. P is inside the circle\nStep 2: hence 0 tangents.\nVerification: the final computed value 0 matches the correct option (d).\nFinal answer: (d) 0\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.number_of_tangents",
@@ -786,8 +786,8 @@
         "hi": "PA और PB वृत्त O की स्पर्शरेखाएँ हैं। ∠AOB=60° है। ∠APB कितना है?"
       },
       "solution": {
-        "en": "∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−60°=120°.",
-        "hi": "∠OAP=∠OBP=90°। चतुर्भुज के कोणों का योग 360° है। ∠APB=180°−60°=120°।"
+        "hi": "चरण 1: ∠OAP=∠OBP=90°।\nचरण 2: चतुर्भुज के कोणों का योग 360° है।\nचरण 3: ∠APB=180°−60°=120°।\nसत्यापन: गणना का अंतिम मान 120° सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 120°\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: ∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−60°=120°.\nVerification: the final computed value 120° matches the correct option (b).\nFinal answer: (b) 120°\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.angle_between_tangents",
@@ -822,8 +822,8 @@
         "hi": "PA और PB वृत्त O की स्पर्शरेखाएँ हैं। ∠AOB=35° है। ∠APB कितना है?"
       },
       "solution": {
-        "en": "∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−35°=145°.",
-        "hi": "∠OAP=∠OBP=90°। चतुर्भुज के कोणों का योग 360° है। ∠APB=180°−35°=145°।"
+        "hi": "चरण 1: ∠OAP=∠OBP=90°।\nचरण 2: चतुर्भुज के कोणों का योग 360° है।\nचरण 3: ∠APB=180°−35°=145°।\nसत्यापन: गणना का अंतिम मान 145° सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 145°\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: ∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−35°=145°.\nVerification: the final computed value 145° matches the correct option (d).\nFinal answer: (d) 145°\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.angle_between_tangents",
@@ -858,8 +858,8 @@
         "hi": "PA और PB की समानता के प्रमाण में समकोण त्रिभुज OAP और OBP के लिए कौन-सी सर्वांगसमता कसौटी उपयोगी है?"
       },
       "solution": {
-        "en": "Both are right triangles, OP is the common hypotenuse and OA=OB. Hence RHS.",
-        "hi": "दोनों समकोण, OP साझा कर्ण और OA=OB। इसलिए RHS।"
+        "hi": "चरण 1: दोनों समकोण, OP साझा कर्ण और OA=OB।\nचरण 2: इसलिए RHS।\nअंतिम उत्तर: (d) RHS\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: Both are right triangles, OP is the common hypotenuse and OA=OB. Hence RHS.\nFinal answer: (d) RHS\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.congruence",
@@ -894,8 +894,8 @@
         "hi": "PA और PB वृत्त O की स्पर्शरेखाएँ हैं। ∠AOB=50° है। ∠APB कितना है?"
       },
       "solution": {
-        "en": "∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−50°=130°.",
-        "hi": "∠OAP=∠OBP=90°। चतुर्भुज के कोणों का योग 360° है। ∠APB=180°−50°=130°।"
+        "hi": "चरण 1: ∠OAP=∠OBP=90°।\nचरण 2: चतुर्भुज के कोणों का योग 360° है।\nचरण 3: ∠APB=180°−50°=130°।\nसत्यापन: गणना का अंतिम मान 130° सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 130°\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: ∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−50°=130°.\nVerification: the final computed value 130° matches the correct option (a).\nFinal answer: (a) 130°\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.angle_between_tangents",
@@ -930,8 +930,8 @@
         "hi": "त्रिज्या 9 सेमी वाले वृत्त के केंद्र से P की दूरी 8 सेमी है। P से कितनी स्पर्शरेखाएँ खींची जा सकती हैं?"
       },
       "solution": {
-        "en": "OP=8 < r=9. P is inside the circle; hence 0 tangents.",
-        "hi": "OP=8 < r=9। P अंदर है; अतः 0 स्पर्शरेखाएँ।"
+        "hi": "चरण 1: OP=8 < r=9।\nचरण 2: P अंदर है; अतः 0 स्पर्शरेखाएँ।\nसत्यापन: गणना का अंतिम मान 0 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 0\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: OP=8 < r=9. P is inside the circle\nStep 2: hence 0 tangents.\nVerification: the final computed value 0 matches the correct option (d).\nFinal answer: (d) 0\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.number_of_tangents",
@@ -966,8 +966,8 @@
         "hi": "यदि OP=r हो, तो P से वृत्त की कितनी स्पर्शरेखाएँ हैं?"
       },
       "solution": {
-        "en": "P is on the circle. Exactly one tangent is perpendicular to the radius there.",
-        "hi": "P वृत्त पर है। उस बिंदु पर त्रिज्या के लंब केवल एक स्पर्शरेखा है।"
+        "hi": "विधि: P वृत्त पर है। उस बिंदु पर त्रिज्या के लंब केवल एक स्पर्शरेखा है।\nअंतिम उत्तर: (c) 1\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Method: P is on the circle. Exactly one tangent is perpendicular to the radius there.\nFinal answer: (c) 1\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.number_of_tangents",
@@ -1002,8 +1002,8 @@
         "hi": "PA और PB वृत्त O की स्पर्शरेखाएँ हैं। ∠AOB=30° है। ∠APB कितना है?"
       },
       "solution": {
-        "en": "∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−30°=150°.",
-        "hi": "∠OAP=∠OBP=90°। चतुर्भुज के कोणों का योग 360° है। ∠APB=180°−30°=150°।"
+        "hi": "चरण 1: ∠OAP=∠OBP=90°।\nचरण 2: चतुर्भुज के कोणों का योग 360° है।\nचरण 3: ∠APB=180°−30°=150°।\nसत्यापन: गणना का अंतिम मान 150° सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 150°\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: ∠OAP=∠OBP=90°. Quadrilateral angles sum to 360°. ∠APB=180°−30°=150°.\nVerification: the final computed value 150° matches the correct option (b).\nFinal answer: (b) 150°\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.angle_between_tangents",
@@ -1038,8 +1038,8 @@
         "hi": "बाह्य बिंदु P से PA और PB स्पर्शरेखाएँ हैं। PA+PB=112 सेमी है। PB?"
       },
       "solution": {
-        "en": "Tangents from P are equal. 2PB=112, so PB=56 cm.",
-        "hi": "एक ही बाह्य बिंदु से PA=PB। 2PB=112 ⇒ PB=56 सेमी।"
+        "hi": "चरण 1: एक ही बाह्य बिंदु से PA=PB।\nचरण 2: 2PB=112 ⇒ PB=56 सेमी।\nसत्यापन: गणना का अंतिम मान 56 cm सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 56 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: Tangents from P are equal. 2PB=112, so PB=56 cm.\nVerification: the final computed value 56 cm matches the correct option (c).\nFinal answer: (c) 56 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.equal_tangents",
@@ -1074,8 +1074,8 @@
         "hi": "बाह्य बिंदु P से PA और PB स्पर्शरेखाएँ हैं। PA+PB=28 सेमी है। PB?"
       },
       "solution": {
-        "en": "Tangents from P are equal. 2PB=28, so PB=14 cm.",
-        "hi": "एक ही बाह्य बिंदु से PA=PB। 2PB=28 ⇒ PB=14 सेमी।"
+        "hi": "चरण 1: एक ही बाह्य बिंदु से PA=PB।\nचरण 2: 2PB=28 ⇒ PB=14 सेमी।\nसत्यापन: गणना का अंतिम मान 14 cm सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 14 cm\nयाद रखो: स्पर्शरेखा स्पर्श-बिंदु पर त्रिज्या के लंबवत होती है; बाह्य बिंदु से खींची दो स्पर्शरेखाएँ बराबर होती हैं।",
+        "en": "Step 1: Tangents from P are equal. 2PB=28, so PB=14 cm.\nVerification: the final computed value 14 cm matches the correct option (c).\nFinal answer: (c) 14 cm\nRemember: The tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH10.equal_tangents",

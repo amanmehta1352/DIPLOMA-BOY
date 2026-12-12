@@ -24,7 +24,7 @@ const GradoviaBooks = (() => {
   const ROOT = 'library/railway-maths/';
   const LOGO = 'icons/icon-192.png'; // Gradovia Academy app logo, already in the repo
   /* Real file sizes on 11 Dec 2026, for the offline-download label only. */
-  const SIZES = {"rrb-je-maths-complete-book.html": 6107388, "rrb-ntpc-graduate-maths-cbt1-complete-book.html": 3225481, "rrb-ntpc-undergraduate-maths-cbt1-complete-book.html": 2097544, "rrb-group-d-maths-cbt-complete-book.html": 3328744, "rrb-alp-maths-cbt1-complete-book.html": 1204491, "rrb-technician-maths-cbt-complete-book.html": 1207122, "rpf-si-maths-cbt-complete-book.html": 1060351, "rpf-constable-maths-cbt-complete-book.html": 1037496, "section-controller-maths-cbt-complete-book.html": 1682925, "paramedical-maths-cbt-complete-book.html": 558884, "ministerial-isolated-maths-cbt-complete-book.html": 587125, "rrb-science-phys-01-unit-measurement.html": 848008, "rrb-science-comp-06-data-representation-number-system.html": 247226, "rrb-science-comp-10-ms-office.html": 400694, "rrb-science-phys-02-mechanics.html": 2969161, "rrb-science-phys-03-gravitation.html": 810248, "rrb-science-phys-04-properties-of-matter.html": 470628, "rrb-science-phys-05-heat.html": 555113, "rrb-science-phys-06-wave.html": 400078, "rrb-science-phys-08-light.html": 1217877, "rrb-science-phys-09-electricity.html": 1545145, "rrb-science-phys-10-magnetism.html": 176970, "rrb-science-phys-11-electronics.html": 156339, "rrb-science-phys-12-modern-physics.html": 94614, "rrb-science-phys-13-nuclear-physics.html": 351778, "rrb-science-phys-14-invention.html": 258752, "rrb-science-phys-15-miscellaneous.html": 390013, "rrb-science-chem-01-chemistry-an-introduction.html": 1265619, "rrb-science-chem-02-atomic-structure.html": 859053, "rrb-science-chem-03-radioactivity-and-nuclear-energy.html": 149027, "rrb-science-chem-04-valency-chemical-bonding.html": 280748, "rrb-science-chem-05-oxidation-and-reduction.html": 153925, "rrb-science-chem-06-electrolysis-electro-chemical-series.html": 130841, "rrb-science-chem-07-acid-base-and-salt.html": 759970, "rrb-science-chem-11-fuel.html": 259888, "rrb-science-chem-12-alloy.html": 211304, "rrb-science-chem-13-ores-and-metallurgy.html": 188702, "rrb-science-bio-11-human-disease-symptoms-and-treatment.html": 948544, "rrb-science-bio-12-plant-kingdom.html": 617296, "rrb-science-bio-13-plant-morphology.html": 258608, "rrb-science-bio-14-plant-physiology.html": 460538, "rrb-science-bio-15-reproduction-in-plants.html": 221318, "rrb-science-bio-16-economical-importance-of-animals-and-plants.html": 217099, "rrb-science-bio-17-genetic-engineering-and-biotechnology.html": 146552, "rrb-science-bio-18-major-biologist-inventions.html": 178985, "rrb-science-bio-19-miscellaneous.html": 434163, "rrb-science-comp-01-computer-introduction.html": 375528, "rrb-science-comp-03-input-output-devices.html": 519567, "rrb-science-comp-05-design-tools-and-programming-languages.html": 261192, "rrb-science-comp-08-data-transmission.html": 382768, "rrb-science-comp-12-abbreviation.html": 272271, "rrb-science-env-03-environmental-conservation-global-efforts.html": 311712, "rrb-science-env-06-ozone-layer.html": 229292, "rrb-science-env-10-environment-miscellaneous.html": 267636, "bseb10-l1-science-v1.1.html": 2691491, "bseb10-l1-maths-v1.0.html": 2179595, "bseb10-l1-sst-v1.0.html": 1419011, "bseb10-l1-hindi-v1.0.html": 1362284, "bseb10-l1-english-v1.0.html": 915940, "bseb10-l1-sanskrit-v1.0.html": 1173533, "bseb10-pyq-science-ch01-v1.1.html": 448527, "bseb10-pyq-science-ch03-v1.1.html": 561525, "bseb10-pyq-science-ch09-v1.1.html": 996129, "bseb10-pyq-science-ch10-v1.1.html": 527220, "bseb10-pyq-science-ch11-v1.1.html": 685818, "bseb10-pyq-science-ch12-v1.1.html": 425282, "bseb10-pyq-science-ch13-v1.1.html": 380794, "bseb10-practice-sst-v1.0.html": 1003458, "bseb10-practice-hindi-v1.0.html": 1005392, "bseb10-practice-english-v1.0.html": 708411, "bseb10-practice-maths-v1.0.html": 313847, "bseb10-practice-science-v1.0.html": 395868};
+  const SIZES = {"rrb-je-maths-complete-book.html": 6107388, "rrb-ntpc-graduate-maths-cbt1-complete-book.html": 3225481, "rrb-ntpc-undergraduate-maths-cbt1-complete-book.html": 2097544, "rrb-group-d-maths-cbt-complete-book.html": 3328744, "rrb-alp-maths-cbt1-complete-book.html": 1204491, "rrb-technician-maths-cbt-complete-book.html": 1207122, "rpf-si-maths-cbt-complete-book.html": 1060351, "rpf-constable-maths-cbt-complete-book.html": 1037496, "section-controller-maths-cbt-complete-book.html": 1682925, "paramedical-maths-cbt-complete-book.html": 558884, "ministerial-isolated-maths-cbt-complete-book.html": 587125, "rrb-science-phys-01-unit-measurement.html": 848008, "rrb-science-comp-06-data-representation-number-system.html": 247226, "rrb-science-comp-10-ms-office.html": 400694, "rrb-science-phys-02-mechanics.html": 2969161, "rrb-science-phys-03-gravitation.html": 810248, "rrb-science-phys-04-properties-of-matter.html": 470628, "rrb-science-phys-05-heat.html": 555113, "rrb-science-phys-06-wave.html": 400078, "rrb-science-phys-08-light.html": 1217877, "rrb-science-phys-09-electricity.html": 1545145, "rrb-science-phys-10-magnetism.html": 176970, "rrb-science-phys-11-electronics.html": 156339, "rrb-science-phys-12-modern-physics.html": 94614, "rrb-science-phys-13-nuclear-physics.html": 351778, "rrb-science-phys-14-invention.html": 258752, "rrb-science-phys-15-miscellaneous.html": 390013, "rrb-science-chem-01-chemistry-an-introduction.html": 1265619, "rrb-science-chem-02-atomic-structure.html": 859053, "rrb-science-chem-03-radioactivity-and-nuclear-energy.html": 149027, "rrb-science-chem-04-valency-chemical-bonding.html": 280748, "rrb-science-chem-05-oxidation-and-reduction.html": 153925, "rrb-science-chem-06-electrolysis-electro-chemical-series.html": 130841, "rrb-science-chem-07-acid-base-and-salt.html": 759970, "rrb-science-chem-11-fuel.html": 259888, "rrb-science-chem-12-alloy.html": 211304, "rrb-science-chem-13-ores-and-metallurgy.html": 188702, "rrb-science-bio-11-human-disease-symptoms-and-treatment.html": 948544, "rrb-science-bio-12-plant-kingdom.html": 617296, "rrb-science-bio-13-plant-morphology.html": 258608, "rrb-science-bio-14-plant-physiology.html": 460538, "rrb-science-bio-15-reproduction-in-plants.html": 221318, "rrb-science-bio-16-economical-importance-of-animals-and-plants.html": 217099, "rrb-science-bio-17-genetic-engineering-and-biotechnology.html": 146552, "rrb-science-bio-18-major-biologist-inventions.html": 178985, "rrb-science-bio-19-miscellaneous.html": 434163, "rrb-science-comp-01-computer-introduction.html": 375528, "rrb-science-comp-03-input-output-devices.html": 519567, "rrb-science-comp-05-design-tools-and-programming-languages.html": 261192, "rrb-science-comp-08-data-transmission.html": 382768, "rrb-science-comp-12-abbreviation.html": 272271, "rrb-science-env-03-environmental-conservation-global-efforts.html": 311712, "rrb-science-env-06-ozone-layer.html": 229292, "rrb-science-env-10-environment-miscellaneous.html": 267636, "bseb10-l1-science-v1.1.html": 2691491, "bseb10-l1-maths-v1.0.html": 2372096, "bseb10-l1-sst-v1.0.html": 1419011, "bseb10-l1-hindi-v1.0.html": 1362284, "bseb10-l1-english-v1.0.html": 915940, "bseb10-l1-sanskrit-v1.0.html": 1173533, "bseb10-pyq-science-ch01-v1.1.html": 448527, "bseb10-pyq-science-ch03-v1.1.html": 561525, "bseb10-pyq-science-ch09-v1.1.html": 996129, "bseb10-pyq-science-ch10-v1.1.html": 527220, "bseb10-pyq-science-ch11-v1.1.html": 685818, "bseb10-pyq-science-ch12-v1.1.html": 425282, "bseb10-pyq-science-ch13-v1.1.html": 380794, "bseb10-practice-sst-v1.0.html": 1007745, "bseb10-practice-hindi-v1.0.html": 1009679, "bseb10-practice-english-v1.0.html": 712698, "bseb10-practice-maths-v1.0.html": 585557, "bseb10-practice-science-v1.0.html": 400155};
   const GROUPS = {
     phys: { hi: 'भौतिकी', en: 'Physics', series: 'Railway Science PYQ', c1: '#1d4ed8', c2: '#0f2060', mark: '⚛️', examFilter: true },
     chem: { hi: 'रसायन विज्ञान', en: 'Chemistry', series: 'Railway Science PYQ', c1: '#6d28d9', c2: '#2e1065', mark: '🧪', examFilter: true },
@@ -428,7 +428,32 @@ const GradoviaClass10 = (() => {
     const list = views.filter(v => v.subj.id === state.subject &&
       (state.cat === 'all' || v.cat.id === state.cat) && (state.series === 'all' || v.ser.id === state.series));
     const sel = views.find(v => v.id === state.selected);
-    const chip = (group, id, label) => `<button class="lib-chip${state[group] === id ? ' on' : ''}" data-c10-${group}="${id}">${esc(label)}</button>`;
+    // 12 Dec 2026: the long horizontal chips row became 3 parallel filter
+    // icon buttons (Subject / Series / Category); each opens a bottom sheet
+    // with its options + counts. Selected value shows on the button itself.
+    const ICONS = {
+      subject: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
+      series: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg>',
+      cat: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
+    };
+    const countFor = (group, id) => views.filter(v =>
+      (group === 'subject' ? v.subj.id === id : v.subj.id === state.subject) &&
+      (group === 'series' ? (id === 'all' || v.ser.id === id) : (state.series === 'all' || v.ser.id === state.series)) &&
+      (group === 'cat' ? (id === 'all' || v.cat.id === id) : (state.cat === 'all' || v.cat.id === state.cat))).length;
+    const subjSel = SUBJECTS.find(x => x.id === state.subject) || SUBJECTS[0];
+    const serSel = SERIES.find(x => x.id === state.series);
+    const catSel = CATS.find(x => x.id === state.cat);
+    const FILTERS = [
+      { id: 'subject', label: L('विषय', 'Subject'), value: L(subjSel.hi, subjSel.label),
+        options: SUBJECTS.map(x => ({ id: x.id, label: L(x.hi, x.label), count: countFor('subject', x.id) })) },
+      { id: 'series', label: L('सीरीज़', 'Series'), value: serSel ? serSel.name : L('सभी सीरीज़', 'All Series'),
+        options: [{ id: 'all', label: L('सभी सीरीज़', 'All Series'), count: countFor('series', 'all') },
+          ...SERIES.map(x => ({ id: x.id, label: x.name, count: countFor('series', x.id) }))] },
+      { id: 'cat', label: L('प्रकार', 'Category'), value: catSel ? catSel.name : L('सभी तरह', 'All Categories'),
+        options: [{ id: 'all', label: L('सभी तरह', 'All Categories'), count: countFor('cat', 'all') },
+          ...CATS.map(x => ({ id: x.id, label: x.name, count: countFor('cat', x.id) }))] },
+    ];
+    const openFilter = FILTERS.find(f => f.id === state.openFilter);
     const ready = list.filter(v => v.content), soon = list.filter(v => !v.content);
     const cards = items => items.map(v => `<div class="c10-card${v.content ? '' : ' c10-compact'}">
       <button class="c10-open book-card" data-c10-open="${v.id}" aria-label="${esc(v.name)}">
@@ -437,11 +462,13 @@ const GradoviaClass10 = (() => {
     </div>`).join('');
     let h = `<div class="c10-head"><b>📚 ${L('बिहार बोर्ड कक्षा 10 की किताबें', 'Bihar Board Class 10 books')}</b>
       <small class="c10-mine">⭐ ${L('मेरी पसंद', 'Following')} · ${followed.length}</small></div>
-      <div class="gb-chips c10-chips" aria-label="${L('विषय, किताब का प्रकार और सीरीज़', 'Subject, book category and series')}">
-        ${SUBJECTS.map(s => chip('subject', s.id, L(s.hi, s.label))).join('')}
-        ${chip('cat', 'all', L('सभी तरह', 'All Categories'))}${CATS.map(c => chip('cat', c.id, c.name)).join('')}
-        ${chip('series', 'all', L('सभी सीरीज़', 'All Series'))}${SERIES.map(s => chip('series', s.id, s.name)).join('')}
-      </div>`;
+      <div class="c10-filters" role="group" aria-label="${L('विषय, सीरीज़ और किताब का प्रकार', 'Subject, series and book category')}">
+        ${FILTERS.map(f => `<button class="c10-fbtn${state.openFilter === f.id || (f.id !== 'subject' && state[f.id] !== 'all') ? ' on' : ''}" data-c10-filter="${f.id}" aria-haspopup="dialog" aria-expanded="${state.openFilter === f.id}">
+          <span class="c10-fbtn-top">${ICONS[f.id]}<span>${esc(f.label)}</span></span>
+          <span class="c10-fbtn-value">${esc(f.value)}</span></button>`).join('')}
+      </div>
+      <div class="c10-fsummary"><span>${esc(FILTERS[0].value)} · ${esc(FILTERS[1].value)} · ${esc(FILTERS[2].value)} · ${list.length} ${L('किताबें', 'books')}</span>
+        <button class="c10-reset" data-c10-reset>${L('रीसेट', 'Reset')}</button></div>`;
     if (sel) {
       h += `<div class="c10-detail" data-c10-detail><b>${esc(sel.name)}</b><small>${esc(statusText(sel))}</small>`;
       if (!sel.content) h += `<p>${L('यह किताब जल्द आएगी।', 'This book is coming soon.')}</p>`;
@@ -452,16 +479,38 @@ const GradoviaClass10 = (() => {
     if (ready.length) h += `<div class="c10-note">ℹ️ ${L('अभी सभी series में एक जैसी सामग्री है — चारों series वही किताब खोलती हैं।', 'All series have the same content for now — all four open the same book.')}</div><div class="c10-grid">${cards(ready)}</div>`;
     if (soon.length) h += `<button class="c10-toggle" data-c10-toggle aria-expanded="${state.showSoon}">
       ${L('जल्द आने वाली किताबें', 'Coming soon')} (${soon.length})</button>${state.showSoon ? `<div class="c10-grid">${cards(soon)}</div>` : ''}`;
-    const scroll = root.querySelector('.c10-chips')?.scrollLeft ?? state.scroll;
+    if (openFilter) h += `<div class="c10-sheetwrap" data-c10-sheetwrap>
+      <div class="c10-sheet" role="dialog" aria-modal="true" aria-label="${esc(openFilter.label)}">
+        <div class="c10-sheethead"><b>${esc(openFilter.label)}</b>
+          <button class="c10-sheetclose" data-c10-close aria-label="${L('बंद करें', 'Close')}">✕</button></div>
+        <div class="c10-sheetopts">${openFilter.options.map(o =>
+          `<button class="c10-sheetopt${state[openFilter.id] === o.id ? ' on' : ''}" data-c10-${openFilter.id}="${o.id}" aria-pressed="${state[openFilter.id] === o.id}">
+            <span>${esc(o.label)}</span><span class="c10-count">${o.count}</span>${state[openFilter.id] === o.id ? '<span class="c10-check">✓</span>' : ''}</button>`).join('')}
+        </div></div></div>`;
     root.innerHTML = h;
-    root.querySelector('.c10-chips').scrollLeft = scroll;
     wire(root);
   }
   function wire(root) {
     const { views, state } = ROOTS.get(root);
     ['subject', 'cat', 'series'].forEach(group => root.querySelectorAll('[data-c10-' + group + ']').forEach(el =>
-      el.addEventListener('click', () => { state[group] = el.dataset['c10' + group[0].toUpperCase() + group.slice(1)]; state.selected = null; state.showSoon = false; render(root); })));
-    root.querySelector('.c10-chips').addEventListener('scroll', e => { state.scroll = e.currentTarget.scrollLeft; }, { passive: true });
+      el.addEventListener('click', () => { state[group] = el.dataset['c10' + group[0].toUpperCase() + group.slice(1)]; state.selected = null; state.showSoon = false; state.openFilter = null; render(root); })));
+    root.querySelectorAll('[data-c10-filter]').forEach(el => el.addEventListener('click', () => {
+      state.openFilter = state.openFilter === el.dataset.c10Filter ? null : el.dataset.c10Filter; render(root);
+    }));
+    root.querySelector('[data-c10-close]')?.addEventListener('click', () => { state.openFilter = null; render(root); });
+    root.querySelector('[data-c10-sheetwrap]')?.addEventListener('click', e => {
+      if (e.target === e.currentTarget) { state.openFilter = null; render(root); }
+    });
+    root.querySelector('[data-c10-reset]')?.addEventListener('click', () => {
+      state.cat = 'all'; state.series = 'all'; state.selected = null; state.showSoon = false; state.openFilter = null; render(root);
+    });
+    if (!root.dataset.c10Keys) {
+      root.dataset.c10Keys = '1';
+      root.addEventListener('keydown', e => {
+        const st = ROOTS.get(root)?.state;
+        if (e.key === 'Escape' && st && st.openFilter) { st.openFilter = null; render(root); }
+      });
+    }
     root.querySelector('[data-c10-toggle]')?.addEventListener('click', () => { state.showSoon = !state.showSoon; state.selected = null; render(root); });
     root.querySelectorAll('[data-c10-follow]').forEach(el => el.addEventListener('click', () => {
       const id = el.dataset.c10Follow, cur = ls('gradovia-c10-followed', []) || [];
@@ -488,7 +537,7 @@ const GradoviaClass10 = (() => {
       CTX = ctx;
       const subj = SUBJECTS.find(s => s.slugs.includes(initialSlug)) || SUBJECTS[0];
       const id = 'c10' + Math.random().toString(36).slice(2, 9);
-      if (!LAST || LAST.slug !== initialSlug) LAST = { slug: initialSlug, state: { subject: subj.id, cat: 'all', series: 'all', selected: null, showSoon: false, scroll: 0 } };
+      if (!LAST || LAST.slug !== initialSlug) LAST = { slug: initialSlug, state: { subject: subj.id, cat: 'all', series: 'all', selected: null, showSoon: false, openFilter: null } };
       PENDING[id] = { views: buildViews(catalog || []), state: LAST.state };
       return '<div data-c10-root="' + id + '"></div>';
     },

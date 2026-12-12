@@ -30,8 +30,8 @@
         "hi": "बाह्य बिंदु P और केंद्र O की दूरी 30 सेमी है। OP व्यास वाले सहायक वृत्त की त्रिज्या?"
       },
       "solution": {
-        "en": "The midpoint of OP is the auxiliary centre. Radius=OP/2=15 cm.",
-        "hi": "OP का मध्यबिंदु सहायक वृत्त का केंद्र है। त्रिज्या=OP/2=15 सेमी।"
+        "hi": "विधि: OP का मध्यबिंदु सहायक वृत्त का केंद्र है।\nचरण 1: त्रिज्या=OP/2=15 सेमी।\nसत्यापन: गणना का अंतिम मान 15 cm सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 15 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: The midpoint of OP is the auxiliary centre. Radius=OP/2=15 cm.\nVerification: the final computed value 15 cm matches the correct option (c).\nFinal answer: (c) 15 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.tangent_construction",
@@ -66,8 +66,8 @@
         "hi": "बाह्य बिंदु P और केंद्र O की दूरी 32 सेमी है। OP व्यास वाले सहायक वृत्त की त्रिज्या?"
       },
       "solution": {
-        "en": "The midpoint of OP is the auxiliary centre. Radius=OP/2=16 cm.",
-        "hi": "OP का मध्यबिंदु सहायक वृत्त का केंद्र है। त्रिज्या=OP/2=16 सेमी।"
+        "hi": "विधि: OP का मध्यबिंदु सहायक वृत्त का केंद्र है।\nचरण 1: त्रिज्या=OP/2=16 सेमी।\nसत्यापन: गणना का अंतिम मान 16 cm सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 16 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: The midpoint of OP is the auxiliary centre. Radius=OP/2=16 cm.\nVerification: the final computed value 16 cm matches the correct option (a).\nFinal answer: (a) 16 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.tangent_construction",
@@ -102,8 +102,8 @@
         "hi": "माप गुणक 1 से अधिक होने पर नया त्रिभुज कैसा होगा?"
       },
       "solution": {
-        "en": "Corresponding sides increase by the same factor; angles remain equal.",
-        "hi": "संगत भुजाएँ समान गुणक से बढ़ती हैं; कोण समान रहते हैं।"
+        "hi": "विधि: संगत भुजाएँ समान गुणक से बढ़ती हैं; कोण समान रहते हैं।\nअंतिम उत्तर: (d) बड़ा और समरूप\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Method: Corresponding sides increase by the same factor; angles remain equal.\nFinal answer: (d) Larger and similar\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.similar_triangles",
@@ -138,8 +138,8 @@
         "hi": "बाह्य बिंदु P और केंद्र O की दूरी 24 सेमी है। OP व्यास वाले सहायक वृत्त की त्रिज्या?"
       },
       "solution": {
-        "en": "The midpoint of OP is the auxiliary centre. Radius=OP/2=12 cm.",
-        "hi": "OP का मध्यबिंदु सहायक वृत्त का केंद्र है। त्रिज्या=OP/2=12 सेमी।"
+        "hi": "विधि: OP का मध्यबिंदु सहायक वृत्त का केंद्र है।\nचरण 1: त्रिज्या=OP/2=12 सेमी।\nसत्यापन: गणना का अंतिम मान 12 cm सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 12 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: The midpoint of OP is the auxiliary centre. Radius=OP/2=12 cm.\nVerification: the final computed value 12 cm matches the correct option (a).\nFinal answer: (a) 12 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.tangent_construction",
@@ -174,8 +174,8 @@
         "hi": "मूल त्रिभुज की संगत भुजा 12 सेमी है। माप गुणक 5/3 लगाने पर नई भुजा?"
       },
       "solution": {
-        "en": "New side=12×5/3=20 cm.",
-        "hi": "नई भुजा=12×5/3=20 सेमी।"
+        "hi": "चरण 1: नई भुजा=12×5/3=20 सेमी।\nसत्यापन: गणना का अंतिम मान 20 cm सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 20 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: New side=12×5/3=20 cm.\nVerification: the final computed value 20 cm matches the correct option (d).\nFinal answer: (d) 20 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.similar_larger",
@@ -210,8 +210,8 @@
         "hi": "AB को 3:7 में बाँटने के लिए A से निकली सहायक किरण पर कितने बराबर खंड बनाने चाहिए?"
       },
       "solution": {
-        "en": "The standard construction uses m+n=3+7=10 equal intervals.",
-        "hi": "मानक रचना में m+n=3+7=10 बराबर खंड लेते हैं।"
+        "hi": "चरण 1: मानक रचना में m+n=3+7=10 बराबर खंड लेते हैं।\nसत्यापन: गणना का अंतिम मान 10 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 10\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: The standard construction uses m+n=3+7=10 equal intervals.\nVerification: the final computed value 10 matches the correct option (a).\nFinal answer: (a) 10\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.segment_division",
@@ -246,8 +246,8 @@
         "hi": "मूल त्रिभुज की संगत भुजा 8 सेमी है। माप गुणक 7/4 लगाने पर नई भुजा?"
       },
       "solution": {
-        "en": "New side=8×7/4=14 cm.",
-        "hi": "नई भुजा=8×7/4=14 सेमी।"
+        "hi": "चरण 1: नई भुजा=8×7/4=14 सेमी।\nसत्यापन: गणना का अंतिम मान 14 cm सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 14 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: New side=8×7/4=14 cm.\nVerification: the final computed value 14 cm matches the correct option (c).\nFinal answer: (c) 14 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.similar_larger",
@@ -282,8 +282,8 @@
         "hi": "बाह्य बिंदु P और केंद्र O की दूरी 26 सेमी है। OP व्यास वाले सहायक वृत्त की त्रिज्या?"
       },
       "solution": {
-        "en": "The midpoint of OP is the auxiliary centre. Radius=OP/2=13 cm.",
-        "hi": "OP का मध्यबिंदु सहायक वृत्त का केंद्र है। त्रिज्या=OP/2=13 सेमी।"
+        "hi": "विधि: OP का मध्यबिंदु सहायक वृत्त का केंद्र है।\nचरण 1: त्रिज्या=OP/2=13 सेमी।\nसत्यापन: गणना का अंतिम मान 13 cm सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 13 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: The midpoint of OP is the auxiliary centre. Radius=OP/2=13 cm.\nVerification: the final computed value 13 cm matches the correct option (a).\nFinal answer: (a) 13 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.tangent_construction",
@@ -318,8 +318,8 @@
         "hi": "समान लंबाई की चापें अंकित करने का मुख्य उपकरण?"
       },
       "solution": {
-        "en": "Keeping the compass opening fixed makes arcs of equal radius.",
-        "hi": "परकार की खुलावट समान रखकर बराबर त्रिज्या के चाप बनते हैं।"
+        "hi": "विधि: परकार की खुलावट समान रखकर बराबर त्रिज्या के चाप बनते हैं।\nअंतिम उत्तर: (b) परकार\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Method: Keeping the compass opening fixed makes arcs of equal radius.\nFinal answer: (b) Compass\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.tools",
@@ -354,8 +354,8 @@
         "hi": "AB=21 सेमी को AP:PB=2:5 में बाँटना है। AP कितना होगा?"
       },
       "solution": {
-        "en": "Total ratio=2+5=7. AP=2/7×21=6 cm.",
-        "hi": "कुल अनुपात=2+5=7। AP=2/7×21=6 सेमी।"
+        "hi": "चरण 1: कुल अनुपात=2+5=7।\nचरण 2: AP=2/7×21=6 सेमी।\nसत्यापन: गणना का अंतिम मान 6 cm सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 6 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: Total ratio=2+5=7. AP=2/7×21=6 cm.\nVerification: the final computed value 6 cm matches the correct option (b).\nFinal answer: (b) 6 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.segment_division",
@@ -390,8 +390,8 @@
         "hi": "AB को 2:5 में बाँटने के लिए A से निकली सहायक किरण पर कितने बराबर खंड बनाने चाहिए?"
       },
       "solution": {
-        "en": "The standard construction uses m+n=2+5=7 equal intervals.",
-        "hi": "मानक रचना में m+n=2+5=7 बराबर खंड लेते हैं।"
+        "hi": "चरण 1: मानक रचना में m+n=2+5=7 बराबर खंड लेते हैं।\nसत्यापन: गणना का अंतिम मान 7 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 7\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: The standard construction uses m+n=2+5=7 equal intervals.\nVerification: the final computed value 7 matches the correct option (b).\nFinal answer: (b) 7\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.segment_division",
@@ -426,8 +426,8 @@
         "hi": "AB को 4:7 में बाँटने के लिए A से निकली सहायक किरण पर कितने बराबर खंड बनाने चाहिए?"
       },
       "solution": {
-        "en": "The standard construction uses m+n=4+7=11 equal intervals.",
-        "hi": "मानक रचना में m+n=4+7=11 बराबर खंड लेते हैं।"
+        "hi": "चरण 1: मानक रचना में m+n=4+7=11 बराबर खंड लेते हैं।\nसत्यापन: गणना का अंतिम मान 11 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 11\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: The standard construction uses m+n=4+7=11 equal intervals.\nVerification: the final computed value 11 matches the correct option (b).\nFinal answer: (b) 11\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.segment_division",
@@ -462,8 +462,8 @@
         "hi": "मूल त्रिभुज की संगत भुजा 15 सेमी है। माप गुणक 8/5 लगाने पर नई भुजा?"
       },
       "solution": {
-        "en": "New side=15×8/5=24 cm.",
-        "hi": "नई भुजा=15×8/5=24 सेमी।"
+        "hi": "चरण 1: नई भुजा=15×8/5=24 सेमी।\nसत्यापन: गणना का अंतिम मान 24 cm सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 24 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: New side=15×8/5=24 cm.\nVerification: the final computed value 24 cm matches the correct option (b).\nFinal answer: (b) 24 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.similar_larger",
@@ -498,8 +498,8 @@
         "hi": "त्रिभुज की एक भुजा 20 सेमी है। समरूप त्रिभुज का माप गुणक 3/5 है। संगत नई भुजा?"
       },
       "solution": {
-        "en": "New side=original side×scale factor=20×3/5=12 cm.",
-        "hi": "नई भुजा=पुरानी भुजा×माप गुणक=20×3/5=12 सेमी।"
+        "hi": "चरण 1: नई भुजा=पुरानी भुजा×माप गुणक=20×3/5=12 सेमी।\nसत्यापन: गणना का अंतिम मान 12 cm सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 12 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: New side=original side×scale factor=20×3/5=12 cm.\nVerification: the final computed value 12 cm matches the correct option (c).\nFinal answer: (c) 12 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.similar_smaller",
@@ -534,8 +534,8 @@
         "hi": "मूल त्रिभुज की संगत भुजा 15 सेमी है। माप गुणक 7/3 लगाने पर नई भुजा?"
       },
       "solution": {
-        "en": "New side=15×7/3=35 cm.",
-        "hi": "नई भुजा=15×7/3=35 सेमी।"
+        "hi": "चरण 1: नई भुजा=15×7/3=35 सेमी।\nसत्यापन: गणना का अंतिम मान 35 cm सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 35 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: New side=15×7/3=35 cm.\nVerification: the final computed value 35 cm matches the correct option (d).\nFinal answer: (d) 35 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.similar_larger",
@@ -570,8 +570,8 @@
         "hi": "त्रिभुज की एक भुजा 35 सेमी है। समरूप त्रिभुज का माप गुणक 3/7 है। संगत नई भुजा?"
       },
       "solution": {
-        "en": "New side=original side×scale factor=35×3/7=15 cm.",
-        "hi": "नई भुजा=पुरानी भुजा×माप गुणक=35×3/7=15 सेमी।"
+        "hi": "चरण 1: नई भुजा=पुरानी भुजा×माप गुणक=35×3/7=15 सेमी।\nसत्यापन: गणना का अंतिम मान 15 cm सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 15 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: New side=original side×scale factor=35×3/7=15 cm.\nVerification: the final computed value 15 cm matches the correct option (c).\nFinal answer: (c) 15 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.similar_smaller",
@@ -606,8 +606,8 @@
         "hi": "AB=22 सेमी को AP:PB=4:7 में बाँटना है। AP कितना होगा?"
       },
       "solution": {
-        "en": "Total ratio=4+7=11. AP=4/11×22=8 cm.",
-        "hi": "कुल अनुपात=4+7=11। AP=4/11×22=8 सेमी।"
+        "hi": "चरण 1: कुल अनुपात=4+7=11।\nचरण 2: AP=4/11×22=8 सेमी।\nसत्यापन: गणना का अंतिम मान 8 cm सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 8 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: Total ratio=4+7=11. AP=4/11×22=8 cm.\nVerification: the final computed value 8 cm matches the correct option (a).\nFinal answer: (a) 8 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.segment_division",
@@ -642,8 +642,8 @@
         "hi": "AB=32 सेमी को AP:PB=3:5 में बाँटना है। AP कितना होगा?"
       },
       "solution": {
-        "en": "Total ratio=3+5=8. AP=3/8×32=12 cm.",
-        "hi": "कुल अनुपात=3+5=8। AP=3/8×32=12 सेमी।"
+        "hi": "चरण 1: कुल अनुपात=3+5=8।\nचरण 2: AP=3/8×32=12 सेमी।\nसत्यापन: गणना का अंतिम मान 12 cm सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 12 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: Total ratio=3+5=8. AP=3/8×32=12 cm.\nVerification: the final computed value 12 cm matches the correct option (c).\nFinal answer: (c) 12 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.segment_division",
@@ -678,8 +678,8 @@
         "hi": "मूल त्रिभुज की संगत भुजा 6 सेमी है। माप गुणक 5/2 लगाने पर नई भुजा?"
       },
       "solution": {
-        "en": "New side=6×5/2=15 cm.",
-        "hi": "नई भुजा=6×5/2=15 सेमी।"
+        "hi": "चरण 1: नई भुजा=6×5/2=15 सेमी।\nसत्यापन: गणना का अंतिम मान 15 cm सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 15 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: New side=6×5/2=15 cm.\nVerification: the final computed value 15 cm matches the correct option (c).\nFinal answer: (c) 15 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.similar_larger",
@@ -714,8 +714,8 @@
         "hi": "त्रिभुज की एक भुजा 14 सेमी है। समरूप त्रिभुज का माप गुणक 4/7 है। संगत नई भुजा?"
       },
       "solution": {
-        "en": "New side=original side×scale factor=14×4/7=8 cm.",
-        "hi": "नई भुजा=पुरानी भुजा×माप गुणक=14×4/7=8 सेमी।"
+        "hi": "चरण 1: नई भुजा=पुरानी भुजा×माप गुणक=14×4/7=8 सेमी।\nसत्यापन: गणना का अंतिम मान 8 cm सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 8 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: New side=original side×scale factor=14×4/7=8 cm.\nVerification: the final computed value 8 cm matches the correct option (a).\nFinal answer: (a) 8 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.similar_smaller",
@@ -750,8 +750,8 @@
         "hi": "AB=50 सेमी को AP:PB=3:7 में बाँटना है। AP कितना होगा?"
       },
       "solution": {
-        "en": "Total ratio=3+7=10. AP=3/10×50=15 cm.",
-        "hi": "कुल अनुपात=3+7=10। AP=3/10×50=15 सेमी।"
+        "hi": "चरण 1: कुल अनुपात=3+7=10।\nचरण 2: AP=3/10×50=15 सेमी।\nसत्यापन: गणना का अंतिम मान 15 cm सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 15 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: Total ratio=3+7=10. AP=3/10×50=15 cm.\nVerification: the final computed value 15 cm matches the correct option (d).\nFinal answer: (d) 15 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.segment_division",
@@ -786,8 +786,8 @@
         "hi": "बाह्य बिंदु P और केंद्र O की दूरी 20 सेमी है। OP व्यास वाले सहायक वृत्त की त्रिज्या?"
       },
       "solution": {
-        "en": "The midpoint of OP is the auxiliary centre. Radius=OP/2=10 cm.",
-        "hi": "OP का मध्यबिंदु सहायक वृत्त का केंद्र है। त्रिज्या=OP/2=10 सेमी।"
+        "hi": "विधि: OP का मध्यबिंदु सहायक वृत्त का केंद्र है।\nचरण 1: त्रिज्या=OP/2=10 सेमी।\nसत्यापन: गणना का अंतिम मान 10 cm सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 10 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: The midpoint of OP is the auxiliary centre. Radius=OP/2=10 cm.\nVerification: the final computed value 10 cm matches the correct option (a).\nFinal answer: (a) 10 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.tangent_construction",
@@ -822,8 +822,8 @@
         "hi": "त्रिभुज की एक भुजा 24 सेमी है। समरूप त्रिभुज का माप गुणक 5/8 है। संगत नई भुजा?"
       },
       "solution": {
-        "en": "New side=original side×scale factor=24×5/8=15 cm.",
-        "hi": "नई भुजा=पुरानी भुजा×माप गुणक=24×5/8=15 सेमी।"
+        "hi": "चरण 1: नई भुजा=पुरानी भुजा×माप गुणक=24×5/8=15 सेमी।\nसत्यापन: गणना का अंतिम मान 15 cm सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 15 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: New side=original side×scale factor=24×5/8=15 cm.\nVerification: the final computed value 15 cm matches the correct option (a).\nFinal answer: (a) 15 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.similar_smaller",
@@ -858,8 +858,8 @@
         "hi": "अनुपात में विभाजन की समांतर रेखा वाली रचना का औचित्य किस प्रमेय से मिलता है?"
       },
       "solution": {
-        "en": "A parallel line divides two sides of a triangle proportionally.",
-        "hi": "समांतर रेखा त्रिभुज की दो भुजाओं को समान अनुपात में बाँटती है।"
+        "hi": "विधि: समांतर रेखा त्रिभुज की दो भुजाओं को समान अनुपात में बाँटती है।\nअंतिम उत्तर: (b) आधारभूत समानुपात प्रमेय\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Method: A parallel line divides two sides of a triangle proportionally.\nFinal answer: (b) Basic proportionality theorem\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.segment_division",
@@ -894,8 +894,8 @@
         "hi": "समरूप त्रिभुज की रचना में संगत कोणों का संबंध क्या है?"
       },
       "solution": {
-        "en": "Parallel lines give equal corresponding angles, establishing AA similarity.",
-        "hi": "समांतर रेखाओं से संगत कोण समान होते हैं; AA से समरूपता मिलती है।"
+        "hi": "विधि: समांतर रेखाओं से संगत कोण समान होते हैं; AA से समरूपता मिलती है।\nअंतिम उत्तर: (b) बराबर\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Method: Parallel lines give equal corresponding angles, establishing AA similarity.\nFinal answer: (b) Equal\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.similar_triangles",
@@ -930,8 +930,8 @@
         "hi": "OP व्यास वाले वृत्त और मूल वृत्त के प्रतिच्छेद T पर ∠OTP कितना है?"
       },
       "solution": {
-        "en": "An angle subtended by a diameter is 90°. Thus OT⊥PT.",
-        "hi": "अर्धवृत्त में व्यास द्वारा बना परिधि कोण 90° होता है। इसलिए OT⊥PT।"
+        "hi": "विधि: अर्धवृत्त में व्यास द्वारा बना परिधि कोण 90° होता है। इसलिए OT⊥PT।\nसत्यापन: गणना का अंतिम मान 90° सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 90°\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Method: An angle subtended by a diameter is 90°. Thus OT⊥PT.\nVerification: the final computed value 90° matches the correct option (d).\nFinal answer: (d) 90°\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.tangent_construction",
@@ -966,8 +966,8 @@
         "hi": "AB को 5:8 में बाँटने के लिए A से निकली सहायक किरण पर कितने बराबर खंड बनाने चाहिए?"
       },
       "solution": {
-        "en": "The standard construction uses m+n=5+8=13 equal intervals.",
-        "hi": "मानक रचना में m+n=5+8=13 बराबर खंड लेते हैं।"
+        "hi": "चरण 1: मानक रचना में m+n=5+8=13 बराबर खंड लेते हैं।\nसत्यापन: गणना का अंतिम मान 13 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 13\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: The standard construction uses m+n=5+8=13 equal intervals.\nVerification: the final computed value 13 matches the correct option (b).\nFinal answer: (b) 13\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.segment_division",
@@ -1002,8 +1002,8 @@
         "hi": "त्रिभुज की एक भुजा 15 सेमी है। समरूप त्रिभुज का माप गुणक 2/5 है। संगत नई भुजा?"
       },
       "solution": {
-        "en": "New side=original side×scale factor=15×2/5=6 cm.",
-        "hi": "नई भुजा=पुरानी भुजा×माप गुणक=15×2/5=6 सेमी।"
+        "hi": "चरण 1: नई भुजा=पुरानी भुजा×माप गुणक=15×2/5=6 सेमी।\nसत्यापन: गणना का अंतिम मान 6 cm सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 6 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: New side=original side×scale factor=15×2/5=6 cm.\nVerification: the final computed value 6 cm matches the correct option (d).\nFinal answer: (d) 6 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.similar_smaller",
@@ -1038,8 +1038,8 @@
         "hi": "AB को 3:5 में बाँटने के लिए A से निकली सहायक किरण पर कितने बराबर खंड बनाने चाहिए?"
       },
       "solution": {
-        "en": "The standard construction uses m+n=3+5=8 equal intervals.",
-        "hi": "मानक रचना में m+n=3+5=8 बराबर खंड लेते हैं।"
+        "hi": "चरण 1: मानक रचना में m+n=3+5=8 बराबर खंड लेते हैं।\nसत्यापन: गणना का अंतिम मान 8 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 8\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: The standard construction uses m+n=3+5=8 equal intervals.\nVerification: the final computed value 8 matches the correct option (d).\nFinal answer: (d) 8\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.segment_division",
@@ -1074,8 +1074,8 @@
         "hi": "AB=39 सेमी को AP:PB=5:8 में बाँटना है। AP कितना होगा?"
       },
       "solution": {
-        "en": "Total ratio=5+8=13. AP=5/13×39=15 cm.",
-        "hi": "कुल अनुपात=5+8=13। AP=5/13×39=15 सेमी।"
+        "hi": "चरण 1: कुल अनुपात=5+8=13।\nचरण 2: AP=5/13×39=15 सेमी।\nसत्यापन: गणना का अंतिम मान 15 cm सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 15 cm\nयाद रखो: माप गुणक k > 1 हो तो समरूप त्रिभुज बड़ा, k < 1 हो तो छोटा बनता है; संगत कोण बराबर रहते हैं।",
+        "en": "Step 1: Total ratio=5+8=13. AP=5/13×39=15 cm.\nVerification: the final computed value 15 cm matches the correct option (c).\nFinal answer: (c) 15 cm\nRemember: Scale factor k > 1 gives a larger similar triangle, k < 1 a smaller one; corresponding angles stay equal."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH11.segment_division",
