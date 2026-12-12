@@ -79,6 +79,21 @@ EXTRA_CSS = """
 .phint{border-left:4px solid #f59e0b;background:var(--soft);border-radius:8px;padding:10px 13px;margin:12px 0}
 .yopt .h,.yopt .e,.yq .h,.yq .e{display:block}body.hi .yopt .e,body.en .yopt .h,body.hi .yq .e,body.en .yq .h{display:none}
 body.both .yopt .e,body.both .yq .e{color:var(--mut);font-size:.92em;font-style:italic}
+/* Detail (solution) page: complete scrollable page — the one-screen question
+   fit (#pg:has(.yqblk) overflow:hidden) must not clip the solution. */
+#pg:has(.ysol){overflow-y:auto!important;display:block!important;padding:14px 14px calc(112px + env(safe-area-inset-bottom))!important}
+#pg:has(.ysol) .yrecap{margin-bottom:14px}
+.sline{display:block;margin:6px 0;line-height:1.65}
+.sstep{display:block;margin:14px 0 4px;font-weight:700;color:var(--h)}
+.seq{display:block;margin:4px 0 4px 14px;font-weight:600;line-height:1.8;overflow-wrap:break-word}
+.shead{display:block;margin:12px 0 4px;font-weight:700}
+.sremember{display:block;margin:12px 0;padding:10px 12px;border-left:4px solid #f59e0b;background:var(--soft);border-radius:0 10px 10px 0;line-height:1.6}
+.sfinal{display:block;margin:12px 0;padding:11px 14px;border:2px solid #16a34a;background:var(--okb);color:var(--ok);border-radius:12px;font-weight:700}
+.sbox{display:inline-block;border:1.5px solid currentColor;border-radius:6px;padding:0 8px;margin:0 2px;font-weight:700}
+table.scheck{border-collapse:collapse;width:100%;margin:10px 0;font-size:.95em}
+table.scheck td,table.scheck th{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+table.scheck th{background:var(--soft)}
+table.scheck tr.ok td{color:var(--ok);font-weight:700}
 """
 
 READER_JS = r"""
@@ -101,6 +116,47 @@ var KEY_PAGE=page++,COMPLETE_PAGE=page++,PAGES=page;
 if(S.pg<0||S.pg>=PAGES)S.pg=0;
 function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function bi(o){return '<span class="h">'+esc(o.hi)+'</span><span class="e">'+esc(o.en)+'</span>'}
+/* Structured detail solution from plain text (master-DB solution.hi/.en):
+   one equation/step per line — newline lines stay lines (never collapsed
+   into one stuffed paragraph), semicolon equation chains split into lines,
+   'चरण N — …' / 'Step N — …' are step headings, 'याद रखो:'/'Remember:' a
+   remember box, 'अंतिम उत्तर:'/'Final answer:' the final-answer box,
+   consecutive 'a | b | c' lines an option-check table, 【…】 a boxed result.
+   Display only: every word/number of the source text is kept. */
+function solInline(s){return esc(s).replace(/【([^】]+)】/g,'<span class="sbox">$1</span>')}
+function solLines(text){
+ var raw=String(text==null?'':text).split('\n'),lines=[];
+ raw.forEach(function(line){
+  line=line.trim();if(!line)return;
+  if(line.indexOf('|')>-1){lines.push(line);return}
+  var parts=line.split(';').map(function(p){return p.trim()}).filter(Boolean);
+  if(parts.length>1&&parts.every(function(p){return /[=0-9]/.test(p)})){parts.forEach(function(p){lines.push(p)});return}
+  lines.push(line)});
+ return lines}
+function solBodyOne(text){
+ var lines=solLines(text),html='',i=0;
+ while(i<lines.length){
+  var line=lines[i];
+  if(line.indexOf('|')>-1){
+   var rows=[];while(i<lines.length&&lines[i].indexOf('|')>-1){rows.push(lines[i]);i++}
+   html+='<table class="scheck">';
+   rows.forEach(function(row,ri){
+    var cells=row.split('|').map(function(c){return c.trim()});
+    var tag=(ri===0&&/विकल्प|option/i.test(row))?'th':'td';
+    html+='<tr'+(/✓/.test(row)?' class="ok"':'')+'>'+cells.map(function(c){return '<'+tag+'>'+solInline(c)+'</'+tag+'>'}).join('')+'</tr>'});
+   html+='</table>';continue}
+  i++;
+  if(/^(चरण|Step)\s*\d+\s*[—–-]/.test(line))html+='<span class="sstep">'+solInline(line)+'</span>';
+  else if(/^(याद रखो|Remember)\s*[:：]/.test(line))html+='<span class="sremember">'+solInline(line)+'</span>';
+  else if(/^(अंतिम उत्तर|Final answer)\s*[:：]/.test(line))html+='<span class="sfinal">'+solInline(line)+'</span>';
+  else{
+   var m=line.match(/^(दिया है|Given|विधि(?: \/ सूत्र)?|Method(?: \/ formula)?|सत्यापन|Verification|सभी विकल्पों की जाँच|Checking all options|(?:चरण|Step)\s*\d+)\s*[:：]\s*(.*)$/);
+   if(m&&!m[2])html+='<span class="shead">'+solInline(line)+'</span>';
+   else if(m)html+='<span class="'+(/[=⇒]/.test(m[2])?'seq':'sline')+'"><b>'+esc(m[1])+':</b> '+solInline(m[2])+'</span>';
+   else if(/[=⇒]/.test(line)&&!/^[^\dA-Za-z]*[ऀ-ॿ]{12,}/.test(line))html+='<span class="seq">'+solInline(line)+'</span>';
+   else html+='<span class="sline">'+solInline(line)+'</span>'}}
+ return html}
+function solBody(o){return '<span class="h">'+solBodyOne(o.hi)+'</span><span class="e">'+solBodyOne(o.en)+'</span>'}
 function L(hi,en){return S.lang==='en'?en:hi}
 function loc(global){var n=global;for(var ci=0;ci<DATA.length;ci++){if(n<=DATA[ci][1].length)return{ci:ci,qi:n-1,q:DATA[ci][1][n-1]};n-=DATA[ci][1].length}return null}
 function chapterOfPage(p){var found=0;CHAPTER_PAGE.forEach(function(cp,ci){if(p>=cp)found=ci});return found}
@@ -149,7 +205,7 @@ function solutionHtml(global){var x=loc(global),q=x.q,ans=q[2].toLowerCase(),ai=
  var opts=q[1].map(function(o,i){return '<div'+(i===ai?' class="ok"':'')+'>('+'abcd'[i]+') '+bi(o)+(i===ai?' ✓':'')+'</div>'}).join('');
  return typebar(x.ci)+'<div class="yqhead"><span class="ycycle">'+bi(DATA[x.ci][0])+'</span><span class="yqcount ysolqhead"><span class="h">प्रश्न '+(x.qi+1)+' का हल</span><span class="e">Solution of Question '+(x.qi+1)+'</span></span></div>'+
  '<div class="yqblk yrecap"><p class="yq">'+bi(q[0])+'</p><div class="ysolopts">'+opts+'</div></div>'+
- '<div class="ysol"><h3><span class="h">हल / व्याख्या</span><span class="e">Solution / Explanation</span></h3><div class="gcontent"><b>'+esc(q[2])+'. '+bi(q[1][ai])+'</b><p>'+bi(q[3])+'</p></div>'+
+ '<div class="ysol"><h3><span class="h">हल / व्याख्या</span><span class="e">Solution / Explanation</span></h3><div class="gcontent"><b>'+esc(q[2])+'. '+bi(q[1][ai])+'</b>'+solBody(q[3])+'</div>'+
  '<div class="yansbox"><span class="h">उत्तर</span><span class="e">Answer</span>: ('+ans+') '+bi(q[1][ai])+'</div>'+
  '<div class="yqnav"><button type="button" class="yqprev" onclick="gotoQ('+global+')"><span class="h">‹ प्रश्न पर वापस</span><span class="e">‹ Back to Question</span></button>'+
  '<button type="button" class="yqnext" onclick="go(1)"><span class="h">आगे ›</span><span class="e">Next ›</span></button></div></div>'+footer()}
@@ -334,7 +390,9 @@ def build_book(code: str, meta: dict, chapters: list, css: str, shell: str) -> s
         f"<title>{title}</title>\n"
         f"<meta name=\"description\" content=\"{description}\">\n"
         f"<style>{css}{EXTRA_CSS}</style>"
-        f"{shell}<script>{reader}</script>\n</body>\n</html>\n"
+        # Shared math formatter + detail-page behaviour (all books carry it;
+        # a rebuild must never drop it).
+        f'{shell}<script>{reader}</script>\n<script src="math-format.js"></script>\n</body>\n</html>\n'
     )
 
 
@@ -354,6 +412,7 @@ def update_catalog(built: dict[str, dict]) -> bool:
                 "questions": built[code]["questions"],
                 "chapters": built[code]["chapters"],
                 "file": meta["file"],
+                "classes": [10],
                 "school": True,
                 "kind": "practice",
                 "levels": ["class_9_10"],
@@ -367,9 +426,11 @@ def update_catalog(built: dict[str, dict]) -> bool:
         len(catalog),
     )
     catalog[insert_at:insert_at] = entries
-    text = json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
-    if path.read_text(encoding="utf-8") == text:
+    # Data unchanged -> leave the file byte-identical (no reformat churn,
+    # no metadata such as "classes" silently dropped by a rebuild).
+    if json.loads(path.read_text(encoding="utf-8")) == catalog:
         return False
+    text = json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
     path.write_text(text, encoding="utf-8")
     return True
 

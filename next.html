@@ -429,7 +429,26 @@ button.gb-act{cursor:pointer}
 /* GRADOVIA CLASS 10 SERIES COVERS: 4 series x 5 categories, approved prototype design */
 .c10-note{margin:2px 22px 10px;border:1px solid #e8c766;border-radius:12px;padding:10px 12px;font-size:12.5px;font-weight:700;line-height:1.5;background:rgba(232,199,102,.1)}
 .c10-head{padding:2px 22px 10px}.c10-head b{display:block;font-size:16px}.c10-head small{display:block;color:var(--muted);font-size:12px;margin-top:2px}.c10-mine{font-weight:800;color:#e8c766!important}
-.c10-chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}.c10-chips::-webkit-scrollbar{display:none}.c10-chips .lib-chip{white-space:nowrap;flex:none}
+/* 12 Dec 2026: 3 parallel filter icon buttons + bottom sheet (book-shelf.js) */
+.c10-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0 22px 8px}
+.c10-fbtn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:58px;padding:8px 10px;border-radius:14px;border:1px solid var(--line2);background:rgba(255,255,255,.05);color:var(--text);font:inherit;cursor:pointer;text-align:left;min-width:0}
+.c10-fbtn.on{border-color:var(--accent);background:rgba(255,255,255,.1)}
+.c10-fbtn-top{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:900;color:var(--muted)}
+.c10-fbtn svg{width:18px;height:18px;flex:none;stroke:var(--accent)}
+.c10-fbtn-value{font-size:13px;font-weight:900;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c10-fsummary{display:flex;align-items:center;gap:8px;padding:0 22px 10px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.c10-fsummary span{flex:1;min-width:0}
+.c10-reset{flex:none;min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--accent);font:inherit;font-size:12px;font-weight:900;cursor:pointer}
+.c10-sheetwrap{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.55);display:flex;align-items:flex-end;justify-content:center}
+.c10-sheet{width:100%;max-width:560px;max-height:78dvh;overflow-y:auto;background:var(--card);color:var(--text);border:1px solid var(--line2);border-bottom:0;border-radius:20px 20px 0 0;padding:16px 16px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -12px 40px rgba(0,0,0,.45)}
+.c10-sheethead{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.c10-sheethead b{font-size:16px}
+.c10-sheetclose{width:40px;height:40px;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--text);font:inherit;cursor:pointer}
+.c10-sheetopts{display:flex;flex-direction:column;gap:8px}
+.c10-sheetopt{display:flex;align-items:center;gap:10px;min-height:52px;padding:10px 14px;border-radius:14px;border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--text);font:inherit;font-weight:800;cursor:pointer;text-align:left}
+.c10-sheetopt span:first-child{flex:1;min-width:0}
+.c10-sheetopt.on{border-color:var(--accent);background:rgba(255,255,255,.1)}
+.c10-count{flex:none;min-width:30px;text-align:center;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.1);font-size:12px}
+.c10-check{color:var(--accent);font-weight:900}
 .c10-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:4px 22px 14px}
 @media(min-width:700px){.c10-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .c10-card{min-width:0}.c10-open{display:block;width:100%;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}
@@ -579,9 +598,9 @@ button.gb-act{cursor:pointer}
   #appGrid .lib-subjects.locked .visual{font-size:17px}
   #appGrid .app-icon:active{transform:none}
   #chapterList{padding:var(--library-section-gap) 0 100px!important}
-  #appGrid #chapterList{padding:0 0 8px!important;min-width:0}
+  #appGrid #chapterList{padding:0 0 calc(112px + env(safe-area-inset-bottom))!important;min-width:0}
   #appGrid #chapterList .empty-note{padding-block:12px}
-  #appGrid #chapterList :is(.gb-shelf,.c10-grid,.xi-shelf,.ed-shelf,.gb-tools,.gb-chips,.gb-actions,.gb-search,.gb-listhead,.gb-empty,.ed-head,.xi-head,.c10-head){padding-inline:0}
+  #appGrid #chapterList :is(.gb-shelf,.c10-grid,.xi-shelf,.ed-shelf,.gb-tools,.gb-chips,.c10-filters,.c10-fsummary,.gb-actions,.gb-search,.gb-listhead,.gb-empty,.ed-head,.xi-head,.c10-head){padding-inline:0}
   #appGrid #chapterList :is(.gb-continue,.gb-chrow,.gb-bookhead,.gb-openwhole,.c10-detail,.c10-toggle){width:100%;margin-inline:0}
   #appGrid #chapterList .c10-note{margin-inline:0}
   #chapterList :is(.gb-shelf,.c10-grid,.xi-shelf,.ed-shelf){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;padding-bottom:var(--library-section-gap)}
@@ -2358,5 +2377,6 @@ document.querySelectorAll('.view').forEach(v=>v.addEventListener('scroll',()=>{ 
 if('serviceWorker' in navigator && location.protocol==='https:') window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 
 </script>
+<script src="library/railway-maths/math-format.js" data-mf-scope="#reader-view,.quiz-box,#formulaBox"></script>
 </body>
 </html>
