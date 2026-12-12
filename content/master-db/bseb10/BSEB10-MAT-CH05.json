@@ -30,8 +30,8 @@
         "hi": "AP 8, 13, 18, … का 13वाँ पद ज्ञात करें।"
       },
       "solution": {
-        "en": "Use the nth-term formula aₙ=a+(n−1)d.\naₙ=8+(13−1)×5=68",
-        "hi": "nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\naₙ=8+(13−1)×5=68"
+        "hi": "चरण 1: nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\nचरण 2: aₙ=8+(13−1)×5=68\nसत्यापन: गणना का अंतिम मान 68 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 68\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Step 1: Use the nth-term formula aₙ=a+(n−1)d.\nStep 2: aₙ=8+(13−1)×5=68\nVerification: the final computed value 68 matches the correct option (c).\nFinal answer: (c) 68\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.nth-term",
@@ -66,8 +66,8 @@
         "hi": "AP 11, 19, 27, … का सार्व अंतर कितना है?"
       },
       "solution": {
-        "en": "Subtract the first term from the second.\nd=19−11=8",
-        "hi": "दूसरे पद में से पहला पद घटाएँ।\nd=19−11=8"
+        "hi": "विधि: दूसरे पद में से पहला पद घटाएँ।\nचरण 1: d=19−11=8\nसत्यापन: गणना का अंतिम मान 8 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 8\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Subtract the first term from the second.\nStep 1: d=19−11=8\nVerification: the final computed value 8 matches the correct option (a).\nFinal answer: (a) 8\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.common-difference",
@@ -102,8 +102,8 @@
         "hi": "AP 11, 19, … में 131 कौन-सा पद है?"
       },
       "solution": {
-        "en": "Solve the general-term formula for n.\n131=11+(n−1)×8\nn−1=(131−11)/8=15\nn=16",
-        "hi": "सामान्य पद के सूत्र से n निकालें।\n131=11+(n−1)×8\nn−1=(131−11)/8=15\nn=16"
+        "hi": "विधि: सामान्य पद के सूत्र से n निकालें।\nचरण 1: 131=11+(n−1)×8\nचरण 2: n−1=(131−11)/8=15\nचरण 3: n=16\nसत्यापन: गणना का अंतिम मान 16 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 16\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Solve the general-term formula for n.\nStep 1: 131=11+(n−1)×8\nStep 2: n−1=(131−11)/8=15\nStep 3: n=16\nVerification: the final computed value 16 matches the correct option (a).\nFinal answer: (a) 16\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.term-number",
@@ -138,8 +138,8 @@
         "hi": "AP 10, 17, … में 108 कौन-सा पद है?"
       },
       "solution": {
-        "en": "Solve the general-term formula for n.\n108=10+(n−1)×7\nn−1=(108−10)/7=14\nn=15",
-        "hi": "सामान्य पद के सूत्र से n निकालें।\n108=10+(n−1)×7\nn−1=(108−10)/7=14\nn=15"
+        "hi": "विधि: सामान्य पद के सूत्र से n निकालें।\nचरण 1: 108=10+(n−1)×7\nचरण 2: n−1=(108−10)/7=14\nचरण 3: n=15\nसत्यापन: गणना का अंतिम मान 15 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 15\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Solve the general-term formula for n.\nStep 1: 108=10+(n−1)×7\nStep 2: n−1=(108−10)/7=14\nStep 3: n=15\nVerification: the final computed value 15 matches the correct option (a).\nFinal answer: (a) 15\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.term-number",
@@ -174,8 +174,8 @@
         "hi": "एक सभागार की पहली पंक्ति में 18 सीटें हैं। हर अगली पंक्ति में 5 अतिरिक्त सीटें हैं। 8 पंक्तियों में कुल सीटें कितनी हैं?"
       },
       "solution": {
-        "en": "The seat counts form an AP; apply its sum formula.\nl=18+(8−1)×5=53\nS=8×(18+53)/2=284",
-        "hi": "पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nl=18+(8−1)×5=53\nS=8×(18+53)/2=284"
+        "hi": "विधि: पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nचरण 1: l=18+(8−1)×5=53\nचरण 2: S=8×(18+53)/2=284\nसत्यापन: गणना का अंतिम मान 284 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 284\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: The seat counts form an AP; apply its sum formula.\nStep 1: l=18+(8−1)×5=53\nStep 2: S=8×(18+53)/2=284\nVerification: the final computed value 284 matches the correct option (d).\nFinal answer: (d) 284\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.application",
@@ -210,8 +210,8 @@
         "hi": "AP 9, 15, 21, … का सार्व अंतर कितना है?"
       },
       "solution": {
-        "en": "Subtract the first term from the second.\nd=15−9=6",
-        "hi": "दूसरे पद में से पहला पद घटाएँ।\nd=15−9=6"
+        "hi": "विधि: दूसरे पद में से पहला पद घटाएँ।\nचरण 1: d=15−9=6\nसत्यापन: गणना का अंतिम मान 6 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 6\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Subtract the first term from the second.\nStep 1: d=15−9=6\nVerification: the final computed value 6 matches the correct option (b).\nFinal answer: (b) 6\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.common-difference",
@@ -246,8 +246,8 @@
         "hi": "AP 9, 15, … में 87 कौन-सा पद है?"
       },
       "solution": {
-        "en": "Solve the general-term formula for n.\n87=9+(n−1)×6\nn−1=(87−9)/6=13\nn=14",
-        "hi": "सामान्य पद के सूत्र से n निकालें।\n87=9+(n−1)×6\nn−1=(87−9)/6=13\nn=14"
+        "hi": "विधि: सामान्य पद के सूत्र से n निकालें।\nचरण 1: 87=9+(n−1)×6\nचरण 2: n−1=(87−9)/6=13\nचरण 3: n=14\nसत्यापन: गणना का अंतिम मान 14 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 14\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Solve the general-term formula for n.\nStep 1: 87=9+(n−1)×6\nStep 2: n−1=(87−9)/6=13\nStep 3: n=14\nVerification: the final computed value 14 matches the correct option (b).\nFinal answer: (b) 14\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.term-number",
@@ -282,8 +282,8 @@
         "hi": "AP 11, 19, 27, … का 16वाँ पद ज्ञात करें।"
       },
       "solution": {
-        "en": "Use the nth-term formula aₙ=a+(n−1)d.\naₙ=11+(16−1)×8=131",
-        "hi": "nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\naₙ=11+(16−1)×8=131"
+        "hi": "चरण 1: nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\nचरण 2: aₙ=11+(16−1)×8=131\nसत्यापन: गणना का अंतिम मान 131 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 131\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Step 1: Use the nth-term formula aₙ=a+(n−1)d.\nStep 2: aₙ=11+(16−1)×8=131\nVerification: the final computed value 131 matches the correct option (b).\nFinal answer: (b) 131\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.nth-term",
@@ -318,8 +318,8 @@
         "hi": "घटती AP 26, 18, 10, … का चौथा पद क्या है?"
       },
       "solution": {
-        "en": "Substitute the negative common difference into the nth-term formula.\nd=−8\na₄=26+3×(−8)=2",
-        "hi": "ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nd=−8\na₄=26+3×(−8)=2"
+        "hi": "विधि: ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nचरण 1: d=−8\nचरण 2: a₄=26+3×(−8)=2\nसत्यापन: गणना का अंतिम मान 2 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 2\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Substitute the negative common difference into the nth-term formula.\nStep 1: d=−8\nStep 2: a₄=26+3×(−8)=2\nVerification: the final computed value 2 matches the correct option (d).\nFinal answer: (d) 2\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.decreasing-ap",
@@ -354,8 +354,8 @@
         "hi": "AP 7, 11, 15, … का 12वाँ पद ज्ञात करें।"
       },
       "solution": {
-        "en": "Use the nth-term formula aₙ=a+(n−1)d.\naₙ=7+(12−1)×4=51",
-        "hi": "nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\naₙ=7+(12−1)×4=51"
+        "hi": "चरण 1: nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\nचरण 2: aₙ=7+(12−1)×4=51\nसत्यापन: गणना का अंतिम मान 51 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 51\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Step 1: Use the nth-term formula aₙ=a+(n−1)d.\nStep 2: aₙ=7+(12−1)×4=51\nVerification: the final computed value 51 matches the correct option (d).\nFinal answer: (d) 51\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.nth-term",
@@ -390,8 +390,8 @@
         "hi": "AP 10, 17, … के प्रथम 15 पदों का योग क्या है?"
       },
       "solution": {
-        "en": "Find the last term, then use Sₙ=n(a+l)/2.\nl=10+(15−1)×7=108\nSₙ=15×(10+108)/2=885",
-        "hi": "अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nl=10+(15−1)×7=108\nSₙ=15×(10+108)/2=885"
+        "hi": "चरण 1: अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nचरण 2: l=10+(15−1)×7=108\nचरण 3: Sₙ=15×(10+108)/2=885\nसत्यापन: गणना का अंतिम मान 885 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 885\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Step 1: Find the last term, then use Sₙ=n(a+l)/2.\nStep 2: l=10+(15−1)×7=108\nStep 3: Sₙ=15×(10+108)/2=885\nVerification: the final computed value 885 matches the correct option (c).\nFinal answer: (c) 885\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.sum",
@@ -426,8 +426,8 @@
         "hi": "AP 9, 15, … के प्रथम 14 पदों का योग क्या है?"
       },
       "solution": {
-        "en": "Find the last term, then use Sₙ=n(a+l)/2.\nl=9+(14−1)×6=87\nSₙ=14×(9+87)/2=672",
-        "hi": "अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nl=9+(14−1)×6=87\nSₙ=14×(9+87)/2=672"
+        "hi": "चरण 1: अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nचरण 2: l=9+(14−1)×6=87\nचरण 3: Sₙ=14×(9+87)/2=672\nसत्यापन: गणना का अंतिम मान 672 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 672\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Step 1: Find the last term, then use Sₙ=n(a+l)/2.\nStep 2: l=9+(14−1)×6=87\nStep 3: Sₙ=14×(9+87)/2=672\nVerification: the final computed value 672 matches the correct option (a).\nFinal answer: (a) 672\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.sum",
@@ -462,8 +462,8 @@
         "hi": "घटती AP 25, 18, 11, … का चौथा पद क्या है?"
       },
       "solution": {
-        "en": "Substitute the negative common difference into the nth-term formula.\nd=−7\na₄=25+3×(−7)=4",
-        "hi": "ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nd=−7\na₄=25+3×(−7)=4"
+        "hi": "विधि: ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nचरण 1: d=−7\nचरण 2: a₄=25+3×(−7)=4\nसत्यापन: गणना का अंतिम मान 4 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 4\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Substitute the negative common difference into the nth-term formula.\nStep 1: d=−7\nStep 2: a₄=25+3×(−7)=4\nVerification: the final computed value 4 matches the correct option (a).\nFinal answer: (a) 4\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.decreasing-ap",
@@ -498,8 +498,8 @@
         "hi": "AP 8, 13, 18, … का सार्व अंतर कितना है?"
       },
       "solution": {
-        "en": "Subtract the first term from the second.\nd=13−8=5",
-        "hi": "दूसरे पद में से पहला पद घटाएँ।\nd=13−8=5"
+        "hi": "विधि: दूसरे पद में से पहला पद घटाएँ।\nचरण 1: d=13−8=5\nसत्यापन: गणना का अंतिम मान 5 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 5\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Subtract the first term from the second.\nStep 1: d=13−8=5\nVerification: the final computed value 5 matches the correct option (c).\nFinal answer: (c) 5\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.common-difference",
@@ -534,8 +534,8 @@
         "hi": "AP 7, 11, 15, … का सार्व अंतर कितना है?"
       },
       "solution": {
-        "en": "Subtract the first term from the second.\nd=11−7=4",
-        "hi": "दूसरे पद में से पहला पद घटाएँ।\nd=11−7=4"
+        "hi": "विधि: दूसरे पद में से पहला पद घटाएँ।\nचरण 1: d=11−7=4\nसत्यापन: गणना का अंतिम मान 4 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 4\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Subtract the first term from the second.\nStep 1: d=11−7=4\nVerification: the final computed value 4 matches the correct option (c).\nFinal answer: (c) 4\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.common-difference",
@@ -570,8 +570,8 @@
         "hi": "AP 11, 19, … के प्रथम 16 पदों का योग क्या है?"
       },
       "solution": {
-        "en": "Find the last term, then use Sₙ=n(a+l)/2.\nl=11+(16−1)×8=131\nSₙ=16×(11+131)/2=1136",
-        "hi": "अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nl=11+(16−1)×8=131\nSₙ=16×(11+131)/2=1136"
+        "hi": "चरण 1: अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nचरण 2: l=11+(16−1)×8=131\nचरण 3: Sₙ=16×(11+131)/2=1136\nसत्यापन: गणना का अंतिम मान 1136 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 1136\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Step 1: Find the last term, then use Sₙ=n(a+l)/2.\nStep 2: l=11+(16−1)×8=131\nStep 3: Sₙ=16×(11+131)/2=1136\nVerification: the final computed value 1136 matches the correct option (a).\nFinal answer: (a) 1136\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.sum",
@@ -606,8 +606,8 @@
         "hi": "एक सभागार की पहली पंक्ति में 19 सीटें हैं। हर अगली पंक्ति में 6 अतिरिक्त सीटें हैं। 9 पंक्तियों में कुल सीटें कितनी हैं?"
       },
       "solution": {
-        "en": "The seat counts form an AP; apply its sum formula.\nl=19+(9−1)×6=67\nS=9×(19+67)/2=387",
-        "hi": "पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nl=19+(9−1)×6=67\nS=9×(19+67)/2=387"
+        "hi": "विधि: पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nचरण 1: l=19+(9−1)×6=67\nचरण 2: S=9×(19+67)/2=387\nसत्यापन: गणना का अंतिम मान 387 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 387\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: The seat counts form an AP; apply its sum formula.\nStep 1: l=19+(9−1)×6=67\nStep 2: S=9×(19+67)/2=387\nVerification: the final computed value 387 matches the correct option (a).\nFinal answer: (a) 387\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.application",
@@ -642,8 +642,8 @@
         "hi": "घटती AP 23, 18, 13, … का चौथा पद क्या है?"
       },
       "solution": {
-        "en": "Substitute the negative common difference into the nth-term formula.\nd=−5\na₄=23+3×(−5)=8",
-        "hi": "ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nd=−5\na₄=23+3×(−5)=8"
+        "hi": "विधि: ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nचरण 1: d=−5\nचरण 2: a₄=23+3×(−5)=8\nसत्यापन: गणना का अंतिम मान 8 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 8\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Substitute the negative common difference into the nth-term formula.\nStep 1: d=−5\nStep 2: a₄=23+3×(−5)=8\nVerification: the final computed value 8 matches the correct option (d).\nFinal answer: (d) 8\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.decreasing-ap",
@@ -678,8 +678,8 @@
         "hi": "घटती AP 22, 18, 14, … का चौथा पद क्या है?"
       },
       "solution": {
-        "en": "Substitute the negative common difference into the nth-term formula.\nd=−4\na₄=22+3×(−4)=10",
-        "hi": "ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nd=−4\na₄=22+3×(−4)=10"
+        "hi": "विधि: ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nचरण 1: d=−4\nचरण 2: a₄=22+3×(−4)=10\nसत्यापन: गणना का अंतिम मान 10 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 10\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Substitute the negative common difference into the nth-term formula.\nStep 1: d=−4\nStep 2: a₄=22+3×(−4)=10\nVerification: the final computed value 10 matches the correct option (a).\nFinal answer: (a) 10\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.decreasing-ap",
@@ -714,8 +714,8 @@
         "hi": "AP 8, 13, … के प्रथम 13 पदों का योग क्या है?"
       },
       "solution": {
-        "en": "Find the last term, then use Sₙ=n(a+l)/2.\nl=8+(13−1)×5=68\nSₙ=13×(8+68)/2=494",
-        "hi": "अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nl=8+(13−1)×5=68\nSₙ=13×(8+68)/2=494"
+        "hi": "चरण 1: अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nचरण 2: l=8+(13−1)×5=68\nचरण 3: Sₙ=13×(8+68)/2=494\nसत्यापन: गणना का अंतिम मान 494 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 494\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Step 1: Find the last term, then use Sₙ=n(a+l)/2.\nStep 2: l=8+(13−1)×5=68\nStep 3: Sₙ=13×(8+68)/2=494\nVerification: the final computed value 494 matches the correct option (b).\nFinal answer: (b) 494\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.sum",
@@ -750,8 +750,8 @@
         "hi": "एक सभागार की पहली पंक्ति में 22 सीटें हैं। हर अगली पंक्ति में 9 अतिरिक्त सीटें हैं। 12 पंक्तियों में कुल सीटें कितनी हैं?"
       },
       "solution": {
-        "en": "The seat counts form an AP; apply its sum formula.\nl=22+(12−1)×9=121\nS=12×(22+121)/2=858",
-        "hi": "पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nl=22+(12−1)×9=121\nS=12×(22+121)/2=858"
+        "hi": "विधि: पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nचरण 1: l=22+(12−1)×9=121\nचरण 2: S=12×(22+121)/2=858\nसत्यापन: गणना का अंतिम मान 858 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 858\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: The seat counts form an AP; apply its sum formula.\nStep 1: l=22+(12−1)×9=121\nStep 2: S=12×(22+121)/2=858\nVerification: the final computed value 858 matches the correct option (c).\nFinal answer: (c) 858\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.application",
@@ -786,8 +786,8 @@
         "hi": "AP 9, 15, 21, … का 14वाँ पद ज्ञात करें।"
       },
       "solution": {
-        "en": "Use the nth-term formula aₙ=a+(n−1)d.\naₙ=9+(14−1)×6=87",
-        "hi": "nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\naₙ=9+(14−1)×6=87"
+        "hi": "चरण 1: nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\nचरण 2: aₙ=9+(14−1)×6=87\nसत्यापन: गणना का अंतिम मान 87 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 87\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Step 1: Use the nth-term formula aₙ=a+(n−1)d.\nStep 2: aₙ=9+(14−1)×6=87\nVerification: the final computed value 87 matches the correct option (b).\nFinal answer: (b) 87\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.nth-term",
@@ -822,8 +822,8 @@
         "hi": "AP 10, 17, 24, … का 15वाँ पद ज्ञात करें।"
       },
       "solution": {
-        "en": "Use the nth-term formula aₙ=a+(n−1)d.\naₙ=10+(15−1)×7=108",
-        "hi": "nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\naₙ=10+(15−1)×7=108"
+        "hi": "चरण 1: nवें पद का सूत्र aₙ=a+(n−1)d लगाएँ।\nचरण 2: aₙ=10+(15−1)×7=108\nसत्यापन: गणना का अंतिम मान 108 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 108\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Step 1: Use the nth-term formula aₙ=a+(n−1)d.\nStep 2: aₙ=10+(15−1)×7=108\nVerification: the final computed value 108 matches the correct option (d).\nFinal answer: (d) 108\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.nth-term",
@@ -858,8 +858,8 @@
         "hi": "एक सभागार की पहली पंक्ति में 20 सीटें हैं। हर अगली पंक्ति में 7 अतिरिक्त सीटें हैं। 10 पंक्तियों में कुल सीटें कितनी हैं?"
       },
       "solution": {
-        "en": "The seat counts form an AP; apply its sum formula.\nl=20+(10−1)×7=83\nS=10×(20+83)/2=515",
-        "hi": "पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nl=20+(10−1)×7=83\nS=10×(20+83)/2=515"
+        "hi": "विधि: पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nचरण 1: l=20+(10−1)×7=83\nचरण 2: S=10×(20+83)/2=515\nसत्यापन: गणना का अंतिम मान 515 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 515\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: The seat counts form an AP; apply its sum formula.\nStep 1: l=20+(10−1)×7=83\nStep 2: S=10×(20+83)/2=515\nVerification: the final computed value 515 matches the correct option (d).\nFinal answer: (d) 515\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.application",
@@ -894,8 +894,8 @@
         "hi": "AP 8, 13, … में 68 कौन-सा पद है?"
       },
       "solution": {
-        "en": "Solve the general-term formula for n.\n68=8+(n−1)×5\nn−1=(68−8)/5=12\nn=13",
-        "hi": "सामान्य पद के सूत्र से n निकालें।\n68=8+(n−1)×5\nn−1=(68−8)/5=12\nn=13"
+        "hi": "विधि: सामान्य पद के सूत्र से n निकालें।\nचरण 1: 68=8+(n−1)×5\nचरण 2: n−1=(68−8)/5=12\nचरण 3: n=13\nसत्यापन: गणना का अंतिम मान 13 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 13\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Solve the general-term formula for n.\nStep 1: 68=8+(n−1)×5\nStep 2: n−1=(68−8)/5=12\nStep 3: n=13\nVerification: the final computed value 13 matches the correct option (c).\nFinal answer: (c) 13\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.term-number",
@@ -930,8 +930,8 @@
         "hi": "AP 10, 17, 24, … का सार्व अंतर कितना है?"
       },
       "solution": {
-        "en": "Subtract the first term from the second.\nd=17−10=7",
-        "hi": "दूसरे पद में से पहला पद घटाएँ।\nd=17−10=7"
+        "hi": "विधि: दूसरे पद में से पहला पद घटाएँ।\nचरण 1: d=17−10=7\nसत्यापन: गणना का अंतिम मान 7 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 7\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Subtract the first term from the second.\nStep 1: d=17−10=7\nVerification: the final computed value 7 matches the correct option (d).\nFinal answer: (d) 7\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.common-difference",
@@ -966,8 +966,8 @@
         "hi": "घटती AP 24, 18, 12, … का चौथा पद क्या है?"
       },
       "solution": {
-        "en": "Substitute the negative common difference into the nth-term formula.\nd=−6\na₄=24+3×(−6)=6",
-        "hi": "ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nd=−6\na₄=24+3×(−6)=6"
+        "hi": "विधि: ऋणात्मक सार्व अंतर को nवें पद के सूत्र में रखें।\nचरण 1: d=−6\nचरण 2: a₄=24+3×(−6)=6\nसत्यापन: गणना का अंतिम मान 6 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 6\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Substitute the negative common difference into the nth-term formula.\nStep 1: d=−6\nStep 2: a₄=24+3×(−6)=6\nVerification: the final computed value 6 matches the correct option (b).\nFinal answer: (b) 6\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.decreasing-ap",
@@ -1002,8 +1002,8 @@
         "hi": "AP 7, 11, … के प्रथम 12 पदों का योग क्या है?"
       },
       "solution": {
-        "en": "Find the last term, then use Sₙ=n(a+l)/2.\nl=7+(12−1)×4=51\nSₙ=12×(7+51)/2=348",
-        "hi": "अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nl=7+(12−1)×4=51\nSₙ=12×(7+51)/2=348"
+        "hi": "चरण 1: अंतिम पद निकालें, फिर Sₙ=n(a+l)/2 लगाएँ।\nचरण 2: l=7+(12−1)×4=51\nचरण 3: Sₙ=12×(7+51)/2=348\nसत्यापन: गणना का अंतिम मान 348 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 348\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Step 1: Find the last term, then use Sₙ=n(a+l)/2.\nStep 2: l=7+(12−1)×4=51\nStep 3: Sₙ=12×(7+51)/2=348\nVerification: the final computed value 348 matches the correct option (b).\nFinal answer: (b) 348\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.sum",
@@ -1038,8 +1038,8 @@
         "hi": "AP 7, 11, … में 51 कौन-सा पद है?"
       },
       "solution": {
-        "en": "Solve the general-term formula for n.\n51=7+(n−1)×4\nn−1=(51−7)/4=11\nn=12",
-        "hi": "सामान्य पद के सूत्र से n निकालें।\n51=7+(n−1)×4\nn−1=(51−7)/4=11\nn=12"
+        "hi": "विधि: सामान्य पद के सूत्र से n निकालें।\nचरण 1: 51=7+(n−1)×4\nचरण 2: n−1=(51−7)/4=11\nचरण 3: n=12\nसत्यापन: गणना का अंतिम मान 12 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 12\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: Solve the general-term formula for n.\nStep 1: 51=7+(n−1)×4\nStep 2: n−1=(51−7)/4=11\nStep 3: n=12\nVerification: the final computed value 12 matches the correct option (b).\nFinal answer: (b) 12\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.term-number",
@@ -1074,8 +1074,8 @@
         "hi": "एक सभागार की पहली पंक्ति में 21 सीटें हैं। हर अगली पंक्ति में 8 अतिरिक्त सीटें हैं। 11 पंक्तियों में कुल सीटें कितनी हैं?"
       },
       "solution": {
-        "en": "The seat counts form an AP; apply its sum formula.\nl=21+(11−1)×8=101\nS=11×(21+101)/2=671",
-        "hi": "पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nl=21+(11−1)×8=101\nS=11×(21+101)/2=671"
+        "hi": "विधि: पंक्तियों की सीटें AP बनाती हैं; योग का सूत्र लगाएँ।\nचरण 1: l=21+(11−1)×8=101\nचरण 2: S=11×(21+101)/2=671\nसत्यापन: गणना का अंतिम मान 671 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 671\nयाद रखो: aₙ = a + (n − 1)d और Sₙ = n/2[2a + (n − 1)d]।",
+        "en": "Method: The seat counts form an AP; apply its sum formula.\nStep 1: l=21+(11−1)×8=101\nStep 2: S=11×(21+101)/2=671\nVerification: the final computed value 671 matches the correct option (c).\nFinal answer: (c) 671\nRemember: aₙ = a + (n − 1)d and Sₙ = n/2[2a + (n − 1)d]."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH05.application",

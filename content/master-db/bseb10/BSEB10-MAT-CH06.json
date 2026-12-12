@@ -30,8 +30,8 @@
         "hi": "एक त्रिभुज की भुजाएँ 8, 12, 14 cm हैं। समरूप दूसरे त्रिभुज की संगत भुजाएँ 5 गुनी हैं। उसका परिमाप (cm) क्या है?"
       },
       "solution": {
-        "en": "Perimeters scale by the same factor as sides.\nP₁=8+12+14=34\nP₂=5×34=170",
-        "hi": "परिमाप भी भुजा अनुपात में बदलता है।\nP₁=8+12+14=34\nP₂=5×34=170"
+        "hi": "विधि: परिमाप भी भुजा अनुपात में बदलता है।\nचरण 1: P₁=8+12+14=34\nचरण 2: P₂=5×34=170\nसत्यापन: गणना का अंतिम मान 170 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 170\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Perimeters scale by the same factor as sides.\nStep 1: P₁=8+12+14=34\nStep 2: P₂=5×34=170\nVerification: the final computed value 170 matches the correct option (c).\nFinal answer: (c) 170\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.perimeter",
@@ -66,8 +66,8 @@
         "hi": "एक त्रिभुज की भुजाएँ 6, 10, 12 cm हैं। समरूप दूसरे त्रिभुज की संगत भुजाएँ 3 गुनी हैं। उसका परिमाप (cm) क्या है?"
       },
       "solution": {
-        "en": "Perimeters scale by the same factor as sides.\nP₁=6+10+12=28\nP₂=3×28=84",
-        "hi": "परिमाप भी भुजा अनुपात में बदलता है।\nP₁=6+10+12=28\nP₂=3×28=84"
+        "hi": "विधि: परिमाप भी भुजा अनुपात में बदलता है।\nचरण 1: P₁=6+10+12=28\nचरण 2: P₂=3×28=84\nसत्यापन: गणना का अंतिम मान 84 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 84\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Perimeters scale by the same factor as sides.\nStep 1: P₁=6+10+12=28\nStep 2: P₂=3×28=84\nVerification: the final computed value 84 matches the correct option (d).\nFinal answer: (d) 84\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.perimeter",
@@ -102,8 +102,8 @@
         "hi": "एक त्रिभुज की भुजाएँ 7, 11, 13 cm हैं। समरूप दूसरे त्रिभुज की संगत भुजाएँ 4 गुनी हैं। उसका परिमाप (cm) क्या है?"
       },
       "solution": {
-        "en": "Perimeters scale by the same factor as sides.\nP₁=7+11+13=31\nP₂=4×31=124",
-        "hi": "परिमाप भी भुजा अनुपात में बदलता है।\nP₁=7+11+13=31\nP₂=4×31=124"
+        "hi": "विधि: परिमाप भी भुजा अनुपात में बदलता है।\nचरण 1: P₁=7+11+13=31\nचरण 2: P₂=4×31=124\nसत्यापन: गणना का अंतिम मान 124 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 124\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Perimeters scale by the same factor as sides.\nStep 1: P₁=7+11+13=31\nStep 2: P₂=4×31=124\nVerification: the final computed value 124 matches the correct option (d).\nFinal answer: (d) 124\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.perimeter",
@@ -138,8 +138,8 @@
         "hi": "ΔABC में D, E क्रमशः AB, AC पर हैं और DE∥BC। AD=5, DB=8, AE=10 हो तो EC कितना है?"
       },
       "solution": {
-        "en": "Apply the Basic Proportionality Theorem.\nAD/DB=AE/EC\n5/8=10/EC\nEC=10×8/5=16",
-        "hi": "आधारभूत समानुपातिकता प्रमेय लगाएँ।\nAD/DB=AE/EC\n5/8=10/EC\nEC=10×8/5=16"
+        "hi": "विधि: आधारभूत समानुपातिकता प्रमेय लगाएँ।\nचरण 1: AD/DB=AE/EC\nचरण 2: 5/8=10/EC\nचरण 3: EC=10×8/5=16\nसत्यापन: गणना का अंतिम मान 16 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 16\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Apply the Basic Proportionality Theorem.\nStep 1: AD/DB=AE/EC\nStep 2: 5/8=10/EC\nStep 3: EC=10×8/5=16\nVerification: the final computed value 16 matches the correct option (c).\nFinal answer: (c) 16\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.bpt",
@@ -174,8 +174,8 @@
         "hi": "एक त्रिभुज की भुजाएँ 9, 13, 15 cm हैं। समरूप दूसरे त्रिभुज की संगत भुजाएँ 6 गुनी हैं। उसका परिमाप (cm) क्या है?"
       },
       "solution": {
-        "en": "Perimeters scale by the same factor as sides.\nP₁=9+13+15=37\nP₂=6×37=222",
-        "hi": "परिमाप भी भुजा अनुपात में बदलता है।\nP₁=9+13+15=37\nP₂=6×37=222"
+        "hi": "विधि: परिमाप भी भुजा अनुपात में बदलता है।\nचरण 1: P₁=9+13+15=37\nचरण 2: P₂=6×37=222\nसत्यापन: गणना का अंतिम मान 222 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 222\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Perimeters scale by the same factor as sides.\nStep 1: P₁=9+13+15=37\nStep 2: P₂=6×37=222\nVerification: the final computed value 222 matches the correct option (c).\nFinal answer: (c) 222\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.perimeter",
@@ -210,8 +210,8 @@
         "hi": "एक त्रिभुज की भुजाएँ 10, 14, 16 cm हैं। समरूप दूसरे त्रिभुज की संगत भुजाएँ 7 गुनी हैं। उसका परिमाप (cm) क्या है?"
       },
       "solution": {
-        "en": "Perimeters scale by the same factor as sides.\nP₁=10+14+16=40\nP₂=7×40=280",
-        "hi": "परिमाप भी भुजा अनुपात में बदलता है।\nP₁=10+14+16=40\nP₂=7×40=280"
+        "hi": "विधि: परिमाप भी भुजा अनुपात में बदलता है।\nचरण 1: P₁=10+14+16=40\nचरण 2: P₂=7×40=280\nसत्यापन: गणना का अंतिम मान 280 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 280\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Perimeters scale by the same factor as sides.\nStep 1: P₁=10+14+16=40\nStep 2: P₂=7×40=280\nVerification: the final computed value 280 matches the correct option (b).\nFinal answer: (b) 280\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.perimeter",
@@ -246,8 +246,8 @@
         "hi": "एक त्रिभुज की भुजाएँ 6, 8, 10 और दूसरे की 24, 32, 40 हैं। सीधे किस कसौटी से समरूपता सिद्ध होती है?"
       },
       "solution": {
-        "en": "24/6=32/8=40/10=4. All corresponding sides are proportional, so SSS applies.",
-        "hi": "24/6=32/8=40/10=4। तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।"
+        "hi": "चरण 1: 24/6=32/8=40/10=4।\nचरण 2: तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।\nअंतिम उत्तर: (d) SSS\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Step 1: 24/6=32/8=40/10=4. All corresponding sides are proportional, so SSS applies.\nFinal answer: (d) SSS\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.sss",
@@ -282,8 +282,8 @@
         "hi": "ΔABC में D∈AB, E∈AC, AD=5, DB=9, AE=15, EC=27 हैं। DE और BC के बारे में कौन-सा निष्कर्ष सही है?"
       },
       "solution": {
-        "en": "AD/DB=5/9; AE/EC=15/27=5/9. The ratios agree; by the converse of BPT, DE∥BC.",
-        "hi": "AD/DB=5/9; AE/EC=15/27=5/9। अनुपात समान हैं; BPT के विलोम से DE∥BC।"
+        "hi": "चरण 1: AD/DB=5/9\nचरण 2: AE/EC=15/27=5/9।\nचरण 3: अनुपात समान हैं; BPT के विलोम से DE∥BC।\nअंतिम उत्तर: (a) DE ∥ BC\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Step 1: AD/DB=5/9; AE/EC=15/27=5/9. The ratios agree; by the converse of BPT, DE∥BC.\nFinal answer: (a) DE ∥ BC\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.bpt-converse",
@@ -318,8 +318,8 @@
         "hi": "ΔABC में D∈AB, E∈AC, AD=6, DB=10, AE=18, EC=30 हैं। DE और BC के बारे में कौन-सा निष्कर्ष सही है?"
       },
       "solution": {
-        "en": "AD/DB=6/10; AE/EC=18/30=6/10. The ratios agree; by the converse of BPT, DE∥BC.",
-        "hi": "AD/DB=6/10; AE/EC=18/30=6/10। अनुपात समान हैं; BPT के विलोम से DE∥BC।"
+        "hi": "चरण 1: AD/DB=6/10\nचरण 2: AE/EC=18/30=6/10।\nचरण 3: अनुपात समान हैं; BPT के विलोम से DE∥BC।\nअंतिम उत्तर: (a) DE ∥ BC\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Step 1: AD/DB=6/10; AE/EC=18/30=6/10. The ratios agree; by the converse of BPT, DE∥BC.\nFinal answer: (a) DE ∥ BC\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.bpt-converse",
@@ -354,8 +354,8 @@
         "hi": "ΔABC में D, E क्रमशः AB, AC पर हैं और DE∥BC। AD=7, DB=10, AE=14 हो तो EC कितना है?"
       },
       "solution": {
-        "en": "Apply the Basic Proportionality Theorem.\nAD/DB=AE/EC\n7/10=14/EC\nEC=14×10/7=20",
-        "hi": "आधारभूत समानुपातिकता प्रमेय लगाएँ।\nAD/DB=AE/EC\n7/10=14/EC\nEC=14×10/7=20"
+        "hi": "विधि: आधारभूत समानुपातिकता प्रमेय लगाएँ।\nचरण 1: AD/DB=AE/EC\nचरण 2: 7/10=14/EC\nचरण 3: EC=14×10/7=20\nसत्यापन: गणना का अंतिम मान 20 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 20\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Apply the Basic Proportionality Theorem.\nStep 1: AD/DB=AE/EC\nStep 2: 7/10=14/EC\nStep 3: EC=14×10/7=20\nVerification: the final computed value 20 matches the correct option (c).\nFinal answer: (c) 20\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.bpt",
@@ -390,8 +390,8 @@
         "hi": "ΔABC ∼ ΔPQR है। AB=4, PQ=12, BC=9 से QR कितना है?"
       },
       "solution": {
-        "en": "Corresponding sides of similar triangles have the same ratio.\nPQ/AB=12/4=3\nQR=9×3=27",
-        "hi": "समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nPQ/AB=12/4=3\nQR=9×3=27"
+        "hi": "विधि: समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nचरण 1: PQ/AB=12/4=3\nचरण 2: QR=9×3=27\nसत्यापन: गणना का अंतिम मान 27 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 27\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Corresponding sides of similar triangles have the same ratio.\nStep 1: PQ/AB=12/4=3\nStep 2: QR=9×3=27\nVerification: the final computed value 27 matches the correct option (b).\nFinal answer: (b) 27\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.similarity-ratio",
@@ -426,8 +426,8 @@
         "hi": "एक त्रिभुज की भुजाएँ 8, 10, 12 और दूसरे की 48, 60, 72 हैं। सीधे किस कसौटी से समरूपता सिद्ध होती है?"
       },
       "solution": {
-        "en": "48/8=60/10=72/12=6. All corresponding sides are proportional, so SSS applies.",
-        "hi": "48/8=60/10=72/12=6। तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।"
+        "hi": "चरण 1: 48/8=60/10=72/12=6।\nचरण 2: तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।\nअंतिम उत्तर: (c) SSS\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Step 1: 48/8=60/10=72/12=6. All corresponding sides are proportional, so SSS applies.\nFinal answer: (c) SSS\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.sss",
@@ -462,8 +462,8 @@
         "hi": "एक त्रिभुज की भुजाएँ 4, 6, 8 और दूसरे की 8, 12, 16 हैं। सीधे किस कसौटी से समरूपता सिद्ध होती है?"
       },
       "solution": {
-        "en": "8/4=12/6=16/8=2. All corresponding sides are proportional, so SSS applies.",
-        "hi": "8/4=12/6=16/8=2। तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।"
+        "hi": "चरण 1: 8/4=12/6=16/8=2।\nचरण 2: तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।\nअंतिम उत्तर: (d) SSS\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Step 1: 8/4=12/6=16/8=2. All corresponding sides are proportional, so SSS applies.\nFinal answer: (d) SSS\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.sss",
@@ -498,8 +498,8 @@
         "hi": "ΔABC में D∈AB, E∈AC, AD=8, DB=12, AE=24, EC=36 हैं। DE और BC के बारे में कौन-सा निष्कर्ष सही है?"
       },
       "solution": {
-        "en": "AD/DB=8/12; AE/EC=24/36=8/12. The ratios agree; by the converse of BPT, DE∥BC.",
-        "hi": "AD/DB=8/12; AE/EC=24/36=8/12। अनुपात समान हैं; BPT के विलोम से DE∥BC।"
+        "hi": "चरण 1: AD/DB=8/12\nचरण 2: AE/EC=24/36=8/12।\nचरण 3: अनुपात समान हैं; BPT के विलोम से DE∥BC।\nअंतिम उत्तर: (b) DE ∥ BC\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Step 1: AD/DB=8/12; AE/EC=24/36=8/12. The ratios agree; by the converse of BPT, DE∥BC.\nFinal answer: (b) DE ∥ BC\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.bpt-converse",
@@ -534,8 +534,8 @@
         "hi": "ΔABC ∼ ΔPQR है। AB=3, PQ=6, BC=8 से QR कितना है?"
       },
       "solution": {
-        "en": "Corresponding sides of similar triangles have the same ratio.\nPQ/AB=6/3=2\nQR=8×2=16",
-        "hi": "समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nPQ/AB=6/3=2\nQR=8×2=16"
+        "hi": "विधि: समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nचरण 1: PQ/AB=6/3=2\nचरण 2: QR=8×2=16\nसत्यापन: गणना का अंतिम मान 16 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 16\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Corresponding sides of similar triangles have the same ratio.\nStep 1: PQ/AB=6/3=2\nStep 2: QR=8×2=16\nVerification: the final computed value 16 matches the correct option (c).\nFinal answer: (c) 16\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.similarity-ratio",
@@ -570,8 +570,8 @@
         "hi": "ΔABC में D, E क्रमशः AB, AC पर हैं और DE∥BC। AD=8, DB=11, AE=16 हो तो EC कितना है?"
       },
       "solution": {
-        "en": "Apply the Basic Proportionality Theorem.\nAD/DB=AE/EC\n8/11=16/EC\nEC=16×11/8=22",
-        "hi": "आधारभूत समानुपातिकता प्रमेय लगाएँ।\nAD/DB=AE/EC\n8/11=16/EC\nEC=16×11/8=22"
+        "hi": "विधि: आधारभूत समानुपातिकता प्रमेय लगाएँ।\nचरण 1: AD/DB=AE/EC\nचरण 2: 8/11=16/EC\nचरण 3: EC=16×11/8=22\nसत्यापन: गणना का अंतिम मान 22 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 22\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Apply the Basic Proportionality Theorem.\nStep 1: AD/DB=AE/EC\nStep 2: 8/11=16/EC\nStep 3: EC=16×11/8=22\nVerification: the final computed value 22 matches the correct option (a).\nFinal answer: (a) 22\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.bpt",
@@ -606,8 +606,8 @@
         "hi": "ΔABC ∼ ΔPQR है। AB=5, PQ=20, BC=10 से QR कितना है?"
       },
       "solution": {
-        "en": "Corresponding sides of similar triangles have the same ratio.\nPQ/AB=20/5=4\nQR=10×4=40",
-        "hi": "समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nPQ/AB=20/5=4\nQR=10×4=40"
+        "hi": "विधि: समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nचरण 1: PQ/AB=20/5=4\nचरण 2: QR=10×4=40\nसत्यापन: गणना का अंतिम मान 40 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 40\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Corresponding sides of similar triangles have the same ratio.\nStep 1: PQ/AB=20/5=4\nStep 2: QR=10×4=40\nVerification: the final computed value 40 matches the correct option (b).\nFinal answer: (b) 40\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.similarity-ratio",
@@ -642,8 +642,8 @@
         "hi": "ΔABC में D∈AB, E∈AC, AD=7, DB=11, AE=21, EC=33 हैं। DE और BC के बारे में कौन-सा निष्कर्ष सही है?"
       },
       "solution": {
-        "en": "AD/DB=7/11; AE/EC=21/33=7/11. The ratios agree; by the converse of BPT, DE∥BC.",
-        "hi": "AD/DB=7/11; AE/EC=21/33=7/11। अनुपात समान हैं; BPT के विलोम से DE∥BC।"
+        "hi": "चरण 1: AD/DB=7/11\nचरण 2: AE/EC=21/33=7/11।\nचरण 3: अनुपात समान हैं; BPT के विलोम से DE∥BC।\nअंतिम उत्तर: (b) DE ∥ BC\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Step 1: AD/DB=7/11; AE/EC=21/33=7/11. The ratios agree; by the converse of BPT, DE∥BC.\nFinal answer: (b) DE ∥ BC\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.bpt-converse",
@@ -678,8 +678,8 @@
         "hi": "ΔABC में D, E क्रमशः AB, AC पर हैं और DE∥BC। AD=4, DB=7, AE=8 हो तो EC कितना है?"
       },
       "solution": {
-        "en": "Apply the Basic Proportionality Theorem.\nAD/DB=AE/EC\n4/7=8/EC\nEC=8×7/4=14",
-        "hi": "आधारभूत समानुपातिकता प्रमेय लगाएँ।\nAD/DB=AE/EC\n4/7=8/EC\nEC=8×7/4=14"
+        "hi": "विधि: आधारभूत समानुपातिकता प्रमेय लगाएँ।\nचरण 1: AD/DB=AE/EC\nचरण 2: 4/7=8/EC\nचरण 3: EC=8×7/4=14\nसत्यापन: गणना का अंतिम मान 14 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 14\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Apply the Basic Proportionality Theorem.\nStep 1: AD/DB=AE/EC\nStep 2: 4/7=8/EC\nStep 3: EC=8×7/4=14\nVerification: the final computed value 14 matches the correct option (a).\nFinal answer: (a) 14\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.bpt",
@@ -714,8 +714,8 @@
         "hi": "ΔABC ∼ ΔPQR। ∠A=47°, ∠B=71° हो तो ∠R कितने अंश का है?"
       },
       "solution": {
-        "en": "Triangle angles sum to 180° and corresponding angles are equal.\n∠C=180°−47°−71°=62°\n∠R=∠C=62°",
-        "hi": "त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\n∠C=180°−47°−71°=62°\n∠R=∠C=62°"
+        "hi": "विधि: त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\nचरण 1: ∠C=180°−47°−71°=62°\nचरण 2: ∠R=∠C=62°\nसत्यापन: गणना का अंतिम मान 62 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 62\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Triangle angles sum to 180° and corresponding angles are equal.\nStep 1: ∠C=180°−47°−71°=62°\nStep 2: ∠R=∠C=62°\nVerification: the final computed value 62 matches the correct option (d).\nFinal answer: (d) 62\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.angles",
@@ -750,8 +750,8 @@
         "hi": "ΔABC ∼ ΔPQR। ∠A=35°, ∠B=65° हो तो ∠R कितने अंश का है?"
       },
       "solution": {
-        "en": "Triangle angles sum to 180° and corresponding angles are equal.\n∠C=180°−35°−65°=80°\n∠R=∠C=80°",
-        "hi": "त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\n∠C=180°−35°−65°=80°\n∠R=∠C=80°"
+        "hi": "विधि: त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\nचरण 1: ∠C=180°−35°−65°=80°\nचरण 2: ∠R=∠C=80°\nसत्यापन: गणना का अंतिम मान 80 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 80\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Triangle angles sum to 180° and corresponding angles are equal.\nStep 1: ∠C=180°−35°−65°=80°\nStep 2: ∠R=∠C=80°\nVerification: the final computed value 80 matches the correct option (c).\nFinal answer: (c) 80\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.angles",
@@ -786,8 +786,8 @@
         "hi": "ΔABC ∼ ΔPQR। ∠A=39°, ∠B=67° हो तो ∠R कितने अंश का है?"
       },
       "solution": {
-        "en": "Triangle angles sum to 180° and corresponding angles are equal.\n∠C=180°−39°−67°=74°\n∠R=∠C=74°",
-        "hi": "त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\n∠C=180°−39°−67°=74°\n∠R=∠C=74°"
+        "hi": "विधि: त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\nचरण 1: ∠C=180°−39°−67°=74°\nचरण 2: ∠R=∠C=74°\nसत्यापन: गणना का अंतिम मान 74 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 74\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Triangle angles sum to 180° and corresponding angles are equal.\nStep 1: ∠C=180°−39°−67°=74°\nStep 2: ∠R=∠C=74°\nVerification: the final computed value 74 matches the correct option (d).\nFinal answer: (d) 74\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.angles",
@@ -822,8 +822,8 @@
         "hi": "ΔABC में D∈AB, E∈AC, AD=9, DB=13, AE=27, EC=39 हैं। DE और BC के बारे में कौन-सा निष्कर्ष सही है?"
       },
       "solution": {
-        "en": "AD/DB=9/13; AE/EC=27/39=9/13. The ratios agree; by the converse of BPT, DE∥BC.",
-        "hi": "AD/DB=9/13; AE/EC=27/39=9/13। अनुपात समान हैं; BPT के विलोम से DE∥BC।"
+        "hi": "चरण 1: AD/DB=9/13\nचरण 2: AE/EC=27/39=9/13।\nचरण 3: अनुपात समान हैं; BPT के विलोम से DE∥BC।\nअंतिम उत्तर: (b) DE ∥ BC\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Step 1: AD/DB=9/13; AE/EC=27/39=9/13. The ratios agree; by the converse of BPT, DE∥BC.\nFinal answer: (b) DE ∥ BC\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.bpt-converse",
@@ -858,8 +858,8 @@
         "hi": "ΔABC में D, E क्रमशः AB, AC पर हैं और DE∥BC। AD=6, DB=9, AE=12 हो तो EC कितना है?"
       },
       "solution": {
-        "en": "Apply the Basic Proportionality Theorem.\nAD/DB=AE/EC\n6/9=12/EC\nEC=12×9/6=18",
-        "hi": "आधारभूत समानुपातिकता प्रमेय लगाएँ।\nAD/DB=AE/EC\n6/9=12/EC\nEC=12×9/6=18"
+        "hi": "विधि: आधारभूत समानुपातिकता प्रमेय लगाएँ।\nचरण 1: AD/DB=AE/EC\nचरण 2: 6/9=12/EC\nचरण 3: EC=12×9/6=18\nसत्यापन: गणना का अंतिम मान 18 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 18\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Apply the Basic Proportionality Theorem.\nStep 1: AD/DB=AE/EC\nStep 2: 6/9=12/EC\nStep 3: EC=12×9/6=18\nVerification: the final computed value 18 matches the correct option (b).\nFinal answer: (b) 18\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.bpt",
@@ -894,8 +894,8 @@
         "hi": "एक त्रिभुज की भुजाएँ 5, 7, 9 और दूसरे की 15, 21, 27 हैं। सीधे किस कसौटी से समरूपता सिद्ध होती है?"
       },
       "solution": {
-        "en": "15/5=21/7=27/9=3. All corresponding sides are proportional, so SSS applies.",
-        "hi": "15/5=21/7=27/9=3। तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।"
+        "hi": "चरण 1: 15/5=21/7=27/9=3।\nचरण 2: तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।\nअंतिम उत्तर: (a) SSS\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Step 1: 15/5=21/7=27/9=3. All corresponding sides are proportional, so SSS applies.\nFinal answer: (a) SSS\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.sss",
@@ -930,8 +930,8 @@
         "hi": "एक त्रिभुज की भुजाएँ 7, 9, 11 और दूसरे की 35, 45, 55 हैं। सीधे किस कसौटी से समरूपता सिद्ध होती है?"
       },
       "solution": {
-        "en": "35/7=45/9=55/11=5. All corresponding sides are proportional, so SSS applies.",
-        "hi": "35/7=45/9=55/11=5। तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।"
+        "hi": "चरण 1: 35/7=45/9=55/11=5।\nचरण 2: तीनों संगत भुजाएँ समानुपाती हैं, अतः SSS।\nअंतिम उत्तर: (c) SSS\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Step 1: 35/7=45/9=55/11=5. All corresponding sides are proportional, so SSS applies.\nFinal answer: (c) SSS\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.sss",
@@ -966,8 +966,8 @@
         "hi": "ΔABC ∼ ΔPQR। ∠A=31°, ∠B=63° हो तो ∠R कितने अंश का है?"
       },
       "solution": {
-        "en": "Triangle angles sum to 180° and corresponding angles are equal.\n∠C=180°−31°−63°=86°\n∠R=∠C=86°",
-        "hi": "त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\n∠C=180°−31°−63°=86°\n∠R=∠C=86°"
+        "hi": "विधि: त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\nचरण 1: ∠C=180°−31°−63°=86°\nचरण 2: ∠R=∠C=86°\nसत्यापन: गणना का अंतिम मान 86 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 86\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Triangle angles sum to 180° and corresponding angles are equal.\nStep 1: ∠C=180°−31°−63°=86°\nStep 2: ∠R=∠C=86°\nVerification: the final computed value 86 matches the correct option (d).\nFinal answer: (d) 86\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.angles",
@@ -1002,8 +1002,8 @@
         "hi": "ΔABC ∼ ΔPQR है। AB=7, PQ=42, BC=12 से QR कितना है?"
       },
       "solution": {
-        "en": "Corresponding sides of similar triangles have the same ratio.\nPQ/AB=42/7=6\nQR=12×6=72",
-        "hi": "समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nPQ/AB=42/7=6\nQR=12×6=72"
+        "hi": "विधि: समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nचरण 1: PQ/AB=42/7=6\nचरण 2: QR=12×6=72\nसत्यापन: गणना का अंतिम मान 72 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 72\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Corresponding sides of similar triangles have the same ratio.\nStep 1: PQ/AB=42/7=6\nStep 2: QR=12×6=72\nVerification: the final computed value 72 matches the correct option (a).\nFinal answer: (a) 72\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.similarity-ratio",
@@ -1038,8 +1038,8 @@
         "hi": "ΔABC ∼ ΔPQR। ∠A=43°, ∠B=69° हो तो ∠R कितने अंश का है?"
       },
       "solution": {
-        "en": "Triangle angles sum to 180° and corresponding angles are equal.\n∠C=180°−43°−69°=68°\n∠R=∠C=68°",
-        "hi": "त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\n∠C=180°−43°−69°=68°\n∠R=∠C=68°"
+        "hi": "विधि: त्रिभुज के कोणों का योग 180° और संगत कोण बराबर होते हैं।\nचरण 1: ∠C=180°−43°−69°=68°\nचरण 2: ∠R=∠C=68°\nसत्यापन: गणना का अंतिम मान 68 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 68\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Triangle angles sum to 180° and corresponding angles are equal.\nStep 1: ∠C=180°−43°−69°=68°\nStep 2: ∠R=∠C=68°\nVerification: the final computed value 68 matches the correct option (b).\nFinal answer: (b) 68\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.angles",
@@ -1074,8 +1074,8 @@
         "hi": "ΔABC ∼ ΔPQR है। AB=6, PQ=30, BC=11 से QR कितना है?"
       },
       "solution": {
-        "en": "Corresponding sides of similar triangles have the same ratio.\nPQ/AB=30/6=5\nQR=11×5=55",
-        "hi": "समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nPQ/AB=30/6=5\nQR=11×5=55"
+        "hi": "विधि: समरूप त्रिभुजों की संगत भुजाओं का अनुपात समान है।\nचरण 1: PQ/AB=30/6=5\nचरण 2: QR=11×5=55\nसत्यापन: गणना का अंतिम मान 55 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 55\nयाद रखो: समरूप त्रिभुजों में संगत भुजाएँ समानुपाती और संगत कोण बराबर होते हैं; क्षेत्रफलों का अनुपात संगत भुजाओं के वर्गों का अनुपात होता है।",
+        "en": "Method: Corresponding sides of similar triangles have the same ratio.\nStep 1: PQ/AB=30/6=5\nStep 2: QR=11×5=55\nVerification: the final computed value 55 matches the correct option (a).\nFinal answer: (a) 55\nRemember: In similar triangles corresponding sides are proportional and corresponding angles equal; areas are in the ratio of squares of corresponding sides."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH06.similarity-ratio",

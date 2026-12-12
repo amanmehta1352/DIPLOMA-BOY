@@ -30,8 +30,8 @@
         "hi": "4x+3y=36 रेखा x-अक्ष को किस बिंदु पर काटती है?"
       },
       "solution": {
-        "en": "On the x-axis, y=0.\ny=0 ⇒ 4x=36 ⇒ x=9",
-        "hi": "x-अक्ष पर y=0 होता है।\ny=0 ⇒ 4x=36 ⇒ x=9"
+        "hi": "चरण 1: x-अक्ष पर y=0 होता है।\nचरण 2: y=0 ⇒ 4x=36 ⇒ x=9\nअंतिम उत्तर: (d) (9, 0)\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Step 1: On the x-axis, y=0.\nStep 2: y=0 ⇒ 4x=36 ⇒ x=9\nFinal answer: (d) (9, 0)\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.graph-intercept",
@@ -66,8 +66,8 @@
         "hi": "(9, 4) किस समीकरण को संतुष्ट करता है?"
       },
       "solution": {
-        "en": "Substitute the coordinates into the left side.\n4×9+3×4=48",
-        "hi": "दिए गए निर्देशांक को बाएँ पक्ष में रखें।\n4×9+3×4=48"
+        "hi": "विधि: दिए गए निर्देशांक को बाएँ पक्ष में रखें।\nचरण 1: 4×9+3×4=48\nअंतिम उत्तर: (d) 4x+3y=48\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Substitute the coordinates into the left side.\nStep 1: 4×9+3×4=48\nFinal answer: (d) 4x+3y=48\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.verification",
@@ -102,8 +102,8 @@
         "hi": "5x+y=61, 7x−y=71 का हल चुनें।"
       },
       "solution": {
-        "en": "Isolate y from the first equation and substitute it into the second.\ny=61−5x\n7x−(61−5x)=71\n(12)x=132 ⇒ x=11; y=6",
-        "hi": "पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\ny=61−5x\n7x−(61−5x)=71\n(12)x=132 ⇒ x=11; y=6"
+        "hi": "विधि: पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\nचरण 1: y=61−5x\nचरण 2: 7x−(61−5x)=71\nचरण 3: (12)x=132 ⇒ x=11\nचरण 4: y=6\nअंतिम उत्तर: (a) (11, 6)\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Isolate y from the first equation and substitute it into the second.\nStep 1: y=61−5x\nStep 2: 7x−(61−5x)=71\nStep 3: (12)x=132 ⇒ x=11\nStep 4: y=6\nFinal answer: (a) (11, 6)\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.substitution",
@@ -138,8 +138,8 @@
         "hi": "3 पेंसिल व 2 पेन ₹40 के हैं; 2 पेंसिल व 3 पेन ₹35 के हैं। एक पेंसिल की कीमत (₹) क्या है?"
       },
       "solution": {
-        "en": "Let p,q be pencil and pen prices; eliminate q.\n3p+2q=40; 2p+3q=35\n9p+6q=120; 4p+6q=70\n5p=50 ⇒ p=10",
-        "hi": "पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\n3p+2q=40; 2p+3q=35\n9p+6q=120; 4p+6q=70\n5p=50 ⇒ p=10"
+        "hi": "दिया है: 3 पेंसिल व 2 पेन ₹40 के हैं; 2 पेंसिल व 3 पेन ₹35 के हैं।\nचरण 1 — अज्ञात मानना\nमाना एक पेंसिल की कीमत ₹x और एक पेन की कीमत ₹y है।\nचरण 2 — समीकरण बनाना\n3x + 2y = 40 …(1)\n2x + 3y = 35 …(2)\nचरण 3 — y के गुणांक बराबर करना\nसमीकरण (1) को 3 से और समीकरण (2) को 2 से गुणा करने पर:\n9x + 6y = 120 …(3)\n4x + 6y = 70 …(4)\nचरण 4 — विलोपन से x निकालना\nसमीकरण (3) में से (4) घटाने पर y समाप्त हो जाता है:\n5x = 50\nx = 50/5\n【x = 10】\nचरण 5 — पेन की कीमत निकालना\nx = 10 समीकरण (1) में रखने पर:\n3(10) + 2y = 40\n30 + 2y = 40 ⇒ 2y = 10 ⇒ y = 5\n【y = 5】\nचरण 6 — सत्यापन\nपहली शर्त: 3 × 10 + 2 × 5 = 30 + 10 = 40 ✓\nदूसरी शर्त: 2 × 10 + 3 × 5 = 20 + 15 = 35 ✓\nसभी विकल्पों की जाँच:\nविकल्प | पेंसिल (₹) | पेन (₹) | 2 पेंसिल + 3 पेन (₹) | परिणाम\n(a) | 5 | 12.50 | 47.50 | ✗ (35 नहीं)\n(b) | 10 | 5 | 35 | ✓\n(c) | 11 | 3.50 | 32.50 | ✗ (35 नहीं)\n(d) | 9 | 6.50 | 37.50 | ✗ (35 नहीं)\nअंतिम उत्तर: विकल्प (b) — पेंसिल ₹10, पेन ₹5\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से चर समाप्त किया जाता है; हल को दोनों शर्तों में रखकर जाँचो।",
+        "en": "Given: 3 pencils and 2 pens cost ₹40; 2 pencils and 3 pens cost ₹35.\nStep 1 — Assume the unknowns\nLet one pencil cost ₹x and one pen cost ₹y.\nStep 2 — Form the equations\n3x + 2y = 40 …(1)\n2x + 3y = 35 …(2)\nStep 3 — Equalise the coefficients of y\nMultiply equation (1) by 3 and equation (2) by 2:\n9x + 6y = 120 …(3)\n4x + 6y = 70 …(4)\nStep 4 — Eliminate y to find x\nSubtracting (4) from (3) removes y:\n5x = 50\nx = 50/5\n【x = 10】\nStep 5 — Find the price of a pen\nPutting x = 10 in equation (1):\n3(10) + 2y = 40\n30 + 2y = 40 ⇒ 2y = 10 ⇒ y = 5\n【y = 5】\nStep 6 — Verification\nFirst condition: 3 × 10 + 2 × 5 = 30 + 10 = 40 ✓\nSecond condition: 2 × 10 + 3 × 5 = 20 + 15 = 35 ✓\nChecking all options:\nOption | Pencil (₹) | Pen (₹) | 2 pencils + 3 pens (₹) | Result\n(a) | 5 | 12.50 | 47.50 | ✗ (not 35)\n(b) | 10 | 5 | 35 | ✓\n(c) | 11 | 3.50 | 32.50 | ✗ (not 35)\n(d) | 9 | 6.50 | 37.50 | ✗ (not 35)\nFinal answer: option (b) — pencil ₹10, pen ₹5\nRemember: in elimination, equalise a coefficient and add/subtract to remove a variable; check the solution in both conditions."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.word-problem",
@@ -174,8 +174,8 @@
         "hi": "(11, 6) किस समीकरण को संतुष्ट करता है?"
       },
       "solution": {
-        "en": "Substitute the coordinates into the left side.\n6×11+5×6=96",
-        "hi": "दिए गए निर्देशांक को बाएँ पक्ष में रखें।\n6×11+5×6=96"
+        "hi": "विधि: दिए गए निर्देशांक को बाएँ पक्ष में रखें।\nचरण 1: 6×11+5×6=96\nअंतिम उत्तर: (a) 6x+5y=96\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Substitute the coordinates into the left side.\nStep 1: 6×11+5×6=96\nFinal answer: (a) 6x+5y=96\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.verification",
@@ -210,8 +210,8 @@
         "hi": "6x+8y=10 तथा 12x+16y=21 के वास्तविक हलों की संख्या क्या है?"
       },
       "solution": {
-        "en": "The left sides are proportional but the right sides are not; the lines are distinct and parallel.\n2×10=20 ≠ 21",
-        "hi": "बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\n2×10=20 ≠ 21"
+        "hi": "विधि: बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\nचरण 1: 2×10=20 ≠ 21\nअंतिम उत्तर: (b) 0\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: The left sides are proportional but the right sides are not; the lines are distinct and parallel.\nStep 1: 2×10=20 ≠ 21\nFinal answer: (b) 0\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.consistency",
@@ -246,8 +246,8 @@
         "hi": "2x+y=19, 4x−y=29 का हल चुनें।"
       },
       "solution": {
-        "en": "Isolate y from the first equation and substitute it into the second.\ny=19−2x\n4x−(19−2x)=29\n(6)x=48 ⇒ x=8; y=3",
-        "hi": "पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\ny=19−2x\n4x−(19−2x)=29\n(6)x=48 ⇒ x=8; y=3"
+        "hi": "विधि: पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\nचरण 1: y=19−2x\nचरण 2: 4x−(19−2x)=29\nचरण 3: (6)x=48 ⇒ x=8\nचरण 4: y=3\nअंतिम उत्तर: (a) (8, 3)\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Isolate y from the first equation and substitute it into the second.\nStep 1: y=19−2x\nStep 2: 4x−(19−2x)=29\nStep 3: (6)x=48 ⇒ x=8\nStep 4: y=3\nFinal answer: (a) (8, 3)\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.substitution",
@@ -282,8 +282,8 @@
         "hi": "3x+5y=7 तथा 6x+10y=15 के वास्तविक हलों की संख्या क्या है?"
       },
       "solution": {
-        "en": "The left sides are proportional but the right sides are not; the lines are distinct and parallel.\n2×7=14 ≠ 15",
-        "hi": "बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\n2×7=14 ≠ 15"
+        "hi": "विधि: बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\nचरण 1: 2×7=14 ≠ 15\nअंतिम उत्तर: (b) 0\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: The left sides are proportional but the right sides are not; the lines are distinct and parallel.\nStep 1: 2×7=14 ≠ 15\nFinal answer: (b) 0\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.consistency",
@@ -318,8 +318,8 @@
         "hi": "3x+2y=24 रेखा x-अक्ष को किस बिंदु पर काटती है?"
       },
       "solution": {
-        "en": "On the x-axis, y=0.\ny=0 ⇒ 3x=24 ⇒ x=8",
-        "hi": "x-अक्ष पर y=0 होता है।\ny=0 ⇒ 3x=24 ⇒ x=8"
+        "hi": "चरण 1: x-अक्ष पर y=0 होता है।\nचरण 2: y=0 ⇒ 3x=24 ⇒ x=8\nअंतिम उत्तर: (b) (8, 0)\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Step 1: On the x-axis, y=0.\nStep 2: y=0 ⇒ 3x=24 ⇒ x=8\nFinal answer: (b) (8, 0)\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.graph-intercept",
@@ -354,8 +354,8 @@
         "hi": "3 पेंसिल व 2 पेन ₹55 के हैं; 2 पेंसिल व 3 पेन ₹50 के हैं। एक पेंसिल की कीमत (₹) क्या है?"
       },
       "solution": {
-        "en": "Let p,q be pencil and pen prices; eliminate q.\n3p+2q=55; 2p+3q=50\n9p+6q=165; 4p+6q=100\n5p=65 ⇒ p=13",
-        "hi": "पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\n3p+2q=55; 2p+3q=50\n9p+6q=165; 4p+6q=100\n5p=65 ⇒ p=13"
+        "hi": "विधि: पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\nचरण 1: 3p+2q=55\nचरण 2: 2p+3q=50\nचरण 3: 9p+6q=165\nचरण 4: 4p+6q=100\nचरण 5: 5p=65 ⇒ p=13\nसत्यापन: गणना का अंतिम मान 13 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 13\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Let p,q be pencil and pen prices; eliminate q.\nStep 1: 3p+2q=55\nStep 2: 2p+3q=50\nStep 3: 9p+6q=165\nStep 4: 4p+6q=100\nStep 5: 5p=65 ⇒ p=13\nVerification: the final computed value 13 matches the correct option (c).\nFinal answer: (c) 13\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.word-problem",
@@ -390,8 +390,8 @@
         "hi": "(12, 7) किस समीकरण को संतुष्ट करता है?"
       },
       "solution": {
-        "en": "Substitute the coordinates into the left side.\n7×12+6×7=126",
-        "hi": "दिए गए निर्देशांक को बाएँ पक्ष में रखें।\n7×12+6×7=126"
+        "hi": "विधि: दिए गए निर्देशांक को बाएँ पक्ष में रखें।\nचरण 1: 7×12+6×7=126\nअंतिम उत्तर: (c) 7x+6y=126\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Substitute the coordinates into the left side.\nStep 1: 7×12+6×7=126\nFinal answer: (c) 7x+6y=126\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.verification",
@@ -426,8 +426,8 @@
         "hi": "7x+6y=84 रेखा x-अक्ष को किस बिंदु पर काटती है?"
       },
       "solution": {
-        "en": "On the x-axis, y=0.\ny=0 ⇒ 7x=84 ⇒ x=12",
-        "hi": "x-अक्ष पर y=0 होता है।\ny=0 ⇒ 7x=84 ⇒ x=12"
+        "hi": "चरण 1: x-अक्ष पर y=0 होता है।\nचरण 2: y=0 ⇒ 7x=84 ⇒ x=12\nअंतिम उत्तर: (a) (12, 0)\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Step 1: On the x-axis, y=0.\nStep 2: y=0 ⇒ 7x=84 ⇒ x=12\nFinal answer: (a) (12, 0)\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.graph-intercept",
@@ -462,8 +462,8 @@
         "hi": "x+y=15 और x−y=5 में x का मान क्या है?"
       },
       "solution": {
-        "en": "Add both equations to eliminate y.\n2x=15+5=20\nx=10",
-        "hi": "दोनों समीकरण जोड़कर y हटाएँ।\n2x=15+5=20\nx=10"
+        "hi": "विधि: दोनों समीकरण जोड़कर y हटाएँ।\nचरण 1: 2x=15+5=20\nचरण 2: x=10\nसत्यापन: गणना का अंतिम मान 10 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 10\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Add both equations to eliminate y.\nStep 1: 2x=15+5=20\nStep 2: x=10\nVerification: the final computed value 10 matches the correct option (d).\nFinal answer: (d) 10\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.elimination",
@@ -498,8 +498,8 @@
         "hi": "x+y=13 और x−y=5 में x का मान क्या है?"
       },
       "solution": {
-        "en": "Add both equations to eliminate y.\n2x=13+5=18\nx=9",
-        "hi": "दोनों समीकरण जोड़कर y हटाएँ।\n2x=13+5=18\nx=9"
+        "hi": "विधि: दोनों समीकरण जोड़कर y हटाएँ।\nचरण 1: 2x=13+5=18\nचरण 2: x=9\nसत्यापन: गणना का अंतिम मान 9 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 9\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Add both equations to eliminate y.\nStep 1: 2x=13+5=18\nStep 2: x=9\nVerification: the final computed value 9 matches the correct option (d).\nFinal answer: (d) 9\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.elimination",
@@ -534,8 +534,8 @@
         "hi": "x+y=11 और x−y=5 में x का मान क्या है?"
       },
       "solution": {
-        "en": "Add both equations to eliminate y.\n2x=11+5=16\nx=8",
-        "hi": "दोनों समीकरण जोड़कर y हटाएँ।\n2x=11+5=16\nx=8"
+        "hi": "विधि: दोनों समीकरण जोड़कर y हटाएँ।\nचरण 1: 2x=11+5=16\nचरण 2: x=8\nसत्यापन: गणना का अंतिम मान 8 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 8\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Add both equations to eliminate y.\nStep 1: 2x=11+5=16\nStep 2: x=8\nVerification: the final computed value 8 matches the correct option (c).\nFinal answer: (c) 8\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.elimination",
@@ -570,8 +570,8 @@
         "hi": "6x+y=79, 8x−y=89 का हल चुनें।"
       },
       "solution": {
-        "en": "Isolate y from the first equation and substitute it into the second.\ny=79−6x\n8x−(79−6x)=89\n(14)x=168 ⇒ x=12; y=7",
-        "hi": "पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\ny=79−6x\n8x−(79−6x)=89\n(14)x=168 ⇒ x=12; y=7"
+        "hi": "विधि: पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\nचरण 1: y=79−6x\nचरण 2: 8x−(79−6x)=89\nचरण 3: (14)x=168 ⇒ x=12\nचरण 4: y=7\nअंतिम उत्तर: (a) (12, 7)\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Isolate y from the first equation and substitute it into the second.\nStep 1: y=79−6x\nStep 2: 8x−(79−6x)=89\nStep 3: (14)x=168 ⇒ x=12\nStep 4: y=7\nFinal answer: (a) (12, 7)\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.substitution",
@@ -606,8 +606,8 @@
         "hi": "x+y=17 और x−y=5 में x का मान क्या है?"
       },
       "solution": {
-        "en": "Add both equations to eliminate y.\n2x=17+5=22\nx=11",
-        "hi": "दोनों समीकरण जोड़कर y हटाएँ।\n2x=17+5=22\nx=11"
+        "hi": "विधि: दोनों समीकरण जोड़कर y हटाएँ।\nचरण 1: 2x=17+5=22\nचरण 2: x=11\nसत्यापन: गणना का अंतिम मान 11 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 11\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Add both equations to eliminate y.\nStep 1: 2x=17+5=22\nStep 2: x=11\nVerification: the final computed value 11 matches the correct option (d).\nFinal answer: (d) 11\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.elimination",
@@ -642,8 +642,8 @@
         "hi": "x+y=19 और x−y=5 में x का मान क्या है?"
       },
       "solution": {
-        "en": "Add both equations to eliminate y.\n2x=19+5=24\nx=12",
-        "hi": "दोनों समीकरण जोड़कर y हटाएँ।\n2x=19+5=24\nx=12"
+        "hi": "विधि: दोनों समीकरण जोड़कर y हटाएँ।\nचरण 1: 2x=19+5=24\nचरण 2: x=12\nसत्यापन: गणना का अंतिम मान 12 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 12\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Add both equations to eliminate y.\nStep 1: 2x=19+5=24\nStep 2: x=12\nVerification: the final computed value 12 matches the correct option (c).\nFinal answer: (c) 12\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.elimination",
@@ -678,8 +678,8 @@
         "hi": "(8, 3) किस समीकरण को संतुष्ट करता है?"
       },
       "solution": {
-        "en": "Substitute the coordinates into the left side.\n3×8+2×3=30",
-        "hi": "दिए गए निर्देशांक को बाएँ पक्ष में रखें।\n3×8+2×3=30"
+        "hi": "विधि: दिए गए निर्देशांक को बाएँ पक्ष में रखें।\nचरण 1: 3×8+2×3=30\nअंतिम उत्तर: (c) 3x+2y=30\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Substitute the coordinates into the left side.\nStep 1: 3×8+2×3=30\nFinal answer: (c) 3x+2y=30\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.verification",
@@ -714,8 +714,8 @@
         "hi": "3 पेंसिल व 2 पेन ₹45 के हैं; 2 पेंसिल व 3 पेन ₹40 के हैं। एक पेंसिल की कीमत (₹) क्या है?"
       },
       "solution": {
-        "en": "Let p,q be pencil and pen prices; eliminate q.\n3p+2q=45; 2p+3q=40\n9p+6q=135; 4p+6q=80\n5p=55 ⇒ p=11",
-        "hi": "पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\n3p+2q=45; 2p+3q=40\n9p+6q=135; 4p+6q=80\n5p=55 ⇒ p=11"
+        "hi": "विधि: पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\nचरण 1: 3p+2q=45\nचरण 2: 2p+3q=40\nचरण 3: 9p+6q=135\nचरण 4: 4p+6q=80\nचरण 5: 5p=55 ⇒ p=11\nसत्यापन: गणना का अंतिम मान 11 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 11\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Let p,q be pencil and pen prices; eliminate q.\nStep 1: 3p+2q=45\nStep 2: 2p+3q=40\nStep 3: 9p+6q=135\nStep 4: 4p+6q=80\nStep 5: 5p=55 ⇒ p=11\nVerification: the final computed value 11 matches the correct option (c).\nFinal answer: (c) 11\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.word-problem",
@@ -750,8 +750,8 @@
         "hi": "(10, 5) किस समीकरण को संतुष्ट करता है?"
       },
       "solution": {
-        "en": "Substitute the coordinates into the left side.\n5×10+4×5=70",
-        "hi": "दिए गए निर्देशांक को बाएँ पक्ष में रखें।\n5×10+4×5=70"
+        "hi": "विधि: दिए गए निर्देशांक को बाएँ पक्ष में रखें।\nचरण 1: 5×10+4×5=70\nअंतिम उत्तर: (d) 5x+4y=70\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Substitute the coordinates into the left side.\nStep 1: 5×10+4×5=70\nFinal answer: (d) 5x+4y=70\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.verification",
@@ -786,8 +786,8 @@
         "hi": "3 पेंसिल व 2 पेन ₹35 के हैं; 2 पेंसिल व 3 पेन ₹30 के हैं। एक पेंसिल की कीमत (₹) क्या है?"
       },
       "solution": {
-        "en": "Let p,q be pencil and pen prices; eliminate q.\n3p+2q=35; 2p+3q=30\n9p+6q=105; 4p+6q=60\n5p=45 ⇒ p=9",
-        "hi": "पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\n3p+2q=35; 2p+3q=30\n9p+6q=105; 4p+6q=60\n5p=45 ⇒ p=9"
+        "hi": "विधि: पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\nचरण 1: 3p+2q=35\nचरण 2: 2p+3q=30\nचरण 3: 9p+6q=105\nचरण 4: 4p+6q=60\nचरण 5: 5p=45 ⇒ p=9\nसत्यापन: गणना का अंतिम मान 9 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 9\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Let p,q be pencil and pen prices; eliminate q.\nStep 1: 3p+2q=35\nStep 2: 2p+3q=30\nStep 3: 9p+6q=105\nStep 4: 4p+6q=60\nStep 5: 5p=45 ⇒ p=9\nVerification: the final computed value 9 matches the correct option (c).\nFinal answer: (c) 9\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.word-problem",
@@ -822,8 +822,8 @@
         "hi": "5x+4y=50 रेखा x-अक्ष को किस बिंदु पर काटती है?"
       },
       "solution": {
-        "en": "On the x-axis, y=0.\ny=0 ⇒ 5x=50 ⇒ x=10",
-        "hi": "x-अक्ष पर y=0 होता है।\ny=0 ⇒ 5x=50 ⇒ x=10"
+        "hi": "चरण 1: x-अक्ष पर y=0 होता है।\nचरण 2: y=0 ⇒ 5x=50 ⇒ x=10\nअंतिम उत्तर: (b) (10, 0)\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Step 1: On the x-axis, y=0.\nStep 2: y=0 ⇒ 5x=50 ⇒ x=10\nFinal answer: (b) (10, 0)\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.graph-intercept",
@@ -858,8 +858,8 @@
         "hi": "3x+y=31, 5x−y=41 का हल चुनें।"
       },
       "solution": {
-        "en": "Isolate y from the first equation and substitute it into the second.\ny=31−3x\n5x−(31−3x)=41\n(8)x=72 ⇒ x=9; y=4",
-        "hi": "पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\ny=31−3x\n5x−(31−3x)=41\n(8)x=72 ⇒ x=9; y=4"
+        "hi": "विधि: पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\nचरण 1: y=31−3x\nचरण 2: 5x−(31−3x)=41\nचरण 3: (8)x=72 ⇒ x=9\nचरण 4: y=4\nअंतिम उत्तर: (a) (9, 4)\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Isolate y from the first equation and substitute it into the second.\nStep 1: y=31−3x\nStep 2: 5x−(31−3x)=41\nStep 3: (8)x=72 ⇒ x=9\nStep 4: y=4\nFinal answer: (a) (9, 4)\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.substitution",
@@ -894,8 +894,8 @@
         "hi": "7x+9y=11 तथा 14x+18y=23 के वास्तविक हलों की संख्या क्या है?"
       },
       "solution": {
-        "en": "The left sides are proportional but the right sides are not; the lines are distinct and parallel.\n2×11=22 ≠ 23",
-        "hi": "बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\n2×11=22 ≠ 23"
+        "hi": "विधि: बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\nचरण 1: 2×11=22 ≠ 23\nअंतिम उत्तर: (d) 0\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: The left sides are proportional but the right sides are not; the lines are distinct and parallel.\nStep 1: 2×11=22 ≠ 23\nFinal answer: (d) 0\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.consistency",
@@ -930,8 +930,8 @@
         "hi": "4x+6y=8 तथा 8x+12y=17 के वास्तविक हलों की संख्या क्या है?"
       },
       "solution": {
-        "en": "The left sides are proportional but the right sides are not; the lines are distinct and parallel.\n2×8=16 ≠ 17",
-        "hi": "बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\n2×8=16 ≠ 17"
+        "hi": "विधि: बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\nचरण 1: 2×8=16 ≠ 17\nअंतिम उत्तर: (d) 0\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: The left sides are proportional but the right sides are not; the lines are distinct and parallel.\nStep 1: 2×8=16 ≠ 17\nFinal answer: (d) 0\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.consistency",
@@ -966,8 +966,8 @@
         "hi": "5x+7y=9 तथा 10x+14y=19 के वास्तविक हलों की संख्या क्या है?"
       },
       "solution": {
-        "en": "The left sides are proportional but the right sides are not; the lines are distinct and parallel.\n2×9=18 ≠ 19",
-        "hi": "बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\n2×9=18 ≠ 19"
+        "hi": "विधि: बाएँ पक्ष समानुपाती हैं लेकिन दाएँ पक्ष नहीं; रेखाएँ अलग समांतर हैं।\nचरण 1: 2×9=18 ≠ 19\nअंतिम उत्तर: (b) 0\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: The left sides are proportional but the right sides are not; the lines are distinct and parallel.\nStep 1: 2×9=18 ≠ 19\nFinal answer: (b) 0\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.consistency",
@@ -1002,8 +1002,8 @@
         "hi": "3 पेंसिल व 2 पेन ₹50 के हैं; 2 पेंसिल व 3 पेन ₹45 के हैं। एक पेंसिल की कीमत (₹) क्या है?"
       },
       "solution": {
-        "en": "Let p,q be pencil and pen prices; eliminate q.\n3p+2q=50; 2p+3q=45\n9p+6q=150; 4p+6q=90\n5p=60 ⇒ p=12",
-        "hi": "पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\n3p+2q=50; 2p+3q=45\n9p+6q=150; 4p+6q=90\n5p=60 ⇒ p=12"
+        "hi": "विधि: पेंसिल व पेन की कीमत p,q मानकर विलोपन करें।\nचरण 1: 3p+2q=50\nचरण 2: 2p+3q=45\nचरण 3: 9p+6q=150\nचरण 4: 4p+6q=90\nचरण 5: 5p=60 ⇒ p=12\nसत्यापन: गणना का अंतिम मान 12 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 12\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Let p,q be pencil and pen prices; eliminate q.\nStep 1: 3p+2q=50\nStep 2: 2p+3q=45\nStep 3: 9p+6q=150\nStep 4: 4p+6q=90\nStep 5: 5p=60 ⇒ p=12\nVerification: the final computed value 12 matches the correct option (b).\nFinal answer: (b) 12\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.word-problem",
@@ -1038,8 +1038,8 @@
         "hi": "6x+5y=66 रेखा x-अक्ष को किस बिंदु पर काटती है?"
       },
       "solution": {
-        "en": "On the x-axis, y=0.\ny=0 ⇒ 6x=66 ⇒ x=11",
-        "hi": "x-अक्ष पर y=0 होता है।\ny=0 ⇒ 6x=66 ⇒ x=11"
+        "hi": "चरण 1: x-अक्ष पर y=0 होता है।\nचरण 2: y=0 ⇒ 6x=66 ⇒ x=11\nअंतिम उत्तर: (a) (11, 0)\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Step 1: On the x-axis, y=0.\nStep 2: y=0 ⇒ 6x=66 ⇒ x=11\nFinal answer: (a) (11, 0)\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.graph-intercept",
@@ -1074,8 +1074,8 @@
         "hi": "4x+y=45, 6x−y=55 का हल चुनें।"
       },
       "solution": {
-        "en": "Isolate y from the first equation and substitute it into the second.\ny=45−4x\n6x−(45−4x)=55\n(10)x=100 ⇒ x=10; y=5",
-        "hi": "पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\ny=45−4x\n6x−(45−4x)=55\n(10)x=100 ⇒ x=10; y=5"
+        "hi": "विधि: पहले समीकरण से y निकालकर दूसरे में प्रतिस्थापित करें।\nचरण 1: y=45−4x\nचरण 2: 6x−(45−4x)=55\nचरण 3: (10)x=100 ⇒ x=10\nचरण 4: y=5\nअंतिम उत्तर: (c) (10, 5)\nयाद रखो: विलोपन विधि में गुणांक बराबर करके जोड़/घटाव से एक चर समाप्त किया जाता है; हल को दोनों समीकरणों में रखकर जाँचो।",
+        "en": "Method: Isolate y from the first equation and substitute it into the second.\nStep 1: y=45−4x\nStep 2: 6x−(45−4x)=55\nStep 3: (10)x=100 ⇒ x=10\nStep 4: y=5\nFinal answer: (c) (10, 5)\nRemember: In elimination, equalise a coefficient and add/subtract to remove one variable; check the solution in both equations."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH03.substitution",

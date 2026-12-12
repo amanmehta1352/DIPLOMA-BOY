@@ -30,8 +30,8 @@
         "hi": "वर्गीकृत आँकड़ों में N=40, माध्यक वर्ग की निम्न सीमा 10, उससे पहले संचयी बारंबारता 14, उसकी बारंबारता 12 और चौड़ाई 10 है। माध्यक?"
       },
       "solution": {
-        "en": "Median=l+[(N/2−cf)/f]h=10+[(20−14)/12]×10=15.",
-        "hi": "Median=l+[(N/2−cf)/f]h=10+[(20−14)/12]×10=15।"
+        "hi": "चरण 1: Median=l+[(N/2−cf)/f]h=10+[(20−14)/12]×10=15।\nसत्यापन: गणना का अंतिम मान 15 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 15\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: Median=l+[(N/2−cf)/f]h=10+[(20−14)/12]×10=15.\nVerification: the final computed value 15 matches the correct option (d).\nFinal answer: (d) 15\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.median",
@@ -66,8 +66,8 @@
         "hi": "समान चौड़ाई के तीन सतत वर्गों में मध्य वर्ग की निम्न सीमा 40, चौड़ाई 12 और क्रमशः बारंबारताएँ 3, 11, 7 हैं। बहुलक?"
       },
       "solution": {
-        "en": "The middle class is modal. Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=40+(11−3)×12/(22−3−7)=48.",
-        "hi": "मध्य वर्ग बहुलक वर्ग है। Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=40+(11−3)×12/(22−3−7)=48।"
+        "hi": "विधि: मध्य वर्ग बहुलक वर्ग है।\nचरण 1: Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=40+(11−3)×12/(22−3−7)=48।\nसत्यापन: गणना का अंतिम मान 48 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 48\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: The middle class is modal. Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=40+(11−3)×12/(22−3−7)=48.\nVerification: the final computed value 48 matches the correct option (b).\nFinal answer: (b) 48\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.mode",
@@ -102,8 +102,8 @@
         "hi": "वर्ग चिह्न [45, 55, 65] तथा बारंबारताएँ क्रमशः [2, 4, 4] हैं। माध्य?"
       },
       "solution": {
-        "en": "Σfx=2×45+4×55+4×65=570. Σf=10. Mean=570/10=57.",
-        "hi": "Σfx=2×45+4×55+4×65=570। Σf=10। माध्य=570/10=57।"
+        "hi": "चरण 1: Σfx=2×45+4×55+4×65=570।\nचरण 2: Σf=10।\nचरण 3: माध्य=570/10=57।\nसत्यापन: गणना का अंतिम मान 57 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 57\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: Σfx=2×45+4×55+4×65=570. Σf=10. Mean=570/10=57.\nVerification: the final computed value 57 matches the correct option (b).\nFinal answer: (b) 57\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.direct_mean",
@@ -138,8 +138,8 @@
         "hi": "वर्ग चिह्न [55, 65, 75] तथा बारंबारताएँ क्रमशः [2, 4, 4] हैं। माध्य?"
       },
       "solution": {
-        "en": "Σfx=2×55+4×65+4×75=670. Σf=10. Mean=670/10=67.",
-        "hi": "Σfx=2×55+4×65+4×75=670। Σf=10। माध्य=670/10=67।"
+        "hi": "चरण 1: Σfx=2×55+4×65+4×75=670।\nचरण 2: Σf=10।\nचरण 3: माध्य=670/10=67।\nसत्यापन: गणना का अंतिम मान 67 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 67\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: Σfx=2×55+4×65+4×75=670. Σf=10. Mean=670/10=67.\nVerification: the final computed value 67 matches the correct option (a).\nFinal answer: (a) 67\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.direct_mean",
@@ -174,8 +174,8 @@
         "hi": "वर्ग अंतराल 40–48 का वर्ग चिह्न?"
       },
       "solution": {
-        "en": "x=(lower+upper limit)/2=(40+48)/2=44.",
-        "hi": "x=(निम्न+उच्च सीमा)/2=(40+48)/2=44।"
+        "hi": "चरण 1: x=(निम्न+उच्च सीमा)/2=(40+48)/2=44।\nसत्यापन: गणना का अंतिम मान 44 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 44\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: x=(lower+upper limit)/2=(40+48)/2=44.\nVerification: the final computed value 44 matches the correct option (a).\nFinal answer: (a) 44\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.class_mark",
@@ -210,8 +210,8 @@
         "hi": "वर्गीकृत आँकड़ों में N=40, माध्यक वर्ग की निम्न सीमा 30, उससे पहले संचयी बारंबारता 14, उसकी बारंबारता 12 और चौड़ाई 10 है। माध्यक?"
       },
       "solution": {
-        "en": "Median=l+[(N/2−cf)/f]h=30+[(20−14)/12]×10=35.",
-        "hi": "Median=l+[(N/2−cf)/f]h=30+[(20−14)/12]×10=35।"
+        "hi": "चरण 1: Median=l+[(N/2−cf)/f]h=30+[(20−14)/12]×10=35।\nसत्यापन: गणना का अंतिम मान 35 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 35\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: Median=l+[(N/2−cf)/f]h=30+[(20−14)/12]×10=35.\nVerification: the final computed value 35 matches the correct option (b).\nFinal answer: (b) 35\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.median",
@@ -246,8 +246,8 @@
         "hi": "वर्गीकृत आँकड़ों में N=40, माध्यक वर्ग की निम्न सीमा 40, उससे पहले संचयी बारंबारता 14, उसकी बारंबारता 12 और चौड़ाई 10 है। माध्यक?"
       },
       "solution": {
-        "en": "Median=l+[(N/2−cf)/f]h=40+[(20−14)/12]×10=45.",
-        "hi": "Median=l+[(N/2−cf)/f]h=40+[(20−14)/12]×10=45।"
+        "hi": "चरण 1: Median=l+[(N/2−cf)/f]h=40+[(20−14)/12]×10=45।\nसत्यापन: गणना का अंतिम मान 45 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 45\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: Median=l+[(N/2−cf)/f]h=40+[(20−14)/12]×10=45.\nVerification: the final computed value 45 matches the correct option (b).\nFinal answer: (b) 45\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.median",
@@ -282,8 +282,8 @@
         "hi": "कल्पित माध्य 24, Σfd=120 और Σf=40 हैं। वास्तविक माध्य?"
       },
       "solution": {
-        "en": "x̄=a+Σfd/Σf=24+120/40=27.",
-        "hi": "x̄=a+Σfd/Σf=24+120/40=27।"
+        "hi": "चरण 1: x̄=a+Σfd/Σf=24+120/40=27।\nसत्यापन: गणना का अंतिम मान 27 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 27\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: x̄=a+Σfd/Σf=24+120/40=27.\nVerification: the final computed value 27 matches the correct option (a).\nFinal answer: (a) 27\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.assumed_mean",
@@ -318,8 +318,8 @@
         "hi": "वर्ग अंतराल 30–38 का वर्ग चिह्न?"
       },
       "solution": {
-        "en": "x=(lower+upper limit)/2=(30+38)/2=34.",
-        "hi": "x=(निम्न+उच्च सीमा)/2=(30+38)/2=34।"
+        "hi": "चरण 1: x=(निम्न+उच्च सीमा)/2=(30+38)/2=34।\nसत्यापन: गणना का अंतिम मान 34 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 34\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: x=(lower+upper limit)/2=(30+38)/2=34.\nVerification: the final computed value 34 matches the correct option (a).\nFinal answer: (a) 34\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.class_mark",
@@ -354,8 +354,8 @@
         "hi": "कल्पित माध्य 25, Σfd=150 और Σf=50 हैं। वास्तविक माध्य?"
       },
       "solution": {
-        "en": "x̄=a+Σfd/Σf=25+150/50=28.",
-        "hi": "x̄=a+Σfd/Σf=25+150/50=28।"
+        "hi": "चरण 1: x̄=a+Σfd/Σf=25+150/50=28।\nसत्यापन: गणना का अंतिम मान 28 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 28\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: x̄=a+Σfd/Σf=25+150/50=28.\nVerification: the final computed value 28 matches the correct option (c).\nFinal answer: (c) 28\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.assumed_mean",
@@ -390,8 +390,8 @@
         "hi": "समान चौड़ाई के तीन सतत वर्गों में मध्य वर्ग की निम्न सीमा 10, चौड़ाई 12 और क्रमशः बारंबारताएँ 3, 11, 7 हैं। बहुलक?"
       },
       "solution": {
-        "en": "The middle class is modal. Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=10+(11−3)×12/(22−3−7)=18.",
-        "hi": "मध्य वर्ग बहुलक वर्ग है। Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=10+(11−3)×12/(22−3−7)=18।"
+        "hi": "विधि: मध्य वर्ग बहुलक वर्ग है।\nचरण 1: Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=10+(11−3)×12/(22−3−7)=18।\nसत्यापन: गणना का अंतिम मान 18 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 18\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: The middle class is modal. Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=10+(11−3)×12/(22−3−7)=18.\nVerification: the final computed value 18 matches the correct option (d).\nFinal answer: (d) 18\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.mode",
@@ -426,8 +426,8 @@
         "hi": "कल्पित माध्य 21, Σfd=30 और Σf=10 हैं। वास्तविक माध्य?"
       },
       "solution": {
-        "en": "x̄=a+Σfd/Σf=21+30/10=24.",
-        "hi": "x̄=a+Σfd/Σf=21+30/10=24।"
+        "hi": "चरण 1: x̄=a+Σfd/Σf=21+30/10=24।\nसत्यापन: गणना का अंतिम मान 24 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 24\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: x̄=a+Σfd/Σf=21+30/10=24.\nVerification: the final computed value 24 matches the correct option (b).\nFinal answer: (b) 24\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.assumed_mean",
@@ -462,8 +462,8 @@
         "hi": "कल्पित माध्य 22, Σfd=60 और Σf=20 हैं। वास्तविक माध्य?"
       },
       "solution": {
-        "en": "x̄=a+Σfd/Σf=22+60/20=25.",
-        "hi": "x̄=a+Σfd/Σf=22+60/20=25।"
+        "hi": "चरण 1: x̄=a+Σfd/Σf=22+60/20=25।\nसत्यापन: गणना का अंतिम मान 25 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 25\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: x̄=a+Σfd/Σf=22+60/20=25.\nVerification: the final computed value 25 matches the correct option (c).\nFinal answer: (c) 25\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.assumed_mean",
@@ -498,8 +498,8 @@
         "hi": "वर्ग 0–10, 10–20, 20–30, 30–40 की बारंबारताएँ 4, 5, 13, 8 हैं। माध्यक वर्ग?"
       },
       "solution": {
-        "en": "N=30, N/2=15. Cumulative frequencies are 4,9,22,30; 22 is the first exceeding 15, so 20–30.",
-        "hi": "N=30, N/2=15। संचयी बारंबारताएँ 4,9,22,30; 15 पहली बार 22 से कम है। वर्ग 20–30।"
+        "hi": "चरण 1: N=30, N/2=15।\nचरण 2: संचयी बारंबारताएँ 4,9,22,30\nचरण 3: 15 पहली बार 22 से कम है।\nचरण 4: वर्ग 20–30।\nसत्यापन: गणना का अंतिम मान 20–30 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 20–30\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: N=30, N/2=15. Cumulative frequencies are 4,9,22,30\nStep 2: 22 is the first exceeding 15, so 20–30.\nVerification: the final computed value 20–30 matches the correct option (a).\nFinal answer: (a) 20–30\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.median_class",
@@ -534,8 +534,8 @@
         "hi": "पग-विचलन विधि में a=32, h=5, Σfu=4, Σf=20 है। माध्य?"
       },
       "solution": {
-        "en": "x̄=a+hΣfu/Σf=32+5×4/20=33.",
-        "hi": "x̄=a+hΣfu/Σf=32+5×4/20=33।"
+        "hi": "चरण 1: x̄=a+hΣfu/Σf=32+5×4/20=33।\nसत्यापन: गणना का अंतिम मान 33 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 33\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: x̄=a+hΣfu/Σf=32+5×4/20=33.\nVerification: the final computed value 33 matches the correct option (d).\nFinal answer: (d) 33\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.step_deviation",
@@ -570,8 +570,8 @@
         "hi": "समान चौड़ाई के तीन सतत वर्गों में मध्य वर्ग की निम्न सीमा 30, चौड़ाई 12 और क्रमशः बारंबारताएँ 3, 11, 7 हैं। बहुलक?"
       },
       "solution": {
-        "en": "The middle class is modal. Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=30+(11−3)×12/(22−3−7)=38.",
-        "hi": "मध्य वर्ग बहुलक वर्ग है। Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=30+(11−3)×12/(22−3−7)=38।"
+        "hi": "विधि: मध्य वर्ग बहुलक वर्ग है।\nचरण 1: Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=30+(11−3)×12/(22−3−7)=38।\nसत्यापन: गणना का अंतिम मान 38 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 38\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: The middle class is modal. Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=30+(11−3)×12/(22−3−7)=38.\nVerification: the final computed value 38 matches the correct option (d).\nFinal answer: (d) 38\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.mode",
@@ -606,8 +606,8 @@
         "hi": "वर्ग चिह्न [15, 25, 35] तथा बारंबारताएँ क्रमशः [2, 4, 4] हैं। माध्य?"
       },
       "solution": {
-        "en": "Σfx=2×15+4×25+4×35=270. Σf=10. Mean=270/10=27.",
-        "hi": "Σfx=2×15+4×25+4×35=270। Σf=10। माध्य=270/10=27।"
+        "hi": "चरण 1: Σfx=2×15+4×25+4×35=270।\nचरण 2: Σf=10।\nचरण 3: माध्य=270/10=27।\nसत्यापन: गणना का अंतिम मान 27 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 27\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: Σfx=2×15+4×25+4×35=270. Σf=10. Mean=270/10=27.\nVerification: the final computed value 27 matches the correct option (d).\nFinal answer: (d) 27\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.direct_mean",
@@ -642,8 +642,8 @@
         "hi": "चार क्रमिक वर्गों की बारंबारताएँ [3, 7, 12, 4] हैं। तीसरे वर्ग तक संचयी बारंबारता?"
       },
       "solution": {
-        "en": "Sum of first three frequencies=3+7+12=22.",
-        "hi": "पहले तीन वर्गों का योग=3+7+12=22।"
+        "hi": "चरण 1: पहले तीन वर्गों का योग=3+7+12=22।\nसत्यापन: गणना का अंतिम मान 22 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 22\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: Sum of first three frequencies=3+7+12=22.\nVerification: the final computed value 22 matches the correct option (c).\nFinal answer: (c) 22\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.cumulative_frequency",
@@ -678,8 +678,8 @@
         "hi": "वर्ग चिह्न [35, 45, 55] तथा बारंबारताएँ क्रमशः [2, 4, 4] हैं। माध्य?"
       },
       "solution": {
-        "en": "Σfx=2×35+4×45+4×55=470. Σf=10. Mean=470/10=47.",
-        "hi": "Σfx=2×35+4×45+4×55=470। Σf=10। माध्य=470/10=47।"
+        "hi": "चरण 1: Σfx=2×35+4×45+4×55=470।\nचरण 2: Σf=10।\nचरण 3: माध्य=470/10=47।\nसत्यापन: गणना का अंतिम मान 47 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 47\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: Σfx=2×35+4×45+4×55=470. Σf=10. Mean=470/10=47.\nVerification: the final computed value 47 matches the correct option (c).\nFinal answer: (c) 47\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.direct_mean",
@@ -714,8 +714,8 @@
         "hi": "चार क्रमिक वर्गों की बारंबारताएँ [5, 8, 9, 6] हैं। तीसरे वर्ग तक संचयी बारंबारता?"
       },
       "solution": {
-        "en": "Sum of first three frequencies=5+8+9=22.",
-        "hi": "पहले तीन वर्गों का योग=5+8+9=22।"
+        "hi": "चरण 1: पहले तीन वर्गों का योग=5+8+9=22।\nसत्यापन: गणना का अंतिम मान 22 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 22\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: Sum of first three frequencies=5+8+9=22.\nVerification: the final computed value 22 matches the correct option (c).\nFinal answer: (c) 22\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.cumulative_frequency",
@@ -750,8 +750,8 @@
         "hi": "वर्ग अंतराल 50–58 का वर्ग चिह्न?"
       },
       "solution": {
-        "en": "x=(lower+upper limit)/2=(50+58)/2=54.",
-        "hi": "x=(निम्न+उच्च सीमा)/2=(50+58)/2=54।"
+        "hi": "चरण 1: x=(निम्न+उच्च सीमा)/2=(50+58)/2=54।\nसत्यापन: गणना का अंतिम मान 54 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 54\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: x=(lower+upper limit)/2=(50+58)/2=54.\nVerification: the final computed value 54 matches the correct option (c).\nFinal answer: (c) 54\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.class_mark",
@@ -786,8 +786,8 @@
         "hi": "माध्य 24 और माध्यक 27 है। अनुभवजन्य संबंध से बहुलक का अनुमान?"
       },
       "solution": {
-        "en": "Mode≈3×median−2×mean=81−48=33.",
-        "hi": "बहुलक≈3×माध्यक−2×माध्य=81−48=33।"
+        "hi": "चरण 1: बहुलक≈3×माध्यक−2×माध्य=81−48=33।\nसत्यापन: गणना का अंतिम मान 33 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 33\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: Mode≈3×median−2×mean=81−48=33.\nVerification: the final computed value 33 matches the correct option (b).\nFinal answer: (b) 33\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.empirical_relation",
@@ -822,8 +822,8 @@
         "hi": "वर्गीकृत आँकड़ों में N=40, माध्यक वर्ग की निम्न सीमा 20, उससे पहले संचयी बारंबारता 14, उसकी बारंबारता 12 और चौड़ाई 10 है। माध्यक?"
       },
       "solution": {
-        "en": "Median=l+[(N/2−cf)/f]h=20+[(20−14)/12]×10=25.",
-        "hi": "Median=l+[(N/2−cf)/f]h=20+[(20−14)/12]×10=25।"
+        "hi": "चरण 1: Median=l+[(N/2−cf)/f]h=20+[(20−14)/12]×10=25।\nसत्यापन: गणना का अंतिम मान 25 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 25\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: Median=l+[(N/2−cf)/f]h=20+[(20−14)/12]×10=25.\nVerification: the final computed value 25 matches the correct option (d).\nFinal answer: (d) 25\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.median",
@@ -858,8 +858,8 @@
         "hi": "वर्ग अंतराल 20–28 का वर्ग चिह्न?"
       },
       "solution": {
-        "en": "x=(lower+upper limit)/2=(20+28)/2=24.",
-        "hi": "x=(निम्न+उच्च सीमा)/2=(20+28)/2=24।"
+        "hi": "चरण 1: x=(निम्न+उच्च सीमा)/2=(20+28)/2=24।\nसत्यापन: गणना का अंतिम मान 24 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 24\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: x=(lower+upper limit)/2=(20+28)/2=24.\nVerification: the final computed value 24 matches the correct option (b).\nFinal answer: (b) 24\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.class_mark",
@@ -894,8 +894,8 @@
         "hi": "वर्गीकृत आँकड़ों में N=40, माध्यक वर्ग की निम्न सीमा 50, उससे पहले संचयी बारंबारता 14, उसकी बारंबारता 12 और चौड़ाई 10 है। माध्यक?"
       },
       "solution": {
-        "en": "Median=l+[(N/2−cf)/f]h=50+[(20−14)/12]×10=55.",
-        "hi": "Median=l+[(N/2−cf)/f]h=50+[(20−14)/12]×10=55।"
+        "hi": "चरण 1: Median=l+[(N/2−cf)/f]h=50+[(20−14)/12]×10=55।\nसत्यापन: गणना का अंतिम मान 55 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 55\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: Median=l+[(N/2−cf)/f]h=50+[(20−14)/12]×10=55.\nVerification: the final computed value 55 matches the correct option (c).\nFinal answer: (c) 55\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.median",
@@ -930,8 +930,8 @@
         "hi": "समान चौड़ाई के तीन सतत वर्गों में मध्य वर्ग की निम्न सीमा 20, चौड़ाई 12 और क्रमशः बारंबारताएँ 3, 11, 7 हैं। बहुलक?"
       },
       "solution": {
-        "en": "The middle class is modal. Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=20+(11−3)×12/(22−3−7)=28.",
-        "hi": "मध्य वर्ग बहुलक वर्ग है। Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=20+(11−3)×12/(22−3−7)=28।"
+        "hi": "विधि: मध्य वर्ग बहुलक वर्ग है।\nचरण 1: Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=20+(11−3)×12/(22−3−7)=28।\nसत्यापन: गणना का अंतिम मान 28 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 28\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: The middle class is modal. Mode=l+(f₁−f₀)h/(2f₁−f₀−f₂)=20+(11−3)×12/(22−3−7)=28.\nVerification: the final computed value 28 matches the correct option (a).\nFinal answer: (a) 28\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.mode",
@@ -966,8 +966,8 @@
         "hi": "पग-विचलन विधि में a=31, h=5, Σfu=2, Σf=10 है। माध्य?"
       },
       "solution": {
-        "en": "x̄=a+hΣfu/Σf=31+5×2/10=32.",
-        "hi": "x̄=a+hΣfu/Σf=31+5×2/10=32।"
+        "hi": "चरण 1: x̄=a+hΣfu/Σf=31+5×2/10=32।\nसत्यापन: गणना का अंतिम मान 32 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 32\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: x̄=a+hΣfu/Σf=31+5×2/10=32.\nVerification: the final computed value 32 matches the correct option (c).\nFinal answer: (c) 32\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.step_deviation",
@@ -1002,8 +1002,8 @@
         "hi": "पग-विचलन विधि में a=35, h=5, Σfu=10, Σf=50 है। माध्य?"
       },
       "solution": {
-        "en": "x̄=a+hΣfu/Σf=35+5×10/50=36.",
-        "hi": "x̄=a+hΣfu/Σf=35+5×10/50=36।"
+        "hi": "चरण 1: x̄=a+hΣfu/Σf=35+5×10/50=36।\nसत्यापन: गणना का अंतिम मान 36 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 36\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: x̄=a+hΣfu/Σf=35+5×10/50=36.\nVerification: the final computed value 36 matches the correct option (a).\nFinal answer: (a) 36\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.step_deviation",
@@ -1038,8 +1038,8 @@
         "hi": "पग-विचलन विधि में a=33, h=5, Σfu=6, Σf=30 है। माध्य?"
       },
       "solution": {
-        "en": "x̄=a+hΣfu/Σf=33+5×6/30=34.",
-        "hi": "x̄=a+hΣfu/Σf=33+5×6/30=34।"
+        "hi": "चरण 1: x̄=a+hΣfu/Σf=33+5×6/30=34।\nसत्यापन: गणना का अंतिम मान 34 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 34\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Step 1: x̄=a+hΣfu/Σf=33+5×6/30=34.\nVerification: the final computed value 34 matches the correct option (d).\nFinal answer: (d) 34\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.step_deviation",
@@ -1074,8 +1074,8 @@
         "hi": "वर्ग 0–10, 10–20, 20–30, 30–40 की बारंबारताएँ क्रमशः 3, 12, 9, 4 हैं। बहुलक वर्ग कौन-सा है?"
       },
       "solution": {
-        "en": "The greatest frequency is 12, belonging to 10–20.",
-        "hi": "सबसे बड़ी बारंबारता 12 है, जो 10–20 की है।"
+        "hi": "विधि: सबसे बड़ी बारंबारता 12 है, जो 10–20 की है।\nसत्यापन: गणना का अंतिम मान 10–20 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 10–20\nयाद रखो: माध्य = Σfᵢxᵢ/Σfᵢ; बहुलक वर्ग सबसे अधिक बारंबारता वाला वर्ग होता है।",
+        "en": "Method: The greatest frequency is 12, belonging to 10–20.\nVerification: the final computed value 10–20 matches the correct option (d).\nFinal answer: (d) 10–20\nRemember: Mean = Σfᵢxᵢ/Σfᵢ; the modal class is the class with the highest frequency."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH14.modal_class",

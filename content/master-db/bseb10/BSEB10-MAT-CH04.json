@@ -30,8 +30,8 @@
         "hi": "x²+18x+82=0 के कितने वास्तविक मूल हैं?"
       },
       "solution": {
-        "en": "The discriminant is negative, so there are no real roots.\nD=18²−4×82=−4",
-        "hi": "विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nD=18²−4×82=−4"
+        "hi": "विधि: विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nचरण 1: D=18²−4×82=−4\nअंतिम उत्तर: (a) 0\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: The discriminant is negative, so there are no real roots.\nStep 1: D=18²−4×82=−4\nFinal answer: (a) 0\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.nature-of-roots",
@@ -66,8 +66,8 @@
         "hi": "3x²−48x+c=0 के दोनों मूल बराबर हों तो c कितना होगा?"
       },
       "solution": {
-        "en": "Set D=0 for equal roots.\nD=0 ⇒ (48)²−4×3c=0\nc=2304/12=192",
-        "hi": "समान मूलों के लिए D=0 रखें।\nD=0 ⇒ (48)²−4×3c=0\nc=2304/12=192"
+        "hi": "चरण 1: समान मूलों के लिए D=0 रखें।\nचरण 2: D=0 ⇒ (48)²−4×3c=0\nचरण 3: c=2304/12=192\nसत्यापन: गणना का अंतिम मान 192 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 192\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Step 1: Set D=0 for equal roots.\nStep 2: D=0 ⇒ (48)²−4×3c=0\nStep 3: c=2304/12=192\nVerification: the final computed value 192 matches the correct option (c).\nFinal answer: (c) 192\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.equal-roots",
@@ -102,8 +102,8 @@
         "hi": "2x²-28x+80=0 का बड़ा मूल कौन-सा है?"
       },
       "solution": {
-        "en": "Apply the quadratic formula and select the larger root.\nD=-28²−4×2×80=144\nx=(−(-28)±12)/4\nx=4 or 10",
-        "hi": "द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nD=-28²−4×2×80=144\nx=(−(-28)±12)/4\nx=4 or 10"
+        "hi": "विधि: द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nचरण 1: D=-28²−4×2×80=144\nचरण 2: x=(−(-28)±12)/4\nचरण 3: x=4 or 10\nसत्यापन: गणना का अंतिम मान 10 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 10\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Apply the quadratic formula and select the larger root.\nStep 1: D=-28²−4×2×80=144\nStep 2: x=(−(-28)±12)/4\nStep 3: x=4 or 10\nVerification: the final computed value 10 matches the correct option (d).\nFinal answer: (d) 10\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.quadratic-formula",
@@ -138,8 +138,8 @@
         "hi": "6x²-132x+672=0 का बड़ा मूल कौन-सा है?"
       },
       "solution": {
-        "en": "Apply the quadratic formula and select the larger root.\nD=-132²−4×6×672=1296\nx=(−(-132)±36)/12\nx=8 or 14",
-        "hi": "द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nD=-132²−4×6×672=1296\nx=(−(-132)±36)/12\nx=8 or 14"
+        "hi": "विधि: द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nचरण 1: D=-132²−4×6×672=1296\nचरण 2: x=(−(-132)±36)/12\nचरण 3: x=8 or 14\nसत्यापन: गणना का अंतिम मान 14 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 14\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Apply the quadratic formula and select the larger root.\nStep 1: D=-132²−4×6×672=1296\nStep 2: x=(−(-132)±36)/12\nStep 3: x=8 or 14\nVerification: the final computed value 14 matches the correct option (b).\nFinal answer: (b) 14\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.quadratic-formula",
@@ -174,8 +174,8 @@
         "hi": "3x²+10x-6=0 का विविक्तकर D क्या है?"
       },
       "solution": {
-        "en": "Identify a,b,c from standard form and apply the formula.\nD=b²−4ac=10²−4×3×(-6)=172",
-        "hi": "मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nD=b²−4ac=10²−4×3×(-6)=172"
+        "hi": "विधि: मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nचरण 1: D=b²−4ac=10²−4×3×(-6)=172\nसत्यापन: गणना का अंतिम मान 172 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 172\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Identify a,b,c from standard form and apply the formula.\nStep 1: D=b²−4ac=10²−4×3×(-6)=172\nVerification: the final computed value 172 matches the correct option (b).\nFinal answer: (b) 172\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.discriminant",
@@ -210,8 +210,8 @@
         "hi": "एक आयत की लंबाई चौड़ाई से 7 मीटर अधिक है। क्षेत्रफल 228 m² है। चौड़ाई (m) कितनी है?"
       },
       "solution": {
-        "en": "Let the width be x; reject the negative length.\nx(x+7)=228\n(x−12)(x+19)=0\nx=12 or −19 ⇒ x=12",
-        "hi": "चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nx(x+7)=228\n(x−12)(x+19)=0\nx=12 or −19 ⇒ x=12"
+        "hi": "विधि: चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nचरण 1: x(x+7)=228\nचरण 2: (x−12)(x+19)=0\nचरण 3: x=12 or −19 ⇒ x=12\nसत्यापन: गणना का अंतिम मान 12 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 12\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Let the width be x; reject the negative length.\nStep 1: x(x+7)=228\nStep 2: (x−12)(x+19)=0\nStep 3: x=12 or −19 ⇒ x=12\nVerification: the final computed value 12 matches the correct option (d).\nFinal answer: (d) 12\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.word-problem",
@@ -246,8 +246,8 @@
         "hi": "x²+14x+50=0 के कितने वास्तविक मूल हैं?"
       },
       "solution": {
-        "en": "The discriminant is negative, so there are no real roots.\nD=14²−4×50=−4",
-        "hi": "विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nD=14²−4×50=−4"
+        "hi": "विधि: विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nचरण 1: D=14²−4×50=−4\nअंतिम उत्तर: (d) 0\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: The discriminant is negative, so there are no real roots.\nStep 1: D=14²−4×50=−4\nFinal answer: (d) 0\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.nature-of-roots",
@@ -282,8 +282,8 @@
         "hi": "5x²-100x+455=0 का बड़ा मूल कौन-सा है?"
       },
       "solution": {
-        "en": "Apply the quadratic formula and select the larger root.\nD=-100²−4×5×455=900\nx=(−(-100)±30)/10\nx=7 or 13",
-        "hi": "द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nD=-100²−4×5×455=900\nx=(−(-100)±30)/10\nx=7 or 13"
+        "hi": "विधि: द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nचरण 1: D=-100²−4×5×455=900\nचरण 2: x=(−(-100)±30)/10\nचरण 3: x=7 or 13\nसत्यापन: गणना का अंतिम मान 13 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 13\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Apply the quadratic formula and select the larger root.\nStep 1: D=-100²−4×5×455=900\nStep 2: x=(−(-100)±30)/10\nStep 3: x=7 or 13\nVerification: the final computed value 13 matches the correct option (a).\nFinal answer: (a) 13\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.quadratic-formula",
@@ -318,8 +318,8 @@
         "hi": "x²+20x+101=0 के कितने वास्तविक मूल हैं?"
       },
       "solution": {
-        "en": "The discriminant is negative, so there are no real roots.\nD=20²−4×101=−4",
-        "hi": "विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nD=20²−4×101=−4"
+        "hi": "विधि: विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nचरण 1: D=20²−4×101=−4\nअंतिम उत्तर: (b) 0\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: The discriminant is negative, so there are no real roots.\nStep 1: D=20²−4×101=−4\nFinal answer: (b) 0\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.nature-of-roots",
@@ -354,8 +354,8 @@
         "hi": "5x²+12x-8=0 का विविक्तकर D क्या है?"
       },
       "solution": {
-        "en": "Identify a,b,c from standard form and apply the formula.\nD=b²−4ac=12²−4×5×(-8)=304",
-        "hi": "मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nD=b²−4ac=12²−4×5×(-8)=304"
+        "hi": "विधि: मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nचरण 1: D=b²−4ac=12²−4×5×(-8)=304\nसत्यापन: गणना का अंतिम मान 304 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 304\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Identify a,b,c from standard form and apply the formula.\nStep 1: D=b²−4ac=12²−4×5×(-8)=304\nVerification: the final computed value 304 matches the correct option (a).\nFinal answer: (a) 304\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.discriminant",
@@ -390,8 +390,8 @@
         "hi": "2x²+9x-5=0 का विविक्तकर D क्या है?"
       },
       "solution": {
-        "en": "Identify a,b,c from standard form and apply the formula.\nD=b²−4ac=9²−4×2×(-5)=121",
-        "hi": "मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nD=b²−4ac=9²−4×2×(-5)=121"
+        "hi": "विधि: मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nचरण 1: D=b²−4ac=9²−4×2×(-5)=121\nसत्यापन: गणना का अंतिम मान 121 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 121\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Identify a,b,c from standard form and apply the formula.\nStep 1: D=b²−4ac=9²−4×2×(-5)=121\nVerification: the final computed value 121 matches the correct option (d).\nFinal answer: (d) 121\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.discriminant",
@@ -426,8 +426,8 @@
         "hi": "x²+16x+65=0 के कितने वास्तविक मूल हैं?"
       },
       "solution": {
-        "en": "The discriminant is negative, so there are no real roots.\nD=16²−4×65=−4",
-        "hi": "विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nD=16²−4×65=−4"
+        "hi": "विधि: विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nचरण 1: D=16²−4×65=−4\nअंतिम उत्तर: (c) 0\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: The discriminant is negative, so there are no real roots.\nStep 1: D=16²−4×65=−4\nFinal answer: (c) 0\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.nature-of-roots",
@@ -462,8 +462,8 @@
         "hi": "एक आयत की लंबाई चौड़ाई से 5 मीटर अधिक है। क्षेत्रफल 150 m² है। चौड़ाई (m) कितनी है?"
       },
       "solution": {
-        "en": "Let the width be x; reject the negative length.\nx(x+5)=150\n(x−10)(x+15)=0\nx=10 or −15 ⇒ x=10",
-        "hi": "चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nx(x+5)=150\n(x−10)(x+15)=0\nx=10 or −15 ⇒ x=10"
+        "hi": "विधि: चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nचरण 1: x(x+5)=150\nचरण 2: (x−10)(x+15)=0\nचरण 3: x=10 or −15 ⇒ x=10\nसत्यापन: गणना का अंतिम मान 10 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 10\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Let the width be x; reject the negative length.\nStep 1: x(x+5)=150\nStep 2: (x−10)(x+15)=0\nStep 3: x=10 or −15 ⇒ x=10\nVerification: the final computed value 10 matches the correct option (a).\nFinal answer: (a) 10\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.word-problem",
@@ -498,8 +498,8 @@
         "hi": "x²+4x-45=0 का धनात्मक मूल क्या है?"
       },
       "solution": {
-        "en": "Set the factors to zero and choose the positive root.\nx²+4x-45=(x−5)(x+9)\nx=5 or -9",
-        "hi": "गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nx²+4x-45=(x−5)(x+9)\nx=5 or -9"
+        "hi": "विधि: गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nचरण 1: x²+4x-45=(x−5)(x+9)\nचरण 2: x=5 or -9\nअंतिम उत्तर: (a) 5\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Set the factors to zero and choose the positive root.\nStep 1: x²+4x-45=(x−5)(x+9)\nStep 2: x=5 or -9\nFinal answer: (a) 5\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.factorisation",
@@ -534,8 +534,8 @@
         "hi": "x²+4x-96=0 का धनात्मक मूल क्या है?"
       },
       "solution": {
-        "en": "Set the factors to zero and choose the positive root.\nx²+4x-96=(x−8)(x+12)\nx=8 or -12",
-        "hi": "गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nx²+4x-96=(x−8)(x+12)\nx=8 or -12"
+        "hi": "विधि: गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nचरण 1: x²+4x-96=(x−8)(x+12)\nचरण 2: x=8 or -12\nअंतिम उत्तर: (c) 8\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Set the factors to zero and choose the positive root.\nStep 1: x²+4x-96=(x−8)(x+12)\nStep 2: x=8 or -12\nFinal answer: (c) 8\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.factorisation",
@@ -570,8 +570,8 @@
         "hi": "x²+12x+37=0 के कितने वास्तविक मूल हैं?"
       },
       "solution": {
-        "en": "The discriminant is negative, so there are no real roots.\nD=12²−4×37=−4",
-        "hi": "विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nD=12²−4×37=−4"
+        "hi": "विधि: विविक्तकर ऋणात्मक है, इसलिए वास्तविक मूल नहीं हैं।\nचरण 1: D=12²−4×37=−4\nअंतिम उत्तर: (b) 0\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: The discriminant is negative, so there are no real roots.\nStep 1: D=12²−4×37=−4\nFinal answer: (b) 0\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.nature-of-roots",
@@ -606,8 +606,8 @@
         "hi": "4x²−72x+c=0 के दोनों मूल बराबर हों तो c कितना होगा?"
       },
       "solution": {
-        "en": "Set D=0 for equal roots.\nD=0 ⇒ (72)²−4×4c=0\nc=5184/16=324",
-        "hi": "समान मूलों के लिए D=0 रखें।\nD=0 ⇒ (72)²−4×4c=0\nc=5184/16=324"
+        "hi": "चरण 1: समान मूलों के लिए D=0 रखें।\nचरण 2: D=0 ⇒ (72)²−4×4c=0\nचरण 3: c=5184/16=324\nसत्यापन: गणना का अंतिम मान 324 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 324\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Step 1: Set D=0 for equal roots.\nStep 2: D=0 ⇒ (72)²−4×4c=0\nStep 3: c=5184/16=324\nVerification: the final computed value 324 matches the correct option (c).\nFinal answer: (c) 324\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.equal-roots",
@@ -642,8 +642,8 @@
         "hi": "एक आयत की लंबाई चौड़ाई से 3 मीटर अधिक है। क्षेत्रफल 88 m² है। चौड़ाई (m) कितनी है?"
       },
       "solution": {
-        "en": "Let the width be x; reject the negative length.\nx(x+3)=88\n(x−8)(x+11)=0\nx=8 or −11 ⇒ x=8",
-        "hi": "चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nx(x+3)=88\n(x−8)(x+11)=0\nx=8 or −11 ⇒ x=8"
+        "hi": "विधि: चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nचरण 1: x(x+3)=88\nचरण 2: (x−8)(x+11)=0\nचरण 3: x=8 or −11 ⇒ x=8\nसत्यापन: गणना का अंतिम मान 8 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 8\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Let the width be x; reject the negative length.\nStep 1: x(x+3)=88\nStep 2: (x−8)(x+11)=0\nStep 3: x=8 or −11 ⇒ x=8\nVerification: the final computed value 8 matches the correct option (c).\nFinal answer: (c) 8\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.word-problem",
@@ -678,8 +678,8 @@
         "hi": "6x²−132x+c=0 के दोनों मूल बराबर हों तो c कितना होगा?"
       },
       "solution": {
-        "en": "Set D=0 for equal roots.\nD=0 ⇒ (132)²−4×6c=0\nc=17424/24=726",
-        "hi": "समान मूलों के लिए D=0 रखें।\nD=0 ⇒ (132)²−4×6c=0\nc=17424/24=726"
+        "hi": "चरण 1: समान मूलों के लिए D=0 रखें।\nचरण 2: D=0 ⇒ (132)²−4×6c=0\nचरण 3: c=17424/24=726\nसत्यापन: गणना का अंतिम मान 726 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 726\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Step 1: Set D=0 for equal roots.\nStep 2: D=0 ⇒ (132)²−4×6c=0\nStep 3: c=17424/24=726\nVerification: the final computed value 726 matches the correct option (d).\nFinal answer: (d) 726\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.equal-roots",
@@ -714,8 +714,8 @@
         "hi": "3x²-48x+165=0 का बड़ा मूल कौन-सा है?"
       },
       "solution": {
-        "en": "Apply the quadratic formula and select the larger root.\nD=-48²−4×3×165=324\nx=(−(-48)±18)/6\nx=5 or 11",
-        "hi": "द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nD=-48²−4×3×165=324\nx=(−(-48)±18)/6\nx=5 or 11"
+        "hi": "विधि: द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nचरण 1: D=-48²−4×3×165=324\nचरण 2: x=(−(-48)±18)/6\nचरण 3: x=5 or 11\nसत्यापन: गणना का अंतिम मान 11 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 11\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Apply the quadratic formula and select the larger root.\nStep 1: D=-48²−4×3×165=324\nStep 2: x=(−(-48)±18)/6\nStep 3: x=5 or 11\nVerification: the final computed value 11 matches the correct option (a).\nFinal answer: (a) 11\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.quadratic-formula",
@@ -750,8 +750,8 @@
         "hi": "x²+4x-77=0 का धनात्मक मूल क्या है?"
       },
       "solution": {
-        "en": "Set the factors to zero and choose the positive root.\nx²+4x-77=(x−7)(x+11)\nx=7 or -11",
-        "hi": "गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nx²+4x-77=(x−7)(x+11)\nx=7 or -11"
+        "hi": "विधि: गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nचरण 1: x²+4x-77=(x−7)(x+11)\nचरण 2: x=7 or -11\nअंतिम उत्तर: (c) 7\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Set the factors to zero and choose the positive root.\nStep 1: x²+4x-77=(x−7)(x+11)\nStep 2: x=7 or -11\nFinal answer: (c) 7\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.factorisation",
@@ -786,8 +786,8 @@
         "hi": "एक आयत की लंबाई चौड़ाई से 6 मीटर अधिक है। क्षेत्रफल 187 m² है। चौड़ाई (m) कितनी है?"
       },
       "solution": {
-        "en": "Let the width be x; reject the negative length.\nx(x+6)=187\n(x−11)(x+17)=0\nx=11 or −17 ⇒ x=11",
-        "hi": "चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nx(x+6)=187\n(x−11)(x+17)=0\nx=11 or −17 ⇒ x=11"
+        "hi": "विधि: चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nचरण 1: x(x+6)=187\nचरण 2: (x−11)(x+17)=0\nचरण 3: x=11 or −17 ⇒ x=11\nसत्यापन: गणना का अंतिम मान 11 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 11\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Let the width be x; reject the negative length.\nStep 1: x(x+6)=187\nStep 2: (x−11)(x+17)=0\nStep 3: x=11 or −17 ⇒ x=11\nVerification: the final computed value 11 matches the correct option (c).\nFinal answer: (c) 11\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.word-problem",
@@ -822,8 +822,8 @@
         "hi": "6x²+13x-9=0 का विविक्तकर D क्या है?"
       },
       "solution": {
-        "en": "Identify a,b,c from standard form and apply the formula.\nD=b²−4ac=13²−4×6×(-9)=385",
-        "hi": "मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nD=b²−4ac=13²−4×6×(-9)=385"
+        "hi": "विधि: मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nचरण 1: D=b²−4ac=13²−4×6×(-9)=385\nसत्यापन: गणना का अंतिम मान 385 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 385\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Identify a,b,c from standard form and apply the formula.\nStep 1: D=b²−4ac=13²−4×6×(-9)=385\nVerification: the final computed value 385 matches the correct option (a).\nFinal answer: (a) 385\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.discriminant",
@@ -858,8 +858,8 @@
         "hi": "एक आयत की लंबाई चौड़ाई से 4 मीटर अधिक है। क्षेत्रफल 117 m² है। चौड़ाई (m) कितनी है?"
       },
       "solution": {
-        "en": "Let the width be x; reject the negative length.\nx(x+4)=117\n(x−9)(x+13)=0\nx=9 or −13 ⇒ x=9",
-        "hi": "चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nx(x+4)=117\n(x−9)(x+13)=0\nx=9 or −13 ⇒ x=9"
+        "hi": "विधि: चौड़ाई x मानें; ऋणात्मक लंबाई अस्वीकार करें।\nचरण 1: x(x+4)=117\nचरण 2: (x−9)(x+13)=0\nचरण 3: x=9 or −13 ⇒ x=9\nसत्यापन: गणना का अंतिम मान 9 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 9\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Let the width be x; reject the negative length.\nStep 1: x(x+4)=117\nStep 2: (x−9)(x+13)=0\nStep 3: x=9 or −13 ⇒ x=9\nVerification: the final computed value 9 matches the correct option (d).\nFinal answer: (d) 9\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.word-problem",
@@ -894,8 +894,8 @@
         "hi": "4x²-72x+288=0 का बड़ा मूल कौन-सा है?"
       },
       "solution": {
-        "en": "Apply the quadratic formula and select the larger root.\nD=-72²−4×4×288=576\nx=(−(-72)±24)/8\nx=6 or 12",
-        "hi": "द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nD=-72²−4×4×288=576\nx=(−(-72)±24)/8\nx=6 or 12"
+        "hi": "विधि: द्विघात सूत्र लगाकर बड़े मूल को चुनें।\nचरण 1: D=-72²−4×4×288=576\nचरण 2: x=(−(-72)±24)/8\nचरण 3: x=6 or 12\nसत्यापन: गणना का अंतिम मान 12 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 12\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Apply the quadratic formula and select the larger root.\nStep 1: D=-72²−4×4×288=576\nStep 2: x=(−(-72)±24)/8\nStep 3: x=6 or 12\nVerification: the final computed value 12 matches the correct option (d).\nFinal answer: (d) 12\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.quadratic-formula",
@@ -930,8 +930,8 @@
         "hi": "x²+4x-117=0 का धनात्मक मूल क्या है?"
       },
       "solution": {
-        "en": "Set the factors to zero and choose the positive root.\nx²+4x-117=(x−9)(x+13)\nx=9 or -13",
-        "hi": "गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nx²+4x-117=(x−9)(x+13)\nx=9 or -13"
+        "hi": "विधि: गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nचरण 1: x²+4x-117=(x−9)(x+13)\nचरण 2: x=9 or -13\nअंतिम उत्तर: (b) 9\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Set the factors to zero and choose the positive root.\nStep 1: x²+4x-117=(x−9)(x+13)\nStep 2: x=9 or -13\nFinal answer: (b) 9\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.factorisation",
@@ -966,8 +966,8 @@
         "hi": "x²+4x-60=0 का धनात्मक मूल क्या है?"
       },
       "solution": {
-        "en": "Set the factors to zero and choose the positive root.\nx²+4x-60=(x−6)(x+10)\nx=6 or -10",
-        "hi": "गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nx²+4x-60=(x−6)(x+10)\nx=6 or -10"
+        "hi": "विधि: गुणनखंडों को शून्य करें और धनात्मक मूल चुनें।\nचरण 1: x²+4x-60=(x−6)(x+10)\nचरण 2: x=6 or -10\nअंतिम उत्तर: (b) 6\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Set the factors to zero and choose the positive root.\nStep 1: x²+4x-60=(x−6)(x+10)\nStep 2: x=6 or -10\nFinal answer: (b) 6\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.factorisation",
@@ -1002,8 +1002,8 @@
         "hi": "4x²+11x-7=0 का विविक्तकर D क्या है?"
       },
       "solution": {
-        "en": "Identify a,b,c from standard form and apply the formula.\nD=b²−4ac=11²−4×4×(-7)=233",
-        "hi": "मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nD=b²−4ac=11²−4×4×(-7)=233"
+        "hi": "विधि: मानक रूप से a,b,c पहचानें और सूत्र लगाएँ।\nचरण 1: D=b²−4ac=11²−4×4×(-7)=233\nसत्यापन: गणना का अंतिम मान 233 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 233\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Method: Identify a,b,c from standard form and apply the formula.\nStep 1: D=b²−4ac=11²−4×4×(-7)=233\nVerification: the final computed value 233 matches the correct option (d).\nFinal answer: (d) 233\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.discriminant",
@@ -1038,8 +1038,8 @@
         "hi": "5x²−100x+c=0 के दोनों मूल बराबर हों तो c कितना होगा?"
       },
       "solution": {
-        "en": "Set D=0 for equal roots.\nD=0 ⇒ (100)²−4×5c=0\nc=10000/20=500",
-        "hi": "समान मूलों के लिए D=0 रखें।\nD=0 ⇒ (100)²−4×5c=0\nc=10000/20=500"
+        "hi": "चरण 1: समान मूलों के लिए D=0 रखें।\nचरण 2: D=0 ⇒ (100)²−4×5c=0\nचरण 3: c=10000/20=500\nसत्यापन: गणना का अंतिम मान 500 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 500\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Step 1: Set D=0 for equal roots.\nStep 2: D=0 ⇒ (100)²−4×5c=0\nStep 3: c=10000/20=500\nVerification: the final computed value 500 matches the correct option (a).\nFinal answer: (a) 500\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.equal-roots",
@@ -1074,8 +1074,8 @@
         "hi": "2x²−28x+c=0 के दोनों मूल बराबर हों तो c कितना होगा?"
       },
       "solution": {
-        "en": "Set D=0 for equal roots.\nD=0 ⇒ (28)²−4×2c=0\nc=784/8=98",
-        "hi": "समान मूलों के लिए D=0 रखें।\nD=0 ⇒ (28)²−4×2c=0\nc=784/8=98"
+        "hi": "चरण 1: समान मूलों के लिए D=0 रखें।\nचरण 2: D=0 ⇒ (28)²−4×2c=0\nचरण 3: c=784/8=98\nसत्यापन: गणना का अंतिम मान 98 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 98\nयाद रखो: x = [−b ± √(b² − 4ac)]/(2a); विविक्तकर D = b² − 4ac मूलों की प्रकृति बताता है।",
+        "en": "Step 1: Set D=0 for equal roots.\nStep 2: D=0 ⇒ (28)²−4×2c=0\nStep 3: c=784/8=98\nVerification: the final computed value 98 matches the correct option (b).\nFinal answer: (b) 98\nRemember: x = [−b ± √(b² − 4ac)]/(2a); the discriminant D = b² − 4ac tells the nature of the roots."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH04.equal-roots",

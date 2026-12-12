@@ -30,8 +30,8 @@
         "hi": "किसी घटना E की प्रायिकता 2/11 है। E नहीं होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Complement rule: 1−P(E)=1−2/11. P=9/11=9/11.",
-        "hi": "पूरक नियम: 1−P(E)=1−2/11। P=9/11=9/11।"
+        "hi": "चरण 1: पूरक नियम: 1−P(E)=1−2/11।\nचरण 2: P=9/11=9/11।\nसत्यापन: गणना का अंतिम मान 9/11 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 9/11\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Complement rule: 1−P(E)=1−2/11. P=9/11=9/11.\nVerification: the final computed value 9/11 matches the correct option (d).\nFinal answer: (d) 9/11\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.complement",
@@ -66,8 +66,8 @@
         "hi": "एक थैले में 7 लाल और 13 नीली समान आकार की गेंदें हैं। यादृच्छिक रूप से एक गेंद निकालने पर लाल की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable=7, total=7+13=20. P=7/20=7/20.",
-        "hi": "अनुकूल=7, कुल=7+13=20। P=7/20=7/20।"
+        "hi": "चरण 1: अनुकूल=7, कुल=7+13=20।\nचरण 2: P=7/20=7/20।\nसत्यापन: गणना का अंतिम मान 7/20 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 7/20\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable=7, total=7+13=20. P=7/20=7/20.\nVerification: the final computed value 7/20 matches the correct option (c).\nFinal answer: (c) 7/20\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.balls",
@@ -102,8 +102,8 @@
         "hi": "52 पत्तों की सामान्य गड्डी (बिना जोकर) से एक पत्ता यादृच्छिक चुना जाता है। ईंट का कोई पत्ता होने की प्रायिकता?"
       },
       "solution": {
-        "en": "There are 13 favourable cards out of 52. P=13/52=1/4.",
-        "hi": "गड्डी में अनुकूल पत्ते 13 हैं। कुल 52। P=13/52=1/4।"
+        "hi": "विधि: गड्डी में अनुकूल पत्ते 13 हैं।\nचरण 1: कुल 52।\nचरण 2: P=13/52=1/4।\nसत्यापन: गणना का अंतिम मान 1/4 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 1/4\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: There are 13 favourable cards out of 52. P=13/52=1/4.\nVerification: the final computed value 1/4 matches the correct option (b).\nFinal answer: (b) 1/4\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.cards",
@@ -138,8 +138,8 @@
         "hi": "1 से 10 तक क्रमांकित पर्चियों में से एक समान प्रायिकता से चुनी जाती है। क्रमांक 3 का गुणज होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable numbers are 3,6,…,9: 3. Total 10. P=3/10=3/10.",
-        "hi": "अनुकूल क्रमांक 3,6,…,9 हैं: 3। कुल 10। P=3/10=3/10।"
+        "hi": "विधि: अनुकूल क्रमांक 3,6,…,9 हैं: 3।\nचरण 1: कुल 10।\nचरण 2: P=3/10=3/10।\nसत्यापन: गणना का अंतिम मान 3/10 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 3/10\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable numbers are 3,6,…,9: 3. Total 10. P=3/10=3/10.\nVerification: the final computed value 3/10 matches the correct option (d).\nFinal answer: (d) 3/10\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.marked_objects",
@@ -174,8 +174,8 @@
         "hi": "दो अलग निष्पक्ष सिक्के उछाले जाते हैं। दोनों पट प्राप्त होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Equally likely outcomes are HH, HT, TH, TT. Favourable: TT (1). Total 4. P=1/4=1/4.",
-        "hi": "समप्रायिक परिणाम HH, HT, TH, TT हैं। अनुकूल TT: 1। कुल 4। P=1/4=1/4।"
+        "hi": "विधि: समप्रायिक परिणाम HH, HT, TH, TT हैं।\nचरण 1: अनुकूल TT: 1।\nचरण 2: कुल 4।\nचरण 3: P=1/4=1/4।\nसत्यापन: गणना का अंतिम मान 1/4 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 1/4\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Equally likely outcomes are HH, HT, TH, TT. Favourable: TT (1). Total 4. P=1/4=1/4.\nVerification: the final computed value 1/4 matches the correct option (b).\nFinal answer: (b) 1/4\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.coins",
@@ -210,8 +210,8 @@
         "hi": "एक निष्पक्ष छह-मुखी पासे पर प्राप्त अंक 5 नहीं होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable outcomes are [1, 2, 3, 4, 6], count 5. Total 6. P=5/6=5/6.",
-        "hi": "अनुकूल परिणाम [1, 2, 3, 4, 6] हैं, संख्या 5। कुल 6। P=5/6=5/6।"
+        "hi": "विधि: अनुकूल परिणाम [1, 2, 3, 4, 6] हैं, संख्या 5।\nचरण 1: कुल 6।\nचरण 2: P=5/6=5/6।\nसत्यापन: गणना का अंतिम मान 5/6 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 5/6\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable outcomes are [1, 2, 3, 4, 6], count 5. Total 6. P=5/6=5/6.\nVerification: the final computed value 5/6 matches the correct option (b).\nFinal answer: (b) 5/6\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.dice",
@@ -246,8 +246,8 @@
         "hi": "52 पत्तों की सामान्य गड्डी (बिना जोकर) से एक पत्ता यादृच्छिक चुना जाता है। लाल पत्ता (पान या ईंट) होने की प्रायिकता?"
       },
       "solution": {
-        "en": "There are 26 favourable cards out of 52. P=26/52=1/2.",
-        "hi": "गड्डी में अनुकूल पत्ते 26 हैं। कुल 52। P=26/52=1/2।"
+        "hi": "विधि: गड्डी में अनुकूल पत्ते 26 हैं।\nचरण 1: कुल 52।\nचरण 2: P=26/52=1/2।\nसत्यापन: गणना का अंतिम मान 1/2 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 1/2\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: There are 26 favourable cards out of 52. P=26/52=1/2.\nVerification: the final computed value 1/2 matches the correct option (a).\nFinal answer: (a) 1/2\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.cards",
@@ -282,8 +282,8 @@
         "hi": "दो अलग निष्पक्ष सिक्के उछाले जाते हैं। कम से कम एक पट प्राप्त होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Equally likely outcomes are HH, HT, TH, TT. Favourable: HT, TH, TT (3). Total 4. P=3/4=3/4.",
-        "hi": "समप्रायिक परिणाम HH, HT, TH, TT हैं। अनुकूल HT, TH, TT: 3। कुल 4। P=3/4=3/4।"
+        "hi": "विधि: समप्रायिक परिणाम HH, HT, TH, TT हैं।\nचरण 1: अनुकूल HT, TH, TT: 3।\nचरण 2: कुल 4।\nचरण 3: P=3/4=3/4।\nसत्यापन: गणना का अंतिम मान 3/4 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 3/4\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Equally likely outcomes are HH, HT, TH, TT. Favourable: HT, TH, TT (3). Total 4. P=3/4=3/4.\nVerification: the final computed value 3/4 matches the correct option (b).\nFinal answer: (b) 3/4\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.coins",
@@ -318,8 +318,8 @@
         "hi": "52 पत्तों की सामान्य गड्डी (बिना जोकर) से एक पत्ता यादृच्छिक चुना जाता है। रानी नहीं होने की प्रायिकता?"
       },
       "solution": {
-        "en": "There are 48 favourable cards out of 52. P=48/52=12/13.",
-        "hi": "गड्डी में अनुकूल पत्ते 48 हैं। कुल 52। P=48/52=12/13।"
+        "hi": "विधि: गड्डी में अनुकूल पत्ते 48 हैं।\nचरण 1: कुल 52।\nचरण 2: P=48/52=12/13।\nसत्यापन: गणना का अंतिम मान 12/13 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 12/13\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: There are 48 favourable cards out of 52. P=48/52=12/13.\nVerification: the final computed value 12/13 matches the correct option (b).\nFinal answer: (b) 12/13\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.cards",
@@ -354,8 +354,8 @@
         "hi": "किसी घटना E की प्रायिकता 3/13 है। E नहीं होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Complement rule: 1−P(E)=1−3/13. P=10/13=10/13.",
-        "hi": "पूरक नियम: 1−P(E)=1−3/13। P=10/13=10/13।"
+        "hi": "चरण 1: पूरक नियम: 1−P(E)=1−3/13।\nचरण 2: P=10/13=10/13।\nसत्यापन: गणना का अंतिम मान 10/13 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 10/13\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Complement rule: 1−P(E)=1−3/13. P=10/13=10/13.\nVerification: the final computed value 10/13 matches the correct option (a).\nFinal answer: (a) 10/13\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.complement",
@@ -390,8 +390,8 @@
         "hi": "एक निष्पक्ष छह-मुखी पासे पर प्राप्त अंक 4 का गुणज होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable outcomes are [4], count 1. Total 6. P=1/6=1/6.",
-        "hi": "अनुकूल परिणाम [4] हैं, संख्या 1। कुल 6। P=1/6=1/6।"
+        "hi": "विधि: अनुकूल परिणाम [4] हैं, संख्या 1।\nचरण 1: कुल 6।\nचरण 2: P=1/6=1/6।\nसत्यापन: गणना का अंतिम मान 1/6 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 1/6\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable outcomes are [4], count 1. Total 6. P=1/6=1/6.\nVerification: the final computed value 1/6 matches the correct option (c).\nFinal answer: (c) 1/6\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.dice",
@@ -426,8 +426,8 @@
         "hi": "एक थैले में 4 लाल और 7 नीली समान आकार की गेंदें हैं। यादृच्छिक रूप से एक गेंद निकालने पर लाल की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable=4, total=4+7=11. P=4/11=4/11.",
-        "hi": "अनुकूल=4, कुल=4+7=11। P=4/11=4/11।"
+        "hi": "चरण 1: अनुकूल=4, कुल=4+7=11।\nचरण 2: P=4/11=4/11।\nसत्यापन: गणना का अंतिम मान 4/11 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 4/11\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable=4, total=4+7=11. P=4/11=4/11.\nVerification: the final computed value 4/11 matches the correct option (d).\nFinal answer: (d) 4/11\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.balls",
@@ -462,8 +462,8 @@
         "hi": "एक निष्पक्ष छह-मुखी पासे पर प्राप्त अंक 6 से अधिक होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable outcomes are [], count 0. Total 6. P=0/6=0.",
-        "hi": "अनुकूल परिणाम [] हैं, संख्या 0। कुल 6। P=0/6=0।"
+        "hi": "विधि: अनुकूल परिणाम [] हैं, संख्या 0।\nचरण 1: कुल 6।\nचरण 2: P=0/6=0।\nसत्यापन: गणना का अंतिम मान 0 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 0\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable outcomes are [], count 0. Total 6. P=0/6=0.\nVerification: the final computed value 0 matches the correct option (b).\nFinal answer: (b) 0\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.dice",
@@ -498,8 +498,8 @@
         "hi": "52 पत्तों की सामान्य गड्डी (बिना जोकर) से एक पत्ता यादृच्छिक चुना जाता है। हुकुम का इक्का होने की प्रायिकता?"
       },
       "solution": {
-        "en": "There are 1 favourable cards out of 52. P=1/52=1/52.",
-        "hi": "गड्डी में अनुकूल पत्ते 1 हैं। कुल 52। P=1/52=1/52।"
+        "hi": "विधि: गड्डी में अनुकूल पत्ते 1 हैं।\nचरण 1: कुल 52।\nचरण 2: P=1/52=1/52।\nसत्यापन: गणना का अंतिम मान 1/52 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 1/52\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: There are 1 favourable cards out of 52. P=1/52=1/52.\nVerification: the final computed value 1/52 matches the correct option (b).\nFinal answer: (b) 1/52\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.cards",
@@ -534,8 +534,8 @@
         "hi": "1 से 13 तक क्रमांकित पर्चियों में से एक समान प्रायिकता से चुनी जाती है। क्रमांक 3 का गुणज होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable numbers are 3,6,…,12: 4. Total 13. P=4/13=4/13.",
-        "hi": "अनुकूल क्रमांक 3,6,…,12 हैं: 4। कुल 13। P=4/13=4/13।"
+        "hi": "विधि: अनुकूल क्रमांक 3,6,…,12 हैं: 4।\nचरण 1: कुल 13।\nचरण 2: P=4/13=4/13।\nसत्यापन: गणना का अंतिम मान 4/13 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 4/13\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable numbers are 3,6,…,12: 4. Total 13. P=4/13=4/13.\nVerification: the final computed value 4/13 matches the correct option (a).\nFinal answer: (a) 4/13\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.marked_objects",
@@ -570,8 +570,8 @@
         "hi": "किसी घटना E की प्रायिकता 5/17 है। E नहीं होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Complement rule: 1−P(E)=1−5/17. P=12/17=12/17.",
-        "hi": "पूरक नियम: 1−P(E)=1−5/17। P=12/17=12/17।"
+        "hi": "चरण 1: पूरक नियम: 1−P(E)=1−5/17।\nचरण 2: P=12/17=12/17।\nसत्यापन: गणना का अंतिम मान 12/17 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 12/17\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Complement rule: 1−P(E)=1−5/17. P=12/17=12/17.\nVerification: the final computed value 12/17 matches the correct option (c).\nFinal answer: (c) 12/17\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.complement",
@@ -606,8 +606,8 @@
         "hi": "1 से 19 तक क्रमांकित पर्चियों में से एक समान प्रायिकता से चुनी जाती है। क्रमांक 3 का गुणज होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable numbers are 3,6,…,18: 6. Total 19. P=6/19=6/19.",
-        "hi": "अनुकूल क्रमांक 3,6,…,18 हैं: 6। कुल 19। P=6/19=6/19।"
+        "hi": "विधि: अनुकूल क्रमांक 3,6,…,18 हैं: 6।\nचरण 1: कुल 19।\nचरण 2: P=6/19=6/19।\nसत्यापन: गणना का अंतिम मान 6/19 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 6/19\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable numbers are 3,6,…,18: 6. Total 19. P=6/19=6/19.\nVerification: the final computed value 6/19 matches the correct option (a).\nFinal answer: (a) 6/19\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.marked_objects",
@@ -642,8 +642,8 @@
         "hi": "एक थैले में 5 लाल और 9 नीली समान आकार की गेंदें हैं। यादृच्छिक रूप से एक गेंद निकालने पर लाल की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable=5, total=5+9=14. P=5/14=5/14.",
-        "hi": "अनुकूल=5, कुल=5+9=14। P=5/14=5/14।"
+        "hi": "चरण 1: अनुकूल=5, कुल=5+9=14।\nचरण 2: P=5/14=5/14।\nसत्यापन: गणना का अंतिम मान 5/14 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 5/14\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable=5, total=5+9=14. P=5/14=5/14.\nVerification: the final computed value 5/14 matches the correct option (a).\nFinal answer: (a) 5/14\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.balls",
@@ -678,8 +678,8 @@
         "hi": "1 से 7 तक क्रमांकित पर्चियों में से एक समान प्रायिकता से चुनी जाती है। क्रमांक 3 का गुणज होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable numbers are 3,6,…,6: 2. Total 7. P=2/7=2/7.",
-        "hi": "अनुकूल क्रमांक 3,6,…,6 हैं: 2। कुल 7। P=2/7=2/7।"
+        "hi": "विधि: अनुकूल क्रमांक 3,6,…,6 हैं: 2।\nचरण 1: कुल 7।\nचरण 2: P=2/7=2/7।\nसत्यापन: गणना का अंतिम मान 2/7 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 2/7\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable numbers are 3,6,…,6: 2. Total 7. P=2/7=2/7.\nVerification: the final computed value 2/7 matches the correct option (a).\nFinal answer: (a) 2/7\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.marked_objects",
@@ -714,8 +714,8 @@
         "hi": "एक थैले में 6 लाल और 11 नीली समान आकार की गेंदें हैं। यादृच्छिक रूप से एक गेंद निकालने पर लाल की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable=6, total=6+11=17. P=6/17=6/17.",
-        "hi": "अनुकूल=6, कुल=6+11=17। P=6/17=6/17।"
+        "hi": "चरण 1: अनुकूल=6, कुल=6+11=17।\nचरण 2: P=6/17=6/17।\nसत्यापन: गणना का अंतिम मान 6/17 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 6/17\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable=6, total=6+11=17. P=6/17=6/17.\nVerification: the final computed value 6/17 matches the correct option (c).\nFinal answer: (c) 6/17\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.balls",
@@ -750,8 +750,8 @@
         "hi": "दो अलग निष्पक्ष सिक्के उछाले जाते हैं। पहला चित प्राप्त होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Equally likely outcomes are HH, HT, TH, TT. Favourable: HH, HT (2). Total 4. P=2/4=1/2.",
-        "hi": "समप्रायिक परिणाम HH, HT, TH, TT हैं। अनुकूल HH, HT: 2। कुल 4। P=2/4=1/2।"
+        "hi": "विधि: समप्रायिक परिणाम HH, HT, TH, TT हैं।\nचरण 1: अनुकूल HH, HT: 2।\nचरण 2: कुल 4।\nचरण 3: P=2/4=1/2।\nसत्यापन: गणना का अंतिम मान 1/2 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 1/2\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Equally likely outcomes are HH, HT, TH, TT. Favourable: HH, HT (2). Total 4. P=2/4=1/2.\nVerification: the final computed value 1/2 matches the correct option (c).\nFinal answer: (c) 1/2\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.coins",
@@ -786,8 +786,8 @@
         "hi": "दो अलग निष्पक्ष सिक्के उछाले जाते हैं। पहला पट और दूसरा चित प्राप्त होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Equally likely outcomes are HH, HT, TH, TT. Favourable: TH (1). Total 4. P=1/4=1/4.",
-        "hi": "समप्रायिक परिणाम HH, HT, TH, TT हैं। अनुकूल TH: 1। कुल 4। P=1/4=1/4।"
+        "hi": "विधि: समप्रायिक परिणाम HH, HT, TH, TT हैं।\nचरण 1: अनुकूल TH: 1।\nचरण 2: कुल 4।\nचरण 3: P=1/4=1/4।\nसत्यापन: गणना का अंतिम मान 1/4 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 1/4\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Equally likely outcomes are HH, HT, TH, TT. Favourable: TH (1). Total 4. P=1/4=1/4.\nVerification: the final computed value 1/4 matches the correct option (d).\nFinal answer: (d) 1/4\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.coins",
@@ -822,8 +822,8 @@
         "hi": "एक निष्पक्ष छह-मुखी पासे पर प्राप्त अंक 3 या उससे कम होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable outcomes are [1, 2, 3], count 3. Total 6. P=3/6=1/2.",
-        "hi": "अनुकूल परिणाम [1, 2, 3] हैं, संख्या 3। कुल 6। P=3/6=1/2।"
+        "hi": "विधि: अनुकूल परिणाम [1, 2, 3] हैं, संख्या 3।\nचरण 1: कुल 6।\nचरण 2: P=3/6=1/2।\nसत्यापन: गणना का अंतिम मान 1/2 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 1/2\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable outcomes are [1, 2, 3], count 3. Total 6. P=3/6=1/2.\nVerification: the final computed value 1/2 matches the correct option (c).\nFinal answer: (c) 1/2\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.dice",
@@ -858,8 +858,8 @@
         "hi": "किसी घटना E की प्रायिकता 4/15 है। E नहीं होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Complement rule: 1−P(E)=1−4/15. P=11/15=11/15.",
-        "hi": "पूरक नियम: 1−P(E)=1−4/15। P=11/15=11/15।"
+        "hi": "चरण 1: पूरक नियम: 1−P(E)=1−4/15।\nचरण 2: P=11/15=11/15।\nसत्यापन: गणना का अंतिम मान 11/15 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 11/15\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Complement rule: 1−P(E)=1−4/15. P=11/15=11/15.\nVerification: the final computed value 11/15 matches the correct option (d).\nFinal answer: (d) 11/15\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.complement",
@@ -894,8 +894,8 @@
         "hi": "एक निष्पक्ष छह-मुखी पासे पर प्राप्त अंक 2 से कम होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable outcomes are [1], count 1. Total 6. P=1/6=1/6.",
-        "hi": "अनुकूल परिणाम [1] हैं, संख्या 1। कुल 6। P=1/6=1/6।"
+        "hi": "विधि: अनुकूल परिणाम [1] हैं, संख्या 1।\nचरण 1: कुल 6।\nचरण 2: P=1/6=1/6।\nसत्यापन: गणना का अंतिम मान 1/6 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 1/6\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable outcomes are [1], count 1. Total 6. P=1/6=1/6.\nVerification: the final computed value 1/6 matches the correct option (a).\nFinal answer: (a) 1/6\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.dice",
@@ -930,8 +930,8 @@
         "hi": "किसी घटना E की प्रायिकता 6/19 है। E नहीं होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Complement rule: 1−P(E)=1−6/19. P=13/19=13/19.",
-        "hi": "पूरक नियम: 1−P(E)=1−6/19। P=13/19=13/19।"
+        "hi": "चरण 1: पूरक नियम: 1−P(E)=1−6/19।\nचरण 2: P=13/19=13/19।\nसत्यापन: गणना का अंतिम मान 13/19 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 13/19\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Complement rule: 1−P(E)=1−6/19. P=13/19=13/19.\nVerification: the final computed value 13/19 matches the correct option (c).\nFinal answer: (c) 13/19\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.complement",
@@ -966,8 +966,8 @@
         "hi": "एक थैले में 8 लाल और 15 नीली समान आकार की गेंदें हैं। यादृच्छिक रूप से एक गेंद निकालने पर लाल की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable=8, total=8+15=23. P=8/23=8/23.",
-        "hi": "अनुकूल=8, कुल=8+15=23। P=8/23=8/23।"
+        "hi": "चरण 1: अनुकूल=8, कुल=8+15=23।\nचरण 2: P=8/23=8/23।\nसत्यापन: गणना का अंतिम मान 8/23 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 8/23\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable=8, total=8+15=23. P=8/23=8/23.\nVerification: the final computed value 8/23 matches the correct option (b).\nFinal answer: (b) 8/23\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.balls",
@@ -1002,8 +1002,8 @@
         "hi": "दो अलग निष्पक्ष सिक्के उछाले जाते हैं। दोनों परिणाम एक जैसे प्राप्त होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Equally likely outcomes are HH, HT, TH, TT. Favourable: HH, TT (2). Total 4. P=2/4=1/2.",
-        "hi": "समप्रायिक परिणाम HH, HT, TH, TT हैं। अनुकूल HH, TT: 2। कुल 4। P=2/4=1/2।"
+        "hi": "विधि: समप्रायिक परिणाम HH, HT, TH, TT हैं।\nचरण 1: अनुकूल HH, TT: 2।\nचरण 2: कुल 4।\nचरण 3: P=2/4=1/2।\nसत्यापन: गणना का अंतिम मान 1/2 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 1/2\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Equally likely outcomes are HH, HT, TH, TT. Favourable: HH, TT (2). Total 4. P=2/4=1/2.\nVerification: the final computed value 1/2 matches the correct option (d).\nFinal answer: (d) 1/2\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.coins",
@@ -1038,8 +1038,8 @@
         "hi": "1 से 16 तक क्रमांकित पर्चियों में से एक समान प्रायिकता से चुनी जाती है। क्रमांक 3 का गुणज होने की प्रायिकता?"
       },
       "solution": {
-        "en": "Favourable numbers are 3,6,…,15: 5. Total 16. P=5/16=5/16.",
-        "hi": "अनुकूल क्रमांक 3,6,…,15 हैं: 5। कुल 16। P=5/16=5/16।"
+        "hi": "विधि: अनुकूल क्रमांक 3,6,…,15 हैं: 5।\nचरण 1: कुल 16।\nचरण 2: P=5/16=5/16।\nसत्यापन: गणना का अंतिम मान 5/16 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 5/16\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: Favourable numbers are 3,6,…,15: 5. Total 16. P=5/16=5/16.\nVerification: the final computed value 5/16 matches the correct option (d).\nFinal answer: (d) 5/16\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.marked_objects",
@@ -1074,8 +1074,8 @@
         "hi": "52 पत्तों की सामान्य गड्डी (बिना जोकर) से एक पत्ता यादृच्छिक चुना जाता है। काला बादशाह होने की प्रायिकता?"
       },
       "solution": {
-        "en": "There are 2 favourable cards out of 52. P=2/52=1/26.",
-        "hi": "गड्डी में अनुकूल पत्ते 2 हैं। कुल 52। P=2/52=1/26।"
+        "hi": "विधि: गड्डी में अनुकूल पत्ते 2 हैं।\nचरण 1: कुल 52।\nचरण 2: P=2/52=1/26।\nसत्यापन: गणना का अंतिम मान 1/26 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 1/26\nयाद रखो: P(E) = अनुकूल परिणाम/कुल परिणाम; 0 ≤ P(E) ≤ 1 और P(E) + P(Ē) = 1।",
+        "en": "Step 1: There are 2 favourable cards out of 52. P=2/52=1/26.\nVerification: the final computed value 1/26 matches the correct option (a).\nFinal answer: (a) 1/26\nRemember: P(E) = favourable outcomes/total outcomes; 0 ≤ P(E) ≤ 1 and P(E) + P(Ē) = 1."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH15.cards",

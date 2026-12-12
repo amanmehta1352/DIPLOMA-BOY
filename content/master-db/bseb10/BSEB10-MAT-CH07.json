@@ -30,8 +30,8 @@
         "hi": "बिंदु (8, -6) किस चतुर्थांश में है?"
       },
       "solution": {
-        "en": "x=8>0 and y=-6<0; hence quadrant IV.",
-        "hi": "x=8>0 और y=-6<0; अतः चतुर्थ चतुर्थांश।"
+        "hi": "चरण 1: x=8>0 और y=-6<0; अतः चतुर्थ चतुर्थांश।\nअंतिम उत्तर: (a) चतुर्थ\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Step 1: x=8>0 and y=-6<0; hence quadrant IV.\nFinal answer: (a) IV\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.quadrant",
@@ -66,8 +66,8 @@
         "hi": "बिंदु (−14, 7) की y-अक्ष से दूरी कितनी है?"
       },
       "solution": {
-        "en": "Perpendicular distance to the y-axis is the absolute x-coordinate.\n|−14|=14",
-        "hi": "y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\n|−14|=14"
+        "hi": "विधि: y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\nचरण 1: |−14|=14\nसत्यापन: गणना का अंतिम मान 14 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 14\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Perpendicular distance to the y-axis is the absolute x-coordinate.\nStep 1: |−14|=14\nVerification: the final computed value 14 matches the correct option (c).\nFinal answer: (c) 14\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.axis-distance",
@@ -102,8 +102,8 @@
         "hi": "यदि A(5, 7) तथा B(k, 15) का मध्यबिंदु (8, 11) है, तो k कितना है?"
       },
       "solution": {
-        "en": "Use the x-coordinate of the midpoint to form an equation.\n(5+k)/2=8\nk=2×8−5=11",
-        "hi": "मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\n(5+k)/2=8\nk=2×8−5=11"
+        "hi": "विधि: मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\nचरण 1: (5+k)/2=8\nचरण 2: k=2×8−5=11\nसत्यापन: गणना का अंतिम मान 11 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 11\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Use the x-coordinate of the midpoint to form an equation.\nStep 1: (5+k)/2=8\nStep 2: k=2×8−5=11\nVerification: the final computed value 11 matches the correct option (d).\nFinal answer: (d) 11\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.missing-coordinate",
@@ -138,8 +138,8 @@
         "hi": "बिंदु (9, -7) किस चतुर्थांश में है?"
       },
       "solution": {
-        "en": "x=9>0 and y=-7<0; hence quadrant IV.",
-        "hi": "x=9>0 और y=-7<0; अतः चतुर्थ चतुर्थांश।"
+        "hi": "चरण 1: x=9>0 और y=-7<0; अतः चतुर्थ चतुर्थांश।\nअंतिम उत्तर: (c) चतुर्थ\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Step 1: x=9>0 and y=-7<0; hence quadrant IV.\nFinal answer: (c) IV\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.quadrant",
@@ -174,8 +174,8 @@
         "hi": "बिंदु (−13, 6) की y-अक्ष से दूरी कितनी है?"
       },
       "solution": {
-        "en": "Perpendicular distance to the y-axis is the absolute x-coordinate.\n|−13|=13",
-        "hi": "y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\n|−13|=13"
+        "hi": "विधि: y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\nचरण 1: |−13|=13\nसत्यापन: गणना का अंतिम मान 13 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 13\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Perpendicular distance to the y-axis is the absolute x-coordinate.\nStep 1: |−13|=13\nVerification: the final computed value 13 matches the correct option (b).\nFinal answer: (b) 13\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.axis-distance",
@@ -210,8 +210,8 @@
         "hi": "(6, 9) और (14, 21) का मध्यबिंदु क्या है?"
       },
       "solution": {
-        "en": "Average the two x-coordinates and the two y-coordinates separately.\nM=((6+14)/2, (9+21)/2)=(10, 15)",
-        "hi": "दोनों निर्देशांकों का अलग-अलग औसत लें।\nM=((6+14)/2, (9+21)/2)=(10, 15)"
+        "hi": "विधि: दोनों निर्देशांकों का अलग-अलग औसत लें।\nचरण 1: M=((6+14)/2, (9+21)/2)=(10, 15)\nसत्यापन: गणना का अंतिम मान (10, 15) सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) (10, 15)\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Average the two x-coordinates and the two y-coordinates separately.\nStep 1: M=((6+14)/2, (9+21)/2)=(10, 15)\nVerification: the final computed value (10, 15) matches the correct option (b).\nFinal answer: (b) (10, 15)\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.midpoint",
@@ -246,8 +246,8 @@
         "hi": "बिंदु (−10, 3) की y-अक्ष से दूरी कितनी है?"
       },
       "solution": {
-        "en": "Perpendicular distance to the y-axis is the absolute x-coordinate.\n|−10|=10",
-        "hi": "y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\n|−10|=10"
+        "hi": "विधि: y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\nचरण 1: |−10|=10\nसत्यापन: गणना का अंतिम मान 10 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 10\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Perpendicular distance to the y-axis is the absolute x-coordinate.\nStep 1: |−10|=10\nVerification: the final computed value 10 matches the correct option (b).\nFinal answer: (b) 10\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.axis-distance",
@@ -282,8 +282,8 @@
         "hi": "बिंदुओं (8, 11) और (26, 35) के बीच की दूरी क्या है?"
       },
       "solution": {
-        "en": "Apply the distance formula.\nd=√[(26−8)²+(35−11)²]=√(324+576)=30",
-        "hi": "दूरी सूत्र लगाएँ।\nd=√[(26−8)²+(35−11)²]=√(324+576)=30"
+        "hi": "विधि: दूरी सूत्र लगाएँ।\nचरण 1: d=√[(26−8)²+(35−11)²]=√(324+576)=30\nसत्यापन: गणना का अंतिम मान 30 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 30\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Apply the distance formula.\nStep 1: d=√[(26−8)²+(35−11)²]=√(324+576)=30\nVerification: the final computed value 30 matches the correct option (d).\nFinal answer: (d) 30\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.distance",
@@ -318,8 +318,8 @@
         "hi": "बिंदु (10, -8) किस चतुर्थांश में है?"
       },
       "solution": {
-        "en": "x=10>0 and y=-8<0; hence quadrant IV.",
-        "hi": "x=10>0 और y=-8<0; अतः चतुर्थ चतुर्थांश।"
+        "hi": "चरण 1: x=10>0 और y=-8<0; अतः चतुर्थ चतुर्थांश।\nअंतिम उत्तर: (b) चतुर्थ\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Step 1: x=10>0 and y=-8<0; hence quadrant IV.\nFinal answer: (b) IV\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.quadrant",
@@ -354,8 +354,8 @@
         "hi": "P, A(3, 6) से B(18, 26) को आंतरिक रूप से AP:PB=2:3 में बाँटता है। P क्या है?"
       },
       "solution": {
-        "en": "Substitute m=2,n=3 into the internal section formula.\nP=((2×18+3×3)/5, (2×26+3×6)/5)=(9, 14)",
-        "hi": "आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nP=((2×18+3×3)/5, (2×26+3×6)/5)=(9, 14)"
+        "hi": "चरण 1: आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nचरण 2: P=((2×18+3×3)/5, (2×26+3×6)/5)=(9, 14)\nसत्यापन: गणना का अंतिम मान (9, 14) सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) (9, 14)\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Step 1: Substitute m=2,n=3 into the internal section formula.\nStep 2: P=((2×18+3×3)/5, (2×26+3×6)/5)=(9, 14)\nVerification: the final computed value (9, 14) matches the correct option (b).\nFinal answer: (b) (9, 14)\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.section-formula",
@@ -390,8 +390,8 @@
         "hi": "P, A(2, 5) से B(17, 25) को आंतरिक रूप से AP:PB=2:3 में बाँटता है। P क्या है?"
       },
       "solution": {
-        "en": "Substitute m=2,n=3 into the internal section formula.\nP=((2×17+3×2)/5, (2×25+3×5)/5)=(8, 13)",
-        "hi": "आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nP=((2×17+3×2)/5, (2×25+3×5)/5)=(8, 13)"
+        "hi": "चरण 1: आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nचरण 2: P=((2×17+3×2)/5, (2×25+3×5)/5)=(8, 13)\nसत्यापन: गणना का अंतिम मान (8, 13) सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) (8, 13)\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Step 1: Substitute m=2,n=3 into the internal section formula.\nStep 2: P=((2×17+3×2)/5, (2×25+3×5)/5)=(8, 13)\nVerification: the final computed value (8, 13) matches the correct option (c).\nFinal answer: (c) (8, 13)\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.section-formula",
@@ -426,8 +426,8 @@
         "hi": "बिंदु (−11, 4) की y-अक्ष से दूरी कितनी है?"
       },
       "solution": {
-        "en": "Perpendicular distance to the y-axis is the absolute x-coordinate.\n|−11|=11",
-        "hi": "y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\n|−11|=11"
+        "hi": "विधि: y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\nचरण 1: |−11|=11\nसत्यापन: गणना का अंतिम मान 11 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 11\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Perpendicular distance to the y-axis is the absolute x-coordinate.\nStep 1: |−11|=11\nVerification: the final computed value 11 matches the correct option (d).\nFinal answer: (d) 11\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.axis-distance",
@@ -462,8 +462,8 @@
         "hi": "बिंदुओं (5, 8) और (14, 20) के बीच की दूरी क्या है?"
       },
       "solution": {
-        "en": "Apply the distance formula.\nd=√[(14−5)²+(20−8)²]=√(81+144)=15",
-        "hi": "दूरी सूत्र लगाएँ।\nd=√[(14−5)²+(20−8)²]=√(81+144)=15"
+        "hi": "विधि: दूरी सूत्र लगाएँ।\nचरण 1: d=√[(14−5)²+(20−8)²]=√(81+144)=15\nसत्यापन: गणना का अंतिम मान 15 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 15\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Apply the distance formula.\nStep 1: d=√[(14−5)²+(20−8)²]=√(81+144)=15\nVerification: the final computed value 15 matches the correct option (a).\nFinal answer: (a) 15\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.distance",
@@ -498,8 +498,8 @@
         "hi": "यदि A(6, 8) तथा B(k, 16) का मध्यबिंदु (9, 12) है, तो k कितना है?"
       },
       "solution": {
-        "en": "Use the x-coordinate of the midpoint to form an equation.\n(6+k)/2=9\nk=2×9−6=12",
-        "hi": "मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\n(6+k)/2=9\nk=2×9−6=12"
+        "hi": "विधि: मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\nचरण 1: (6+k)/2=9\nचरण 2: k=2×9−6=12\nसत्यापन: गणना का अंतिम मान 12 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 12\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Use the x-coordinate of the midpoint to form an equation.\nStep 1: (6+k)/2=9\nStep 2: k=2×9−6=12\nVerification: the final computed value 12 matches the correct option (a).\nFinal answer: (a) 12\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.missing-coordinate",
@@ -534,8 +534,8 @@
         "hi": "बिंदुओं (7, 10) और (22, 30) के बीच की दूरी क्या है?"
       },
       "solution": {
-        "en": "Apply the distance formula.\nd=√[(22−7)²+(30−10)²]=√(225+400)=25",
-        "hi": "दूरी सूत्र लगाएँ।\nd=√[(22−7)²+(30−10)²]=√(225+400)=25"
+        "hi": "विधि: दूरी सूत्र लगाएँ।\nचरण 1: d=√[(22−7)²+(30−10)²]=√(225+400)=25\nसत्यापन: गणना का अंतिम मान 25 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 25\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Apply the distance formula.\nStep 1: d=√[(22−7)²+(30−10)²]=√(225+400)=25\nVerification: the final computed value 25 matches the correct option (a).\nFinal answer: (a) 25\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.distance",
@@ -570,8 +570,8 @@
         "hi": "P, A(4, 7) से B(19, 27) को आंतरिक रूप से AP:PB=2:3 में बाँटता है। P क्या है?"
       },
       "solution": {
-        "en": "Substitute m=2,n=3 into the internal section formula.\nP=((2×19+3×4)/5, (2×27+3×7)/5)=(10, 15)",
-        "hi": "आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nP=((2×19+3×4)/5, (2×27+3×7)/5)=(10, 15)"
+        "hi": "चरण 1: आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nचरण 2: P=((2×19+3×4)/5, (2×27+3×7)/5)=(10, 15)\nसत्यापन: गणना का अंतिम मान (10, 15) सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) (10, 15)\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Step 1: Substitute m=2,n=3 into the internal section formula.\nStep 2: P=((2×19+3×4)/5, (2×27+3×7)/5)=(10, 15)\nVerification: the final computed value (10, 15) matches the correct option (d).\nFinal answer: (d) (10, 15)\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.section-formula",
@@ -606,8 +606,8 @@
         "hi": "यदि A(4, 6) तथा B(k, 14) का मध्यबिंदु (7, 10) है, तो k कितना है?"
       },
       "solution": {
-        "en": "Use the x-coordinate of the midpoint to form an equation.\n(4+k)/2=7\nk=2×7−4=10",
-        "hi": "मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\n(4+k)/2=7\nk=2×7−4=10"
+        "hi": "विधि: मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\nचरण 1: (4+k)/2=7\nचरण 2: k=2×7−4=10\nसत्यापन: गणना का अंतिम मान 10 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 10\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Use the x-coordinate of the midpoint to form an equation.\nStep 1: (4+k)/2=7\nStep 2: k=2×7−4=10\nVerification: the final computed value 10 matches the correct option (c).\nFinal answer: (c) 10\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.missing-coordinate",
@@ -642,8 +642,8 @@
         "hi": "बिंदुओं (6, 9) और (18, 25) के बीच की दूरी क्या है?"
       },
       "solution": {
-        "en": "Apply the distance formula.\nd=√[(18−6)²+(25−9)²]=√(144+256)=20",
-        "hi": "दूरी सूत्र लगाएँ।\nd=√[(18−6)²+(25−9)²]=√(144+256)=20"
+        "hi": "विधि: दूरी सूत्र लगाएँ।\nचरण 1: d=√[(18−6)²+(25−9)²]=√(144+256)=20\nसत्यापन: गणना का अंतिम मान 20 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 20\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Apply the distance formula.\nStep 1: d=√[(18−6)²+(25−9)²]=√(144+256)=20\nVerification: the final computed value 20 matches the correct option (d).\nFinal answer: (d) 20\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.distance",
@@ -678,8 +678,8 @@
         "hi": "यदि A(8, 10) तथा B(k, 18) का मध्यबिंदु (11, 14) है, तो k कितना है?"
       },
       "solution": {
-        "en": "Use the x-coordinate of the midpoint to form an equation.\n(8+k)/2=11\nk=2×11−8=14",
-        "hi": "मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\n(8+k)/2=11\nk=2×11−8=14"
+        "hi": "विधि: मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\nचरण 1: (8+k)/2=11\nचरण 2: k=2×11−8=14\nसत्यापन: गणना का अंतिम मान 14 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 14\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Use the x-coordinate of the midpoint to form an equation.\nStep 1: (8+k)/2=11\nStep 2: k=2×11−8=14\nVerification: the final computed value 14 matches the correct option (c).\nFinal answer: (c) 14\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.missing-coordinate",
@@ -714,8 +714,8 @@
         "hi": "(4, 7) और (12, 19) का मध्यबिंदु क्या है?"
       },
       "solution": {
-        "en": "Average the two x-coordinates and the two y-coordinates separately.\nM=((4+12)/2, (7+19)/2)=(8, 13)",
-        "hi": "दोनों निर्देशांकों का अलग-अलग औसत लें।\nM=((4+12)/2, (7+19)/2)=(8, 13)"
+        "hi": "विधि: दोनों निर्देशांकों का अलग-अलग औसत लें।\nचरण 1: M=((4+12)/2, (7+19)/2)=(8, 13)\nसत्यापन: गणना का अंतिम मान (8, 13) सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) (8, 13)\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Average the two x-coordinates and the two y-coordinates separately.\nStep 1: M=((4+12)/2, (7+19)/2)=(8, 13)\nVerification: the final computed value (8, 13) matches the correct option (d).\nFinal answer: (d) (8, 13)\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.midpoint",
@@ -750,8 +750,8 @@
         "hi": "P, A(1, 4) से B(16, 24) को आंतरिक रूप से AP:PB=2:3 में बाँटता है। P क्या है?"
       },
       "solution": {
-        "en": "Substitute m=2,n=3 into the internal section formula.\nP=((2×16+3×1)/5, (2×24+3×4)/5)=(7, 12)",
-        "hi": "आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nP=((2×16+3×1)/5, (2×24+3×4)/5)=(7, 12)"
+        "hi": "चरण 1: आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nचरण 2: P=((2×16+3×1)/5, (2×24+3×4)/5)=(7, 12)\nसत्यापन: गणना का अंतिम मान (7, 12) सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) (7, 12)\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Step 1: Substitute m=2,n=3 into the internal section formula.\nStep 2: P=((2×16+3×1)/5, (2×24+3×4)/5)=(7, 12)\nVerification: the final computed value (7, 12) matches the correct option (c).\nFinal answer: (c) (7, 12)\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.section-formula",
@@ -786,8 +786,8 @@
         "hi": "बिंदु (−12, 5) की y-अक्ष से दूरी कितनी है?"
       },
       "solution": {
-        "en": "Perpendicular distance to the y-axis is the absolute x-coordinate.\n|−12|=12",
-        "hi": "y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\n|−12|=12"
+        "hi": "विधि: y-अक्ष से लंबवत दूरी x-निर्देशांक का निरपेक्ष मान है।\nचरण 1: |−12|=12\nसत्यापन: गणना का अंतिम मान 12 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 12\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Perpendicular distance to the y-axis is the absolute x-coordinate.\nStep 1: |−12|=12\nVerification: the final computed value 12 matches the correct option (a).\nFinal answer: (a) 12\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.axis-distance",
@@ -822,8 +822,8 @@
         "hi": "(2, 5) और (10, 17) का मध्यबिंदु क्या है?"
       },
       "solution": {
-        "en": "Average the two x-coordinates and the two y-coordinates separately.\nM=((2+10)/2, (5+17)/2)=(6, 11)",
-        "hi": "दोनों निर्देशांकों का अलग-अलग औसत लें।\nM=((2+10)/2, (5+17)/2)=(6, 11)"
+        "hi": "विधि: दोनों निर्देशांकों का अलग-अलग औसत लें।\nचरण 1: M=((2+10)/2, (5+17)/2)=(6, 11)\nसत्यापन: गणना का अंतिम मान (6, 11) सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) (6, 11)\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Average the two x-coordinates and the two y-coordinates separately.\nStep 1: M=((2+10)/2, (5+17)/2)=(6, 11)\nVerification: the final computed value (6, 11) matches the correct option (b).\nFinal answer: (b) (6, 11)\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.midpoint",
@@ -858,8 +858,8 @@
         "hi": "यदि A(7, 9) तथा B(k, 17) का मध्यबिंदु (10, 13) है, तो k कितना है?"
       },
       "solution": {
-        "en": "Use the x-coordinate of the midpoint to form an equation.\n(7+k)/2=10\nk=2×10−7=13",
-        "hi": "मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\n(7+k)/2=10\nk=2×10−7=13"
+        "hi": "विधि: मध्यबिंदु के x-निर्देशांक से समीकरण बनाएं।\nचरण 1: (7+k)/2=10\nचरण 2: k=2×10−7=13\nसत्यापन: गणना का अंतिम मान 13 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 13\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Use the x-coordinate of the midpoint to form an equation.\nStep 1: (7+k)/2=10\nStep 2: k=2×10−7=13\nVerification: the final computed value 13 matches the correct option (d).\nFinal answer: (d) 13\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.missing-coordinate",
@@ -894,8 +894,8 @@
         "hi": "(5, 8) और (13, 20) का मध्यबिंदु क्या है?"
       },
       "solution": {
-        "en": "Average the two x-coordinates and the two y-coordinates separately.\nM=((5+13)/2, (8+20)/2)=(9, 14)",
-        "hi": "दोनों निर्देशांकों का अलग-अलग औसत लें।\nM=((5+13)/2, (8+20)/2)=(9, 14)"
+        "hi": "विधि: दोनों निर्देशांकों का अलग-अलग औसत लें।\nचरण 1: M=((5+13)/2, (8+20)/2)=(9, 14)\nसत्यापन: गणना का अंतिम मान (9, 14) सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) (9, 14)\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Average the two x-coordinates and the two y-coordinates separately.\nStep 1: M=((5+13)/2, (8+20)/2)=(9, 14)\nVerification: the final computed value (9, 14) matches the correct option (a).\nFinal answer: (a) (9, 14)\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.midpoint",
@@ -930,8 +930,8 @@
         "hi": "P, A(5, 8) से B(20, 28) को आंतरिक रूप से AP:PB=2:3 में बाँटता है। P क्या है?"
       },
       "solution": {
-        "en": "Substitute m=2,n=3 into the internal section formula.\nP=((2×20+3×5)/5, (2×28+3×8)/5)=(11, 16)",
-        "hi": "आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nP=((2×20+3×5)/5, (2×28+3×8)/5)=(11, 16)"
+        "hi": "चरण 1: आंतरिक विभाजन सूत्र में m=2,n=3 रखें।\nचरण 2: P=((2×20+3×5)/5, (2×28+3×8)/5)=(11, 16)\nसत्यापन: गणना का अंतिम मान (11, 16) सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) (11, 16)\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Step 1: Substitute m=2,n=3 into the internal section formula.\nStep 2: P=((2×20+3×5)/5, (2×28+3×8)/5)=(11, 16)\nVerification: the final computed value (11, 16) matches the correct option (d).\nFinal answer: (d) (11, 16)\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.section-formula",
@@ -966,8 +966,8 @@
         "hi": "बिंदु (7, -5) किस चतुर्थांश में है?"
       },
       "solution": {
-        "en": "x=7>0 and y=-5<0; hence quadrant IV.",
-        "hi": "x=7>0 और y=-5<0; अतः चतुर्थ चतुर्थांश।"
+        "hi": "चरण 1: x=7>0 और y=-5<0; अतः चतुर्थ चतुर्थांश।\nअंतिम उत्तर: (c) चतुर्थ\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Step 1: x=7>0 and y=-5<0; hence quadrant IV.\nFinal answer: (c) IV\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.quadrant",
@@ -1002,8 +1002,8 @@
         "hi": "(3, 6) और (11, 18) का मध्यबिंदु क्या है?"
       },
       "solution": {
-        "en": "Average the two x-coordinates and the two y-coordinates separately.\nM=((3+11)/2, (6+18)/2)=(7, 12)",
-        "hi": "दोनों निर्देशांकों का अलग-अलग औसत लें।\nM=((3+11)/2, (6+18)/2)=(7, 12)"
+        "hi": "विधि: दोनों निर्देशांकों का अलग-अलग औसत लें।\nचरण 1: M=((3+11)/2, (6+18)/2)=(7, 12)\nसत्यापन: गणना का अंतिम मान (7, 12) सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) (7, 12)\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Average the two x-coordinates and the two y-coordinates separately.\nStep 1: M=((3+11)/2, (6+18)/2)=(7, 12)\nVerification: the final computed value (7, 12) matches the correct option (c).\nFinal answer: (c) (7, 12)\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.midpoint",
@@ -1038,8 +1038,8 @@
         "hi": "बिंदुओं (4, 7) और (10, 15) के बीच की दूरी क्या है?"
       },
       "solution": {
-        "en": "Apply the distance formula.\nd=√[(10−4)²+(15−7)²]=√(36+64)=10",
-        "hi": "दूरी सूत्र लगाएँ।\nd=√[(10−4)²+(15−7)²]=√(36+64)=10"
+        "hi": "विधि: दूरी सूत्र लगाएँ।\nचरण 1: d=√[(10−4)²+(15−7)²]=√(36+64)=10\nसत्यापन: गणना का अंतिम मान 10 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 10\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Method: Apply the distance formula.\nStep 1: d=√[(10−4)²+(15−7)²]=√(36+64)=10\nVerification: the final computed value 10 matches the correct option (a).\nFinal answer: (a) 10\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.distance",
@@ -1074,8 +1074,8 @@
         "hi": "बिंदु (6, -4) किस चतुर्थांश में है?"
       },
       "solution": {
-        "en": "x=6>0 and y=-4<0; hence quadrant IV.",
-        "hi": "x=6>0 और y=-4<0; अतः चतुर्थ चतुर्थांश।"
+        "hi": "चरण 1: x=6>0 और y=-4<0; अतः चतुर्थ चतुर्थांश।\nअंतिम उत्तर: (b) चतुर्थ\nयाद रखो: दूरी = √[(x₂ − x₁)² + (y₂ − y₁)²]; मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2)।",
+        "en": "Step 1: x=6>0 and y=-4<0; hence quadrant IV.\nFinal answer: (b) IV\nRemember: Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH07.quadrant",

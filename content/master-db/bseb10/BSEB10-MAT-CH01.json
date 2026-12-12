@@ -30,8 +30,8 @@
         "hi": "107 को 12 से भाग देने पर शेषफल क्या होगा?"
       },
       "solution": {
-        "en": "Use Euclid’s division form a=bq+r to read the remainder.\n107 = 12×8 + 11",
-        "hi": "यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\n107 = 12×8 + 11"
+        "hi": "चरण 1: यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\nचरण 2: 107 = 12×8 + 11\nसत्यापन: गणना का अंतिम मान 11 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 11\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Step 1: Use Euclid’s division form a=bq+r to read the remainder.\nStep 2: 107 = 12×8 + 11\nVerification: the final computed value 11 matches the correct option (a).\nFinal answer: (a) 11\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.euclid-division",
@@ -66,8 +66,8 @@
         "hi": "216 और 360 का LCM कितना है?"
       },
       "solution": {
-        "en": "Find the HCF by prime factors or Euclid’s method, then use the product relation.\nHCF = 72\nLCM = 216×360/72 = 1080",
-        "hi": "अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nHCF = 72\nLCM = 216×360/72 = 1080"
+        "hi": "विधि: अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nचरण 1: HCF = 72\nचरण 2: LCM = 216×360/72 = 1080\nसत्यापन: गणना का अंतिम मान 1080 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 1080\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Find the HCF by prime factors or Euclid’s method, then use the product relation.\nStep 1: HCF = 72\nStep 2: LCM = 216×360/72 = 1080\nVerification: the final computed value 1080 matches the correct option (c).\nFinal answer: (c) 1080\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.lcm",
@@ -102,8 +102,8 @@
         "hi": "28 के अभाज्य गुणनखंडन में 2 की घात क्या है?"
       },
       "solution": {
-        "en": "Divide repeatedly by 2 until the odd prime remains.\n28 = 2^2×7",
-        "hi": "2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\n28 = 2^2×7"
+        "hi": "विधि: 2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\nचरण 1: 28 = 2^2×7\nसत्यापन: गणना का अंतिम मान 2 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 2\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Divide repeatedly by 2 until the odd prime remains.\nStep 1: 28 = 2^2×7\nVerification: the final computed value 2 matches the correct option (a).\nFinal answer: (a) 2\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.prime-factorisation",
@@ -138,8 +138,8 @@
         "hi": "कौन-सा मान दो पूर्णांकों के अनुपात के रूप में नहीं लिखा जा सकता?"
       },
       "solution": {
-        "en": "23 is not a perfect square, so √23 is irrational. √64 = 8 is an integer and the remaining choices are rational.",
-        "hi": "23 पूर्ण वर्ग नहीं है, इसलिए √23 अपरिमेय है। √64 = 8 पूर्णांक है और शेष विकल्प परिमेय हैं।"
+        "hi": "विधि: 23 पूर्ण वर्ग नहीं है, इसलिए √23 अपरिमेय है।\nचरण 1: √64 = 8 पूर्णांक है और शेष विकल्प परिमेय हैं।\nअंतिम उत्तर: (c) √23\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Step 1: 23 is not a perfect square, so √23 is irrational. √64 = 8 is an integer and the remaining choices are rational.\nVerification: the final computed value √23 matches the correct option (c).\nFinal answer: (c) √23\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.irrationality",
@@ -174,8 +174,8 @@
         "hi": "154 और 231 का LCM कितना है?"
       },
       "solution": {
-        "en": "Find the HCF by prime factors or Euclid’s method, then use the product relation.\nHCF = 77\nLCM = 154×231/77 = 462",
-        "hi": "अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nHCF = 77\nLCM = 154×231/77 = 462"
+        "hi": "विधि: अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nचरण 1: HCF = 77\nचरण 2: LCM = 154×231/77 = 462\nसत्यापन: गणना का अंतिम मान 462 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 462\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Find the HCF by prime factors or Euclid’s method, then use the product relation.\nStep 1: HCF = 77\nStep 2: LCM = 154×231/77 = 462\nVerification: the final computed value 462 matches the correct option (a).\nFinal answer: (a) 462\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.lcm",
@@ -210,8 +210,8 @@
         "hi": "88 के अभाज्य गुणनखंडन में 2 की घात क्या है?"
       },
       "solution": {
-        "en": "Divide repeatedly by 2 until the odd prime remains.\n88 = 2^3×11",
-        "hi": "2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\n88 = 2^3×11"
+        "hi": "विधि: 2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\nचरण 1: 88 = 2^3×11\nसत्यापन: गणना का अंतिम मान 3 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 3\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Divide repeatedly by 2 until the odd prime remains.\nStep 1: 88 = 2^3×11\nVerification: the final computed value 3 matches the correct option (d).\nFinal answer: (d) 3\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.prime-factorisation",
@@ -246,8 +246,8 @@
         "hi": "सरल रूप में 13/80 का दशमलव प्रसार कितने दशमलव स्थानों पर समाप्त होगा?"
       },
       "solution": {
-        "en": "The numerator and denominator are coprime; take the larger exponent to make a power of ten.\n80 = 2^4×5^1\nmax(4, 1) = 4",
-        "hi": "अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\n80 = 2^4×5^1\nmax(4, 1) = 4"
+        "hi": "विधि: अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\nचरण 1: 80 = 2^4×5^1\nचरण 2: max(4, 1) = 4\nसत्यापन: गणना का अंतिम मान 4 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 4\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: The numerator and denominator are coprime; take the larger exponent to make a power of ten.\nStep 1: 80 = 2^4×5^1\nStep 2: max(4, 1) = 4\nVerification: the final computed value 4 matches the correct option (d).\nFinal answer: (d) 4\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.decimal-expansion",
@@ -282,8 +282,8 @@
         "hi": "दिए गए विकल्पों में अपरिमेय संख्या पहचानें।"
       },
       "solution": {
-        "en": "19 is not a perfect square, so √19 is irrational. √49 = 7 is an integer and the remaining choices are rational.",
-        "hi": "19 पूर्ण वर्ग नहीं है, इसलिए √19 अपरिमेय है। √49 = 7 पूर्णांक है और शेष विकल्प परिमेय हैं।"
+        "hi": "विधि: 19 पूर्ण वर्ग नहीं है, इसलिए √19 अपरिमेय है।\nचरण 1: √49 = 7 पूर्णांक है और शेष विकल्प परिमेय हैं।\nअंतिम उत्तर: (b) √19\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Step 1: 19 is not a perfect square, so √19 is irrational. √49 = 7 is an integer and the remaining choices are rational.\nVerification: the final computed value √19 matches the correct option (b).\nFinal answer: (b) √19\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.irrationality",
@@ -318,8 +318,8 @@
         "hi": "255 और 340 का LCM कितना है?"
       },
       "solution": {
-        "en": "Find the HCF by prime factors or Euclid’s method, then use the product relation.\nHCF = 85\nLCM = 255×340/85 = 1020",
-        "hi": "अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nHCF = 85\nLCM = 255×340/85 = 1020"
+        "hi": "विधि: अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nचरण 1: HCF = 85\nचरण 2: LCM = 255×340/85 = 1020\nसत्यापन: गणना का अंतिम मान 1020 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 1020\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Find the HCF by prime factors or Euclid’s method, then use the product relation.\nStep 1: HCF = 85\nStep 2: LCM = 255×340/85 = 1020\nVerification: the final computed value 1020 matches the correct option (d).\nFinal answer: (d) 1020\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.lcm",
@@ -354,8 +354,8 @@
         "hi": "131 को 14 से भाग देने पर शेषफल क्या होगा?"
       },
       "solution": {
-        "en": "Use Euclid’s division form a=bq+r to read the remainder.\n131 = 14×9 + 5",
-        "hi": "यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\n131 = 14×9 + 5"
+        "hi": "चरण 1: यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\nचरण 2: 131 = 14×9 + 5\nसत्यापन: गणना का अंतिम मान 5 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 5\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Step 1: Use Euclid’s division form a=bq+r to read the remainder.\nStep 2: 131 = 14×9 + 5\nVerification: the final computed value 5 matches the correct option (b).\nFinal answer: (b) 5\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.euclid-division",
@@ -390,8 +390,8 @@
         "hi": "सरल रूप में 9/625 का दशमलव प्रसार कितने दशमलव स्थानों पर समाप्त होगा?"
       },
       "solution": {
-        "en": "The numerator and denominator are coprime; take the larger exponent to make a power of ten.\n625 = 2^0×5^4\nmax(0, 4) = 4",
-        "hi": "अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\n625 = 2^0×5^4\nmax(0, 4) = 4"
+        "hi": "विधि: अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\nचरण 1: 625 = 2^0×5^4\nचरण 2: max(0, 4) = 4\nसत्यापन: गणना का अंतिम मान 4 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 4\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: The numerator and denominator are coprime; take the larger exponent to make a power of ten.\nStep 1: 625 = 2^0×5^4\nStep 2: max(0, 4) = 4\nVerification: the final computed value 4 matches the correct option (a).\nFinal answer: (a) 4\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.decimal-expansion",
@@ -426,8 +426,8 @@
         "hi": "208 के अभाज्य गुणनखंडन में 2 की घात क्या है?"
       },
       "solution": {
-        "en": "Divide repeatedly by 2 until the odd prime remains.\n208 = 2^4×13",
-        "hi": "2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\n208 = 2^4×13"
+        "hi": "विधि: 2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\nचरण 1: 208 = 2^4×13\nसत्यापन: गणना का अंतिम मान 4 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 4\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Divide repeatedly by 2 until the odd prime remains.\nStep 1: 208 = 2^4×13\nVerification: the final computed value 4 matches the correct option (c).\nFinal answer: (c) 4\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.prime-factorisation",
@@ -462,8 +462,8 @@
         "hi": "83 को 9 से भाग देने पर शेषफल क्या होगा?"
       },
       "solution": {
-        "en": "Use Euclid’s division form a=bq+r to read the remainder.\n83 = 9×9 + 2",
-        "hi": "यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\n83 = 9×9 + 2"
+        "hi": "चरण 1: यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\nचरण 2: 83 = 9×9 + 2\nसत्यापन: गणना का अंतिम मान 2 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 2\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Step 1: Use Euclid’s division form a=bq+r to read the remainder.\nStep 2: 83 = 9×9 + 2\nVerification: the final computed value 2 matches the correct option (b).\nFinal answer: (b) 2\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.euclid-division",
@@ -498,8 +498,8 @@
         "hi": "182 और 286 का LCM कितना है?"
       },
       "solution": {
-        "en": "Find the HCF by prime factors or Euclid’s method, then use the product relation.\nHCF = 26\nLCM = 182×286/26 = 2002",
-        "hi": "अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nHCF = 26\nLCM = 182×286/26 = 2002"
+        "hi": "विधि: अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nचरण 1: HCF = 26\nचरण 2: LCM = 182×286/26 = 2002\nसत्यापन: गणना का अंतिम मान 2002 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 2002\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Find the HCF by prime factors or Euclid’s method, then use the product relation.\nStep 1: HCF = 26\nStep 2: LCM = 182×286/26 = 2002\nVerification: the final computed value 2002 matches the correct option (c).\nFinal answer: (c) 2002\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.lcm",
@@ -534,8 +534,8 @@
         "hi": "132 और 198 का HCF क्या है?"
       },
       "solution": {
-        "en": "Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\n198 = 132×1 + 66\n132 = 66×2 + 0\nHCF = 66",
-        "hi": "यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\n198 = 132×1 + 66\n132 = 66×2 + 0\nHCF = 66"
+        "hi": "विधि: यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\nचरण 1: 198 = 132×1 + 66\nचरण 2: 132 = 66×2 + 0\nचरण 3: HCF = 66\nसत्यापन: गणना का अंतिम मान 66 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 66\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\nStep 1: 198 = 132×1 + 66\nStep 2: 132 = 66×2 + 0\nStep 3: HCF = 66\nVerification: the final computed value 66 matches the correct option (d).\nFinal answer: (d) 66\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.hcf",
@@ -570,8 +570,8 @@
         "hi": "154 और 231 का HCF क्या है?"
       },
       "solution": {
-        "en": "Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\n231 = 154×1 + 77\n154 = 77×2 + 0\nHCF = 77",
-        "hi": "यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\n231 = 154×1 + 77\n154 = 77×2 + 0\nHCF = 77"
+        "hi": "विधि: यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\nचरण 1: 231 = 154×1 + 77\nचरण 2: 154 = 77×2 + 0\nचरण 3: HCF = 77\nसत्यापन: गणना का अंतिम मान 77 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 77\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\nStep 1: 231 = 154×1 + 77\nStep 2: 154 = 77×2 + 0\nStep 3: HCF = 77\nVerification: the final computed value 77 matches the correct option (a).\nFinal answer: (a) 77\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.hcf",
@@ -606,8 +606,8 @@
         "hi": "कौन-सी संख्या परिमेय नहीं है?"
       },
       "solution": {
-        "en": "29 is not a perfect square, so √29 is irrational. √81 = 9 is an integer and the remaining choices are rational.",
-        "hi": "29 पूर्ण वर्ग नहीं है, इसलिए √29 अपरिमेय है। √81 = 9 पूर्णांक है और शेष विकल्प परिमेय हैं।"
+        "hi": "विधि: 29 पूर्ण वर्ग नहीं है, इसलिए √29 अपरिमेय है।\nचरण 1: √81 = 9 पूर्णांक है और शेष विकल्प परिमेय हैं।\nअंतिम उत्तर: (c) √29\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Step 1: 29 is not a perfect square, so √29 is irrational. √81 = 9 is an integer and the remaining choices are rational.\nVerification: the final computed value √29 matches the correct option (c).\nFinal answer: (c) √29\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.irrationality",
@@ -642,8 +642,8 @@
         "hi": "सरल रूप में 23/160 का दशमलव प्रसार कितने दशमलव स्थानों पर समाप्त होगा?"
       },
       "solution": {
-        "en": "The numerator and denominator are coprime; take the larger exponent to make a power of ten.\n160 = 2^5×5^1\nmax(5, 1) = 5",
-        "hi": "अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\n160 = 2^5×5^1\nmax(5, 1) = 5"
+        "hi": "विधि: अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\nचरण 1: 160 = 2^5×5^1\nचरण 2: max(5, 1) = 5\nसत्यापन: गणना का अंतिम मान 5 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 5\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: The numerator and denominator are coprime; take the larger exponent to make a power of ten.\nStep 1: 160 = 2^5×5^1\nStep 2: max(5, 1) = 5\nVerification: the final computed value 5 matches the correct option (b).\nFinal answer: (b) 5\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.decimal-expansion",
@@ -678,8 +678,8 @@
         "hi": "71 को 8 से भाग देने पर शेषफल क्या होगा?"
       },
       "solution": {
-        "en": "Use Euclid’s division form a=bq+r to read the remainder.\n71 = 8×8 + 7",
-        "hi": "यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\n71 = 8×8 + 7"
+        "hi": "चरण 1: यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\nचरण 2: 71 = 8×8 + 7\nसत्यापन: गणना का अंतिम मान 7 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 7\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Step 1: Use Euclid’s division form a=bq+r to read the remainder.\nStep 2: 71 = 8×8 + 7\nVerification: the final computed value 7 matches the correct option (b).\nFinal answer: (b) 7\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.euclid-division",
@@ -714,8 +714,8 @@
         "hi": "सरल रूप में 19/125 का दशमलव प्रसार कितने दशमलव स्थानों पर समाप्त होगा?"
       },
       "solution": {
-        "en": "The numerator and denominator are coprime; take the larger exponent to make a power of ten.\n125 = 2^0×5^3\nmax(0, 3) = 3",
-        "hi": "अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\n125 = 2^0×5^3\nmax(0, 3) = 3"
+        "hi": "विधि: अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\nचरण 1: 125 = 2^0×5^3\nचरण 2: max(0, 3) = 3\nसत्यापन: गणना का अंतिम मान 3 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 3\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: The numerator and denominator are coprime; take the larger exponent to make a power of ten.\nStep 1: 125 = 2^0×5^3\nStep 2: max(0, 3) = 3\nVerification: the final computed value 3 matches the correct option (b).\nFinal answer: (b) 3\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.decimal-expansion",
@@ -750,8 +750,8 @@
         "hi": "47 को 6 से भाग देने पर शेषफल क्या होगा?"
       },
       "solution": {
-        "en": "Use Euclid’s division form a=bq+r to read the remainder.\n47 = 6×7 + 5",
-        "hi": "यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\n47 = 6×7 + 5"
+        "hi": "चरण 1: यूक्लिड विभाजन में a=bq+r से शेष पढ़ें।\nचरण 2: 47 = 6×7 + 5\nसत्यापन: गणना का अंतिम मान 5 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 5\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Step 1: Use Euclid’s division form a=bq+r to read the remainder.\nStep 2: 47 = 6×7 + 5\nVerification: the final computed value 5 matches the correct option (a).\nFinal answer: (a) 5\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.euclid-division",
@@ -786,8 +786,8 @@
         "hi": "544 के अभाज्य गुणनखंडन में 2 की घात क्या है?"
       },
       "solution": {
-        "en": "Divide repeatedly by 2 until the odd prime remains.\n544 = 2^5×17",
-        "hi": "2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\n544 = 2^5×17"
+        "hi": "विधि: 2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\nचरण 1: 544 = 2^5×17\nसत्यापन: गणना का अंतिम मान 5 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 5\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Divide repeatedly by 2 until the odd prime remains.\nStep 1: 544 = 2^5×17\nVerification: the final computed value 5 matches the correct option (d).\nFinal answer: (d) 5\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.prime-factorisation",
@@ -822,8 +822,8 @@
         "hi": "किस विकल्प का दशमलव प्रसार असांत और अनावर्ती है?"
       },
       "solution": {
-        "en": "31 is not a perfect square, so √31 is irrational. √100 = 10 is an integer and the remaining choices are rational.",
-        "hi": "31 पूर्ण वर्ग नहीं है, इसलिए √31 अपरिमेय है। √100 = 10 पूर्णांक है और शेष विकल्प परिमेय हैं।"
+        "hi": "विधि: 31 पूर्ण वर्ग नहीं है, इसलिए √31 अपरिमेय है।\nचरण 1: √100 = 10 पूर्णांक है और शेष विकल्प परिमेय हैं।\nअंतिम उत्तर: (b) √31\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Step 1: 31 is not a perfect square, so √31 is irrational. √100 = 10 is an integer and the remaining choices are rational.\nVerification: the final computed value √31 matches the correct option (b).\nFinal answer: (b) √31\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.irrationality",
@@ -858,8 +858,8 @@
         "hi": "255 और 340 का HCF क्या है?"
       },
       "solution": {
-        "en": "Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\n340 = 255×1 + 85\n255 = 85×3 + 0\nHCF = 85",
-        "hi": "यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\n340 = 255×1 + 85\n255 = 85×3 + 0\nHCF = 85"
+        "hi": "विधि: यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\nचरण 1: 340 = 255×1 + 85\nचरण 2: 255 = 85×3 + 0\nचरण 3: HCF = 85\nसत्यापन: गणना का अंतिम मान 85 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 85\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\nStep 1: 340 = 255×1 + 85\nStep 2: 255 = 85×3 + 0\nStep 3: HCF = 85\nVerification: the final computed value 85 matches the correct option (d).\nFinal answer: (d) 85\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.hcf",
@@ -894,8 +894,8 @@
         "hi": "1216 के अभाज्य गुणनखंडन में 2 की घात क्या है?"
       },
       "solution": {
-        "en": "Divide repeatedly by 2 until the odd prime remains.\n1216 = 2^6×19",
-        "hi": "2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\n1216 = 2^6×19"
+        "hi": "विधि: 2 से बार-बार भाग दें जब तक विषम अभाज्य संख्या बचे।\nचरण 1: 1216 = 2^6×19\nसत्यापन: गणना का अंतिम मान 6 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 6\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Divide repeatedly by 2 until the odd prime remains.\nStep 1: 1216 = 2^6×19\nVerification: the final computed value 6 matches the correct option (c).\nFinal answer: (c) 6\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.prime-factorisation",
@@ -930,8 +930,8 @@
         "hi": "सरल रूप में 7/40 का दशमलव प्रसार कितने दशमलव स्थानों पर समाप्त होगा?"
       },
       "solution": {
-        "en": "The numerator and denominator are coprime; take the larger exponent to make a power of ten.\n40 = 2^3×5^1\nmax(3, 1) = 3",
-        "hi": "अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\n40 = 2^3×5^1\nmax(3, 1) = 3"
+        "hi": "विधि: अंश और हर सह-अभाज्य हैं; हर को 10 की घात में बदलने के लिए अधिकतम घात लें।\nचरण 1: 40 = 2^3×5^1\nचरण 2: max(3, 1) = 3\nसत्यापन: गणना का अंतिम मान 3 सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 3\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: The numerator and denominator are coprime; take the larger exponent to make a power of ten.\nStep 1: 40 = 2^3×5^1\nStep 2: max(3, 1) = 3\nVerification: the final computed value 3 matches the correct option (d).\nFinal answer: (d) 3\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.decimal-expansion",
@@ -966,8 +966,8 @@
         "hi": "216 और 360 का HCF क्या है?"
       },
       "solution": {
-        "en": "Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\n360 = 216×1 + 144\n216 = 144×1 + 72\n144 = 72×2 + 0\nHCF = 72",
-        "hi": "यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\n360 = 216×1 + 144\n216 = 144×1 + 72\n144 = 72×2 + 0\nHCF = 72"
+        "hi": "विधि: यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\nचरण 1: 360 = 216×1 + 144\nचरण 2: 216 = 144×1 + 72\nचरण 3: 144 = 72×2 + 0\nचरण 4: HCF = 72\nसत्यापन: गणना का अंतिम मान 72 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 72\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\nStep 1: 360 = 216×1 + 144\nStep 2: 216 = 144×1 + 72\nStep 3: 144 = 72×2 + 0\nStep 4: HCF = 72\nVerification: the final computed value 72 matches the correct option (b).\nFinal answer: (b) 72\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.hcf",
@@ -1002,8 +1002,8 @@
         "hi": "निम्न में कौन-सी संख्या अपरिमेय है?"
       },
       "solution": {
-        "en": "11 is not a perfect square, so √11 is irrational. √36 = 6 is an integer and the remaining choices are rational.",
-        "hi": "11 पूर्ण वर्ग नहीं है, इसलिए √11 अपरिमेय है। √36 = 6 पूर्णांक है और शेष विकल्प परिमेय हैं।"
+        "hi": "विधि: 11 पूर्ण वर्ग नहीं है, इसलिए √11 अपरिमेय है।\nचरण 1: √36 = 6 पूर्णांक है और शेष विकल्प परिमेय हैं।\nअंतिम उत्तर: (a) √11\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Step 1: 11 is not a perfect square, so √11 is irrational. √36 = 6 is an integer and the remaining choices are rational.\nVerification: the final computed value √11 matches the correct option (a).\nFinal answer: (a) √11\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.irrationality",
@@ -1038,8 +1038,8 @@
         "hi": "182 और 286 का HCF क्या है?"
       },
       "solution": {
-        "en": "Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\n286 = 182×1 + 104\n182 = 104×1 + 78\n104 = 78×1 + 26\n78 = 26×3 + 0\nHCF = 26",
-        "hi": "यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\n286 = 182×1 + 104\n182 = 104×1 + 78\n104 = 78×1 + 26\n78 = 26×3 + 0\nHCF = 26"
+        "hi": "विधि: यूक्लिड विधि से क्रमिक भाग दें; अंतिम अशून्य शेष HCF है।\nचरण 1: 286 = 182×1 + 104\nचरण 2: 182 = 104×1 + 78\nचरण 3: 104 = 78×1 + 26\nचरण 4: 78 = 26×3 + 0\nचरण 5: HCF = 26\nसत्यापन: गणना का अंतिम मान 26 सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 26\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Apply successive Euclidean divisions; the last nonzero remainder is the HCF.\nStep 1: 286 = 182×1 + 104\nStep 2: 182 = 104×1 + 78\nStep 3: 104 = 78×1 + 26\nStep 4: 78 = 26×3 + 0\nStep 5: HCF = 26\nVerification: the final computed value 26 matches the correct option (a).\nFinal answer: (a) 26\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.hcf",
@@ -1074,8 +1074,8 @@
         "hi": "132 और 198 का LCM कितना है?"
       },
       "solution": {
-        "en": "Find the HCF by prime factors or Euclid’s method, then use the product relation.\nHCF = 66\nLCM = 132×198/66 = 396",
-        "hi": "अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nHCF = 66\nLCM = 132×198/66 = 396"
+        "hi": "विधि: अभाज्य गुणनखंड या यूक्लिड विधि से HCF निकालकर गुणनफल संबंध लगाएँ।\nचरण 1: HCF = 66\nचरण 2: LCM = 132×198/66 = 396\nसत्यापन: गणना का अंतिम मान 396 सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 396\nयाद रखो: दो धनात्मक पूर्णांकों के लिए HCF × LCM = दोनों संख्याओं का गुणनफल; √n अपरिमेय होता है जब n पूर्ण वर्ग न हो।",
+        "en": "Method: Find the HCF by prime factors or Euclid’s method, then use the product relation.\nStep 1: HCF = 66\nStep 2: LCM = 132×198/66 = 396\nVerification: the final computed value 396 matches the correct option (c).\nFinal answer: (c) 396\nRemember: For two positive integers, HCF × LCM = product of the two numbers; √n is irrational when n is not a perfect square."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH01.lcm",

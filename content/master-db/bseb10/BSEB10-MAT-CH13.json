@@ -30,8 +30,8 @@
         "hi": "लंब वृत्तीय शंकु की त्रिज्या 9 और ऊँचाई 12 सेमी है। तिर्यक ऊँचाई?"
       },
       "solution": {
-        "en": "l=√(r²+h²)=√(9²+12²)=√225=15 cm.",
-        "hi": "l=√(r²+h²)=√(9²+12²)=√225=15 सेमी।"
+        "hi": "चरण 1: l=√(r²+h²)=√(9²+12²)=√225=15 सेमी।\nसत्यापन: गणना का अंतिम मान 15 cm सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 15 cm\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: l=√(r²+h²)=√(9²+12²)=√225=15 cm.\nVerification: the final computed value 15 cm matches the correct option (b).\nFinal answer: (b) 15 cm\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cone",
@@ -66,8 +66,8 @@
         "hi": "8 सेमी त्रिज्या के गोले का पृष्ठीय क्षेत्रफल π के रूप में?"
       },
       "solution": {
-        "en": "A=4πr²=4π×8²=256π cm².",
-        "hi": "A=4πr²=4π×8²=256π सेमी²।"
+        "hi": "चरण 1: A=4πr²=4π×8²=256π सेमी²।\nअंतिम उत्तर: (d) 256π cm²\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: A=4πr²=4π×8²=256π cm².\nVerification: the final computed value 256π cm² matches the correct option (d).\nFinal answer: (d) 256π cm²\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.sphere",
@@ -102,8 +102,8 @@
         "hi": "लंब वृत्तीय शंकु की त्रिज्या 6 और ऊँचाई 8 सेमी है। तिर्यक ऊँचाई?"
       },
       "solution": {
-        "en": "l=√(r²+h²)=√(6²+8²)=√100=10 cm.",
-        "hi": "l=√(r²+h²)=√(6²+8²)=√100=10 सेमी।"
+        "hi": "चरण 1: l=√(r²+h²)=√(6²+8²)=√100=10 सेमी।\nसत्यापन: गणना का अंतिम मान 10 cm सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 10 cm\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: l=√(r²+h²)=√(6²+8²)=√100=10 cm.\nVerification: the final computed value 10 cm matches the correct option (d).\nFinal answer: (d) 10 cm\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cone",
@@ -138,8 +138,8 @@
         "hi": "एक ठोस बेलन (त्रिज्या 7 सेमी, ऊँचाई 12 सेमी) के ऊपर समान त्रिज्या का ठोस अर्धगोला जुड़ा है, कोई अतिव्यापन नहीं है। कुल आयतन π के रूप में?"
       },
       "solution": {
-        "en": "Cylinder V₁=588π; hemisphere V₂=2πr³/3=686/3π. Sum=2450/3π cm³.",
-        "hi": "बेलन V₁=588π; अर्धगोला V₂=2πr³/3=686/3π। योग=2450/3π सेमी³।"
+        "hi": "चरण 1: बेलन V₁=588π\nचरण 2: अर्धगोला V₂=2πr³/3=686/3π।\nचरण 3: योग=2450/3π सेमी³।\nअंतिम उत्तर: (b) 2450/3π cm³\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Cylinder V₁=588π\nStep 2: hemisphere V₂=2πr³/3=686/3π. Sum=2450/3π cm³.\nVerification: the final computed value 2450/3π cm³ matches the correct option (b).\nFinal answer: (b) 2450/3π cm³\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.combined_volume",
@@ -174,8 +174,8 @@
         "hi": "एक ठोस बेलन (त्रिज्या 6 सेमी, ऊँचाई 9 सेमी) के ऊपर समान त्रिज्या का ठोस अर्धगोला जुड़ा है, कोई अतिव्यापन नहीं है। कुल आयतन π के रूप में?"
       },
       "solution": {
-        "en": "Cylinder V₁=324π; hemisphere V₂=2πr³/3=144π. Sum=468π cm³.",
-        "hi": "बेलन V₁=324π; अर्धगोला V₂=2πr³/3=144π। योग=468π सेमी³।"
+        "hi": "चरण 1: बेलन V₁=324π\nचरण 2: अर्धगोला V₂=2πr³/3=144π।\nचरण 3: योग=468π सेमी³।\nअंतिम उत्तर: (a) 468π cm³\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Cylinder V₁=324π\nStep 2: hemisphere V₂=2πr³/3=144π. Sum=468π cm³.\nVerification: the final computed value 468π cm³ matches the correct option (a).\nFinal answer: (a) 468π cm³\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.combined_volume",
@@ -210,8 +210,8 @@
         "hi": "7 सेमी त्रिज्या के ठोस अर्धगोले का आधार सहित कुल क्षेत्रफल π के रूप में?"
       },
       "solution": {
-        "en": "Curved area=2πr², base=πr². Sum=3π×7²=147π cm².",
-        "hi": "वक्र क्षेत्र=2πr², आधार=πr²। योग=3π×7²=147π सेमी²।"
+        "hi": "चरण 1: वक्र क्षेत्र=2πr², आधार=πr²।\nचरण 2: योग=3π×7²=147π सेमी²।\nअंतिम उत्तर: (b) 147π cm²\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Curved area=2πr², base=πr². Sum=3π×7²=147π cm².\nVerification: the final computed value 147π cm² matches the correct option (b).\nFinal answer: (b) 147π cm²\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.hemisphere",
@@ -246,8 +246,8 @@
         "hi": "3 सेमी त्रिज्या के गोले का पृष्ठीय क्षेत्रफल π के रूप में?"
       },
       "solution": {
-        "en": "A=4πr²=4π×3²=36π cm².",
-        "hi": "A=4πr²=4π×3²=36π सेमी²।"
+        "hi": "चरण 1: A=4πr²=4π×3²=36π सेमी²।\nअंतिम उत्तर: (d) 36π cm²\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: A=4πr²=4π×3²=36π cm².\nVerification: the final computed value 36π cm² matches the correct option (d).\nFinal answer: (d) 36π cm²\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.sphere",
@@ -282,8 +282,8 @@
         "hi": "त्रिज्या 5 सेमी और ऊँचाई 9 सेमी वाले बेलन पर समान त्रिज्या का ठोस अर्धगोला लगा है। नीचे का आधार खुला दिखाई देता है। बाहरी पृष्ठीय क्षेत्रफल π के रूप में?"
       },
       "solution": {
-        "en": "Cylinder curved area=2π×5×9=90π; hemisphere curved area=2π×25=50π; lower base=25π. Sum=165π cm².",
-        "hi": "बेलन का वक्र क्षेत्र=2π×5×9=90π; अर्धगोले का वक्र क्षेत्र=2π×25=50π; निचला आधार=25π। योग=165π सेमी²।"
+        "hi": "चरण 1: बेलन का वक्र क्षेत्र=2π×5×9=90π\nचरण 2: अर्धगोले का वक्र क्षेत्र=2π×25=50π\nचरण 3: निचला आधार=25π।\nचरण 4: योग=165π सेमी²।\nअंतिम उत्तर: (b) 165π cm²\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Cylinder curved area=2π×5×9=90π\nStep 2: hemisphere curved area=2π×25=50π\nStep 3: lower base=25π. Sum=165π cm².\nVerification: the final computed value 165π cm² matches the correct option (b).\nFinal answer: (b) 165π cm²\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.combined_surface",
@@ -318,8 +318,8 @@
         "hi": "7 सेमी त्रिज्या और 13 सेमी ऊँचाई वाले बेलन का आयतन π के रूप में?"
       },
       "solution": {
-        "en": "V=πr²h=π×7²×13=637π cm³.",
-        "hi": "V=πr²h=π×7²×13=637π सेमी³।"
+        "hi": "चरण 1: V=πr²h=π×7²×13=637π सेमी³।\nअंतिम उत्तर: (a) 637π cm³\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: V=πr²h=π×7²×13=637π cm³.\nVerification: the final computed value 637π cm³ matches the correct option (a).\nFinal answer: (a) 637π cm³\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cylinder",
@@ -354,8 +354,8 @@
         "hi": "9 सेमी भुजा के बंद घन का कुल पृष्ठीय क्षेत्रफल?"
       },
       "solution": {
-        "en": "Six equal squares. TSA=6a²=6×9²=486 cm².",
-        "hi": "छह समान वर्ग हैं। TSA=6a²=6×9²=486 सेमी²।"
+        "hi": "विधि: छह समान वर्ग हैं।\nचरण 1: TSA=6a²=6×9²=486 सेमी²।\nसत्यापन: गणना का अंतिम मान 486 cm² सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 486 cm²\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Six equal squares. TSA=6a²=6×9²=486 cm².\nVerification: the final computed value 486 cm² matches the correct option (c).\nFinal answer: (c) 486 cm²\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cube",
@@ -390,8 +390,8 @@
         "hi": "एक ठोस बेलन (त्रिज्या 5 सेमी, ऊँचाई 6 सेमी) के ऊपर समान त्रिज्या का ठोस अर्धगोला जुड़ा है, कोई अतिव्यापन नहीं है। कुल आयतन π के रूप में?"
       },
       "solution": {
-        "en": "Cylinder V₁=150π; hemisphere V₂=2πr³/3=250/3π. Sum=700/3π cm³.",
-        "hi": "बेलन V₁=150π; अर्धगोला V₂=2πr³/3=250/3π। योग=700/3π सेमी³।"
+        "hi": "चरण 1: बेलन V₁=150π\nचरण 2: अर्धगोला V₂=2πr³/3=250/3π।\nचरण 3: योग=700/3π सेमी³।\nअंतिम उत्तर: (a) 700/3π cm³\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Cylinder V₁=150π\nStep 2: hemisphere V₂=2πr³/3=250/3π. Sum=700/3π cm³.\nVerification: the final computed value 700/3π cm³ matches the correct option (a).\nFinal answer: (a) 700/3π cm³\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.combined_volume",
@@ -426,8 +426,8 @@
         "hi": "घनाभ की लंबाई 9, चौड़ाई 6 और ऊँचाई 4 सेमी है। आयतन?"
       },
       "solution": {
-        "en": "V=lbh=9×6×4=216 cm³.",
-        "hi": "V=lbh=9×6×4=216 सेमी³।"
+        "hi": "चरण 1: V=lbh=9×6×4=216 सेमी³।\nसत्यापन: गणना का अंतिम मान 216 cm³ सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 216 cm³\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: V=lbh=9×6×4=216 cm³.\nVerification: the final computed value 216 cm³ matches the correct option (a).\nFinal answer: (a) 216 cm³\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cuboid",
@@ -462,8 +462,8 @@
         "hi": "लंब वृत्तीय शंकु की त्रिज्या 6 सेमी, ऊँचाई 9 सेमी है। π के गुणांक के रूप में आयतन कितना है?"
       },
       "solution": {
-        "en": "V=πr²h/3=π×36×9/3=108π cm³. The coefficient is 108.",
-        "hi": "V=πr²h/3=π×36×9/3=108π सेमी³। गुणांक 108 है।"
+        "hi": "चरण 1: V=πr²h/3=π×36×9/3=108π सेमी³।\nचरण 2: गुणांक 108 है।\nसत्यापन: गणना का अंतिम मान 108 सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 108\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: V=πr²h/3=π×36×9/3=108π cm³. The coefficient is 108.\nVerification: the final computed value 108 matches the correct option (b).\nFinal answer: (b) 108\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cone_volume",
@@ -498,8 +498,8 @@
         "hi": "6 सेमी त्रिज्या के ठोस अर्धगोले का आधार सहित कुल क्षेत्रफल π के रूप में?"
       },
       "solution": {
-        "en": "Curved area=2πr², base=πr². Sum=3π×6²=108π cm².",
-        "hi": "वक्र क्षेत्र=2πr², आधार=πr²। योग=3π×6²=108π सेमी²।"
+        "hi": "चरण 1: वक्र क्षेत्र=2πr², आधार=πr²।\nचरण 2: योग=3π×6²=108π सेमी²।\nअंतिम उत्तर: (c) 108π cm²\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Curved area=2πr², base=πr². Sum=3π×6²=108π cm².\nVerification: the final computed value 108π cm² matches the correct option (c).\nFinal answer: (c) 108π cm²\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.hemisphere",
@@ -534,8 +534,8 @@
         "hi": "3 सेमी त्रिज्या और 9 सेमी ऊँचाई वाले बेलन का आयतन π के रूप में?"
       },
       "solution": {
-        "en": "V=πr²h=π×3²×9=81π cm³.",
-        "hi": "V=πr²h=π×3²×9=81π सेमी³।"
+        "hi": "चरण 1: V=πr²h=π×3²×9=81π सेमी³।\nअंतिम उत्तर: (a) 81π cm³\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: V=πr²h=π×3²×9=81π cm³.\nVerification: the final computed value 81π cm³ matches the correct option (a).\nFinal answer: (a) 81π cm³\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cylinder",
@@ -570,8 +570,8 @@
         "hi": "4 सेमी त्रिज्या और 10 सेमी ऊँचाई वाले बेलन का आयतन π के रूप में?"
       },
       "solution": {
-        "en": "V=πr²h=π×4²×10=160π cm³.",
-        "hi": "V=πr²h=π×4²×10=160π सेमी³।"
+        "hi": "चरण 1: V=πr²h=π×4²×10=160π सेमी³।\nअंतिम उत्तर: (a) 160π cm³\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: V=πr²h=π×4²×10=160π cm³.\nVerification: the final computed value 160π cm³ matches the correct option (a).\nFinal answer: (a) 160π cm³\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cylinder",
@@ -606,8 +606,8 @@
         "hi": "6 सेमी त्रिज्या और 12 सेमी ऊँचाई वाले बेलन का आयतन π के रूप में?"
       },
       "solution": {
-        "en": "V=πr²h=π×6²×12=432π cm³.",
-        "hi": "V=πr²h=π×6²×12=432π सेमी³।"
+        "hi": "चरण 1: V=πr²h=π×6²×12=432π सेमी³।\nअंतिम उत्तर: (c) 432π cm³\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: V=πr²h=π×6²×12=432π cm³.\nVerification: the final computed value 432π cm³ matches the correct option (c).\nFinal answer: (c) 432π cm³\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cylinder",
@@ -642,8 +642,8 @@
         "hi": "घनाभ की लंबाई 11, चौड़ाई 8 और ऊँचाई 6 सेमी है। आयतन?"
       },
       "solution": {
-        "en": "V=lbh=11×8×6=528 cm³.",
-        "hi": "V=lbh=11×8×6=528 सेमी³।"
+        "hi": "चरण 1: V=lbh=11×8×6=528 सेमी³।\nसत्यापन: गणना का अंतिम मान 528 cm³ सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 528 cm³\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: V=lbh=11×8×6=528 cm³.\nVerification: the final computed value 528 cm³ matches the correct option (c).\nFinal answer: (c) 528 cm³\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cuboid",
@@ -678,8 +678,8 @@
         "hi": "6 सेमी भुजा के बंद घन का कुल पृष्ठीय क्षेत्रफल?"
       },
       "solution": {
-        "en": "Six equal squares. TSA=6a²=6×6²=216 cm².",
-        "hi": "छह समान वर्ग हैं। TSA=6a²=6×6²=216 सेमी²।"
+        "hi": "विधि: छह समान वर्ग हैं।\nचरण 1: TSA=6a²=6×6²=216 सेमी²।\nसत्यापन: गणना का अंतिम मान 216 cm² सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 216 cm²\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Six equal squares. TSA=6a²=6×6²=216 cm².\nVerification: the final computed value 216 cm² matches the correct option (d).\nFinal answer: (d) 216 cm²\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cube",
@@ -714,8 +714,8 @@
         "hi": "लंब वृत्तीय शंकु की त्रिज्या 18 और ऊँचाई 24 सेमी है। तिर्यक ऊँचाई?"
       },
       "solution": {
-        "en": "l=√(r²+h²)=√(18²+24²)=√900=30 cm.",
-        "hi": "l=√(r²+h²)=√(18²+24²)=√900=30 सेमी।"
+        "hi": "चरण 1: l=√(r²+h²)=√(18²+24²)=√900=30 सेमी।\nसत्यापन: गणना का अंतिम मान 30 cm सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 30 cm\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: l=√(r²+h²)=√(18²+24²)=√900=30 cm.\nVerification: the final computed value 30 cm matches the correct option (d).\nFinal answer: (d) 30 cm\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cone",
@@ -750,8 +750,8 @@
         "hi": "7 सेमी भुजा के बंद घन का कुल पृष्ठीय क्षेत्रफल?"
       },
       "solution": {
-        "en": "Six equal squares. TSA=6a²=6×7²=294 cm².",
-        "hi": "छह समान वर्ग हैं। TSA=6a²=6×7²=294 सेमी²।"
+        "hi": "विधि: छह समान वर्ग हैं।\nचरण 1: TSA=6a²=6×7²=294 सेमी²।\nसत्यापन: गणना का अंतिम मान 294 cm² सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 294 cm²\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Six equal squares. TSA=6a²=6×7²=294 cm².\nVerification: the final computed value 294 cm² matches the correct option (a).\nFinal answer: (a) 294 cm²\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cube",
@@ -786,8 +786,8 @@
         "hi": "घनाभ की लंबाई 7, चौड़ाई 4 और ऊँचाई 2 सेमी है। आयतन?"
       },
       "solution": {
-        "en": "V=lbh=7×4×2=56 cm³.",
-        "hi": "V=lbh=7×4×2=56 सेमी³।"
+        "hi": "चरण 1: V=lbh=7×4×2=56 सेमी³।\nसत्यापन: गणना का अंतिम मान 56 cm³ सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 56 cm³\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: V=lbh=7×4×2=56 cm³.\nVerification: the final computed value 56 cm³ matches the correct option (d).\nFinal answer: (d) 56 cm³\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cuboid",
@@ -822,8 +822,8 @@
         "hi": "5 सेमी त्रिज्या के ठोस अर्धगोले का आधार सहित कुल क्षेत्रफल π के रूप में?"
       },
       "solution": {
-        "en": "Curved area=2πr², base=πr². Sum=3π×5²=75π cm².",
-        "hi": "वक्र क्षेत्र=2πr², आधार=πr²। योग=3π×5²=75π सेमी²।"
+        "hi": "चरण 1: वक्र क्षेत्र=2πr², आधार=πr²।\nचरण 2: योग=3π×5²=75π सेमी²।\nअंतिम उत्तर: (c) 75π cm²\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Curved area=2πr², base=πr². Sum=3π×5²=75π cm².\nVerification: the final computed value 75π cm² matches the correct option (c).\nFinal answer: (c) 75π cm²\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.hemisphere",
@@ -858,8 +858,8 @@
         "hi": "घनाभ की लंबाई 10, चौड़ाई 7 और ऊँचाई 5 सेमी है। आयतन?"
       },
       "solution": {
-        "en": "V=lbh=10×7×5=350 cm³.",
-        "hi": "V=lbh=10×7×5=350 सेमी³।"
+        "hi": "चरण 1: V=lbh=10×7×5=350 सेमी³।\nसत्यापन: गणना का अंतिम मान 350 cm³ सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 350 cm³\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: V=lbh=10×7×5=350 cm³.\nVerification: the final computed value 350 cm³ matches the correct option (c).\nFinal answer: (c) 350 cm³\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cuboid",
@@ -894,8 +894,8 @@
         "hi": "एक ठोस बेलन (त्रिज्या 8 सेमी, ऊँचाई 15 सेमी) के ऊपर समान त्रिज्या का ठोस अर्धगोला जुड़ा है, कोई अतिव्यापन नहीं है। कुल आयतन π के रूप में?"
       },
       "solution": {
-        "en": "Cylinder V₁=960π; hemisphere V₂=2πr³/3=1024/3π. Sum=3904/3π cm³.",
-        "hi": "बेलन V₁=960π; अर्धगोला V₂=2πr³/3=1024/3π। योग=3904/3π सेमी³।"
+        "hi": "चरण 1: बेलन V₁=960π\nचरण 2: अर्धगोला V₂=2πr³/3=1024/3π।\nचरण 3: योग=3904/3π सेमी³।\nअंतिम उत्तर: (b) 3904/3π cm³\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Cylinder V₁=960π\nStep 2: hemisphere V₂=2πr³/3=1024/3π. Sum=3904/3π cm³.\nVerification: the final computed value 3904/3π cm³ matches the correct option (b).\nFinal answer: (b) 3904/3π cm³\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.combined_volume",
@@ -930,8 +930,8 @@
         "hi": "8 सेमी भुजा के बंद घन का कुल पृष्ठीय क्षेत्रफल?"
       },
       "solution": {
-        "en": "Six equal squares. TSA=6a²=6×8²=384 cm².",
-        "hi": "छह समान वर्ग हैं। TSA=6a²=6×8²=384 सेमी²।"
+        "hi": "विधि: छह समान वर्ग हैं।\nचरण 1: TSA=6a²=6×8²=384 सेमी²।\nसत्यापन: गणना का अंतिम मान 384 cm² सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 384 cm²\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Six equal squares. TSA=6a²=6×8²=384 cm².\nVerification: the final computed value 384 cm² matches the correct option (d).\nFinal answer: (d) 384 cm²\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cube",
@@ -966,8 +966,8 @@
         "hi": "एक ठोस बेलन (त्रिज्या 9 सेमी, ऊँचाई 18 सेमी) के ऊपर समान त्रिज्या का ठोस अर्धगोला जुड़ा है, कोई अतिव्यापन नहीं है। कुल आयतन π के रूप में?"
       },
       "solution": {
-        "en": "Cylinder V₁=1458π; hemisphere V₂=2πr³/3=486π. Sum=1944π cm³.",
-        "hi": "बेलन V₁=1458π; अर्धगोला V₂=2πr³/3=486π। योग=1944π सेमी³।"
+        "hi": "चरण 1: बेलन V₁=1458π\nचरण 2: अर्धगोला V₂=2πr³/3=486π।\nचरण 3: योग=1944π सेमी³।\nअंतिम उत्तर: (c) 1944π cm³\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Cylinder V₁=1458π\nStep 2: hemisphere V₂=2πr³/3=486π. Sum=1944π cm³.\nVerification: the final computed value 1944π cm³ matches the correct option (c).\nFinal answer: (c) 1944π cm³\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.combined_volume",
@@ -1002,8 +1002,8 @@
         "hi": "एक पात्र की क्षमता 3750 सेमी³ है। यह कितने लीटर है?"
       },
       "solution": {
-        "en": "1000 cm³=1 litre. 3750/1000=3.75 litres.",
-        "hi": "1000 सेमी³=1 लीटर। 3750/1000=3.75 लीटर।"
+        "hi": "चरण 1: 1000 सेमी³=1 लीटर।\nचरण 2: 3750/1000=3.75 लीटर।\nअंतिम उत्तर: (a) 15/4 L\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: 1000 cm³=1 litre. 3750/1000=3.75 litres.\nFinal answer: (a) 15/4 L\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.unit_conversion",
@@ -1038,8 +1038,8 @@
         "hi": "लंब वृत्तीय शंकु की त्रिज्या 12 और ऊँचाई 16 सेमी है। तिर्यक ऊँचाई?"
       },
       "solution": {
-        "en": "l=√(r²+h²)=√(12²+16²)=√400=20 cm.",
-        "hi": "l=√(r²+h²)=√(12²+16²)=√400=20 सेमी।"
+        "hi": "चरण 1: l=√(r²+h²)=√(12²+16²)=√400=20 सेमी।\nसत्यापन: गणना का अंतिम मान 20 cm सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 20 cm\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: l=√(r²+h²)=√(12²+16²)=√400=20 cm.\nVerification: the final computed value 20 cm matches the correct option (b).\nFinal answer: (b) 20 cm\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.cone",
@@ -1074,8 +1074,8 @@
         "hi": "4 सेमी त्रिज्या के ठोस अर्धगोले का आधार सहित कुल क्षेत्रफल π के रूप में?"
       },
       "solution": {
-        "en": "Curved area=2πr², base=πr². Sum=3π×4²=48π cm².",
-        "hi": "वक्र क्षेत्र=2πr², आधार=πr²। योग=3π×4²=48π सेमी²।"
+        "hi": "चरण 1: वक्र क्षेत्र=2πr², आधार=πr²।\nचरण 2: योग=3π×4²=48π सेमी²।\nअंतिम उत्तर: (b) 48π cm²\nयाद रखो: बेलन का आयतन = πr²h, शंकु का = (1/3)πr²h, गोले का = (4/3)πr³ — इकाई (वर्ग/घन) सही रखो।",
+        "en": "Step 1: Curved area=2πr², base=πr². Sum=3π×4²=48π cm².\nVerification: the final computed value 48π cm² matches the correct option (b).\nFinal answer: (b) 48π cm²\nRemember: Cylinder volume = πr²h, cone = (1/3)πr²h, sphere = (4/3)πr³ — keep square/cubic units right."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH13.hemisphere",

@@ -30,8 +30,8 @@
         "hi": "समतल भूमि पर एक खंभे के पाद से 29 मीटर दूर जमीन के स्तर से शीर्ष का उन्नयन 45° है। ऊँचाई कितनी है?"
       },
       "solution": {
-        "en": "tan45° = h/29 = 1. Hence h = 29 m.",
-        "hi": "tan45° = h/29 = 1। इसलिए h = 29 मी।"
+        "hi": "चरण 1: tan45° = h/29 = 1।\nचरण 2: इसलिए h = 29 मी।\nसत्यापन: गणना का अंतिम मान 29 m सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 29 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: tan45° = h/29 = 1. Hence h = 29 m.\nVerification: the final computed value 29 m matches the correct option (b).\nFinal answer: (b) 29 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.elevation",
@@ -66,8 +66,8 @@
         "hi": "जमीन के स्तर से 17√3 मी दूर स्थित मीनार के शीर्ष का उन्नयन 30° है। ऊँचाई?"
       },
       "solution": {
-        "en": "h = d tan30° = 17√3 × 1/√3 = 17 m.",
-        "hi": "h = d tan30° = 17√3 × 1/√3 = 17 मी।"
+        "hi": "चरण 1: h = d tan30° = 17√3 × 1/√3 = 17 मी।\nसत्यापन: गणना का अंतिम मान 17 m सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 17 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: h = d tan30° = 17√3 × 1/√3 = 17 m.\nVerification: the final computed value 17 m matches the correct option (c).\nFinal answer: (c) 17 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.elevation",
@@ -102,8 +102,8 @@
         "hi": "एक मीनार की ओर उसी सीधी रेखा पर 68 मी चलने से उन्नयन 30° से 60° हो जाता है। जमीन के स्तर से मीनार की ऊँचाई?"
       },
       "solution": {
-        "en": "Let near distance be x. h=x√3=(x+68)/√3. Thus 3x=x+68, x=34. h=34√3 m.",
-        "hi": "निकट दूरी x मानें। h=x√3=(x+68)/√3। अतः 3x=x+68, x=34। h=34√3 मी।"
+        "hi": "विधि: निकट दूरी x मानें।\nचरण 1: h=x√3=(x+68)/√3।\nचरण 2: अतः 3x=x+68, x=34।\nचरण 3: h=34√3 मी।\nअंतिम उत्तर: (c) 34√3 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Let near distance be x. h=x√3=(x+68)/√3. Thus 3x=x+68, x=34. h=34√3 m.\nVerification: the final computed value 34√3 m matches the correct option (c).\nFinal answer: (c) 34√3 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.two_observations",
@@ -138,8 +138,8 @@
         "hi": "एक व्यक्ति की आँख जमीन से 2 मी ऊपर है। वह 34 मी दूर एक खंभे का शीर्ष 45° पर देखता है। खंभे की ऊँचाई?"
       },
       "solution": {
-        "en": "Vertical rise = 34 tan45° = 34 m. Total height = 34+2 = 36 m.",
-        "hi": "आँख से ऊर्ध्व अंतर = 34 tan45° = 34 मी। कुल ऊँचाई = 34+2 = 36 मी।"
+        "hi": "चरण 1: आँख से ऊर्ध्व अंतर = 34 tan45° = 34 मी।\nचरण 2: कुल ऊँचाई = 34+2 = 36 मी।\nसत्यापन: गणना का अंतिम मान 36 m सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 36 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Vertical rise = 34 tan45° = 34 m. Total height = 34+2 = 36 m.\nVerification: the final computed value 36 m matches the correct option (b).\nFinal answer: (b) 36 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.observer_height",
@@ -174,8 +174,8 @@
         "hi": "जमीन के स्तर से 13√3 मी दूर स्थित मीनार के शीर्ष का उन्नयन 30° है। ऊँचाई?"
       },
       "solution": {
-        "en": "h = d tan30° = 13√3 × 1/√3 = 13 m.",
-        "hi": "h = d tan30° = 13√3 × 1/√3 = 13 मी।"
+        "hi": "चरण 1: h = d tan30° = 13√3 × 1/√3 = 13 मी।\nसत्यापन: गणना का अंतिम मान 13 m सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 13 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: h = d tan30° = 13√3 × 1/√3 = 13 m.\nVerification: the final computed value 13 m matches the correct option (b).\nFinal answer: (b) 13 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.elevation",
@@ -210,8 +210,8 @@
         "hi": "जमीन के स्तर से 29√3 मी दूर स्थित मीनार के शीर्ष का उन्नयन 30° है। ऊँचाई?"
       },
       "solution": {
-        "en": "h = d tan30° = 29√3 × 1/√3 = 29 m.",
-        "hi": "h = d tan30° = 29√3 × 1/√3 = 29 मी।"
+        "hi": "चरण 1: h = d tan30° = 29√3 × 1/√3 = 29 मी।\nसत्यापन: गणना का अंतिम मान 29 m सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 29 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: h = d tan30° = 29√3 × 1/√3 = 29 m.\nVerification: the final computed value 29 m matches the correct option (c).\nFinal answer: (c) 29 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.elevation",
@@ -246,8 +246,8 @@
         "hi": "समतल भूमि पर एक खंभे के पाद से 23 मीटर दूर जमीन के स्तर से शीर्ष का उन्नयन 45° है। ऊँचाई कितनी है?"
       },
       "solution": {
-        "en": "tan45° = h/23 = 1. Hence h = 23 m.",
-        "hi": "tan45° = h/23 = 1। इसलिए h = 23 मी।"
+        "hi": "चरण 1: tan45° = h/23 = 1।\nचरण 2: इसलिए h = 23 मी।\nसत्यापन: गणना का अंतिम मान 23 m सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 23 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: tan45° = h/23 = 1. Hence h = 23 m.\nVerification: the final computed value 23 m matches the correct option (b).\nFinal answer: (b) 23 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.elevation",
@@ -282,8 +282,8 @@
         "hi": "एक व्यक्ति की आँख जमीन से 2 मी ऊपर है। वह 23 मी दूर एक खंभे का शीर्ष 45° पर देखता है। खंभे की ऊँचाई?"
       },
       "solution": {
-        "en": "Vertical rise = 23 tan45° = 23 m. Total height = 23+2 = 25 m.",
-        "hi": "आँख से ऊर्ध्व अंतर = 23 tan45° = 23 मी। कुल ऊँचाई = 23+2 = 25 मी।"
+        "hi": "चरण 1: आँख से ऊर्ध्व अंतर = 23 tan45° = 23 मी।\nचरण 2: कुल ऊँचाई = 23+2 = 25 मी।\nसत्यापन: गणना का अंतिम मान 25 m सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 25 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Vertical rise = 23 tan45° = 23 m. Total height = 23+2 = 25 m.\nVerification: the final computed value 25 m matches the correct option (c).\nFinal answer: (c) 25 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.observer_height",
@@ -318,8 +318,8 @@
         "hi": "एक मीनार की ओर उसी सीधी रेखा पर 46 मी चलने से उन्नयन 30° से 60° हो जाता है। जमीन के स्तर से मीनार की ऊँचाई?"
       },
       "solution": {
-        "en": "Let near distance be x. h=x√3=(x+46)/√3. Thus 3x=x+46, x=23. h=23√3 m.",
-        "hi": "निकट दूरी x मानें। h=x√3=(x+46)/√3। अतः 3x=x+46, x=23। h=23√3 मी।"
+        "hi": "विधि: निकट दूरी x मानें।\nचरण 1: h=x√3=(x+46)/√3।\nचरण 2: अतः 3x=x+46, x=23।\nचरण 3: h=23√3 मी।\nअंतिम उत्तर: (b) 23√3 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Let near distance be x. h=x√3=(x+46)/√3. Thus 3x=x+46, x=23. h=23√3 m.\nVerification: the final computed value 23√3 m matches the correct option (b).\nFinal answer: (b) 23√3 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.two_observations",
@@ -354,8 +354,8 @@
         "hi": "एक मीनार की ओर उसी सीधी रेखा पर 26 मी चलने से उन्नयन 30° से 60° हो जाता है। जमीन के स्तर से मीनार की ऊँचाई?"
       },
       "solution": {
-        "en": "Let near distance be x. h=x√3=(x+26)/√3. Thus 3x=x+26, x=13. h=13√3 m.",
-        "hi": "निकट दूरी x मानें। h=x√3=(x+26)/√3। अतः 3x=x+26, x=13। h=13√3 मी।"
+        "hi": "विधि: निकट दूरी x मानें।\nचरण 1: h=x√3=(x+26)/√3।\nचरण 2: अतः 3x=x+26, x=13।\nचरण 3: h=13√3 मी।\nअंतिम उत्तर: (d) 13√3 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Let near distance be x. h=x√3=(x+26)/√3. Thus 3x=x+26, x=13. h=13√3 m.\nVerification: the final computed value 13√3 m matches the correct option (d).\nFinal answer: (d) 13√3 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.two_observations",
@@ -390,8 +390,8 @@
         "hi": "एक व्यक्ति की आँख जमीन से 2 मी ऊपर है। वह 17 मी दूर एक खंभे का शीर्ष 45° पर देखता है। खंभे की ऊँचाई?"
       },
       "solution": {
-        "en": "Vertical rise = 17 tan45° = 17 m. Total height = 17+2 = 19 m.",
-        "hi": "आँख से ऊर्ध्व अंतर = 17 tan45° = 17 मी। कुल ऊँचाई = 17+2 = 19 मी।"
+        "hi": "चरण 1: आँख से ऊर्ध्व अंतर = 17 tan45° = 17 मी।\nचरण 2: कुल ऊँचाई = 17+2 = 19 मी।\nसत्यापन: गणना का अंतिम मान 19 m सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 19 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Vertical rise = 17 tan45° = 17 m. Total height = 17+2 = 19 m.\nVerification: the final computed value 19 m matches the correct option (d).\nFinal answer: (d) 19 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.observer_height",
@@ -426,8 +426,8 @@
         "hi": "जमीन के स्तर से 34√3 मी दूर स्थित मीनार के शीर्ष का उन्नयन 30° है। ऊँचाई?"
       },
       "solution": {
-        "en": "h = d tan30° = 34√3 × 1/√3 = 34 m.",
-        "hi": "h = d tan30° = 34√3 × 1/√3 = 34 मी।"
+        "hi": "चरण 1: h = d tan30° = 34√3 × 1/√3 = 34 मी।\nसत्यापन: गणना का अंतिम मान 34 m सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 34 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: h = d tan30° = 34√3 × 1/√3 = 34 m.\nVerification: the final computed value 34 m matches the correct option (d).\nFinal answer: (d) 34 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.elevation",
@@ -462,8 +462,8 @@
         "hi": "एक वस्तु आँख के ठीक समान स्तर पर है और क्षैतिज दूरी धनात्मक है। उन्नयन कोण कितना है?"
       },
       "solution": {
-        "en": "Vertical rise is 0, tanθ=0/d=0, so θ=0°.",
-        "hi": "ऊर्ध्व अंतर 0 है, tanθ=0/d=0, इसलिए θ=0°।"
+        "hi": "चरण 1: ऊर्ध्व अंतर 0 है, tanθ=0/d=0, इसलिए θ=0°।\nसत्यापन: गणना का अंतिम मान 0° सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 0°\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Vertical rise is 0, tanθ=0/d=0, so θ=0°.\nVerification: the final computed value 0° matches the correct option (c).\nFinal answer: (c) 0°\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.line_of_sight",
@@ -498,8 +498,8 @@
         "hi": "ऊर्ध्व अंतर और क्षैतिज दूरी दोनों ज्ञात हों तो कोण के लिए कौन-सा अनुपात सीधे उपयोगी है?"
       },
       "solution": {
-        "en": "tanθ = opposite/adjacent.",
-        "hi": "tanθ = लंब/आधार।"
+        "hi": "चरण 1: tanθ = लंब/आधार।\nअंतिम उत्तर: (a) tan\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: tanθ = opposite/adjacent.\nFinal answer: (a) tan\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.line_of_sight",
@@ -534,8 +534,8 @@
         "hi": "समतल जमीन पर समान ऊँचाई की दो वस्तुओं में निकट वस्तु के शीर्ष का उन्नयन कैसा होगा (आँख जमीन स्तर पर)?"
       },
       "solution": {
-        "en": "tanθ=h/d; for fixed h, a smaller d gives a larger tanθ and θ.",
-        "hi": "tanθ=h/d; समान h के लिए छोटी d से tanθ और θ बढ़ते हैं।"
+        "hi": "चरण 1: tanθ=h/d; समान h के लिए छोटी d से tanθ और θ बढ़ते हैं।\nअंतिम उत्तर: (a) अधिक\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: tanθ=h/d; for fixed h, a smaller d gives a larger tanθ and θ.\nFinal answer: (a) Greater\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.line_of_sight",
@@ -570,8 +570,8 @@
         "hi": "34 मी ऊँची छत से समतल जमीन पर एक निशान का अवनमन 45° है। निशान भवन के पाद से कितनी दूर है?"
       },
       "solution": {
-        "en": "Depression equals the corresponding elevation. tan45° = 34/d = 1, so d = 34 m.",
-        "hi": "अवनमन = संबंधित उन्नयन। tan45° = 34/d = 1, इसलिए d = 34 मी।"
+        "hi": "चरण 1: अवनमन = संबंधित उन्नयन।\nचरण 2: tan45° = 34/d = 1, इसलिए d = 34 मी।\nसत्यापन: गणना का अंतिम मान 34 m सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 34 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Depression equals the corresponding elevation. tan45° = 34/d = 1, so d = 34 m.\nVerification: the final computed value 34 m matches the correct option (c).\nFinal answer: (c) 34 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.depression",
@@ -606,8 +606,8 @@
         "hi": "समतल भूमि पर एक खंभे के पाद से 34 मीटर दूर जमीन के स्तर से शीर्ष का उन्नयन 45° है। ऊँचाई कितनी है?"
       },
       "solution": {
-        "en": "tan45° = h/34 = 1. Hence h = 34 m.",
-        "hi": "tan45° = h/34 = 1। इसलिए h = 34 मी।"
+        "hi": "चरण 1: tan45° = h/34 = 1।\nचरण 2: इसलिए h = 34 मी।\nसत्यापन: गणना का अंतिम मान 34 m सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 34 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: tan45° = h/34 = 1. Hence h = 34 m.\nVerification: the final computed value 34 m matches the correct option (b).\nFinal answer: (b) 34 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.elevation",
@@ -642,8 +642,8 @@
         "hi": "समतल भूमि पर एक खंभे के पाद से 17 मीटर दूर जमीन के स्तर से शीर्ष का उन्नयन 45° है। ऊँचाई कितनी है?"
       },
       "solution": {
-        "en": "tan45° = h/17 = 1. Hence h = 17 m.",
-        "hi": "tan45° = h/17 = 1। इसलिए h = 17 मी।"
+        "hi": "चरण 1: tan45° = h/17 = 1।\nचरण 2: इसलिए h = 17 मी।\nसत्यापन: गणना का अंतिम मान 17 m सही विकल्प (c) से मिलता है।\nअंतिम उत्तर: (c) 17 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: tan45° = h/17 = 1. Hence h = 17 m.\nVerification: the final computed value 17 m matches the correct option (c).\nFinal answer: (c) 17 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.elevation",
@@ -678,8 +678,8 @@
         "hi": "समतल भूमि पर एक खंभे के पाद से 13 मीटर दूर जमीन के स्तर से शीर्ष का उन्नयन 45° है। ऊँचाई कितनी है?"
       },
       "solution": {
-        "en": "tan45° = h/13 = 1. Hence h = 13 m.",
-        "hi": "tan45° = h/13 = 1। इसलिए h = 13 मी।"
+        "hi": "चरण 1: tan45° = h/13 = 1।\nचरण 2: इसलिए h = 13 मी।\nसत्यापन: गणना का अंतिम मान 13 m सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 13 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: tan45° = h/13 = 1. Hence h = 13 m.\nVerification: the final computed value 13 m matches the correct option (d).\nFinal answer: (d) 13 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.elevation",
@@ -714,8 +714,8 @@
         "hi": "जमीन के स्तर से 23√3 मी दूर स्थित मीनार के शीर्ष का उन्नयन 30° है। ऊँचाई?"
       },
       "solution": {
-        "en": "h = d tan30° = 23√3 × 1/√3 = 23 m.",
-        "hi": "h = d tan30° = 23√3 × 1/√3 = 23 मी।"
+        "hi": "चरण 1: h = d tan30° = 23√3 × 1/√3 = 23 मी।\nसत्यापन: गणना का अंतिम मान 23 m सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 23 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: h = d tan30° = 23√3 × 1/√3 = 23 m.\nVerification: the final computed value 23 m matches the correct option (d).\nFinal answer: (d) 23 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.elevation",
@@ -750,8 +750,8 @@
         "hi": "एक व्यक्ति की आँख जमीन से 2 मी ऊपर है। वह 29 मी दूर एक खंभे का शीर्ष 45° पर देखता है। खंभे की ऊँचाई?"
       },
       "solution": {
-        "en": "Vertical rise = 29 tan45° = 29 m. Total height = 29+2 = 31 m.",
-        "hi": "आँख से ऊर्ध्व अंतर = 29 tan45° = 29 मी। कुल ऊँचाई = 29+2 = 31 मी।"
+        "hi": "चरण 1: आँख से ऊर्ध्व अंतर = 29 tan45° = 29 मी।\nचरण 2: कुल ऊँचाई = 29+2 = 31 मी।\nसत्यापन: गणना का अंतिम मान 31 m सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 31 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Vertical rise = 29 tan45° = 29 m. Total height = 29+2 = 31 m.\nVerification: the final computed value 31 m matches the correct option (d).\nFinal answer: (d) 31 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.observer_height",
@@ -786,8 +786,8 @@
         "hi": "17 मी ऊँची छत से समतल जमीन पर एक निशान का अवनमन 45° है। निशान भवन के पाद से कितनी दूर है?"
       },
       "solution": {
-        "en": "Depression equals the corresponding elevation. tan45° = 17/d = 1, so d = 17 m.",
-        "hi": "अवनमन = संबंधित उन्नयन। tan45° = 17/d = 1, इसलिए d = 17 मी।"
+        "hi": "चरण 1: अवनमन = संबंधित उन्नयन।\nचरण 2: tan45° = 17/d = 1, इसलिए d = 17 मी।\nसत्यापन: गणना का अंतिम मान 17 m सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 17 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Depression equals the corresponding elevation. tan45° = 17/d = 1, so d = 17 m.\nVerification: the final computed value 17 m matches the correct option (a).\nFinal answer: (a) 17 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.depression",
@@ -822,8 +822,8 @@
         "hi": "आँख से वस्तु तक की सीधी रेखा क्या कहलाती है?"
       },
       "solution": {
-        "en": "The line joining the eye and viewed point is the line of sight.",
-        "hi": "आँख और देखे जाने वाले बिंदु को जोड़ने वाली रेखा दृष्टि रेखा है।"
+        "hi": "विधि: आँख और देखे जाने वाले बिंदु को जोड़ने वाली रेखा दृष्टि रेखा है।\nअंतिम उत्तर: (a) दृष्टि रेखा\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Method: The line joining the eye and viewed point is the line of sight.\nFinal answer: (a) Line of sight\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.line_of_sight",
@@ -858,8 +858,8 @@
         "hi": "अवनमन कोण किससे मापा जाता है?"
       },
       "solution": {
-        "en": "Depression is measured downward from the horizontal to the line of sight.",
-        "hi": "क्षैतिज से नीचे दृष्टि रेखा तक का कोण अवनमन है।"
+        "hi": "विधि: क्षैतिज से नीचे दृष्टि रेखा तक का कोण अवनमन है।\nअंतिम उत्तर: (b) प्रेक्षक की क्षैतिज रेखा\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Method: Depression is measured downward from the horizontal to the line of sight.\nFinal answer: (b) Observer’s horizontal\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.line_of_sight",
@@ -894,8 +894,8 @@
         "hi": "23 मी ऊँची छत से समतल जमीन पर एक निशान का अवनमन 45° है। निशान भवन के पाद से कितनी दूर है?"
       },
       "solution": {
-        "en": "Depression equals the corresponding elevation. tan45° = 23/d = 1, so d = 23 m.",
-        "hi": "अवनमन = संबंधित उन्नयन। tan45° = 23/d = 1, इसलिए d = 23 मी।"
+        "hi": "चरण 1: अवनमन = संबंधित उन्नयन।\nचरण 2: tan45° = 23/d = 1, इसलिए d = 23 मी।\nसत्यापन: गणना का अंतिम मान 23 m सही विकल्प (b) से मिलता है।\nअंतिम उत्तर: (b) 23 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Depression equals the corresponding elevation. tan45° = 23/d = 1, so d = 23 m.\nVerification: the final computed value 23 m matches the correct option (b).\nFinal answer: (b) 23 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.depression",
@@ -930,8 +930,8 @@
         "hi": "एक मीनार की ओर उसी सीधी रेखा पर 34 मी चलने से उन्नयन 30° से 60° हो जाता है। जमीन के स्तर से मीनार की ऊँचाई?"
       },
       "solution": {
-        "en": "Let near distance be x. h=x√3=(x+34)/√3. Thus 3x=x+34, x=17. h=17√3 m.",
-        "hi": "निकट दूरी x मानें। h=x√3=(x+34)/√3। अतः 3x=x+34, x=17। h=17√3 मी।"
+        "hi": "विधि: निकट दूरी x मानें।\nचरण 1: h=x√3=(x+34)/√3।\nचरण 2: अतः 3x=x+34, x=17।\nचरण 3: h=17√3 मी।\nअंतिम उत्तर: (a) 17√3 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Let near distance be x. h=x√3=(x+34)/√3. Thus 3x=x+34, x=17. h=17√3 m.\nVerification: the final computed value 17√3 m matches the correct option (a).\nFinal answer: (a) 17√3 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.two_observations",
@@ -966,8 +966,8 @@
         "hi": "एक व्यक्ति की आँख जमीन से 2 मी ऊपर है। वह 13 मी दूर एक खंभे का शीर्ष 45° पर देखता है। खंभे की ऊँचाई?"
       },
       "solution": {
-        "en": "Vertical rise = 13 tan45° = 13 m. Total height = 13+2 = 15 m.",
-        "hi": "आँख से ऊर्ध्व अंतर = 13 tan45° = 13 मी। कुल ऊँचाई = 13+2 = 15 मी।"
+        "hi": "चरण 1: आँख से ऊर्ध्व अंतर = 13 tan45° = 13 मी।\nचरण 2: कुल ऊँचाई = 13+2 = 15 मी।\nसत्यापन: गणना का अंतिम मान 15 m सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 15 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Vertical rise = 13 tan45° = 13 m. Total height = 13+2 = 15 m.\nVerification: the final computed value 15 m matches the correct option (a).\nFinal answer: (a) 15 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.observer_height",
@@ -1002,8 +1002,8 @@
         "hi": "29 मी ऊँची छत से समतल जमीन पर एक निशान का अवनमन 45° है। निशान भवन के पाद से कितनी दूर है?"
       },
       "solution": {
-        "en": "Depression equals the corresponding elevation. tan45° = 29/d = 1, so d = 29 m.",
-        "hi": "अवनमन = संबंधित उन्नयन। tan45° = 29/d = 1, इसलिए d = 29 मी।"
+        "hi": "चरण 1: अवनमन = संबंधित उन्नयन।\nचरण 2: tan45° = 29/d = 1, इसलिए d = 29 मी।\nसत्यापन: गणना का अंतिम मान 29 m सही विकल्प (a) से मिलता है।\nअंतिम उत्तर: (a) 29 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Depression equals the corresponding elevation. tan45° = 29/d = 1, so d = 29 m.\nVerification: the final computed value 29 m matches the correct option (a).\nFinal answer: (a) 29 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.depression",
@@ -1038,8 +1038,8 @@
         "hi": "13 मी ऊँची छत से समतल जमीन पर एक निशान का अवनमन 45° है। निशान भवन के पाद से कितनी दूर है?"
       },
       "solution": {
-        "en": "Depression equals the corresponding elevation. tan45° = 13/d = 1, so d = 13 m.",
-        "hi": "अवनमन = संबंधित उन्नयन। tan45° = 13/d = 1, इसलिए d = 13 मी।"
+        "hi": "चरण 1: अवनमन = संबंधित उन्नयन।\nचरण 2: tan45° = 13/d = 1, इसलिए d = 13 मी।\nसत्यापन: गणना का अंतिम मान 13 m सही विकल्प (d) से मिलता है।\nअंतिम उत्तर: (d) 13 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Depression equals the corresponding elevation. tan45° = 13/d = 1, so d = 13 m.\nVerification: the final computed value 13 m matches the correct option (d).\nFinal answer: (d) 13 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.depression",
@@ -1074,8 +1074,8 @@
         "hi": "एक मीनार की ओर उसी सीधी रेखा पर 58 मी चलने से उन्नयन 30° से 60° हो जाता है। जमीन के स्तर से मीनार की ऊँचाई?"
       },
       "solution": {
-        "en": "Let near distance be x. h=x√3=(x+58)/√3. Thus 3x=x+58, x=29. h=29√3 m.",
-        "hi": "निकट दूरी x मानें। h=x√3=(x+58)/√3। अतः 3x=x+58, x=29। h=29√3 मी।"
+        "hi": "विधि: निकट दूरी x मानें।\nचरण 1: h=x√3=(x+58)/√3।\nचरण 2: अतः 3x=x+58, x=29।\nचरण 3: h=29√3 मी।\nअंतिम उत्तर: (a) 29√3 m\nयाद रखो: ऊँचाई-दूरी में समकोण त्रिभुज बनाओ: tan(उन्नयन कोण) = लंब/आधार।",
+        "en": "Step 1: Let near distance be x. h=x√3=(x+58)/√3. Thus 3x=x+58, x=29. h=29√3 m.\nVerification: the final computed value 29√3 m matches the correct option (a).\nFinal answer: (a) 29√3 m\nRemember: For heights and distances draw the right triangle: tan(angle of elevation) = perpendicular/base."
       },
       "source": "practice",
       "topic": "BSEB10.MAT.CH09.two_observations",
