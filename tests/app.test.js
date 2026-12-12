@@ -38,6 +38,11 @@ const watchdog = setTimeout(() => {
   await new Promise((resolve, reject) => srv.once('error', reject).listen(0, '127.0.0.1', resolve)); const URL = 'http://127.0.0.1:' + srv.address().port + '/';
   fs.mkdirSync(SHOTS, { recursive: true });
   check('index and next ship the same application', fs.readFileSync(path.join(ROOT, 'index.html')).equals(fs.readFileSync(path.join(ROOT, 'next.html'))));
+  { // single source of truth: book sizes live in catalog.json and must match the files (run tools/sync_catalog_bytes.py)
+    const lib = path.join(ROOT, 'library', 'railway-maths');
+    const stale = JSON.parse(fs.readFileSync(path.join(lib, 'catalog.json'), 'utf8')).filter(e => e.bytes !== fs.statSync(path.join(lib, e.file)).size).map(e => e.file);
+    check('catalog.json sizes match every book file' + (stale.length ? ': ' + stale.slice(0, 3).join(', ') : ''), !stale.length);
+  }
   const b = browser = await chromium.launch(process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM } : {});
   const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
   const p = await ctx.newPage(); const errs = [], reqs = [];
@@ -439,6 +444,30 @@ const watchdog = setTimeout(() => {
     await page.goto(URL + 'library/railway-maths/' + file + '?exam=rrb-group-d', { waitUntil: 'domcontentloaded' });
     check('downloaded science book opens with the same filter offline', await page.waitForSelector('[data-f=MINE].on').then(Boolean));
     await gd.close();
+  }
+  checkpoint('question page layout');
+  // 12 Dec 2026 (AMAN screenshot): on a short phone screen the question card scrolled inside itself and hid option d,
+  // with an empty block under it. Every book: the card fits its content, all 4 options and the buttons are on screen.
+  {
+    const reader = await b.newPage({ viewport: { width: 390, height: 640 } });
+    for (const f of ['bseb10-l1-sst-v1.0.html', 'bseb10-practice-science-v1.0.html', 'rrb-science-phys-05-heat.html', 'bseb10-pyq-science-ch01-v1.1.html']) {
+      await reader.goto(URL + 'library/railway-maths/' + f);
+      await reader.waitForFunction(() => typeof window.gotoQ === 'function');
+      await reader.evaluate(() => window.gotoQ(5)); await reader.waitForTimeout(300);
+      const m = await reader.evaluate(() => { const pg = document.querySelector('#pg'), blk = document.querySelector('.yqblk'), opts = [...blk.querySelectorAll('.yopt')];
+        const lim = Math.min(pg.getBoundingClientRect().bottom, document.getElementById('nav').getBoundingClientRect().top);
+        return { inner: blk.scrollHeight > blk.clientHeight + 2, optsOn: opts.length === 4 && opts.every(o => o.getBoundingClientRect().bottom <= lim),
+          act: blk.querySelector('.yact').getBoundingClientRect().bottom <= lim, label: document.getElementById('pind').innerText,
+          head: document.querySelector('#pg .yqcount').innerText.split('•')[0].trim() }; });
+      check(`${f}: question card has no inner scroll, 4 options and buttons on a 640px screen`, !m.inner && m.optsOn && m.act);
+      check(`${f}: bottom bar shows the same question number as the header`, m.label === m.head);
+    }
+    await reader.goto(URL + 'library/railway-maths/rrb-group-d-maths-cbt-complete-book.html');
+    for (let i = 0; i < 30 && !(await reader.$('#pg .yopt')); i++) { await reader.click('#bnext'); await reader.waitForTimeout(60); }
+    await reader.click('#pg .yopt >> nth=1'); await reader.click('#pg .ysolbtn'); await reader.waitForTimeout(300);
+    check('whole Maths book: the inline answer is not squeezed into a one-line box', await reader.evaluate(() => { const a = document.querySelector('#pg .yans'); return !!a && a.scrollHeight <= a.clientHeight + 2 && a.clientHeight > 40; }));
+    check('whole Maths book: bar shows the question number, not the page number', /प्रश्न 1 \/ \d+/.test(await reader.locator('#pind').innerText()));
+    await reader.close();
   }
   checkpoint('standalone Quick Jump');
   // Check the real Quick Jump contents in the standalone reader, including a repeated-source question.

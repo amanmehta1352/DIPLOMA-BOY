@@ -81,7 +81,7 @@ EXTRA_CSS = """
 body.both .yopt .e,body.both .yq .e{color:var(--mut);font-size:.92em;font-style:italic}
 /* Detail (solution) page: complete scrollable page — the one-screen question
    fit (#pg:has(.yqblk) overflow:hidden) must not clip the solution. */
-#pg:has(.ysol){overflow-y:auto!important;display:block!important;padding:14px 14px calc(112px + env(safe-area-inset-bottom))!important}
+#pg:has(.ysol){overflow-y:auto!important;display:block!important;padding:14px 14px calc(18px + env(safe-area-inset-bottom))!important}
 #pg:has(.ysol) .yrecap{margin-bottom:14px}
 .sline{display:block;margin:6px 0;line-height:1.65}
 .sstep{display:block;margin:14px 0 4px;font-weight:700;color:var(--h)}
@@ -440,17 +440,9 @@ def update_shelf(built: dict[str, dict]) -> bool:
     text = path.read_text(encoding="utf-8")
     original = text
 
-    sizes_match = re.search(r"const SIZES = (\{.*?\});", text, flags=re.S)
-    if not sizes_match:
-        raise SystemExit("SIZES map not found in book-shelf.js")
-    sizes = json.loads(sizes_match.group(1))
-    for code, meta in SUBJECTS.items():
-        sizes[meta["file"]] = built[code]["bytes"]
-    text = (
-        text[: sizes_match.start(1)]
-        + json.dumps(sizes, ensure_ascii=False, separators=(", ", ": "))
-        + text[sizes_match.end(1) :]
-    )
+    # Sizes live in catalog.json ("bytes"), the single list of books.
+    import sync_catalog_bytes  # noqa: E402  (same tools/ folder)
+    sizes_changed = sync_catalog_bytes.sync()
 
     for meta in SUBJECTS.values():
         line = f"    '{meta['file']}': '{meta['scope']}',\n"
@@ -461,7 +453,7 @@ def update_shelf(built: dict[str, dict]) -> bool:
             text = text.replace(marker, line + marker, 1)
 
     if text == original:
-        return False
+        return sizes_changed
     path.write_text(text, encoding="utf-8")
     return True
 

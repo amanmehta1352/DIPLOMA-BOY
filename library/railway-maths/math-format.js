@@ -171,6 +171,9 @@
       if (/^(19|20)\d\d$/.test(numRaw) && /^\d{1,2}$/.test(denRaw)) continue;
       // Question / page / chapter / class counters.
       if (/(प्रश्न|पृष्ठ|अध्याय|कक्षा|question|page|chapter|class|q\.?)\s*$/i.test(before)) continue;
+      // Counters followed by their unit: 0/20 सवाल, 12/30 प्रश्न, 5/10 questions, 3/7 दिन.
+      if (/^\d+$/.test(numRaw) && /^\d+$/.test(denRaw) &&
+          /^\s*(सवाल|प्रश्न|अध्याय|पन्ने|पृष्ठ|दिन|questions?|chapters?|pages?|days?|done|पूरा)/i.test(text.slice(end, end + 14))) continue;
       // Stated ratio stays as written.
       if (/(अनुपात|ratio)[^0-9A-Za-zπθ]{0,12}$/i.test(before)) continue;
       // Units: km/h, m/s, cm/s …
@@ -248,13 +251,36 @@
     '.formula{line-height:1.95}',
     '.mf-fline{display:block}',
     /* Reader scroll safety: answer box / buttons never hide under the nav. */
-    '#pg{padding-bottom:calc(112px + env(safe-area-inset-bottom))!important;scroll-padding-bottom:124px}',
-    '.yansbox,.yqnav,.yact,.ysol{scroll-margin-bottom:124px}',
+    /* #nav sits in normal flow below #pg in every book (never fixed), so #pg
+       needs only a small bottom padding. The old big bottom reserve was empty space
+       that squeezed the question card and forced an inner scroll (AMAN 12 Dec). */
+    '#pg{padding-bottom:calc(14px + env(safe-area-inset-bottom))!important;scroll-padding-bottom:16px}',
+    '.yansbox,.yqnav,.yact,.ysol{scroll-margin-bottom:16px}',
+    /* Question page: the card is exactly as tall as its content (no blank box,
+       no scroll trapped inside the card). If a long question does not fit, the
+       whole page scrolls once. The brand divider is left out on question pages. */
+    '#pg:has(.yqblk){overflow-y:auto!important;justify-content:flex-start}',
+    '#pg:has(.yqblk) .yqblk{flex:0 0 auto!important;overflow:visible!important;min-height:auto!important}',
+    '#pg:has(.yqblk) .yq{max-height:none!important;overflow:visible!important}',
+    '#pg:has(.yqblk) .nfhint{max-height:none!important;overflow:visible!important}',
+    '#pg:has(.yqblk) .pid{display:none!important}',
+    /* Inline answer (whole Maths books) and the chapter line grow with their
+       text instead of being squeezed into a one-line scroll box; the result
+       ("✓ सही" / "✗ गलत") is never cut to "✗ ग…". */
+    '#pg:has(.yqblk) .yans{flex:none!important;max-height:none!important;min-height:auto!important;overflow:visible!important}',
+    '#pg:has(.yqblk) .ytypebar{max-height:none!important;overflow:visible!important}',
+    '#pg:has(.yqblk) .yfeed{white-space:nowrap!important;overflow:visible!important;text-overflow:clip!important;flex:none!important;max-width:none!important}',
+    /* One meaning per element: the chapter name is already in the top line and
+       in the question header, so the repeated chapter banner is left out on
+       question pages; a filter row whose only choice is "सभी" filters nothing,
+       so it is not shown (rows with real choices or the student's exam stay). */
+    '#pg:has(.yqblk) .ytypebar{display:none!important}',
+    '#yfilter:not(:has(.yflt[data-f]:not([data-f="ALL"]))){display:none!important}',
     /* Detail (solution) page: complete scrollable page, never clipped by the
        one-screen question fit (#pg:has(.yqblk) is overflow:hidden, which also
        matched the recap block on solution pages and cut the solution off).
        Question pages have no .ysol, so their one-screen fit is unchanged. */
-    '#pg:has(.ysol){overflow-y:auto!important;display:block!important;padding:14px 14px calc(112px + env(safe-area-inset-bottom))!important}',
+    '#pg:has(.ysol){overflow-y:auto!important;display:block!important;padding:14px 14px calc(18px + env(safe-area-inset-bottom))!important}',
     '#pg:has(.ysol) .yrecap{margin-bottom:14px}',
     '#pg:has(.ysol) .ysol{padding-bottom:8px}',
     /* Structured detail solution lines (practice renderer + any book):
@@ -344,10 +370,36 @@
       return pg ? [pg] : [document.body];
     }
     var applying = false, timer = null;
+    /* One number, one meaning: on a question page the bottom bar shows the same
+       "प्रश्न X / N" as the question header (whole Maths books showed the page
+       number there, e.g. "10 / 1106", next to "प्रश्न 1 / 1068"). */
+    function syncPageLabel() {
+      if (scopeSel) return;
+      var count = document.querySelector('#pg .yqcount'), ind = document.getElementById('pind');
+      if (!count || !ind) return;
+      var label = (count.innerText || count.textContent || '').split('•')[0].replace(/\s+/g, ' ').trim();
+      if (/\d+\s*\/\s*\d+/.test(label) && ind.textContent !== label) ind.textContent = label;
+      /* The top line said "प्रश्न 5 — <chapter>" (number inside the chapter) while
+         the header and the bar said "प्रश्न 60 / 202": two meanings of one word.
+         The top line now names the chapter ("अध्याय 9 — <chapter>"), and the
+         chapter name is not printed a third time in the question header. */
+      var crumb = document.getElementById('crumb');
+      var m = crumb && (crumb.textContent || '').match(/^\s*(?:प्रश्न|Question|Q\.?)\s*\d+\s*[—–-]\s*(.+)$/);
+      if (m) {
+        var parts = (count.innerText || count.textContent || '').split('•');
+        var chap = (parts[1] || '').replace(/\s*Q\s*\d+\s*$/i, '').trim();
+        crumb.textContent = (chap ? chap + ' — ' : '') + m[1].trim();
+        var cyc = document.querySelector('#pg .yqhead .ycycle');
+        if (cyc && (cyc.innerText || '').replace(/\s+/g, ' ').trim() === m[1].replace(/\s+/g, ' ').trim()) {
+          cyc.style.display = 'none';
+          cyc.parentElement.style.justifyContent = 'flex-end';
+        }
+      }
+    }
     function applyAll() {
       if (applying) return;
       applying = true;
-      try { scopes().forEach(applyTo); } finally { applying = false; }
+      try { scopes().forEach(applyTo); syncPageLabel(); } finally { applying = false; }
     }
     applyAll();
     if (typeof MutationObserver !== 'undefined' && document.body) {

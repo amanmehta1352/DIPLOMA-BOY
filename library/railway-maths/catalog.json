@@ -3,67 +3,78 @@
     "title": "RRB JE Maths — CBT PYQ",
     "questions": 2035,
     "file": "rrb-je-maths-complete-book.html",
-    "target": "rrb-je"
+    "target": "rrb-je",
+    "bytes": 6107774
   },
   {
     "title": "RRB NTPC Graduate Maths — CBT PYQ",
     "questions": 1021,
     "file": "rrb-ntpc-graduate-maths-cbt1-complete-book.html",
-    "target": "rrb-ntpc-graduate"
+    "target": "rrb-ntpc-graduate",
+    "bytes": 3225917
   },
   {
     "title": "RRB NTPC Undergraduate Maths — CBT PYQ",
     "questions": 647,
     "file": "rrb-ntpc-undergraduate-maths-cbt1-complete-book.html",
-    "target": "rrb-ntpc-undergraduate"
+    "target": "rrb-ntpc-undergraduate",
+    "bytes": 2097985
   },
   {
     "title": "RRB Group D Maths — CBT PYQ",
     "questions": 1068,
     "file": "rrb-group-d-maths-cbt-complete-book.html",
-    "target": "rrb-group-d"
+    "target": "rrb-group-d",
+    "bytes": 3329174
   },
   {
     "title": "RRB ALP Maths — CBT PYQ",
     "questions": 323,
     "file": "rrb-alp-maths-cbt1-complete-book.html",
-    "target": "rrb-alp"
+    "target": "rrb-alp",
+    "bytes": 1204917
   },
   {
     "title": "RRB Technician Maths — CBT PYQ",
     "questions": 322,
     "file": "rrb-technician-maths-cbt-complete-book.html",
-    "target": "rrb-technician"
+    "target": "rrb-technician",
+    "bytes": 1207555
   },
   {
     "title": "RPF SI Maths — CBT PYQ",
     "questions": 293,
     "file": "rpf-si-maths-cbt-complete-book.html",
-    "target": "rpf-si"
+    "target": "rpf-si",
+    "bytes": 1060776
   },
   {
     "title": "RPF Constable Maths — CBT PYQ",
     "questions": 281,
     "file": "rpf-constable-maths-cbt-complete-book.html",
-    "target": "rpf-constable"
+    "target": "rpf-constable",
+    "bytes": 1037928
   },
   {
     "title": "RRB Section Controller Maths — CBT PYQ",
     "questions": 480,
     "file": "section-controller-maths-cbt-complete-book.html",
-    "target": "rrb-section-controller"
+    "target": "rrb-section-controller",
+    "bytes": 1683366
   },
   {
     "title": "RRB Paramedical Maths — CBT PYQ",
     "questions": 109,
     "file": "paramedical-maths-cbt-complete-book.html",
-    "target": "rrb-paramedical"
+    "target": "rrb-paramedical",
+    "bytes": 559318
   },
   {
     "title": "RRB Ministerial & Isolated Maths — CBT PYQ",
     "questions": 124,
     "file": "ministerial-isolated-maths-cbt-complete-book.html",
-    "target": "rrb-ministerial-isolated"
+    "target": "rrb-ministerial-isolated",
+    "bytes": 587568
   },
   {
     "title": "Railway Science PYQ — Physics 01: मात्रक और मापन / Units & Measurement",
@@ -91,7 +102,8 @@
       "JE": 26,
       "ALP": 8,
       "RPF": 1
-    }
+    },
+    "bytes": 847475
   },
   {
     "title": "Railway Science PYQ — Comp-06: डेटा निरूपण और संख्या पद्धति / Data Representation and Numerical System",
@@ -119,7 +131,8 @@
       "JE": 19,
       "ALP": 0,
       "RPF": 0
-    }
+    },
+    "bytes": 247421
   },
   {
     "title": "Railway Science PYQ — Comp-10: एम.एस. ऑफिस / M.S. Office",
@@ -147,7 +160,8 @@
       "JE": 15,
       "ALP": 0,
       "RPF": 0
-    }
+    },
+    "bytes": 400889
   },
   {
     "title": "Railway Science PYQ — Phys-02: यांत्रिकी / Mechanics",
@@ -175,7 +189,8 @@
       "JE": 10,
       "ALP": 68,
       "RPF": 1
-    }
+    },
+    "bytes": 2969464
   },
   {
     "title": "Railway Science PYQ — Phys-03: गुरुत्वाकर्षण / Gravitation",
@@ -203,7 +218,8 @@
       "JE": 8,
       "ALP": 12,
       "RPF": 0
-    }
+    },
+    "bytes": 810559
   },
   {
     "title": "Railway Science PYQ — Phys-04: पदार्थ के गुण / Properties of Matter",
@@ -231,7 +247,8 @@
       "JE": 10,
       "ALP": 3,
       "RPF": 0
-    }
+    },
+    "bytes": 470907
   },
   {
     "title": "Railway Science PYQ — Phys-05: ऊष्मा / Heat",
@@ -259,7 +276,8 @@
       "JE": 17,
       "ALP": 10,
       "RPF": 1
-    }
+    },
+    "bytes": 555308
   },
   {
     "title": "Railway Science PYQ — Phys-06: तरंग / Wave",
@@ -287,7 +305,8 @@
       "JE": 4,
       "ALP": 2,
       "RPF": 0
-    }
+    },
+    "bytes": 400273
   },
   {
     "title": "Railway Science PYQ — Phys-08: प्रकाश / Light",
@@ -315,7 +334,8 @@
       "JE": 21,
       "ALP": 22,
       "RPF": 0
-    }
+    },
+    "bytes": 1218310
   },
   {
     "title": "Railway Science PYQ — Phys-09: विद्युत / Electricity",
@@ -343,7 +363,8 @@
       "JE": 37,
       "ALP": 32,
       "RPF": 0
-    }
+    },
+    "bytes": 1545612
   },
   {
     "title": "Railway Science PYQ — Phys-10: चुंबकत्व / Magnetism",
@@ -371,7 +392,8 @@
       "JE": 4,
       "ALP": 1,
       "RPF": 0
-    }
+    },
+    "bytes": 177165
   },
   {
     "title": "Railway Science PYQ — Phys-11: इलेक्ट्रॉनिक्स / Electronics",
@@ -399,7 +421,8 @@
       "JE": 4,
       "ALP": 0,
       "RPF": 0
-    }
+    },
+    "bytes": 156534
   },
   {
     "title": "Railway Science PYQ — Phys-12: आधुनिक भौतिकी / Modern Physics",
@@ -427,7 +450,8 @@
       "JE": 0,
       "ALP": 0,
       "RPF": 0
-    }
+    },
+    "bytes": 94809
   },
   {
     "title": "Railway Science PYQ — Phys-13: नाभिकीय भौतिकी / Nuclear Physics",
@@ -455,7 +479,8 @@
       "JE": 1,
       "ALP": 1,
       "RPF": 0
-    }
+    },
+    "bytes": 351973
   },
   {
     "title": "Railway Science PYQ — Phys-14: आविष्कार / Invention",
@@ -483,7 +508,8 @@
       "JE": 0,
       "ALP": 1,
       "RPF": 0
-    }
+    },
+    "bytes": 258947
   },
   {
     "title": "Railway Science PYQ — Phys-15: विविध / Miscellaneous",
@@ -511,7 +537,8 @@
       "JE": 3,
       "ALP": 2,
       "RPF": 0
-    }
+    },
+    "bytes": 390208
   },
   {
     "title": "Railway Science PYQ — Chem-01: रसायन विज्ञान : एक परिचय / Chemistry : An Introduction",
@@ -539,7 +566,8 @@
       "JE": 20,
       "ALP": 17,
       "RPF": 0
-    }
+    },
+    "bytes": 1311734
   },
   {
     "title": "Railway Science PYQ — Chem-02: परमाणु संरचना / Atomic Structure",
@@ -567,7 +595,8 @@
       "JE": 31,
       "ALP": 15,
       "RPF": 1
-    }
+    },
+    "bytes": 872570
   },
   {
     "title": "Railway Science PYQ — Chem-03: रेडियोधर्मिता और परमाणु ऊर्जा / Radioactivity and Nuclear Energy",
@@ -595,7 +624,8 @@
       "JE": 1,
       "ALP": 1,
       "RPF": 0
-    }
+    },
+    "bytes": 153170
   },
   {
     "title": "Railway Science PYQ — Chem-04: संयोजकता / रासायनिक बंधन / Valency/Chemical Bonding",
@@ -623,7 +653,8 @@
       "JE": 5,
       "ALP": 4,
       "RPF": 0
-    }
+    },
+    "bytes": 284176
   },
   {
     "title": "Railway Science PYQ — Chem-05: ऑक्सीकरण और अपचयन / Oxidation and Reduction",
@@ -651,7 +682,8 @@
       "JE": 1,
       "ALP": 3,
       "RPF": 0
-    }
+    },
+    "bytes": 157482
   },
   {
     "title": "Railway Science PYQ — Chem-06: विद्युत अपघटन और विद्युत रासायनिक श्रेणी / Electrolysis & Electro Chemical Series",
@@ -679,7 +711,8 @@
       "JE": 2,
       "ALP": 3,
       "RPF": 0
-    }
+    },
+    "bytes": 131726
   },
   {
     "title": "Railway Science PYQ — Chem-07: अम्ल, क्षार और लवण / Acid, Base and Salt",
@@ -707,7 +740,8 @@
       "JE": 13,
       "ALP": 22,
       "RPF": 0
-    }
+    },
+    "bytes": 770743
   },
   {
     "title": "Railway Science PYQ — Chem-11: ईंधन / Fuel",
@@ -735,7 +769,8 @@
       "JE": 6,
       "ALP": 0,
       "RPF": 0
-    }
+    },
+    "bytes": 266375
   },
   {
     "title": "Railway Science PYQ — Chem-12: मिश्रधातु / Alloy",
@@ -763,7 +798,8 @@
       "JE": 5,
       "ALP": 0,
       "RPF": 0
-    }
+    },
+    "bytes": 215074
   },
   {
     "title": "Railway Science PYQ — Chem-13: अयस्क और धातुकर्म / Ores and Metallurgy",
@@ -791,7 +827,8 @@
       "JE": 4,
       "ALP": 1,
       "RPF": 0
-    }
+    },
+    "bytes": 189684
   },
   {
     "title": "Railway Science PYQ — Bio-11: मानव रोग, लक्षण और उपचार / Human Disease, Symptoms and Treatment",
@@ -819,7 +856,8 @@
       "JE": 43,
       "ALP": 2,
       "RPF": 0
-    }
+    },
+    "bytes": 1012155
   },
   {
     "title": "Railway Science PYQ — Bio-12: पादप जगत / Plant Kingdom",
@@ -847,7 +885,8 @@
       "JE": 12,
       "ALP": 9,
       "RPF": 0
-    }
+    },
+    "bytes": 660709
   },
   {
     "title": "Railway Science PYQ — Bio-13: पादप आकारिकी / Plant Morphology",
@@ -875,7 +914,8 @@
       "JE": 4,
       "ALP": 7,
       "RPF": 0
-    }
+    },
+    "bytes": 278576
   },
   {
     "title": "Railway Science PYQ — Bio-14: पादप शरीर क्रिया विज्ञान / Plant Physiology",
@@ -903,7 +943,8 @@
       "JE": 11,
       "ALP": 6,
       "RPF": 0
-    }
+    },
+    "bytes": 482701
   },
   {
     "title": "Railway Science PYQ — Bio-15: पौधों में जनन / Reproduction in Plants",
@@ -931,7 +972,8 @@
       "JE": 0,
       "ALP": 7,
       "RPF": 0
-    }
+    },
+    "bytes": 233102
   },
   {
     "title": "Railway Science PYQ — Bio-16: जंतुओं और पौधों का आर्थिक महत्त्व / Economical Importance of Animals and Plants",
@@ -959,7 +1001,8 @@
       "JE": 10,
       "ALP": 0,
       "RPF": 0
-    }
+    },
+    "bytes": 228627
   },
   {
     "title": "Railway Science PYQ — Bio-17: आनुवंशिक अभियांत्रिकी और जैव प्रौद्योगिकी / Genetic Engineering and Biotechnology",
@@ -987,7 +1030,8 @@
       "JE": 0,
       "ALP": 1,
       "RPF": 0
-    }
+    },
+    "bytes": 150068
   },
   {
     "title": "Railway Science PYQ — Bio-18: प्रमुख जीवविज्ञानी/आविष्कार / Major Biologist/Inventions",
@@ -1015,7 +1059,8 @@
       "JE": 3,
       "ALP": 0,
       "RPF": 1
-    }
+    },
+    "bytes": 185866
   },
   {
     "title": "Railway Science PYQ — Bio-19: विविध / Miscellaneous",
@@ -1043,7 +1088,8 @@
       "JE": 10,
       "ALP": 2,
       "RPF": 0
-    }
+    },
+    "bytes": 467973
   },
   {
     "title": "Railway Science PYQ — Comp-01: कंप्यूटर: परिचय / Computer : Introduction",
@@ -1071,7 +1117,8 @@
       "JE": 5,
       "ALP": 0,
       "RPF": 0
-    }
+    },
+    "bytes": 375723
   },
   {
     "title": "Railway Science PYQ — Comp-03: इनपुट/आउटपुट डिवाइस / Input/Output Devices",
@@ -1099,7 +1146,8 @@
       "JE": 9,
       "ALP": 1,
       "RPF": 0
-    }
+    },
+    "bytes": 519762
   },
   {
     "title": "Railway Science PYQ — Comp-05: डिज़ाइन उपकरण और प्रोग्रामिंग भाषाएँ / Design Tools and Programming Languages",
@@ -1127,7 +1175,8 @@
       "JE": 3,
       "ALP": 0,
       "RPF": 0
-    }
+    },
+    "bytes": 261387
   },
   {
     "title": "Railway Science PYQ — Comp-08: डेटा संचरण / Data Transmission",
@@ -1155,7 +1204,8 @@
       "JE": 7,
       "ALP": 0,
       "RPF": 0
-    }
+    },
+    "bytes": 382963
   },
   {
     "title": "Railway Science PYQ — Comp-12: संक्षिप्त रूप / Abbreviation",
@@ -1183,7 +1233,8 @@
       "JE": 1,
       "ALP": 0,
       "RPF": 0
-    }
+    },
+    "bytes": 272466
   },
   {
     "title": "Railway Science PYQ — Env-03: पर्यावरण संरक्षण: वैश्विक प्रयास / Environmental Conservation : Global Efforts",
@@ -1211,7 +1262,8 @@
       "JE": 6,
       "ALP": 0,
       "RPF": 0
-    }
+    },
+    "bytes": 311907
   },
   {
     "title": "Railway Science PYQ — Env-06: ओज़ोन परत / Ozone Layer",
@@ -1239,7 +1291,8 @@
       "JE": 9,
       "ALP": 1,
       "RPF": 0
-    }
+    },
+    "bytes": 229487
   },
   {
     "title": "Railway Science PYQ — Env-10: पर्यावरण विविध / Environment Miscellaneous",
@@ -1267,14 +1320,17 @@
       "JE": 9,
       "ALP": 0,
       "RPF": 0
-    }
+    },
+    "bytes": 267831
   },
   {
     "title": "बिहार बोर्ड कक्षा 10 — विज्ञान / Science (Level 1)",
     "questions": 485,
     "chapters": 16,
     "file": "bseb10-l1-science-v1.1.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "book",
     "levels": [
@@ -1283,14 +1339,17 @@
     "subject": "science",
     "subjects": [
       "science"
-    ]
+    ],
+    "bytes": 2691530
   },
   {
     "title": "बिहार बोर्ड कक्षा 10 — गणित / Mathematics (Level 1)",
     "questions": 495,
     "chapters": 15,
     "file": "bseb10-l1-maths-v1.0.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "book",
     "levels": [
@@ -1299,14 +1358,17 @@
     "subject": "mathematics",
     "subjects": [
       "mathematics"
-    ]
+    ],
+    "bytes": 2372096
   },
   {
     "title": "बिहार बोर्ड कक्षा 10 — सामाजिक विज्ञान / Social Science (Level 1)",
     "questions": 202,
     "chapters": 32,
     "file": "bseb10-l1-sst-v1.0.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "book",
     "levels": [
@@ -1316,14 +1378,17 @@
     "subjects": [
       "social-science-history-geography-political-science-economics",
       "social-science"
-    ]
+    ],
+    "bytes": 1419050
   },
   {
     "title": "बिहार बोर्ड कक्षा 10 — हिंदी / Hindi (Level 1)",
     "questions": 164,
     "chapters": 41,
     "file": "bseb10-l1-hindi-v1.0.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "book",
     "levels": [
@@ -1332,14 +1397,17 @@
     "subject": "hindi",
     "subjects": [
       "hindi"
-    ]
+    ],
+    "bytes": 1362323
   },
   {
     "title": "बिहार बोर्ड कक्षा 10 — अंग्रेज़ी / English (Level 1)",
     "questions": 133,
     "chapters": 30,
     "file": "bseb10-l1-english-v1.0.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "book",
     "levels": [
@@ -1348,14 +1416,17 @@
     "subject": "english",
     "subjects": [
       "english"
-    ]
+    ],
+    "bytes": 915979
   },
   {
     "title": "बिहार बोर्ड कक्षा 10 — संस्कृत / Sanskrit (Level 1)",
     "questions": 182,
     "chapters": 30,
     "file": "bseb10-l1-sanskrit-v1.0.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "book",
     "levels": [
@@ -1365,14 +1436,17 @@
     "subjects": [
       "sanskrit",
       "hindi"
-    ]
+    ],
+    "bytes": 1173572
   },
   {
     "title": "बिहार बोर्ड कक्षा 10 — सामाजिक विज्ञान अभ्यास MCQ / Social Science Practice MCQ",
     "questions": 960,
     "chapters": 32,
     "file": "bseb10-practice-sst-v1.0.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "practice",
     "levels": [
@@ -1382,14 +1456,17 @@
     "subjects": [
       "social-science-history-geography-political-science-economics",
       "social-science"
-    ]
+    ],
+    "bytes": 1007744
   },
   {
     "title": "बिहार बोर्ड कक्षा 10 — हिंदी अभ्यास MCQ / Hindi Practice MCQ",
     "questions": 1230,
     "chapters": 41,
     "file": "bseb10-practice-hindi-v1.0.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "practice",
     "levels": [
@@ -1398,14 +1475,17 @@
     "subject": "hindi",
     "subjects": [
       "hindi"
-    ]
+    ],
+    "bytes": 1009678
   },
   {
     "title": "बिहार बोर्ड कक्षा 10 — अंग्रेज़ी अभ्यास MCQ / English Practice MCQ",
     "questions": 900,
     "chapters": 30,
     "file": "bseb10-practice-english-v1.0.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "practice",
     "levels": [
@@ -1414,14 +1494,17 @@
     "subject": "english",
     "subjects": [
       "english"
-    ]
+    ],
+    "bytes": 712697
   },
   {
     "title": "बिहार बोर्ड कक्षा 10 — गणित अभ्यास MCQ / Mathematics Practice MCQ",
     "questions": 450,
     "chapters": 15,
     "file": "bseb10-practice-maths-v1.0.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "practice",
     "levels": [
@@ -1430,14 +1513,17 @@
     "subject": "mathematics",
     "subjects": [
       "mathematics"
-    ]
+    ],
+    "bytes": 585556
   },
   {
     "title": "बिहार बोर्ड कक्षा 10 — विज्ञान अभ्यास MCQ / Science Practice MCQ",
     "questions": 480,
     "chapters": 16,
     "file": "bseb10-practice-science-v1.0.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "practice",
     "levels": [
@@ -1446,13 +1532,16 @@
     "subject": "science",
     "subjects": [
       "science"
-    ]
+    ],
+    "bytes": 400154
   },
   {
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 01 Chemical Reactions and Equations",
     "questions": 52,
     "file": "bseb10-pyq-science-ch01-v1.1.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "pyq",
     "levels": [
@@ -1461,13 +1550,16 @@
     "subject": "science",
     "subjects": [
       "science"
-    ]
+    ],
+    "bytes": 448487
   },
   {
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 03 Metals and Non-metals",
     "questions": 73,
     "file": "bseb10-pyq-science-ch03-v1.1.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "pyq",
     "levels": [
@@ -1476,13 +1568,16 @@
     "subject": "science",
     "subjects": [
       "science"
-    ]
+    ],
+    "bytes": 561485
   },
   {
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 09 Light — Reflection and Refraction",
     "questions": 123,
     "file": "bseb10-pyq-science-ch09-v1.1.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "pyq",
     "levels": [
@@ -1491,13 +1586,16 @@
     "subject": "science",
     "subjects": [
       "science"
-    ]
+    ],
+    "bytes": 996089
   },
   {
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 10 Human Eye and the Colourful World",
     "questions": 60,
     "file": "bseb10-pyq-science-ch10-v1.1.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "pyq",
     "levels": [
@@ -1506,13 +1604,16 @@
     "subject": "science",
     "subjects": [
       "science"
-    ]
+    ],
+    "bytes": 527180
   },
   {
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 11 Electricity",
     "questions": 91,
     "file": "bseb10-pyq-science-ch11-v1.1.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "pyq",
     "levels": [
@@ -1521,13 +1622,16 @@
     "subject": "science",
     "subjects": [
       "science"
-    ]
+    ],
+    "bytes": 685778
   },
   {
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 12 Magnetic Effects of Electric Current",
     "questions": 45,
     "file": "bseb10-pyq-science-ch12-v1.1.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "pyq",
     "levels": [
@@ -1536,13 +1640,16 @@
     "subject": "science",
     "subjects": [
       "science"
-    ]
+    ],
+    "bytes": 425242
   },
   {
     "title": "BSEB कक्षा 10 विज्ञान PYQ — Chapter 13 Our Environment",
     "questions": 43,
     "file": "bseb10-pyq-science-ch13-v1.1.html",
-    "classes": [10],
+    "classes": [
+      10
+    ],
     "school": true,
     "kind": "pyq",
     "levels": [
@@ -1551,6 +1658,7 @@
     "subject": "science",
     "subjects": [
       "science"
-    ]
+    ],
+    "bytes": 380754
   }
 ]
