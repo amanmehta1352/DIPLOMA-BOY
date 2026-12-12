@@ -402,8 +402,8 @@ const watchdog = setTimeout(() => {
     await within(page.evaluate(async () => { await navigator.serviceWorker.register('sw.js'); }),
       15_000, 'Registering the service worker');
     await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 15_000 });
-    check('service worker installs the db-v40 app shell with reader assets', await within(page.evaluate(async () =>
-      (await caches.keys()).includes('shell-db-v40-gradovia-link') && !!await caches.match('library/railway-maths/reader-exams.js')),
+    check('service worker installs the db-v41 app shell with reader assets', await within(page.evaluate(async () =>
+      (await caches.keys()).includes('shell-db-v41-gradovia-link') && !!await caches.match('library/railway-maths/reader-exams.js')),
     15_000, 'Reading the offline app shell'));
     checkpoint('download and cache a science chapter');
     await within(page.evaluate(async f => {
