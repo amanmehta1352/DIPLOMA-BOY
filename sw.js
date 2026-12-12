@@ -1,11 +1,5 @@
-/* Gradovia Academy service worker — db-v47.
-   App shell + Supabase content: stale-while-revalidate.
-   First open after a level is picked downloads that level once (see
-   warmOfflinePack() in index.html / next.html); later opens show the
-   phone's saved copy instantly, even offline, and refresh in the
-   background when the net is there. POSTs are never cached.
-   Bump VERSION on every release so old caches are dropped. */
-const VERSION = 'db-v47';
+/* Gradovia Academy service worker. The app shell refreshes separately from saved books. */
+const VERSION = 'db-v48';
 /* Only the app shell is tied to VERSION. Content the student already downloaded
    (Supabase data, Class XI chapters, PYQ books, theory books) lives in caches that a
    release does NOT wipe — before db-v47 every release threw all of it away and the
@@ -18,9 +12,6 @@ const SHELL_FILES = ['./', './index.html', './next.html', './book.html', './leve
 
 const RAILWAY_MATHS = './library/railway-maths/';
 
-// Only the small app shell is saved at install. The Railway PYQ books (about 22 MB together)
-// are NOT downloaded up front any more: each book is saved on the phone the first time the
-// student opens it (stale-while-revalidate below), so a student only stores the books they read.
 async function cacheAppShell() {
   const cache = await caches.open(SHELL);
   await cache.addAll([
@@ -65,20 +56,40 @@ const isBookPath = p => /\/library\/railway-maths\/[^/]+\.html$/.test(p) || /\/l
 
 // A Class XI chapter key carries its version (xi-phy-03-v3): the same key never changes, so a saved
 // copy is served as is — no 0.5–3 MB download again in the background on every open.
-async function cacheFirst(req, cacheName) {
-  const cache = await caches.open(cacheName);
-  const hit = await cache.match(req, { ignoreVary: true });
-  if (hit) return hit;
-  const res = await fetch(req);
-  if (res && res.ok) cache.put(req, res.clone());
-  return res;
+function readableBook(response) {
+  return response.ok && /^text\/html\b/i.test(response.headers.get('content-type') || '')
+    && !/^\s*attachment\b/i.test(response.headers.get('content-disposition') || '');
+}
+
+async function cacheFirst(req, cacheName, key = req, valid = response => response.ok) {
+  const cache = await caches.open(cacheName).catch(() => null);
+  const hit = await cache?.match(key, { ignoreVary: true }).catch(() => null);
+  if (hit && valid(hit)) return hit;
+  const response = await fetch(req);
+  if (cache && valid(response)) await cache.put(key, response.clone()).catch(() => {});
+  return response;
+}
+
+// Keep the saved copy immediately readable. Check for published changes on a later
+// navigation only, at most once per day per book for this worker.
+const recheckedBooks = new Map();
+async function refreshOpenedBook(key, foreground) {
+  const cached = await foreground;
+  if (!readableBook(cached)) return;
+  const last = recheckedBooks.get(key) || Date.parse(cached.headers.get('date'));
+  if (!Number.isFinite(last) || Date.now() - last < 86400000) return;
+  recheckedBooks.set(key, Date.now());
+  try {
+    const response = await fetch(key, { cache: 'reload' });
+    if (readableBook(response)) await (await caches.open(BOOKS)).put(key, response);
+  } catch (error) { /* Keep the saved copy when refreshing fails. */ }
 }
 
 async function staleWhileRevalidate(req, cacheName, fallbackUrl, cacheKey = req) {
   const cache = await caches.open(cacheName);
   const cached = await cache.match(cacheKey, { ignoreVary: true });
   const network = fetch(req).then(res => {
-    if (res && res.ok) cache.put(cacheKey, res.clone());
+    if (res && res.ok) return cache.put(cacheKey, res.clone()).catch(() => {}).then(() => res);
     return res;
   }).catch(() => null);
   if (cached) { network.catch(() => {}); return cached; }
@@ -108,7 +119,10 @@ self.addEventListener('fetch', e => {
   if (url.origin === self.location.origin) {
     // Exam query parameters only change client-side filtering. A downloaded book serves every exam.
     if (isBookPath(url.pathname)) {
-      e.respondWith(staleWhileRevalidate(req, BOOKS, null, url.origin + url.pathname));
+      const key = url.origin + url.pathname;
+      const foreground = cacheFirst(req, BOOKS, key, readableBook);
+      e.respondWith(foreground);
+      if (req.mode === 'navigate') e.waitUntil(refreshOpenedBook(key, foreground).catch(() => {}));
       return;
     }
     // a page's query (?asset=…, ?ch=…) only tells the page what to show: one saved copy serves them all offline

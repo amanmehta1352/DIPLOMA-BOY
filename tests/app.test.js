@@ -3,8 +3,15 @@ const { chromium } = require('playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..'), SHOTS = path.join(__dirname, 'shots');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.png': 'image/png' };
+const sstFile = '/library/railway-maths/bseb10-l1-sst-v1.0.html';
+let sstUnavailable = false;
 const srv = http.createServer((q, r) => {
-  let f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0])); if (f.endsWith('/') || f.endsWith(path.sep)) f += 'index.html';
+  const requestPath = decodeURIComponent(q.url.split('?')[0]);
+  if (sstUnavailable && requestPath === sstFile) {
+    r.writeHead(503);
+    return r.end();
+  }
+  let f = path.join(ROOT, requestPath); if (f.endsWith('/') || f.endsWith(path.sep)) f += 'index.html';
   fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' }); r.end(d); });
 });
 const ok = [];
@@ -61,6 +68,9 @@ const watchdog = setTimeout(() => {
   await nx1(); await nx1(); await p.click('[data-cat=school]'); await nx1(); await p.click('[data-qual="class-11-12-pcm"]'); await nx1();
   await p.click('[data-stage="11"]'); await nx1(); await nx1(); await nx1(); await p.waitForTimeout(5000);
   check('Class 11 PCM setup maps to class_11_12_sci', await p.evaluate(() => DB.level === 'class_11_12_sci' || (DB.setup || {}).qual === 'class-11-12-pcm'));
+
+  check('setup opens the library', await p.isVisible('#library-view'));
+  await p.click('.nav-item[data-view=dashboard]');
 
   // Dashboard: no invented numbers, no buddies / peers / toppers
   const dash = await p.textContent('#dashboard-view');
@@ -386,7 +396,7 @@ const watchdog = setTimeout(() => {
     check('Group D maths shelf offers only its own exam\'s book',
       maths.some(key => key.includes('group-d')) && maths.every(key => /group-d/.test(key)));
     const mathsBook = page.locator('[data-gb-book*="rrb-group-d-maths"]').first();
-    check('Maths cards have covers and expose download details', await mathsBook.locator('.book-cover').isVisible() &&
+    check('Maths cards have covers and expose book details', await mathsBook.locator('.book-cover').isVisible() &&
       await page.locator('[data-gb-detail*="rrb-group-d-maths"]').isVisible());
     await mathsBook.click();
     check('whole Maths book opens directly from its cover', await page.waitForSelector('iframe[src*="rrb-group-d-maths"][src*="exam=rrb-group-d"]').then(Boolean));
@@ -444,6 +454,39 @@ const watchdog = setTimeout(() => {
     await page.goto(URL + 'library/railway-maths/' + file + '?exam=rrb-group-d', { waitUntil: 'domcontentloaded' });
     check('downloaded science book opens with the same filter offline', await page.waitForSelector('[data-f=MINE].on').then(Boolean));
     await gd.close();
+  }
+  checkpoint('Social Science reader retry and offline reopen');
+  {
+    sstUnavailable = true;
+    const sst = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+    try {
+      const page = await sst.newPage();
+      let downloads = 0;
+      page.on('download', () => downloads++);
+      await page.addInitScript(() => localStorage.setItem('diploma_boy_v4', JSON.stringify({
+        level: 'class_9_10', setup: { qual: 'class-10', status: 'studying', course: true, exams: [] },
+      })));
+      await page.goto(URL);
+      await page.evaluate(() => navigator.serviceWorker.register('sw.js'));
+      await page.waitForFunction(() => !!navigator.serviceWorker.controller && SERVER_OK && BOOKS.length);
+      await page.click('.nav-item[data-view=library]');
+      await page.locator('#appGrid [data-book]').filter({ hasText: 'सामाजिक विज्ञान' }).first().click();
+      const card = page.locator('[data-c10-open]').filter({ hasText: 'Social Science' }).first();
+      await card.click();
+      await page.waitForSelector('#readerRetry');
+      check('an unavailable book shows Retry without leaving the reader', await page.isVisible('#readerLoad'));
+      sstUnavailable = false;
+      await page.click('#readerRetry');
+      const content = page.frameLocator('#foundationContent iframe').locator('#pg');
+      check('retry opens Social Science in the original reader', await content.waitFor().then(() => true));
+      await page.click('#backToLib');
+      await sst.setOffline(true);
+      await card.click();
+      check('Social Science reopens offline and never starts a file download', await content.waitFor().then(() => downloads === 0));
+    } finally {
+      sstUnavailable = false;
+      await sst.close();
+    }
   }
   checkpoint('question page layout');
   // 12 Dec 2026 (AMAN screenshot): on a short phone screen the question card scrolled inside itself and hid option d,
