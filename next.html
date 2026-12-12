@@ -825,7 +825,6 @@ button.gb-act{cursor:pointer}
     <div class="reader-load" id="readerLoad" hidden>
       <strong id="readerLoadTitle"></strong>
       <p id="readerLoadText" role="status"></p>
-      <button class="btn primary" id="readerRetry" hidden></button>
     </div>
     <div id="lecture-view"></div>
     <div id="reader-view" class="reader-wrap hidden"></div>
@@ -1932,12 +1931,8 @@ function openReaderFrame(host,title,src,options){
   cancelReaderLoad();
   pauseOfflinePack();
   const panel=document.getElementById('readerLoad'), status=document.getElementById('readerLoadText');
-  const retry=document.getElementById('readerRetry');
   document.getElementById('readerLoadTitle').textContent=title;
   panel.hidden=false;
-  retry.hidden=true;
-  retry.textContent=L('फिर कोशिश करें','Try again');
-  retry.onclick=()=>renderFoundation(true);
   status.textContent=L('किताब खुल रही है…','Opening your book…');
 
   const frame=document.createElement('iframe'), controller=new AbortController();
@@ -1953,7 +1948,6 @@ function openReaderFrame(host,title,src,options){
     controller.abort();
     frame.remove();
     panel.hidden=true;
-    retry.onclick=null;
   };
   function showError(){
     if(finished) return;
@@ -1962,9 +1956,8 @@ function openReaderFrame(host,title,src,options){
     controller.abort();
     frame.remove();
     status.textContent=navigator.onLine
-      ? L('किताब नहीं खुली। इसी जगह से फिर कोशिश करें।','The book could not open. Try again here.')
-      : L('यह किताब अभी फ़ोन में सेव नहीं है। इंटरनेट आने पर फिर खोलें।','This book is not saved yet. Try again when you are online.');
-    retry.hidden=false;
+      ? L('किताब अभी नहीं खुल सकी। वापस जाकर दोबारा खोलें।','The book could not open. Go back and open it again.')
+      : L('यह किताब अभी फ़ोन में सेव नहीं है। इंटरनेट आने पर खोलें।','This book is not saved yet. Open it when you are online.');
   }
 
   frame.addEventListener('load',()=>{
