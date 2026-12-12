@@ -70,7 +70,7 @@ body{display:flex;flex-direction:column}
     if(!d||!d.html) throw new Error('Content missing');
     document.title=(d.title_en||d.title_hi||'Class XI')+' · Gradovia Academy';
     frame.title=d.title_en||d.title_hi||'Class XI content';
-    let markup=await uk(d);
+    let markup=await unpack(d);
     // chapter files built on the five-book engine: skip their own cover and book list, open the chosen book,
     // and let the strip above switch books (the file's own content and design stay as they are)
     /* The chapter files run sandboxed (no access to the app), so their own localStorage

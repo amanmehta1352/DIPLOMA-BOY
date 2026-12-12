@@ -473,12 +473,13 @@ const watchdog = setTimeout(() => {
       await page.locator('#appGrid [data-book]').filter({ hasText: 'सामाजिक विज्ञान' }).first().click();
       const card = page.locator('[data-c10-open]').filter({ hasText: 'Social Science' }).first();
       await card.click();
-      await page.waitForSelector('#readerRetry');
-      check('an unavailable book shows Retry without leaving the reader', await page.isVisible('#readerLoad'));
+      await page.locator('#readerLoadText').filter({ hasText: /नहीं खुल सकी|could not open/ }).waitFor();
+      check('an unavailable book explains the failure without a retry button', await page.isVisible('#readerLoad') && await page.locator('#readerLoad button').count() === 0);
       sstUnavailable = false;
-      await page.click('#readerRetry');
+      await page.click('#backToLib');
+      await card.click();
       const content = page.frameLocator('#foundationContent iframe').locator('#pg');
-      check('retry opens Social Science in the original reader', await content.waitFor().then(() => true));
+      check('reopening Social Science after recovery works in the reader', await content.waitFor().then(() => true));
       await page.click('#backToLib');
       await sst.setOffline(true);
       await card.click();
