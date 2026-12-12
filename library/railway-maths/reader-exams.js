@@ -151,10 +151,12 @@ if (typeof module === 'object') module.exports = RailwayExamFilter;
 /* Load the shared math formatter in books that include this file but have no
    direct math-format.js tag (e.g. the 6 MB JE book). Guarded: no double load. */
 if (typeof document === 'object' && !document.querySelector('script[src*="math-format.js"]')) {
-  var self = document.querySelector('script[src="reader-exams.js"]');
-  if (self) {
+  // NB: never `var self` here — a top-level var named self overwrites
+  // window.self (null when the selector misses) and crashes math-format.js.
+  var mfTag = document.querySelector('script[src*="reader-exams.js"]');
+  if (mfTag) {
     var mfScript = document.createElement('script');
-    mfScript.src = 'math-format.js';
+    mfScript.src = mfTag.getAttribute('src').replace(/reader-exams\.js.*$/, 'math-format.js');
     document.head.appendChild(mfScript);
   }
 }

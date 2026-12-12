@@ -14,7 +14,7 @@
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory();
   else root.MathFormat = factory();
-})(typeof self !== 'undefined' ? self : this, function () {
+})(typeof window !== 'undefined' ? window : (typeof self !== 'undefined' && self ? self : this), function () {
   'use strict';
 
   var SUP = { '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹',

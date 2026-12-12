@@ -419,8 +419,9 @@ const watchdog = setTimeout(() => {
     await within(page.evaluate(async () => { await navigator.serviceWorker.register('sw.js'); }),
       15_000, 'Registering the service worker');
     await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 15_000 });
-    check('service worker installs the db-v41 app shell with reader assets', await within(page.evaluate(async () =>
-      (await caches.keys()).includes('shell-db-v41-gradovia-link') && !!await caches.match('library/railway-maths/reader-exams.js')),
+    const swVersion = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8').match(/VERSION = '([^']+)'/)[1];
+    check(`service worker installs the ${swVersion} app shell with reader assets`, await within(page.evaluate(async v =>
+      (await caches.keys()).includes('shell-' + v + '-gradovia-link') && !!await caches.match('library/railway-maths/reader-exams.js'), swVersion),
     15_000, 'Reading the offline app shell'));
     checkpoint('download and cache a science chapter');
     await within(page.evaluate(async f => {
