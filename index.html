@@ -599,7 +599,8 @@ button.gb-act{cursor:pointer}
   #appGrid .lib-subjects.locked .visual{font-size:17px}
   #appGrid .app-icon:active{transform:none}
   #chapterList{padding:var(--library-section-gap) 0 100px!important}
-  #appGrid #chapterList{padding:0 0 calc(112px + env(safe-area-inset-bottom))!important;min-width:0}
+  #appGrid #chapterList{padding:0 0 var(--library-section-gap,16px)!important;min-width:0}   /* the panel can sit between subject rows: no big empty block under it */
+  #appGrid:has(#chapterList){padding-bottom:calc(112px + env(safe-area-inset-bottom))!important}   /* room for the floating nav once, at the very end */
   #appGrid #chapterList .empty-note{padding-block:12px}
   #appGrid #chapterList :is(.gb-shelf,.c10-grid,.xi-shelf,.ed-shelf,.gb-tools,.gb-chips,.c10-subjects,.c10-filters,.c10-fsummary,.gb-actions,.gb-search,.gb-listhead,.gb-empty,.ed-head,.xi-head,.c10-head){padding-inline:0}
   #appGrid #chapterList :is(.gb-continue,.gb-chrow,.gb-bookhead,.gb-openwhole,.c10-detail,.c10-toggle){width:100%;margin-inline:0}
@@ -945,7 +946,7 @@ const QGROUPS=[
   {id:'higher',hi:'उच्च शिक्षा',en:'Higher studies',icon:'🎓',levels:['graduation_sci','graduation_com','graduation_arts','advanced_research','law_management']}];
 async function loadQualifications(){ if(QUAL) return QUAL; try{ QUAL=await sbGet('rpc/get_qualifications'); }catch(e){ QUAL=null; } return QUAL; }
 function levelName(id){ const l=QUAL&&QUAL.levels.find(x=>x.id===id); return l?{hi:l.hi,en:l.en}:{hi:id||'',en:id||''}; }
-function qualLabel(){ return DB.qlabel||levelName(DB.level); }
+function qualLabel(){ let x=null; try{ x=DB.setup&&DB.setup.qual&&SETUP_CFG?setupLabel(DB.setup):null; }catch(e){ x=null; } return x||DB.qlabel||levelName(DB.level); }   // single source: the label is built from the saved setup + server names, the stored copy is only a fallback
 const avail=c=>c.atoms==null||c.atoms>0;
 /* Class XI (Supabase school assets): one shared chapter list, used by the level picker and by the "My course" shelves */
 function schoolChapters(sj){ const items=[...(sj.items||[]),...(sj.slots||[])];
@@ -1254,16 +1255,17 @@ function renderLibrary(){
   const icon=b=>{ const pyqs=railwayMathsBooks(b).length, ne=edsOf(b).length, pgb=pgOf(b), ready=pgb?pgb.chapters.length:b.chapters.filter(avail).length, soon=b.kind==='soon'&&!pyqs&&!ne&&!pgb;
     const compact=label=>label.replace(/\s*\([^)]{20,}\)\s*$/,'');
     return `<div class="app-icon${b.id===LIB.sel?' sel':''}${soon?' soon':''}" data-book="${esc(b.id)}" role="button" aria-label="${esc(L(b.title.hi,b.title.en))}" aria-pressed="${b.id===LIB.sel}" tabindex="0">
-      <div class="visual-wrap"><div class="visual" style="background:linear-gradient(135deg,${b.color},#2563eb)">${b.kind==='soon'&&pyqs&&b.emoji==='🔒'?(SUBJ_EMOJI[b.subject&&b.subject.slug]||'📘'):b.emoji}</div><div class="badge">${soon?'':pgb?'📖'+ready:b.kind==='soon'?'📚'+(ne+shelfBookCount(b)):ready}</div>${ne?`<div class="ed-badge" title="${L('किताबें','books')}">📚${ne+1}</div>`:''}</div>
+      <div class="visual-wrap"><div class="visual" style="background:linear-gradient(135deg,${b.color},#2563eb)">${b.kind==='soon'&&b.emoji==='🔒'?(SUBJ_EMOJI[b.subject&&b.subject.slug]||'📘'):b.emoji}</div><div class="badge">${soon?'🔒':pgb?'📖'+ready:b.kind==='soon'?'📚'+(ne+shelfBookCount(b)):ready}</div>${ne?`<div class="ed-badge" title="${L('किताबें','books')}">📚${ne+1}</div>`:''}</div>
       <span class="label">${T(esc(compact(b.title.hi)),esc(compact(b.title.en)))}</span>
     </div>`; };
   const subjectRow=(rows,locked=false)=>rows.length?`<div class="lib-subjects${locked?' locked':''}">${rows.map(icon).join('')}</div>`:'';
   const ready=shown.filter(isReady), locked=shown.filter(b=>!isReady(b));
-  let gridHtml='';
+  let gridHtml='', courseName='';
   if(DB.setup&&DB.setup.qual&&books.length){
     if(tagsAll.length>1) gridHtml+=`<div class="lib-filter">${[{hi:'सभी',en:'All',k:''},...tagsAll.map(t=>({...t,k:t.en}))].map(t=>`<button class="lib-chip${(LIB.exam||'')===t.k?' on':''}" data-exf="${esc(t.k)}">${esc(L(t.hi,t.en))}</button>`).join('')}</div>`;
     const mine=shown.filter(b=>b.course), rest=ready.filter(b=>!b.course);
-    if(mine.length){ const stl=stq&&stq.stages?L(stq.stages.label_hi,stq.stages.label_en):'', open=mine.filter(isReady).length;
+    const stl=stq&&stq.stages?L(stq.stages.label_hi,stq.stages.label_en):''; courseName=`📘 ${L('मेरा कोर्स','My course')}${stl&&LIB.stage!=='all'?` · ${stl} ${esc(LIB.stage)}`:''}`;
+    if(mine.length&&mine.some(isReady)){ const open=mine.filter(isReady).length;
       gridHtml+=`<div class="lib-group">📘 ${L('मेरा कोर्स','My course')}${stl&&LIB.stage!=='all'?` · ${stl} ${esc(LIB.stage)}`:''} <span style="color:var(--muted);font-weight:700">(${mine.length} ${L('विषय','subjects')} · ${open} ${L('खुले','open')} · 🔒 ${mine.length-open})</span><small>${L('सिलेबस के सभी विषय। 🔒 वाले विषयों की सामग्री तैयार हो रही है।','Every subject of the syllabus. 🔒 subjects are being prepared.')}</small></div>`;
       if(stages.length>1) gridHtml+=`<div class="lib-filter">${stages.map(x=>`<button class="lib-chip${LIB.stage===x?' on':''}" data-stg="${esc(x)}">${esc(stl)} ${esc(x)}</button>`).join('')}</div>`;
       // inside a semester: theory first, then electives, labs, projects (each under its own small heading)
@@ -1276,7 +1278,8 @@ function renderLibrary(){
   } else gridHtml=subjectRow(ready);
   if(locked.length){
     const tech=locked.filter(b=>!b.course&&isTech(b)), non=locked.filter(b=>!b.course&&!isTech(b));
-    gridHtml+=`<div class="lib-group" data-lib-locked>🔒 ${L('जल्द आ रहा है','Coming soon')}</div>`+subjectRow(locked.filter(b=>b.course),true);
+    const lockedCourse=locked.filter(b=>b.course);
+    gridHtml+=`<div class="lib-group" data-lib-locked>🔒 ${L('जल्द आ रहा है','Coming soon')}</div>`+(lockedCourse.length?`<div class="lib-sub">${courseName||('📘 '+L('मेरा कोर्स','My course'))}</div>`:'')+subjectRow(lockedCourse,true);
     if(tech.length) gridHtml+=`<div class="lib-sub">${L('तकनीकी (आपकी ब्रांच / ट्रेड)','Technical (your branch / trade)')}</div>`+subjectRow(tech,true);
     if(non.length) gridHtml+=`<div class="lib-sub">${L('गैर-तकनीकी (सामान्य विषय)','Non-technical (general subjects)')}</div>`+subjectRow(non,true);
   }
