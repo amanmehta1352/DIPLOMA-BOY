@@ -907,9 +907,22 @@ function diagramTab(atoms){
 /* ---- review mode: the owner's preview of robot drafts. Opens only with ?review=<code>; students never see drafts ---- */
 const REVIEW = (Q.get('review') || '').trim();
 const DRAFTS = {};
+/* POST answers are not saved by the service worker. A student's chapter (approved book, solution counts)
+   is kept here in the same phone cache, so a chapter opened once also opens without internet. Drafts never. */
+const POST_KEEP = ['get_chapter_book', 'get_level_book_ids', 'get_level_solution_counts'];
 async function post(fn, args){
-  const r = await fetch(SB.url + '/rest/v1/rpc/' + fn, {method:'POST', headers:{apikey:SB.key, Authorization:'Bearer ' + SB.key, 'Content-Profile':'mtb', 'Accept-Profile':'mtb', 'Content-Type':'application/json'}, body:JSON.stringify(args)});
-  if (!r.ok) throw new Error('HTTP ' + r.status); return r.json();
+  const keep = POST_KEEP.includes(fn) && 'caches' in window;
+  const key = SB.url + '/rest/v1/rpc-post/' + fn + '?' + encodeURIComponent(JSON.stringify(args));
+  try {
+    const r = await fetch(SB.url + '/rest/v1/rpc/' + fn, {method:'POST', headers:{apikey:SB.key, Authorization:'Bearer ' + SB.key, 'Content-Profile':'mtb', 'Accept-Profile':'mtb', 'Content-Type':'application/json'}, body:JSON.stringify(args)});
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const data = await r.json();
+    if (keep) { try { (await caches.open('data-v1')).put(key, new Response(JSON.stringify(data), {headers:{'Content-Type':'application/json'}})); } catch (e) {} }
+    return data;
+  } catch (e) {
+    if (keep) { try { const hit = await (await caches.open('data-v1')).match(key); if (hit) return hit.json(); } catch (x) {} }
+    throw e;
+  }
 }
 async function draftFor(id){ if (!(id in DRAFTS)) DRAFTS[id] = await post('draft_review_get', {p_level:LEVEL, p_chapter:+id, p_code:REVIEW}); return DRAFTS[id]; }
 /* students: an approved robot draft ({data,status}) for the chapter, or null. Only approved rows are ever returned. */

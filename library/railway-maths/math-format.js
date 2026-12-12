@@ -402,6 +402,12 @@
       try { scopes().forEach(applyTo); syncPageLabel(); } finally { applying = false; }
     }
     applyAll();
+    // every question book also gets the shared answer record + Reset (book-record.js, next to this file)
+    if (!scopeSel && document.getElementById('pg') && !window.__gaRecord && script && script.src) {
+      var rec = document.createElement('script');
+      rec.src = script.src.replace(/math-format\.js(\?.*)?$/, 'book-record.js');
+      document.head.appendChild(rec);
+    }
     if (typeof MutationObserver !== 'undefined' && document.body) {
       var observer = new MutationObserver(function () {
         if (applying) return;

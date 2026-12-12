@@ -222,8 +222,7 @@ const GradoviaBooks = (() => {
         <small>${g.whole ? '' : g.chapters.length + ' ' + L('अध्याय', 'chapters') + ' · '}${g.questions.toLocaleString('en-IN')} ${L('प्रश्न', 'questions')}${g.attempted ? ' · ' + g.pct + '% ' + L('पूरा', 'done') : ''}</small>
         ${g.attempted ? bar(g.pct, '#e8c766') : ''}</div>
       <div class="gb-tools">
-        <button data-gb-offline="${esc(g.key)}">⬇ ${L('Offline download', 'Offline download')} · ~${mb(g.bytes)}</button>
-        <span class="gb-offmsg" data-gb-offmsg></span>
+        <span class="gb-offmsg" data-gb-offmsg="${esc(g.key)}">${L('पहली बार खोलते ही पूरी किताब फ़ोन में सेव हो जाएगी', 'Saved on this phone the first time you open it')} (~${mb(g.bytes)})</span>
       </div>`;
     if (!g.whole) {
       h += `<div class="gb-search"><input data-gb-search value="${esc(state.q)}" placeholder="${L('Chapter खोजो — जैसे Light, रोग, 08', 'Search chapter — e.g. Light, 08')}"></div>`;
@@ -269,6 +268,7 @@ const GradoviaBooks = (() => {
     // Restarting a saved question is an explicit request to open that exact item.
     const filter = c.e.examCounts ? (gotoQ ? 'ALL' : state.exam) : null;
     CTX.open(file, c.e.title, exam, filter);
+    { const g = sections.flatMap(x => x.groups).find(x => x.chapters.some(y => y.e.file === file)); if (g) setTimeout(() => saveBook(root, g), 1500); }
     if (gotoQ) {
       const frame = document.querySelector('#foundationContent iframe');
       const go = () => frame?.contentWindow?.gotoQ?.(gotoQ);
@@ -276,14 +276,30 @@ const GradoviaBooks = (() => {
       else frame?.addEventListener('load', go, { once: true });
     }
   }
-  async function downloadBook(g, msg) {
+  /* AMAN 12 Dec 2026: no download button. Opening any chapter saves the whole book on the phone in
+     the background (the service worker keeps it across releases), so it opens again without internet. */
+  const SAVING = new Set();
+  const saved = async file => { try { return !!(await caches.match(ROOT + encodeURIComponent(file), { ignoreSearch: true })); } catch (e) { return false; } };
+  const msgFor = (root, g) => root && root.querySelector(`[data-gb-offmsg="${CSS.escape(g.key)}"]`);
+  async function showSaved(root, g) {
+    const m = msgFor(root, g); if (!m || !('caches' in window)) return;
+    const all = (await Promise.all(g.chapters.map(c => saved(c.e.file)))).every(Boolean);
+    if (all) m.textContent = '✓ ' + L0('फ़ोन में सेव — बिना इंटरनेट भी खुलेगी', 'Saved on this phone — opens without internet') + ' (~' + mb(g.bytes) + ')';
+  }
+  async function saveBook(root, g) {
+    if (SAVING.has(g.key) || !navigator.onLine || !(navigator.serviceWorker && navigator.serviceWorker.controller)) return;
+    SAVING.add(g.key);
     let done = 0;
     for (const c of g.chapters) {
-      msg.textContent = L0('Download हो रहा है', 'Downloading') + ' ' + (done + 1) + '/' + g.chapters.length + '…';
-      try { const r = await fetch(ROOT + encodeURIComponent(c.e.file)); if (r.ok) await r.blob(); } catch (e) { /* offline already: keep going */ }
+      const m = msgFor(root, g);
+      if (!(await saved(c.e.file))) {
+        if (m) m.textContent = L0('फ़ोन में सेव हो रही है', 'Saving on this phone') + ' ' + (done + 1) + '/' + g.chapters.length + '…';
+        try { const r = await fetch(ROOT + encodeURIComponent(c.e.file)); if (r.ok) await r.blob(); } catch (e) { /* offline: try again next open */ }
+      }
       done++;
     }
-    msg.textContent = '✓ ' + L0('Offline तैयार है', 'Ready offline') + ' (~' + mb(g.bytes) + ')';
+    SAVING.delete(g.key);
+    showSaved(root, g);
   }
   const L0 = (hi, en) => CTX.L(hi, en);
   function wire(root) {
@@ -314,11 +330,10 @@ const GradoviaBooks = (() => {
       state.q = inp.value; const pos = inp.selectionStart; render(root);
       const n = root.querySelector('[data-gb-search]'); if (n) { n.focus(); try { n.setSelectionRange(pos, pos); } catch (e) {} }
     });
-    root.querySelectorAll('[data-gb-offline]').forEach(el => el.addEventListener('click', () => {
-      const g = sections.flatMap(s => s.groups).find(x => x.key === el.dataset.gbOffline);
-      const msg = root.querySelector('[data-gb-offmsg]');
-      if (g && msg) downloadBook(g, msg);
-    }));
+    root.querySelectorAll('[data-gb-offmsg]').forEach(el => {
+      const g = sections.flatMap(s => s.groups).find(x => x.key === el.dataset.gbOffmsg);
+      if (g) showSaved(root, g);
+    });
   }
   return {
     /* sections: [{head, entries}] — entries are catalog books for this shelf. */
