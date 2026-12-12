@@ -308,7 +308,12 @@ body.lang-both .subtitle .en-part{display:block}
 .mode-toggle{display:flex;gap:3px;padding:2px;background:rgba(0,0,0,.3);border-radius:100px}
 .mode-toggle button{padding:5px 10px;border-radius:100px;background:none;border:none;color:#e8e4d0;font-size:10.5px;font-weight:700;font-family:'Kalam',cursive;cursor:pointer}
 .mode-toggle button.on{background:#f4d35e;color:#0d2419}
-.foundation-content{flex:1;overflow-y:auto;scrollbar-width:none;padding-bottom:80px}
+.foundation-content{position:relative;flex:1;overflow-y:auto;scrollbar-width:none;padding-bottom:80px}
+.reader-load{display:grid;position:absolute;inset:0;place-content:center;padding:24px;text-align:center;background:var(--bg);color:var(--text)}
+.reader-load[hidden]{display:none}
+.reader-load p{max-width:36ch;margin:10px auto 16px;color:var(--text2)}
+.reader-load .btn{justify-self:center}
+.offline-progress{margin:0 22px 12px;color:var(--text2);font-size:12px;line-height:1.45}
 .board-frame{max-width:640px;margin:0 auto 20px;padding:18px 16px 22px;background:linear-gradient(135deg,#0a1f14,#163325);border:8px solid #6b4423;border-radius:10px;color:#e8e4d0;font-family:'Kalam',cursive;margin-left:8px;margin-right:8px}
 .board-title{font-size:22px;color:#f5f0d4;margin:4px 0 2px;line-height:1.2}
 .board-dur{font-size:11.5px;color:#8fb89c;margin-bottom:12px}
@@ -726,6 +731,7 @@ button.gb-act{cursor:pointer}
       <div class="continue-arrow">→</div>
     </div>
     <div class="sec-title"><h2><span class="hi-part">आपकी किताबें</span><span class="en-part">Your Books</span></h2><div class="count-pill" id="bookCount"></div></div>
+    <p class="offline-progress" id="libraryOffline" role="status" hidden></p>
     <div class="app-grid" id="appGrid"></div>
     <div id="chapterList" style="padding:26px 0 130px"></div>
   </div>
@@ -816,6 +822,11 @@ button.gb-act{cursor:pointer}
     <div class="mode-toggle"><button id="modeLecture" class="on">🎓 <span class="hi-part">क्लास</span><span class="en-part">Lecture</span></button><button id="modeReader">📖 <span class="hi-part">पढ़ें</span><span class="en-part">Reader</span></button></div>
   </div>
   <div class="foundation-content" id="foundationContent">
+    <div class="reader-load" id="readerLoad" hidden>
+      <strong id="readerLoadTitle"></strong>
+      <p id="readerLoadText" role="status"></p>
+      <button class="btn primary" id="readerRetry" hidden></button>
+    </div>
     <div id="lecture-view"></div>
     <div id="reader-view" class="reader-wrap hidden"></div>
   </div>
@@ -933,7 +944,7 @@ function quizTotals(){ return Object.values(DB.quiz).reduce((a,q)=>({c:a.c+q.c,t
    The student picks a qualification; every screen then shows ONLY that level's content.
    Books = the subjects that have content at that level (server: mtb.get_level_catalog), plus the
    owner's Physics book for the levels it was written for. Chapters with no content yet show 🔒. */
-let BOOKS=[];            // [{id,kind:'book'|'atoms',level,title,emoji,color,owned,chapters:[{n,no,topic,t,sh,atoms}]}]
+let BOOKS=[], OFFLINE_COURSE=[];            // [{id,kind:'book'|'atoms',level,title,emoji,color,owned,chapters:[{n,no,topic,t,sh,atoms}]}]
 let SERVER_OK=true, QUAL=null;
 const BOOK_STYLE={'physics-baseline':{title:{hi:'भौतिकी (मूल किताब)',en:'Physics (core book)'},emoji:'⚛️',color:'#10b981'}};
 const PHYS_LEVELS=['govt_technical','govt_basic'];   // the Physics book is RRB JE / SSC JE / NTPC level
@@ -1061,7 +1072,9 @@ window.addEventListener('message',e=>{ if(e.data&&e.data.dbActive&&e.origin===lo
 function bookFrame(){ return document.querySelector('#foundationContent iframe'); }
 function trackTick(){
   if(document.visibilityState!=='visible') return;
-  const k=ymd(), d=dayRec(k), inBook=document.getElementById('foundation-layer').classList.contains('active');
+  const inBook=document.getElementById('foundation-layer').classList.contains('active');
+  if(inBook&&!document.getElementById('readerLoad').hidden) return;
+  const k=ymd(), d=dayRec(k);
   let sec=STATE.focus.running?'focus':inBook?'book':currentView;
   if(!STATE.focus.running && Date.now()-lastTouch>90000) sec='idle';
   if(!SECTIONS.includes(sec)) sec='dashboard';
@@ -1165,9 +1178,8 @@ function shelfBookCount(b){ return new Set(railwayMathsBooks(b).map(e=>GradoviaB
 function gbCtx(){ const q=DB.setup&&DB.setup.qual?setupQual(DB.setup.qual):null;
   const examKeys=q?[...new Set((DB.setup.exams||[]).map(t=>RailwayExamFilter.chipKey(RailwayMaths.target(t,q))).filter(Boolean))]:[];   // only the student's own exams' filter chips
   return {L,esc,profile:libraryProfile(),examKeys,streak:()=>streakDays(),
-  open:(file,title,exam,filter)=>{ const host=BOOKS.find(x=>x.id===LIB.sel)||BOOKS.find(x=>x.owned);
-    if(host) openRailwayBook(host.id,file,title,exam,filter);
-    else window.open(RailwayMaths.root+RailwayExamFilter.selection(file,exam,filter),'_blank'); }}; }
+  open:(file,title,exam,filter,question)=>{ const host=BOOKS.find(x=>x.id===LIB.sel)||BOOKS.find(x=>x.owned);
+    if(host) openRailwayBook(host.id,file,title,exam,filter,question); }}; }
 function railwayMathsPanel(book){
   const books=railwayMathsBooks(book);
   if(!books.length) return '';
@@ -1236,9 +1248,29 @@ function renderLibrary(){
   const q=LOWER(document.getElementById('searchInput').value.trim()), books=BOOKS.filter(b=>b.owned);
   const grid=document.getElementById('appGrid'), list=document.getElementById('chapterList');
   grid.after(list);
+  renderOffline();
   if(!DB.level){
     grid.innerHTML=`<div class="empty-note" style="grid-column:1/-1">${T('पहले बताइए आप क्या पढ़ते हैं। फिर यहाँ सिर्फ़ उसी स्तर की किताबें दिखेंगी।','First tell us what you study. Then only that level\'s books appear here.')}<br><br><button class="btn primary" onclick="openQual()">🎓 ${L('अपनी पढ़ाई चुनें','Choose your level')}</button></div>`;
     list.innerHTML=''; document.getElementById('bookCount').innerHTML=''; document.getElementById('continueCard').style.display='none'; renderQuote(); return;
+  }
+  if(!books.length){
+    grid.innerHTML='';
+    list.innerHTML='<div class="empty-note" role="status"></div>';
+    const note=list.firstElementChild;
+    note.textContent=catalogLoading ? L('किताबों की सूची तैयार हो रही है…','Preparing your library…')
+      : SERVER_OK ? L('इस चयन के लिए सामग्री जल्द आएगी।','Material for this selection is coming soon.')
+      : L('किताबों की सूची नहीं खुली।','Your library list could not open.');
+    if(!catalogLoading&&!SERVER_OK){
+      const retry=document.createElement('button');
+      retry.className='btn';
+      retry.textContent=L('फिर कोशिश करें','Try again');
+      retry.onclick=async()=>{ await loadBooks(); autoWarm(); };
+      note.append(document.createElement('br'),retry);
+    }
+    document.getElementById('bookCount').textContent=L(qualLabel().hi,qualLabel().en);
+    document.getElementById('continueCard').style.display='none';
+    placeLibraryPanel();
+    return;
   }
   // setup mode: filter by exam, then group Technical / Non-technical (subjects with no content yet are shown locked)
   const tagsAll=[]; books.forEach(b=>(b.forTags||[]).forEach(t=>{ if(!tagsAll.some(x=>x.en===t.en)) tagsAll.push(t); }));
@@ -1384,8 +1416,8 @@ function openPageBook(bookId,i){ const b=BOOKS.find(x=>x.id===bookId), pg=pgOf(b
   renderFoundation(true); haptic(10);
   try{ history.pushState({book:1},''); }catch(e){} }
 /* a Railway PYQ book opens inside the app (back button, reading time counted), not as a separate page */
-function openRailwayBook(bookId,file,title,exam,filter){ const b=BOOKS.find(x=>x.id===bookId); if(!b||!file) return;
-  bookState={bookId,pg:RailwayMaths.root+RailwayExamFilter.selection(file,exam,filter),ext:title||file,ch:null,mode:'reader',tab:null};
+function openRailwayBook(bookId,file,title,exam,filter,question){ const b=BOOKS.find(x=>x.id===bookId); if(!b||!file) return;
+  bookState={bookId,pg:RailwayMaths.root+RailwayExamFilter.selection(file,exam,filter),ext:title||file,ch:null,mode:'reader',tab:null,question};
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
   document.getElementById('foundation-layer').classList.add('active');
   document.getElementById('bottomNavWrap').classList.add('hidden');
@@ -1895,6 +1927,76 @@ window.gaSchoolGo=d=>{ const b=BOOKS.find(x=>x.id===bookState.bookId); if(!b||b.
   if(!nx) return; openBookSame(b,nx); };
 function openBookSame(b,c){ bookState.ch=c.n; bookState.assetKey=c.assetKey; DB.lastBook={b:b.id,ch:c.n}; saveState(); renderFoundation(true); }
 function readerTab(){ return bookState.tab||(bookState.mode==='lecture'?'teach':'notes'); }
+let cancelReaderLoad=()=>{};
+function openReaderFrame(host,title,src,options){
+  cancelReaderLoad();
+  pauseOfflinePack();
+  const panel=document.getElementById('readerLoad'), status=document.getElementById('readerLoadText');
+  const retry=document.getElementById('readerRetry');
+  document.getElementById('readerLoadTitle').textContent=title;
+  panel.hidden=false;
+  retry.hidden=true;
+  retry.textContent=L('फिर कोशिश करें','Try again');
+  retry.onclick=()=>renderFoundation(true);
+  status.textContent=L('किताब खुल रही है…','Opening your book…');
+
+  const frame=document.createElement('iframe'), controller=new AbortController();
+  const url=new URL(src,location.href);
+  frame.title=title;
+  frame.hidden=true;
+  frame.setAttribute('allow','fullscreen');
+  frame.style.cssText='width:100%;height:100%;border:0';
+  let timer, finished=false;
+  cancelReaderLoad=()=>{
+    finished=true;
+    clearTimeout(timer);
+    controller.abort();
+    frame.remove();
+    panel.hidden=true;
+    retry.onclick=null;
+  };
+  function showError(){
+    if(finished) return;
+    finished=true;
+    clearTimeout(timer);
+    controller.abort();
+    frame.remove();
+    status.textContent=navigator.onLine
+      ? L('किताब नहीं खुली। इसी जगह से फिर कोशिश करें।','The book could not open. Try again here.')
+      : L('यह किताब अभी फ़ोन में सेव नहीं है। इंटरनेट आने पर फिर खोलें।','This book is not saved yet. Try again when you are online.');
+    retry.hidden=false;
+  }
+
+  frame.addEventListener('load',()=>{
+    if(finished||!frame.hasAttribute('src')) return;
+    const doc=frame.contentDocument;
+    if(doc?.URL==='about:blank') return;
+    if(!doc?.body || new URL(doc.URL).pathname!==url.pathname ||
+        (options.staticBook&&!doc.querySelector('#pg'))){
+      showError();
+      return;
+    }
+    finished=true;
+    clearTimeout(timer);
+    frame.hidden=false;
+    panel.hidden=true;
+    ['pointerdown','scroll','touchstart','keydown'].forEach(event=>frame.contentWindow.addEventListener(event,()=>{lastTouch=Date.now();},{passive:true,capture:true}));
+    if(options.question) frame.contentWindow.gotoQ?.(options.question);
+  });
+  frame.addEventListener('error',showError);
+  host.appendChild(frame);
+  timer=setTimeout(showError,18000);
+  (async()=>{
+    try{
+      if(options.staticBook){
+        const res=await fetch(url,{signal:controller.signal});
+        if(!isReadableBook(res)) throw new Error('Book response unavailable');
+        await res.blob();
+      }
+      if(!finished) frame.src=url.href;
+    }catch(error){ showError(); }
+  })();
+}
 function renderFoundation(reload){
   const b=BOOKS.find(x=>x.id===bookState.bookId); if(!b) return;
   document.getElementById('modeLecture').classList.toggle('on',bookState.mode==='lecture');
@@ -1905,9 +2007,7 @@ function renderFoundation(reload){
   const host=document.getElementById('foundationContent'); let f=bookFrame();
   if(reload||!f){
     if(f) f.remove();
-    f=document.createElement('iframe'); f.title=b.title.en; f.setAttribute('allow','fullscreen');
-    f.style.cssText='display:block;width:100%;height:100%;border:0;background:#0f172a';
-    f.src=bookState.pg
+    const src=bookState.pg
       ? bookState.pg   // a page-by-page chapter (fixed-layout HTML, scales itself to the screen)
       : bookState.ed
       ? 'edition.html?'+new URLSearchParams({e:bookState.ed,ch:bookState.ch,ui:Settings.lang==='en'?'en':'hi'})   // an owner-made book (edition) of this subject
@@ -1916,8 +2016,8 @@ function renderFoundation(reload){
       : b.kind==='atoms'
       ? 'level-book.html?'+new URLSearchParams({l:b.level,s:b.subject.slug,ch:bookState.ch,tab:readerTab(),ui:Settings.lang==='en'?'en':'hi',ln:L(qualLabel().hi,qualLabel().en),...(b.only?{only:b.only.join(',')}:{})})   // every level's chapters, drawn like the Physics book
       : 'book.html?'+new URLSearchParams({b:b.id,ch:bookState.ch,tab:readerTab()});   // study content keeps the book's own language buttons
-    f.addEventListener('load',()=>{ try{ ['pointerdown','scroll','touchstart','keydown'].forEach(ev=>f.contentWindow.addEventListener(ev,()=>{ lastTouch=Date.now(); },{passive:true,capture:true})); }catch(e){} });
-    host.appendChild(f); host.style.paddingBottom='0'; host.style.overflow='hidden';
+    openReaderFrame(host,bookState.ext||L(b.title.hi,b.title.en),src,{staticBook:!!bookState.ext,question:bookState.question});
+    host.style.paddingBottom='0'; host.style.overflow='hidden';
   } else {
     try{ const w=f.contentWindow; if(w.switchTab) w.switchTab(readerTab()); }catch(e){}
   }
@@ -1927,7 +2027,7 @@ function renderFoundation(reload){
   document.getElementById('continueTitle').innerHTML=`${L(esc(b.title.hi),esc(b.title.en))} · ${L('अध्याय','Ch')} ${cn?cn.no:bookState.ch}`;
 }
 function closeBookLayer(){ const L=document.getElementById('foundation-layer'); if(!L.classList.contains('active')) return;
-  L.classList.remove('active'); const f=bookFrame(); if(f) f.remove(); document.getElementById('readerNav').classList.add('hidden'); saveState(); }
+  L.classList.remove('active'); cancelReaderLoad(); document.getElementById('readerNav').classList.add('hidden'); saveState(); autoWarm(); }
 
 /* ---- atom chapters (concept, formula, example, check questions, diagram) for the chosen level ---- */
 const ATOMS={};
@@ -2026,79 +2126,139 @@ async function bkAction(a){
     BK.eraseAsk=false; saveState(); BK.dirty=false; FORMULAS=null; fillProfile(); await loadBooks(); rerenderAll(); renderBackup(); showReward(T('इस phone की प्रगति मिट गई','Progress on this phone erased')); return; }
 }
 
-// ═══ OFFLINE PACK — level का content एक बार download, फिर फोन से खुले ═══
-// Supabase GETs sw.js (db-v26, stale-while-revalidate) से cache होते हैं।
-// Warming = इस level के सारे chapters/formulas/outline एक बार fetch करना,
-// ताकि service worker उन्हें फोन में save कर ले। बाद में app पहले cache
-// से दिखाता है, net हो तो पीछे से नया content भी आ जाता है।
-const OFF = { busy:false };
-const offKey = () => 'db_pack:' + (DB.setup ? JSON.stringify(DB.setup) : (DB.level || ''));
-function offGet(){ try { return JSON.parse(localStorage.getItem(offKey()) || 'null'); } catch(e){ return null; } }
-function offSet(v){ try { const k = offKey();   // one saved-pack note per phone: notes of an older setup are dropped
-    Object.keys(localStorage).forEach(x => { if(x.startsWith('db_pack:') && x !== k) localStorage.removeItem(x); });
-    localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
-function offClear(){ try { localStorage.removeItem(offKey()); } catch(e){} }
-function offStatusText(){
-  const s = offGet();
-  if(!s) return L('Auto-save on है — level खुलते ही content अपने-आप फोन में save हो रहा है। कुछ दबाने की ज़रूरत नहीं।', 'Auto-save is on — content saves itself on this phone as soon as the level opens. Nothing to tap.');
-  return L('फोन में save है ✓ · ' + s.chapters + ' अध्याय · ' + new Date(s.at).toLocaleDateString() + ' · नया content अपने-आप update होता है', 'Saved on this phone ✓ · ' + s.chapters + ' chapters · ' + new Date(s.at).toLocaleDateString() + ' · new content updates itself');
+// A saved item is counted only after a successful read from the service worker's content cache.
+const OFF={key:null,metadata:null,ready:0,total:0,running:false,controller:null,timer:null,clearing:false};
+function offlineProfile(){ return JSON.stringify(DB.setup||{level:DB.level,exam:DB.exam}); }
+function isReadableBook(response){
+  return response.ok && /^text\/html\b/i.test(response.headers.get('content-type')||'')
+    && !/^\s*attachment\b/i.test(response.headers.get('content-disposition')||'');
+}
+function offlineJobs(){
+  const jobs=new Map();
+  const add=(path,kind)=>{
+    const url=new URL(path,kind==='html'?location.href:SB.url+'/rest/v1/').href;
+    jobs.set(url,{url,kind,cache:kind==='html'?'books-v1':'data-v1'});
+  };
+  const shelves=[...BOOKS,...OFFLINE_COURSE].filter(book=>book.owned);
+  for(const book of shelves){
+    for(const asset of RailwayMaths.books(book,DB.setup,DB.exam).filter(asset=>asset.own)){
+      add(RailwayMaths.root+encodeURIComponent(asset.file),'html');
+    }
+    if(book.kind==='book') add('rpc/get_chapter_books?p_book='+encodeURIComponent(book.id),'json');
+    for(const chapter of book.chapters.filter(avail)){
+      if(book.kind==='atoms') add('rpc/get_chapter_atoms?p_chapter='+chapter.n+'&p_level='+encodeURIComponent(book.level),'json');
+      if(book.kind==='school'&&chapter.assetKey) add('rpc/get_school_asset?p_asset_key='+encodeURIComponent(chapter.assetKey),'json');
+    }
+  }
+  return [...jobs.values()];
+}
+function offlineStatus(){
+  if(OFF.key!==offlineProfile()||!OFF.total) return '';
+  const count=L(OFF.ready+' / '+OFF.total+' आइटम',OFF.ready+' / '+OFF.total+' items');
+  if(OFF.ready===OFF.total) return L('ऑफ़लाइन तैयार · ','Available offline · ')+count;
+  if(OFF.running&&!OFF.controller?.signal.aborted) return L('ऑफ़लाइन सेव हो रहा है · ','Saving for offline · ')+count;
+  return L('ऑफ़लाइन सेव · ','Saved for offline · ')+count;
 }
 function renderOffline(){
-  const box = document.getElementById('offlineBox'); if(!box) return;
-  const s = offGet();
-  box.innerHTML = '<div style="font-size:12px;color:var(--muted);padding:4px 2px 10px;line-height:1.5">' + esc(offStatusText()) + '</div>'
-    + '<button class="btn" data-off="warm" style="margin-bottom:8px">' + (OFF.busy ? L('📥 save हो रहा है…', '📥 Saving…') : L('🔄 फिर से check करें', '🔄 Check again')) + '</button>'
-    + (s ? '<button class="btn" data-off="clear" style="margin-bottom:8px">' + L('🗑 फोन की copy हटाएँ', '🗑 Remove the phone copy') + '</button>' : '');
-  box.querySelectorAll('[data-off]').forEach(el => el.addEventListener('click', () => offAction(el.dataset.off)));
+  const library=document.getElementById('libraryOffline'), status=DB.level?offlineStatus():'';
+  library.hidden=!status;
+  if(library.textContent!==status) library.textContent=status;
+  const box=document.getElementById('offlineBox');
+  if(!box) return;
+  const text=status||L('उपलब्ध किताबें अपने आप फ़ोन में सेव होंगी।','Available books save to this device automatically.');
+  box.innerHTML='<p>'+esc(text)+'</p>'
+    +'<button class="btn" data-off="warm">'+L('ऑफ़लाइन सेव जाँचें','Check offline copies')+'</button>'
+    +(OFF.ready?'<button class="btn" data-off="clear">'+L('फ़ोन की ऑफ़लाइन कॉपी हटाएँ','Remove offline copies')+'</button>':'');
+  box.querySelectorAll('[data-off]').forEach(el=>el.onclick=()=>offAction(el.dataset.off));
 }
-async function offAction(a){
+function pauseOfflinePack(){
+  clearTimeout(OFF.timer);
+  OFF.controller?.abort();
+}
+async function offAction(action){
   Sound.tap();
-  if(a === 'clear'){ offClear(); if('caches' in window){ try { for(const k of await caches.keys()) if(k.startsWith('data-')||k.startsWith('books-')) await caches.delete(k); } catch(e){} } renderOffline(); showReward(T('फोन की copy हट गई', 'Phone copy removed')); return; }
-  if(a === 'warm'){ await warmOfflinePack(false); return; }
-}
-async function warmOfflinePack(quiet){
-  if(OFF.busy || !BOOKS.length) return false;
-  if(!DB.level && !DB.setup) return false;
-  if(!navigator.onLine){ if(!quiet) showReward(T('इंटरनेट नहीं है — save बाद में होगा', 'No internet — will save later')); return false; }
-  const stamp = offKey();
-  OFF.busy = true; renderOffline();
-  try {
-    await loadOutline();
-    try { await loadFormulas(); } catch(e){}
-    try { await loadEditions(); } catch(e){}
-    const seen = new Set(); let done = 0;
-    const jobs = [];
-    allChapters().forEach(x => { if(x.b.kind === 'school') return;   // Class XI chapters are whole books: saved when opened, not here
-      const k = x.b.level + ':' + x.c.n; if(seen.has(k)) return; seen.add(k); jobs.push({b:x.b, ch:x.c.n}); });
-    for(const j of jobs){
-      if(stamp !== offKey() || !BOOKS.length) return false;
-      try { await chapterAtoms(j.ch); done++; } catch(e){}
-      if(done % 10 === 0) { await new Promise(r => setTimeout(r, 20)); }
-    }
-    offSet({at: Date.now(), chapters: done, total: jobs.length});
+  if(action==='warm'){ await warmOfflinePack(false); return; }
+  OFF.clearing=true;
+  pauseOfflinePack();
+  try{
+    if(OFF.task) await OFF.task;
+    for(const key of ['data-v1','books-v1']) await caches.delete(key);
+    OFF.ready=0;
+    OFF.metadata=null;
     renderOffline();
-    if(!quiet) showReward(T('📥 ' + done + ' अध्याय फोन में save हो गए', '📥 ' + done + ' chapters saved on this phone'));
-    return true;
-  } catch(e){
-    if(!quiet) showReward(T('Save पूरा नहीं हुआ — net जाँचकर फिर कोशिश करें', 'Save did not finish — check internet and try again'));
-    return false;
-  } finally { OFF.busy = false; renderOffline(); }
+    showReward(T('फ़ोन की ऑफ़लाइन कॉपी हट गई','Offline copies removed'));
+  }catch(error){
+    showReward(T('ऑफ़लाइन कॉपी नहीं हट सकी','Could not remove offline copies'));
+  }finally{ OFF.clearing=false; }
 }
-
-
-// Auto-save: app khulte hi, level badalte hi — bina tap kiye.
-// Pehli baar service worker abhi page ko control nahi kar raha hota,
-// isliye warm-up uske ready hone ka wait karta hai; warna pehla
-// download cache me save hi nahi hota. Controller badle ya net
-// wapas aaye, to bhi apne-aap dobara save hota hai.
+async function checkOfflineItem(job){
+  const response=await caches.match(job.url,{cacheName:job.cache,ignoreVary:true});
+  return !!response&&(job.kind==='html'?isReadableBook(response):response.ok
+    && /[\/+ ]json\b/i.test(response.headers.get('content-type')||''));
+}
+function warmOfflinePack(quiet){
+  if(OFF.task) return OFF.task;
+  if(OFF.clearing||!DB.level||!BOOKS.length||!navigator.serviceWorker?.controller||!('caches' in window)) return;
+  if(document.hidden||document.getElementById('foundation-layer').classList.contains('active')) return;
+  const connection=navigator.connection;
+  const allowed=navigator.onLine&&(!quiet||!(connection?.saveData||['slow-2g','2g'].includes(connection?.effectiveType)));
+  const key=offlineProfile(), jobs=offlineJobs();
+  const controller=new AbortController();
+  OFF.controller=controller;
+  OFF.key=key;
+  OFF.total=jobs.length;
+  OFF.ready=0;
+  OFF.running=allowed&&jobs.length>0;
+  const stillCurrent=()=>offlineProfile()===key&&!controller.signal.aborted;
+  if(!jobs.length){ renderOffline(); return; }
+  OFF.task=(async()=>{
+    const pending=[];
+    try{
+      for(const job of jobs){
+        if(!stillCurrent()) return;
+        if(await checkOfflineItem(job)) OFF.ready++;
+        else pending.push(job);
+      }
+      renderOffline();
+      if(!allowed) return;
+      for(const job of pending){
+        if(!stillCurrent()) return;
+        try{
+          const headers=job.kind==='json'?{apikey:SB.key,Authorization:'Bearer '+SB.key,'Accept-Profile':'mtb'}:undefined;
+          const response=await fetch(job.url,{signal:controller.signal,headers});
+          if(response.ok) await response.blob();
+          if(stillCurrent()&&await checkOfflineItem(job)){
+            OFF.ready++;
+            renderOffline();
+          }
+        }catch(error){ if(controller.signal.aborted) return; }
+      }
+      if(stillCurrent()&&OFF.metadata!==key){
+        await Promise.allSettled([loadOutline(),loadFormulas()]);
+        if(stillCurrent()) OFF.metadata=key;
+      }
+    }catch(error){
+      if(!quiet) showReward(T('ऑफ़लाइन सेव की स्थिति नहीं मिल सकी','Could not check offline storage'));
+    }finally{
+      OFF.running=false;
+      OFF.controller=null;
+      OFF.task=null;
+      renderOffline();
+      if(!OFF.clearing&&controller.signal.aborted) autoWarm();
+    }
+  })();
+  return OFF.task;
+}
 function autoWarm(){
-  if(!('serviceWorker' in navigator)) { warmOfflinePack(true); return; }
-  if(navigator.serviceWorker.controller) { warmOfflinePack(true); return; }
-  navigator.serviceWorker.ready.then(() => warmOfflinePack(true)).catch(() => warmOfflinePack(true));
+  clearTimeout(OFF.timer);
+  if(OFF.clearing||document.hidden||document.getElementById('foundation-layer').classList.contains('active')) return;
+  OFF.timer=setTimeout(()=>{ warmOfflinePack(true); },500);
 }
 if('serviceWorker' in navigator){
-  navigator.serviceWorker.addEventListener('controllerchange', () => autoWarm());
-  window.addEventListener('online', () => autoWarm());
+  navigator.serviceWorker.addEventListener('controllerchange',autoWarm);
+  window.addEventListener('online',autoWarm);
+  window.addEventListener('offline',()=>{ pauseOfflinePack(); renderOffline(); });
+  document.addEventListener('visibilitychange',()=>{ if(document.hidden) pauseOfflinePack(); else autoWarm(); });
 }
 
 // ═══ INIT ═══
@@ -2194,7 +2354,7 @@ async function loadBooksSetup(){
   const s=DB.setup, stamp=JSON.stringify(s);
   await Promise.all([loadSetupCfg(),RailwayMaths.load()]); if(!SETUP_CFG){ SERVER_OK=false; return; }
   const q=setupQual(s.qual);
-  let syl=[]; if(s.course&&q){ try{ syl=await sbGet('rpc/get_course_syllabus?p_qual='+encodeURIComponent(q.slug))||[]; }catch(e){ syl=[]; } }
+  let syl=[]; if(q&&(s.course||q.cat==='diploma')){ try{ syl=await sbGet('rpc/get_course_syllabus?p_qual='+encodeURIComponent(q.slug))||[]; }catch(e){ syl=[]; } }
   let plan=setupPlan(s);
   if(syl.length) plan=plan.map(p=>({...p,tags:p.tags.filter(t=>t.en!=='My course')})).filter(p=>p.tags.length);   // the syllabus books replace the old course shelves
   const levels=[...new Set([...plan.map(p=>p.level),...(syl.length?[q.level]:[])])];
@@ -2243,7 +2403,9 @@ async function loadBooksSetup(){
     out.filter(b=>b.only).forEach(b=>b.chapters.forEach(c=>{ const nk=chKey(b.id,c.n), ok=chKey('s:'+b.level+':'+b.subject.slug,c.n);
       if(DB.chapters[ok]&&!DB.chapters[nk]) DB.chapters[nk]=DB.chapters[ok]; }));
     if(JSON.stringify(DB.setup)!==stamp) return;
-    const cur=String(s.stage||''), cb=courseBooks(q,syl,cats[q&&q.level]||[]).filter(b=>!cur||b.stage===cur||b.stage==='all'); attachSchool(cb,school);   // strict level rule: only the student's own semester/year
+    const course=courseBooks(q,syl,cats[q&&q.level]||[]); attachSchool(course,school);
+    const cur=String(s.stage||''), cb=s.course?course.filter(b=>!cur||b.stage===cur||b.stage==='all'):[];
+    OFFLINE_COURSE=course;
     // an exam shelf whose chapters are all inside a course book of this semester is the same book twice: keep the course book, give it the exam's tag
     const rest=out.filter(b=>{ if(b.kind!=='atoms') return true; const ids=b.chapters.map(c=>c.n);
       const hosts=cb.filter(h=>h.kind==='atoms'&&h.level===b.level&&(h.stage===cur||h.stage==='all')&&ids.every(id=>h.only.includes(id))); if(!hosts.length) return true;
@@ -2272,7 +2434,21 @@ function courseBooks(q,syl,cat){
     return {...base,kind:'soon',subject:{slug:r.subject||r.slug,hi:r.hi,en:r.en},emoji:EMO[r.kind]||'🔒',color:'#475569',chapters:[]}; });
 }
 const loadBooksLegacy=loadBooks;
-loadBooks=async function(){ return DB.setup&&DB.setup.qual?loadBooksSetup():loadBooksLegacy(); };
+let catalogLoading=false, catalogRequest=0;
+loadBooks=async function(){
+  const request=++catalogRequest;
+  catalogLoading=true;
+  renderLibrary();
+  try{
+    if(DB.setup?.qual) await loadBooksSetup();
+    else { OFFLINE_COURSE=[]; await loadBooksLegacy(); }
+  }finally{
+    if(request===catalogRequest){
+      catalogLoading=false;
+      renderLibrary();
+    }
+  }
+};
 
 // formulas: only from the chapters on the student's shelves (all levels of the plan)
 const loadFormulasLegacy=loadFormulas;
@@ -2383,7 +2559,10 @@ async function finishSetup(){
   DB.level=q.level; DB.exam='setup:'+q.slug; DB.qlabel=setupLabel(DB.setup); delete DB.setupLater;
   saveState(); Sound.success();
   document.getElementById('setupModal').classList.remove('active');
-  BOOKS=[]; FORMULAS=null; LIB.sel=null; rerenderAll(); await loadBooks(); rerenderAll(); fillProfile(); autoWarm();
+  pauseOfflinePack();
+  BOOKS=[]; OFFLINE_COURSE=[]; FORMULAS=null; LIB.sel=null;
+  catalogLoading=true; switchView('library');
+  await loadBooks(); rerenderAll(); fillProfile(); autoWarm();
   showReward(T(`🎓 ${esc(DB.qlabel.hi)}: अब सिर्फ़ आपकी पढ़ाई दिखेगी`,`🎓 ${esc(DB.qlabel.en)}: showing only your studies now`));
 }
 document.getElementById('setupClose').addEventListener('click',()=>{ if(DB.setup||DB.level) document.getElementById('setupModal').classList.remove('active'); });
@@ -2391,7 +2570,7 @@ const openQualLegacy=openQual;   // the old level picker stays available (used b
 openQual=function(){ openSetup(); };
 document.querySelectorAll('.view').forEach(v=>v.addEventListener('scroll',()=>{ const b=document.getElementById('settingsBtn'); if(b) b.classList.toggle('away',v.scrollTop>140); },{passive:true}));   // every "choose / change your studies" button now opens the setup
 
-(async()=>{ await loadQualifications(); await loadBooks(); renderDashboard(); renderLibrary(); if(currentView==='formulas') renderFormulas(); autoWarm(); if(!DB.setup&&!DB.setupLater) openSetup(!!DB.level); })();
+(async()=>{ renderDashboard(); await Promise.all([loadQualifications(),loadBooks()]); renderDashboard(); renderLibrary(); if(currentView==='formulas') renderFormulas(); autoWarm(); if(!DB.setup&&!DB.setupLater) openSetup(!!DB.level); })();
 if('serviceWorker' in navigator && location.protocol==='https:') window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 
 </script>
